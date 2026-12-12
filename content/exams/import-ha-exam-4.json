@@ -1,0 +1,1555 @@
+{
+  "examId": "import-ha-exam-4",
+  "examName": "Exam 4",
+  "targetQuestions": 80,
+  "year": 1,
+  "semester": "fall",
+  "course": "health-assessment",
+  "courseLabel": "Health Assessment",
+  "subject": "Health Assessment",
+  "sourceUrl": "https://codepen.io/Ray-Kosgei/pen/raeKJNm",
+  "questions": [
+    {
+      "id": "ha-exam-4-q1",
+      "type": "mcq",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A nurse is assessing a 72-year-old male who was admitted 24 hours ago for a hip fracture repair. He suddenly becomes combative, shouts that there are \"snakes in the bed,\" and is disoriented to time and place. His family reports he was \"completely fine\" yesterday. Which condition does the nurse suspect?",
+      "options": [
+        "Delirium related to a treatable medical condition or medication.",
+        "Major depressive disorder presenting with psychotic features.",
+        "Vascular dementia exacerbated by the trauma of surgery.",
+        "Acute onset of Alzheimer's dementia due to hospitalization stress."
+      ],
+      "rationale": "**Delirium** is characterized by a **sudden onset** (within hours or days), disorientation, and is often caused by a treatable medical condition (medication, infection, trauma, surgery). **Dementia** has a gradual, progressive onset. Depression does not typically present with acute disorientation and hallucinations as the primary sudden change.\nStudy Tip: Delirium = **ACUTE & REVERSIBLE**. Dementia = **==CHRONIC & IRREVERSIBLE==**. If the family says 'he was fine yesterday,' it is Delirium.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "ha-exam-4-q2",
+      "type": "mcq",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A nurse is performing a nutritional assessment on a patient with a non-healing leg ulcer. The patient follows a strict vegan diet. Which specific macronutrient education is the PRIORITY for this patient to promote tissue repair?",
+      "options": [
+        "\"You must increase your intake of complex carbohydrates to provide energy for cell rebuilding.\"",
+        "\"You need to take Vitamin C supplements daily to support collagen formation in the wound.\"",
+        "\"You should increase healthy fats like avocados to ensure absorption of Vitamin A and D.\"",
+        "\"It is essential to consume adequate plant-based proteins to support cell structure and healing.\""
+      ],
+      "rationale": "**==Protein==** is the critical macronutrient for cell structure, tissue maintenance, and wound healing. While Vitamin C is important, Protein is the primary building block. Carbohydrates provide energy, but protein builds tissue.\nStudy Tip: Wound Healing = **PROTEIN**. Think 'P for Protein, P for Repair.'",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "ha-exam-4-q3",
+      "type": "mcq",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A nurse performs a scrotal assessment on a male infant and notes a swollen scrotum. The nurse performs transillumination and observes a soft red glow. How should this finding be interpreted?",
+      "options": [
+        "This suggests a scrotal hernia where bowel has descended into the scrotum.",
+        "This indicates testicular torsion and requires emergency surgery.",
+        "This indicates a solid tumor and requires immediate oncology referral.",
+        "This is a positive finding for a Hydrocele (fluid collection) and is common in newborns."
+      ],
+      "rationale": "**==Transillumination==** is a technique used when swelling is present. A Red Glow indicates fluid (Hydrocele). No Glow indicates a solid mass (Hernia or Tumor).\nStudy Tip: Light passes through water (**Glow**), not rock (No Glow).",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "ha-exam-4-q4",
+      "type": "mcq",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A female patient presents with a thick, white, curd-like vaginal discharge and intense pruritus. She denies any foul odor. Based on these findings, which condition does the nurse suspect?",
+      "options": [
+        "Candidiasis.",
+        "Chlamydia.",
+        "Bacterial Vaginosis.",
+        "Trichomoniasis."
+      ],
+      "rationale": "**==Candidiasis (Yeast Infection)==** presents with thick, white, curd-like discharge and severe itching. **Bacterial Vaginosis** typically has a fishy odor and thin gray discharge. **Trichomoniasis** has frothy yellow-green discharge.\nStudy Tip: Candida = **Curd-like & Itching**. Bacterial Vaginosis = Fishy. Trich = Strawberry cervix/Frothy.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "ha-exam-4-q5",
+      "type": "mcq",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A nurse is educating a patient taking warfarin (Coumadin) for atrial fibrillation. The patient asks about using herbal supplements to \"boost energy.\" Which response by the nurse is MOST appropriate?",
+      "options": [
+        "\"Echinacea is safe to take, but you should avoid Vitamin C supplements.\"",
+        "\"You may take St. John's Wort safely, as it only interacts with hormonal contraceptives.\"",
+        "\"Avoid Garlic, Ginger, and Ginkgo, as they can increase your risk of bleeding.\"",
+        "\"You should stop eating all green leafy vegetables while taking this medication.\""
+      ],
+      "rationale": "The \"G\" herbs (**==Garlic, Ginger, Ginkgo==**, and also Ginseng) increase the risk of bleeding when taken with anticoagulants like Warfarin.\nStudy Tip: The **4 G's** cause Bleeding: Garlic, Ginger, Ginkgo, Ginseng.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "ha-exam-4-q6",
+      "type": "mcq",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "During a digital rectal examination (DRE) of a 68-year-old male, the nurse palpates a prostate that is hard, fixed, irregular, and nodular. What is the clinical significance of this finding?",
+      "options": [
+        "This suggests acute prostatitis and requires immediate antibiotic therapy.",
+        "This indicates a rectal polyp that is likely benign but should be monitored.",
+        "This is highly suspicious for prostate cancer and warrants further diagnostic workup.",
+        "This is a normal finding for an aging male with Benign Prostatic Hyperplasia (BPH)."
+      ],
+      "rationale": "A hard, fixed, irregular, or nodular prostate is a classic sign of **Prostate Cancer**. **BPH** presents as a symmetric, boggy/rubbery, and enlarged prostate, but it is **==smooth, not nodular==**.\nStudy Tip: Cancer = **HARD/STONE-LIKE**. BPH = **BOGGY/RUBBERY**.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "ha-exam-4-q7",
+      "type": "mcq",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A patient scores a 2 on the CAGE questionnaire. What is the nurse’s most appropriate next step?",
+      "options": [
+        "Identify the score as clinically significant and assess for alcohol misuse/dependence.",
+        "Contact the provider to order a blood alcohol level and liver function tests.",
+        "Document the finding as negative and proceed with the physical exam.",
+        "Initiate the CIWA scale immediately to assess for active withdrawal symptoms."
+      ],
+      "rationale": "A CAGE score of 2 or higher indicates a clinically significant finding that suggests **==potential alcohol misuse==** and requires further evaluation. It is not diagnostic (so assess before ordering labs), and it is not negative.\nStudy Tip: **CAGE > 2 = RED FLAG**. Cut down, Annoyed, Guilty, Eye-opener.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "ha-exam-4-q8",
+      "type": "mcq",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A 30-year-old female presents with severe, sharp unilateral lower abdominal pain, dizziness, and spotting. Her last menstrual period was 7 weeks ago. What is the nurse's PRIORITY action?",
+      "options": [
+        "Assess vital signs immediately and initiate emergency protocols.",
+        "Administer prescribed analgesics and reassess pain in 30 minutes.",
+        "Prepare the patient for a transvaginal ultrasound to check for cysts.",
+        "Obtain a comprehensive sexual history including the \"Five P's.\""
+      ],
+      "rationale": "These symptoms (unilateral pain, missed period, dizziness/shock) suggest a Ruptured Ectopic Pregnancy, which is a life-threatening emergency causing internal hemorrhage. Assessment of airway/circulation (**==Vital Signs==**) and emergency protocols take priority over history or ultrasound.\nStudy Tip: Prioritization Rule: Life > Limb > Function. Hemorrhage is a 'Life' threat.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "ha-exam-4-q9",
+      "type": "mcq",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A nurse is assessing a patient for malnutrition. The patient has a BMI of 16.5. Which physical assessment finding aligns with this BMI?",
+      "options": [
+        "Pink, moist mucous membranes and good skin turgor.",
+        "Thin, brittle hair and nails that are weak or spoon-shaped.",
+        "Waist circumference of 38 inches and increased abdominal fat.",
+        "Gums that bleed easily and a smooth, beefy-red tongue."
+      ],
+      "rationale": "A **==BMI of 16.5==** indicates underweight/malnutrition. Signs of malnutrition include thin/brittle hair, weak nails, and dry skin.\nStudy Tip: Malnutrition = **BRITTLE**. Brittle hair, brittle nails, brittle skin.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "ha-exam-4-q10",
+      "type": "mcq",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "During a testicular self-examination (TSE) teaching session, a 20-year-old male asks when he should perform the exam. What is the correct instruction?",
+      "options": [
+        "\"Perform the exam monthly, during or after a warm shower when the scrotum is relaxed.\"",
+        "\"Perform the exam yearly during your annual physical with your provider.\"",
+        "\"Perform the exam once a week, preferably in the morning before voiding.\"",
+        "\"Perform the exam immediately after exercise when the testicles are retracted.\""
+      ],
+      "rationale": "TSE should be performed **monthly** after a warm bath or shower when the cremaster muscle is relaxed, allowing the testes to drop.\nStudy Tip: TSE = **==Warm & Relaxed==**. Warm water relaxes the scrotal sac making lumps easier to feel.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "ha-exam-4-q11",
+      "type": "sata",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A nurse is caring for a patient admitted with alcohol withdrawal. Which findings would prompt the nurse to score points on the CIWA scale? (Select All That Apply)",
+      "options": [
+        "Paroxysmal sweats.",
+        "Agitation.",
+        "Tremors with arms extended.",
+        "Hypotension and bradycardia.",
+        "Nausea and vomiting.",
+        "Pinpoint pupils.",
+        "Tactile disturbances (itching, pins and needles)."
+      ],
+      "rationale": "==The CIWA scale assesses: Nausea/Vomiting, Paroxysmal sweats, Tactile disturbances, Tremor, Agitation, plus Anxiety, Headache, Auditory/Visual disturbances, and Orientation.== Pinpoint pupils are Opioid overdose. Withdrawal causes Tachycardia/Hypertension, not hypo/brady.\nStudy Tip: CIWA checks for the 'Shakes and Sweats'.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "id": "ha-exam-4-q12",
+      "type": "sata",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A nurse is conducting a comprehensive nutritional assessment. Which findings indicate the patient is at increased risk for chronic illnesses such as diabetes and cardiovascular disease? (Select All That Apply)",
+      "options": [
+        "A male patient with a waist circumference of 42 inches.",
+        "A diet consisting of 60% carbohydrates, mostly from whole grains.",
+        "A patient with a BMI of 28.5.",
+        "Daily sodium intake averaging 3500 mg.",
+        "A male patient consuming 4 alcoholic drinks per day.",
+        "A female patient with a waist circumference of 32 inches."
+      ],
+      "rationale": "Risk factors include Waist circumference >40 inches in men (Female >35). **BMI 25-29.9** is overweight. High sodium >2300mg. Heavy alcohol use.\nStudy Tip: Waist Danger Zone: **==Men > 40, Women > 35==**.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "ha-exam-4-q13",
+      "type": "sata",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A nurse is assessing a female patient’s risk for Intimate Partner Violence (IPV). Which factors are recognized as increasing the risk for IPV? (Select All That Apply)",
+      "options": [
+        "Being in the lowest income category.",
+        "Recent separation or divorce from a partner.",
+        "High level of educational attainment.",
+        "Currently being pregnant.",
+        "Living in a rural community.",
+        "Being a female."
+      ],
+      "rationale": "**Poverty** is a major risk factor; females in the lowest income category experience IPV significantly more than those in high income. **==Being female==** is a risk factor globally.\nStudy Tip: Poverty and Gender are key demographic risks.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        5
+      ]
+    },
+    {
+      "id": "ha-exam-4-q14",
+      "type": "sata",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A nurse is preparing to perform an abdominal assessment as part of a head-to-toe exam. Which actions demonstrate the correct technique and sequence? (Select All That Apply)",
+      "options": [
+        "Palpate the abdomen deeply before performing percussion.",
+        "Percuss all four quadrants to assess for tympany and dullness.",
+        "Begin palpation in the quadrant where the patient reports pain.",
+        "Ask the patient to empty their bladder before the examination.",
+        "Place a pillow under the patient's knees to relax the abdominal muscles.",
+        "Auscultate bowel sounds immediately after inspection."
+      ],
+      "rationale": "Empty bladder prevents discomfort. Pillow under knees relaxes muscles. Auscultation MUST be done before percussion/palpation. Palpate the painful area **LAST**.\nStudy Tip: Abdomen Order: **==Inspect, Auscultate, Percuss, Palpate (IAPP)==**. Don't poke before you listen!",
+      "source": "author-original",
+      "correctIndices": [
+        1,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "ha-exam-4-q15",
+      "type": "sata",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A patient is taking Warfarin (Coumadin) and asks which foods or supplements might interact with his medication. The nurse should warn the patient about which of the following? (Select All That Apply)",
+      "options": [
+        "Garlic supplements.",
+        "Ginger root.",
+        "Grapefruit juice.",
+        "Vitamin B12 supplements.",
+        "Ginkgo Biloba.",
+        "Large, inconsistent amounts of spinach and kale."
+      ],
+      "rationale": "The \"G\" herbs (**==Garlic, Ginger, Ginkgo==**) increase bleeding risk. Spinach/Kale contain **Vitamin K** which opposes Warfarin. Grapefruit juice interacts with many drugs.\nStudy Tip: Warfarin = Watch the K & Watch the G (Vitamin K and G-herbs).",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        2,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "ha-exam-4-q16",
+      "type": "sata",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A nurse is using the \"Five P's\" to obtain a sexual history from a 24-year-old male. Which questions should the nurse include? (Select All That Apply)",
+      "options": [
+        "\"How often do you engage in sexual activity?\" (Performance)",
+        "\"Do you have any personal or religious beliefs about sex?\" (Philosophy)",
+        "\"What do you do to prevent getting pregnant or getting someone pregnant?\" (Pregnancy)",
+        "\"What do you do to protect yourself from sexually transmitted infections?\" (Protection)",
+        "\"Do you have sex with men, women, or both?\" (Partners)",
+        "\"Have you ever been diagnosed with a sexually transmitted infection?\" (Past History)"
+      ],
+      "rationale": "The Five P's are: ==Partners, Practices, Protection (from STIs), Past history of STIs, and Prevention of pregnancy.==\nStudy Tip: 5 P's: Partners, Practices, Protection, Past, Pregnancy.",
+      "source": "author-original",
+      "correctIndices": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "ha-exam-4-q17",
+      "type": "sata",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A nurse is coordinating meal trays for a diverse group of patients. Based on cultural and religious dietary restrictions, which pairings are correct? (Select All That Apply)",
+      "options": [
+        "A Muslim patient requesting that all pork products be removed from their menu.",
+        "A Jewish patient following a Kosher diet requesting a cheeseburger (dairy and meat mixed).",
+        "A Catholic patient requesting a fish sandwich on a Friday during Lent.",
+        "A Jewish patient refusing to eat shellfish (shrimp/crab).",
+        "A Hindu patient returning a tray because it contains a beef hamburger.",
+        "A Mormon patient requesting coffee and tea with their breakfast."
+      ],
+      "rationale": "Hindu patients avoid beef. Catholics avoid meat on Fridays during Lent. Jewish/Kosher diets prohibit pork, shellfish, and mixing milk/meat. Mormons avoid caffeine and alcohol.\nStudy Tip: **==Hindu = No Beef==**. Kosher/Halal = No Pork. Mormon = No Caffeine.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "ha-exam-4-q18",
+      "type": "sata",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A 55-year-old male complains of urinary symptoms. Which reported symptoms are consistent with Benign Prostatic Hyperplasia (BPH)? (Select All That Apply)",
+      "options": [
+        "Hematuria (blood in the urine).",
+        "Dribbling at the end of urination.",
+        "Severe flank pain radiating to the groin.",
+        "A weak or intermittent urinary stream.",
+        "Difficulty starting the urinary stream (hesitancy).",
+        "Sensation of incomplete bladder emptying."
+      ],
+      "rationale": "BPH is an obstructive process. Symptoms include hesitancy, weak stream, dribbling, and sensation of incomplete emptying. Severe pain suggests stones; hematuria warrants cancer/infection workup.\nStudy Tip: BPH = **==Blocked Pipe==**. It's hard to start and hard to finish.",
+      "source": "author-original",
+      "correctIndices": [
+        1,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "ha-exam-4-q19",
+      "type": "mcq",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A patient living in a northern latitude (above 37°) during winter complains of fatigue and bone pain. The nurse suspects a Vitamin D deficiency. According to the study notes, what is a primary cause of this deficiency in this specific geography?",
+      "options": [
+        "Lack of sufficient sunlight intensity to synthesize Vitamin D in the skin.",
+        "Increased metabolic rate during cold weather burning off vitamin stores.",
+        "Excessive consumption of root vegetables which block Vitamin D absorption.",
+        "Inability to access fresh citrus fruits in winter months."
+      ],
+      "rationale": "Vitamin D is synthesized via sunlight. Geography matters; latitudes >37° (northern US) do not get enough sunlight intensity in winter for synthesis.\nStudy Tip: Vitamin D = The **==Sunshine Vitamin==**. No sun = No D.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "ha-exam-4-q20",
+      "type": "sata",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "Which of the following patients require a FOCUSED assessment rather than a comprehensive assessment? (Select All That Apply)",
+      "options": [
+        "A patient requesting a refill of their allergy medication.",
+        "A patient with a visible arterial bleed from a laceration.",
+        "A patient on the medical-surgical unit complaining of new-onset shortness of breath.",
+        "A patient presenting to the ER with crushing chest pain and diaphoresis.",
+        "A patient arriving at a primary care clinic for a first-time annual physical.",
+        "A patient admitted for scheduled knee replacement surgery who is stable."
+      ],
+      "rationale": "**==Focused assessments==** are for unstable patients or those with a specific urgent complaint (Chest pain, SOB, Bleeding). Admissions and annual physicals are Comprehensive.\nStudy Tip: Focused = **Urgent Problem**. Comprehensive = The Whole Story.",
+      "source": "author-original",
+      "correctIndices": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "ha-exam-4-q21",
+      "type": "mcq",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A nurse is assessing an 80-year-old female patient brought in by her daughter. The daughter reports her mother has lost weight, stopped attending her bridge club, and complains of vague abdominal pain, but medical workups are negative. The patient says, \"I just don't have the energy to do anything anymore.\" Which condition should the nurse suspect FIRST?",
+      "options": [
+        "Depression, which can manifest as somatic complaints and withdrawal in older adults.",
+        "Early-onset Alzheimer's disease presenting with apathy.",
+        "Normal age-related changes in energy and social interest.",
+        "Hypothyroidism causing metabolic slowing and lethargy."
+      ],
+      "rationale": "In older adults, **Depression** often presents atypically. Instead of \"sadness,\" they may exhibit somatic complaints (vague pain), lack of energy (anhedonia), and withdrawal. If medical workups are negative, depression is the top suspect.\nStudy Tip: Depression in Elderly = **==Physical Symptoms==**. Look for 'pain' or 'fatigue' without a medical cause.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "ha-exam-4-q22",
+      "type": "mcq",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A 16-year-old male presents to the emergency department with severe testicular pain. The nurse notes the affected testicle is elevated and horizontal (high-riding). The cremasteric reflex is absent. What is the nurse’s PRIORITY action?",
+      "options": [
+        "Notify the urologist immediately for potential surgical intervention.",
+        "Obtain a urine sample to rule out a sexually transmitted infection.",
+        "Administer prescribed antibiotics for suspected epididymitis.",
+        "Apply an ice pack and elevate the scrotum to reduce swelling."
+      ],
+      "rationale": "A high-riding testicle and absent cremasteric reflex are classic signs of **==Testicular Torsion==**. This is a surgical emergency to save the testicle.\nStudy Tip: Torsion = **TWIST**. High-riding + Sudden Pain = Surgery NOW.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "ha-exam-4-q23",
+      "type": "mcq",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A patient with iron-deficiency anemia is prescribed oral iron supplements. Which dietary instruction should the nurse provide to enhance the absorption of this medication?",
+      "options": [
+        "\"Take the supplement with a glass of milk to coat your stomach.\"",
+        "\"Take the supplement with hot tea to help dissolve the tablet.\"",
+        "\"Take the supplement with orange juice or a Vitamin C-rich food.\"",
+        "\"Eat a high-fiber meal immediately after taking the pill to prevent constipation.\""
+      ],
+      "rationale": "Vitamin C (ascorbic acid) enhances the absorption of iron. Calcium (dairy) and Tannins (tea) inhibit iron absorption.\nStudy Tip: Iron needs Acid. **==Iron + OJ = Good==**. Iron + Milk = Bad.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "ha-exam-4-q24",
+      "type": "mcq",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A nurse is providing education to a 22-year-old female patient about the HPV (Human Papillomavirus) vaccine. Which statement by the patient indicates a need for FURTHER teaching?",
+      "options": [
+        "\"I will still need to get regular Pap smears even after I get the vaccine.\"",
+        "\"The vaccine protects against the strains of HPV that cause genital warts.\"",
+        "\"Since I'm already sexually active, the vaccine won't work for me at all.\"",
+        "\"I know this vaccine helps protect me against the virus that causes cervical cancer.\""
+      ],
+      "rationale": "The vaccine is most effective before exposure, but sexually active individuals can still benefit from protection against strains they haven't acquired yet.\nStudy Tip: HPV Vaccine does **==not cure existing HPV==** but prevents new strains.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "ha-exam-4-q25",
+      "type": "mcq",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A nurse is auscultating bowel sounds as part of a routine assessment. The nurse hears approximately 20 clicks and gurgles per minute in the right lower quadrant. How should the nurse document this finding?",
+      "options": [
+        "Normal (Normoactive) bowel sounds.",
+        "Absent bowel sounds.",
+        "Hypoactive bowel sounds.",
+        "Hyperactive bowel sounds."
+      ],
+      "rationale": "Normal bowel sounds range from 5 to 30 clicks/gurgles per minute. 20 falls perfectly in this range.\nStudy Tip: **==5-30 is the Safe Zone==**. Under 5 = Hypo. Over 30 = Hyper.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "ha-exam-4-q26",
+      "type": "mcq",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A patient is admitted with a diagnosis of Major Depressive Disorder. During the interview, the patient says, \"I don't think I can go on like this. My family would be better off without me.\" What is the nurse’s most critical follow-up question?",
+      "options": [
+        "\"Are you feeling this way because of a recent medication change?\"",
+        "\"What makes you feel like your family would be better off?\"",
+        "\"Do you have a specific plan to harm or kill yourself today?\"",
+        "\"Have you discussed these feelings with your therapist or doctor?\""
+      ],
+      "rationale": "The patient has expressed passive suicidal ideation. ==The priority is to assess for active risk: Does the patient have a plan?==\nStudy Tip: Suicide Risk: Thoughts -> Plan -> Means -> Intent. Always ask about the **PLAN** directly.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "ha-exam-4-q27",
+      "type": "mcq",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A nurse is reviewing the lab results of an elderly patient admitted for dehydration. Which laboratory finding would best indicate chronic nutritional status rather than just acute hydration status?",
+      "options": [
+        "Blood Glucose level.",
+        "Serum Albumin level.",
+        "Urine Specific Gravity.",
+        "Blood Urea Nitrogen (BUN)."
+      ],
+      "rationale": "**Albumin** is a marker of chronic nutritional status (long half-life). Prealbumin is better for acute changes. BUN and Specific Gravity reflect hydration.\nStudy Tip: Albumin = **==Long-term Nutrition==**. BUN = Hydration.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "ha-exam-4-q28",
+      "type": "mcq",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "While assessing a newborn male, the nurse notes the urethral opening is located on the dorsal (upper) side of the penis. How should the nurse document this finding?",
+      "options": [
+        "Paraphimosis.",
+        "Hypospadias.",
+        "Epispadias.",
+        "Phimosis."
+      ],
+      "rationale": "**Epispadias** is the urethral opening on the dorsal (top) side. Hypospadias is on the ventral (bottom) side.\nStudy Tip: **==Epi = Upper==**. Hypo = Below/Under.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "ha-exam-4-q29",
+      "type": "mcq",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A 52-year-old female patient reports hot flashes, night sweats, and irregular periods over the past 6 months. She asks if this is normal. What is the nurse's best response?",
+      "options": [
+        "\"This sounds like perimenopause, which is a normal transition before menopause.\"",
+        "\"You are too young for menopause; we should check your thyroid levels.\"",
+        "\"These symptoms are concerning for ovarian cancer and need immediate testing.\"",
+        "\"This is likely due to stress; try increasing your sleep and exercise.\""
+      ],
+      "rationale": "**==Perimenopause==** is the transition period (usually 40s-50s) characterized by irregular cycles and vasomotor symptoms (hot flashes).\nStudy Tip: Perimenopause = **Transition**. Irregularity is the hallmark.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "ha-exam-4-q30",
+      "type": "mcq",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A nurse is documenting the findings of a mental status exam. The patient is well-groomed, makes good eye contact, answers questions logically, but laughs inappropriately when discussing a sad topic. Under which category of the ABCT exam should this be documented?",
+      "options": [
+        "Appearance.",
+        "Thought Process.",
+        "Behavior.",
+        "Cognition."
+      ],
+      "rationale": "**Behavior** includes facial expression, mood/affect, and appropriateness of response. Laughing at sad topics is an inappropriate affect/behavior.\nStudy Tip: Behavior = **==Actions/Affect==**. Does the face match the mood?",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "ha-exam-4-q31",
+      "type": "sata",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A nurse is planning a diet for a patient with a Stage 3 pressure injury (bed sore). Which nutrients are essential to promote wound healing and should be increased in the diet? (Select All That Apply)",
+      "options": [
+        "Complex Carbohydrates.",
+        "Vitamin K.",
+        "Zinc.",
+        "Vitamin C.",
+        "Protein.",
+        "Vitamin A."
+      ],
+      "rationale": "**Protein** is crucial for tissue rebuilding. **==Vitamin C==** is needed for collagen synthesis. **Zinc** supports wound healing.\nStudy Tip: The Healing Trio: Protein, Vitamin C, Zinc.",
+      "source": "author-original",
+      "correctIndices": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "ha-exam-4-q32",
+      "type": "sata",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "The nurse is performing a mental status assessment using the ABCT framework. Which specific observations fall under the \"Appearance\" and \"Behavior\" categories? (Select All That Apply)",
+      "options": [
+        "The patient’s facial expression is mask-like and flat (Behavior).",
+        "The patient interprets the proverb \"don't cry over spilled milk\" (Abstract Reasoning).",
+        "The patient is slumped in the chair and refuses to make eye contact (Appearance/Behavior).",
+        "The patient describes a belief that the FBI is wiretapping the room (Thought Process).",
+        "The patient recalls three words after 5 minutes (Cognition).",
+        "The patient is wearing a heavy wool coat in July (Appearance)."
+      ],
+      "rationale": "Appearance: Dress, Posture/Hygiene. ==Behavior: Facial expression/Affect.== Recall is Cognition. Beliefs are Thought Process.\nStudy Tip: A-B-C-T: Look (Appearance), Act (Behavior), Think (Cognition), Logic (Thought Process).",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        2,
+        5
+      ]
+    },
+    {
+      "id": "ha-exam-4-q33",
+      "type": "sata",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A 65-year-old African American male asks the nurse about his risk for prostate cancer. Which factors in his history increase his risk? (Select All That Apply)",
+      "options": [
+        "A history of vasectomy.",
+        "His age (over 50).",
+        "A first-degree relative (father or brother) with prostate cancer.",
+        "A history of Benign Prostatic Hyperplasia (BPH).",
+        "His diet high in red meat and saturated fats.",
+        "His race (African American)."
+      ],
+      "rationale": "Risk factors: Age >50, **==African American race==** (highest risk), **Diet** (high fat/red meat), and **Family History**. BPH and Vasectomy are not proven cancer risk factors.\nStudy Tip: Prostate Risks: Age, Race (Black), Diet (Fat), Family.",
+      "source": "author-original",
+      "correctIndices": [
+        1,
+        2,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "ha-exam-4-q34",
+      "type": "sata",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A female patient complains of vaginal discharge. Which descriptions of discharge are paired correctly with their likely cause? (Select All That Apply)",
+      "options": [
+        "Thin, gray-white discharge with a fishy odor – Bacterial Vaginosis.",
+        "Purulent, yellow discharge from the cervical os – Chlamydia/Gonorrhea.",
+        "Thick, white, curdy discharge with itching – Candidiasis (Yeast).",
+        "Bloody, foul-smelling discharge in a postmenopausal woman – Normal aging.",
+        "Yellow-green, frothy discharge with strawberry cervix – Trichomoniasis.",
+        "Clear, egg-white consistency discharge mid-cycle – Ovulation (Normal)."
+      ],
+      "rationale": "Yeast = White/Curd. BV = Gray/Fishy. Trich = Yellow-Green/Frothy. Bloody post-menopausal discharge is NEVER normal—it is a cancer warning sign.\nStudy Tip: Know the colors/smells. **Fishy = BV**. Frothy/Green = Trich. **==Curd = Yeast==**.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        2,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "ha-exam-4-q35",
+      "type": "sata",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A nurse is assessing a 78-year-old patient's risk for falls. Which findings would increase the patient's risk? (Select All That Apply)",
+      "options": [
+        "The patient has 20/20 vision with corrective lenses.",
+        "The patient lives in a single-story home with no stairs.",
+        "The patient has urgency and nocturia (rushing to the bathroom).",
+        "The patient takes antihypertensive medications (risk of orthostatic hypotension).",
+        "The patient has a history of a fall 3 months ago.",
+        "The patient reports \"feeling dizzy\" when standing up quickly.",
+        "The patient uses a walker for stability."
+      ],
+      "rationale": "==Risk factors: Meds affecting BP, Use of assistive devices (walker implies weakness), History of falls, Dizziness/Orthostasis, Urgency/Nocturia.==\nStudy Tip: Falls Risk = Weakness, Dizziness, History, and Rushing to pee.",
+      "source": "author-original",
+      "correctIndices": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "ha-exam-4-q36",
+      "type": "sata",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A nurse is educating a patient on lipid (cholesterol) management. Which statements accurately reflect the functions of LDL and HDL and how to manage them? (Select All That Apply)",
+      "options": [
+        "\"Saturated fats help lower LDL levels.\"",
+        "\"The best way to increase your HDL levels is through regular aerobic exercise.\"",
+        "\"LDL is considered the 'Bad' cholesterol and should be kept low.\"",
+        "\"HDL is considered the 'Good' cholesterol.\"",
+        "\"You should aim to maximize your LDL levels to support hormone production.\"",
+        "\"Lipids help absorb fat-soluble vitamins like A, D, E, and K.\""
+      ],
+      "rationale": "LDL is \"Bad\" (Keep Low). HDL is \"Good\" (Keep High). Exercise increases HDL. Fats are needed to absorb Vitamins A, D, E, K.\nStudy Tip: HDL = Healthy/Happy. **==LDL = Lousy==**.",
+      "source": "author-original",
+      "correctIndices": [
+        1,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "id": "ha-exam-4-q37",
+      "type": "sata",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A patient presents with symptoms of anxiety. Which specific assessment findings would support a diagnosis of Generalized Anxiety Disorder (GAD) rather than a panic attack? (Select All That Apply)",
+      "options": [
+        "Irritability and excessive worry occurring more days than not for 6 months.",
+        "Difficulty concentrating or mind \"going blank.\"",
+        "Sudden onset of chest pain and feeling of impending doom.",
+        "Muscle tension and sleep disturbance.",
+        "Paresthesia (numbness/tingling) in fingers during the episode.",
+        "Restlessness or feeling \"keyed up\" or on edge."
+      ],
+      "rationale": "**GAD is chronic** (6+ months), involving worry, tension, and concentration issues. Sudden chest pain/doom are classic signs of a **Panic Attack**.\nStudy Tip: GAD = Chronic Worry/Tension. Panic Attack = **==Acute/Sudden Doom==**.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "id": "ha-exam-4-q38",
+      "type": "sata",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A nurse is teaching a group of young men about testicular health. Which instructions regarding Testicular Self-Examination (TSE) are accurate? (Select All That Apply)",
+      "options": [
+        "The epididymis feels like a soft tube on top/behind the testicle and is normal.",
+        "It is normal for one testicle to be slightly lower than the other.",
+        "Perform the exam during or immediately after a warm shower.",
+        "The testicle should feel egg-shaped and movable.",
+        "Squeeze the testicle firmly to check for deep masses.",
+        "Any hard lump, no matter how small, should be reported to a provider."
+      ],
+      "rationale": "Warm shower relaxes scrotum. Egg-shaped/movable/Asymmetry is normal. ==Epididymis is normal.== Any lump is abnormal. Do NOT squeeze firmly.\nStudy Tip: Gentle roll, don't squeeze. Warmth helps.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "id": "ha-exam-4-q39",
+      "type": "mcq",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A 52-year-old female reports pain during intercourse (dyspareunia) and vaginal dryness. She has not had a period in 13 months. The nurse recognizes these symptoms are related to:",
+      "options": [
+        "A sexually transmitted infection such as Chlamydia.",
+        "Decreased estrogen production associated with Menopause.",
+        "A side effect of excessive calcium supplementation.",
+        "Uterine prolapse caused by weakened pelvic floor muscles."
+      ],
+      "rationale": "==Menopause (no period for 12 months) causes a drop in estrogen, leading to vaginal atrophy (dryness) and dyspareunia.==\nStudy Tip: Menopause = Drying. Less estrogen means less moisture.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "ha-exam-4-q40",
+      "type": "sata",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A nurse is performing a head-to-toe assessment. Which findings would require an IMMEDIATE (urgent) focused assessment and notification of the provider? (Select All That Apply)",
+      "options": [
+        "Blood pressure of 140/90 mmHg in a patient with hypertension.",
+        "Oxygen saturation of 88% on room air.",
+        "Urine output of 20 mL/hour for the past 2 hours.",
+        "Sudden onset of slurred speech and facial drooping.",
+        "A pain rating of 4/10 in a surgical incision site.",
+        "New onset of chest pain radiating to the left arm."
+      ],
+      "rationale": "Urgent cues: O2 Study Tip: ==Urgent = Life Threats (ABC)** or **Organ Failure** (Low urine).==",
+      "source": "author-original",
+      "correctIndices": [
+        1,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "id": "ha-exam-4-q41",
+      "type": "mcq",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A nurse is performing a nutritional assessment on a patient who follows a strict Halal diet due to their Islamic faith. Which food tray should the nurse ensure is NOT delivered to this patient?",
+      "options": [
+        "A tray containing baked fish with lemon and mixed vegetables.",
+        "A tray containing a ham and cheese omelet with hash browns.",
+        "A tray containing a grilled cheese sandwich and tomato soup.",
+        "A tray containing roasted chicken, steamed broccoli, and rice."
+      ],
+      "rationale": "A Halal diet (Islamic) prohibits pork (ham) and alcohol.\nStudy Tip: Halal/Kosher Rules: **==No Pork==**. Hinduism: **No Beef**.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "ha-exam-4-q42",
+      "type": "mcq",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A 35-year-old female patient mentions she has been \"feeling down\" and has lost interest in her hobbies for the past month. The nurse decides to screen for depression. Which screening tool is most appropriate for this initial assessment in a primary care setting?",
+      "options": [
+        "The Clinical Institute Withdrawal Assessment (CIWA).",
+        "The Mini-Mental State Examination (MMSE).",
+        "The Patient Health Questionnaire (PHQ-2 or PHQ-9).",
+        "The CAGE Questionnaire."
+      ],
+      "rationale": "The PHQ-2 and PHQ-9 are validated screening tools specifically for **==Depression==**. MMSE screens for dementia. CIWA is for alcohol withdrawal. CAGE is for alcohol abuse.\nStudy Tip: PHQ = **Depression**. 'P' for Patient Health (Mood).",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "ha-exam-4-q43",
+      "type": "mcq",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "During a genital examination of a 26-year-old uncircumcised male, the nurse is unable to retract the foreskin behind the glans penis. The patient reports it has \"always been tight.\" How should the nurse document this finding?",
+      "options": [
+        "Priapism.",
+        "Phimosis.",
+        "Epispadias.",
+        "Paraphimosis."
+      ],
+      "rationale": "**Phimosis** is the inability to retract the foreskin. **==Paraphimosis==** is the inability to return the retracted foreskin to its original position (an emergency).\nStudy Tip: Phimosis = Stuck Forward. Para = **Stuck Back**.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "ha-exam-4-q44",
+      "type": "mcq",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A nurse is assessing a patient’s \"Remote Memory\" as part of the Cognitive function assessment. Which question is best suited to test this?",
+      "options": [
+        "\"Can you repeat these three words: Apple, Penny, Table?\"",
+        "\"What did you have for breakfast this morning?\"",
+        "\"What would you do if you found a stamped envelope on the sidewalk?\"",
+        "\"Can you tell me where you were born and the name of your first high school?\""
+      ],
+      "rationale": "Remote memory refers to long-term events (birthplace, schools attended). Three words tests recall. Breakfast tests recent memory.\nStudy Tip: Remote = **==Long ago==**. Like a 'remote' island far away in time.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "ha-exam-4-q45",
+      "type": "mcq",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A patient presents with a BMI of 28.0. How should the nurse classify this patient's weight status according to NIH guidelines?",
+      "options": [
+        "Overweight.",
+        "Obese (Class I).",
+        "Normal weight.",
+        "Underweight."
+      ],
+      "rationale": "BMI **==25–29.9==** is Overweight. Normal is 18.5–24.9. Obese starts at 30.\nStudy Tip: BMI Zones:",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "ha-exam-4-q46",
+      "type": "mcq",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A 60-year-old female patient is undergoing a pelvic examination. The nurse observes a bulging of the anterior vaginal wall when the patient bears down. This finding is most consistent with:",
+      "options": [
+        "A Rectocele.",
+        "A Cystocele.",
+        "A Bartholin's Cyst.",
+        "Uterine Prolapse."
+      ],
+      "rationale": "A **Cystocele** is a prolapse of the bladder into the vagina (**anterior wall**). A **Rectocele** is the rectum prolapsing (posterior wall).\nStudy Tip: Cysto = Bladder (Anterior). Recto = **==Rectum (Posterior)==**.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "ha-exam-4-q47",
+      "type": "mcq",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "The nurse is assessing a patient for dehydration. In an older adult, which assessment technique provides the most accurate data regarding skin turgor?",
+      "options": [
+        "Pinching the skin over the sternum (breastbone) or clavicle.",
+        "Pinching the skin on the forearm.",
+        "Pinching the skin on the back of the hand.",
+        "Inspecting the mucous membranes for moisture only."
+      ],
+      "rationale": "In older adults, skin on the hands loses elasticity naturally. ==The most accurate place to check turgor is the sternum or clavicle.==\nStudy Tip: Don't pinch the hand of the elderly. Use the chest!",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "ha-exam-4-q48",
+      "type": "mcq",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A patient is prescribed a clear liquid diet following abdominal surgery. The patient asks for a snack. Which item is allowed?",
+      "options": [
+        "Milkshake.",
+        "Vanilla pudding.",
+        "Lime gelatin (Jell-O).",
+        "Orange juice with pulp."
+      ],
+      "rationale": "**==Clear liquids==** are liquids you can see through at room temperature. Gelatin, clear broth, apple juice, tea are allowed. Pudding/Milkshake are Full Liquids.\nStudy Tip: Clear vs Full: If you can read a newspaper through it, it's clear.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "ha-exam-4-q49",
+      "type": "mcq",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A 21-year-old male is being educated on testicular cancer. He asks, \"Am I really at risk? I thought cancer was for old people.\" What is the nurse's best response?",
+      "options": [
+        "\"As long as you don't smoke, your risk for testicular cancer is near zero.\"",
+        "\"It only affects men who have a family history of the disease.\"",
+        "\"Testicular cancer is actually the most common cancer in men aged 15 to 35.\"",
+        "\"You are correct; testicular cancer is very rare in men under 40.\""
+      ],
+      "rationale": "Testicular cancer is the most common cancer in young men ages 15–35.\nStudy Tip: **==Young Man's Cancer==**. Unlike prostate cancer (old men), testicular cancer hits the young.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "ha-exam-4-q50",
+      "type": "mcq",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A nurse is monitoring the intake and output of a post-operative patient. The patient has had a urine output of 50 mL over the past 2 hours. What is the nurse's PRIORITY action?",
+      "options": [
+        "Continue to monitor for another 2 hours before taking action.",
+        "Notify the provider immediately, as this indicates oliguria (low output).",
+        "Document the finding as normal; the kidneys are resting post-op.",
+        "Encourage the patient to drink cranberry juice to stimulate the bladder."
+      ],
+      "rationale": "The minimum urine output is **==30 mL/hour==**. 50 mL in 2 hours is 25 mL/hr, which is **Oliguria**.\nStudy Tip: 30 is the Magic Number.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "ha-exam-4-q51",
+      "type": "sata",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A nurse is performing a comprehensive nutritional assessment. Which findings would be considered \"Clinical Signs of Malnutrition\"? (Select All That Apply)",
+      "options": [
+        "Bleeding gums (Spongy gums).",
+        "Beefy-red, smooth tongue (Glossitis).",
+        "BMI of 22.5.",
+        "Muscle wasting (temporalis or interosseous muscles).",
+        "Edema in the lower extremities (without heart failure).",
+        "\"Spoon-shaped\" brittle nails (Koilonychia).",
+        "Pink, moist conjunctiva."
+      ],
+      "rationale": "Malnutrition signs: **Glossitis**, **Spongy gums**, **Muscle wasting**, Edema (low protein), **==Spoon nails (Iron)==**. BMI 22.5 is normal.\nStudy Tip: Malnutrition shows in the fast-growing cells: Skin, Hair, Nails, Mouth.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "ha-exam-4-q52",
+      "type": "sata",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A nurse is assessing a patient for suicide risk using the SAD PERSONAS or general risk factor framework. Which factors are known to increase the risk of suicide? (Select All That Apply)",
+      "options": [
+        "History of previous suicide attempts.",
+        "Family history of suicide.",
+        "Being female (regarding attempts, though males have higher completion rates).",
+        "Strong social support network and religious prohibition against suicide.",
+        "Chronic illness or chronic pain.",
+        "Age greater than 19 but less than 45 (specifically single males).",
+        "Specific plan with access to lethal means."
+      ],
+      "rationale": "==Risk Factors: Previous attempts, Chronic pain/illness, Specific Plan, Family History.== Religion/Social support are protective.\nStudy Tip: Past behavior predicts future behavior. A **Plan** increases immediate risk.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        4,
+        6
+      ]
+    },
+    {
+      "id": "ha-exam-4-q53",
+      "type": "sata",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A nurse is educating a female patient on preventing recurrent Urinary Tract Infections (UTIs). Which instructions should be included? (Select All That Apply)",
+      "options": [
+        "\"Drink plenty of water daily to flush bacteria from the bladder.\"",
+        "\"Urinate immediately after sexual intercourse.\"",
+        "\"Hold your urine for as long as possible to strengthen the bladder muscles.\"",
+        "\"Avoid taking bubble baths or using scented feminine hygiene products.\"",
+        "\"Wear cotton underwear rather than synthetic fabrics.\"",
+        "\"Wipe from back to front after using the toilet.\""
+      ],
+      "rationale": "Prevention: Post-coital voiding, Cotton underwear, Avoiding irritants, Hydration. Wiping back to front CAUSES UTIs. Holding urine increases risk.\nStudy Tip: ==Flush it out, keep it dry (cotton), don't irritate it.==",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "ha-exam-4-q54",
+      "type": "sata",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A nurse is distinguishing between Subjective and Objective data in a patient's chart. Which of the following are examples of Objective data? (Select All That Apply)",
+      "options": [
+        "The patient reports feeling nauseous after eating.",
+        "The patient states, \"My stomach hurts a 7 out of 10.\"",
+        "The patient's blood pressure is 158/92 mmHg.",
+        "The nurse auscultates hyperactive bowel sounds in all four quadrants.",
+        "The patient's wife says, \"He hasn't been sleeping well lately.\"",
+        "A 3cm x 2cm reddened abrasion is noted on the right knee.",
+        "The patient's left ankle is swollen with +2 pitting edema."
+      ],
+      "rationale": "**Objective** is what you observe/measure (Bowel sounds, Edema, BP, Wound). **==Subjective==** is what the patient or family says.\nStudy Tip: Objective = Observed. Subjective = Said.",
+      "source": "author-original",
+      "correctIndices": [
+        2,
+        3,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "ha-exam-4-q55",
+      "type": "sata",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A nurse is assessing a male patient for an Inguinal Hernia. Which techniques and findings are appropriate? (Select All That Apply)",
+      "options": [
+        "Ask the patient to stand and bear down or cough.",
+        "Instruct the patient to hold his breath during the entire palpation.",
+        "Palpate the inguinal canal by invaginating the scrotal skin with a finger.",
+        "Perform the exam with the patient in a supine (lying down) position only.",
+        "Note a bulge or mass that appears when the patient strains.",
+        "Auscultate the scrotum for bowel sounds if a mass is found."
+      ],
+      "rationale": "**==Standing==** helps gravity show the hernia. Straining/coughing pushes bowel down. Auscultate mass to check for bowel.\nStudy Tip: Gravity helps hernias. Stand up and Cough.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        2,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "ha-exam-4-q56",
+      "type": "sata",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A nurse is teaching a community class on Food Safety. Which instructions should be included to prevent foodborne pathogens like Salmonella, Listeria, and E. Coli? (Select All That Apply)",
+      "options": [
+        "\"Pregnant women should avoid deli meats and soft cheeses to prevent Listeria.\"",
+        "\"Wash all poultry (chicken/turkey) in the sink before cooking it.\"",
+        "\"It is safe to leave cooked food out at room temperature for up to 6 hours.\"",
+        "\"Peanuts and poultry are common sources of Salmonella.\"",
+        "\"Wash hands thoroughly after handling raw meat or eggs.\"",
+        "\"Avoid eating undercooked meats to prevent E. Coli infection.\""
+      ],
+      "rationale": "E. Coli = undercooked meat. Listeria = deli meat/soft cheese. Salmonella = poultry/peanuts. **==NEVER wash poultry==** (spreads bacteria).\nStudy Tip: Cook it, Clean hands, Chill it. Don't wash the chicken!",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "ha-exam-4-q57",
+      "type": "sata",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A nurse is conducting a Mental Status Exam (ABCT). Which findings would be documented under the \"Cognition\" component? (Select All That Apply)",
+      "options": [
+        "The patient denies visual or auditory hallucinations.",
+        "The patient recalls three words (Cup, Train, Blue) after 5 minutes.",
+        "The patient demonstrates the ability to write a coherent sentence.",
+        "The patient is oriented to Person, Place, and Time.",
+        "The patient is dressed appropriately for the weather.",
+        "The patient can count backward from 100 by 7s (Serial 7s)."
+      ],
+      "rationale": "**==Cognition==** = Orientation, Attention/Calculation, Memory, Language/Writing. Dress is Appearance. Hallucinations are Thought Process.\nStudy Tip: Cognition = Brain Power (Memory, Math, Orientation).",
+      "source": "author-original",
+      "correctIndices": [
+        1,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "id": "ha-exam-4-q58",
+      "type": "sata",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A nurse is assessing a patient suspected of having appendicitis. Which special abdominal assessment techniques are relevant to this condition? (Select All That Apply)",
+      "options": [
+        "Performing the Obturator Test (rotating the flexed right hip).",
+        "Performing the Iliopsoas Muscle Test (lifting the right leg against resistance).",
+        "Palpating for Rebound Tenderness (Blumberg Sign).",
+        "Assessing for Costovertebral Angle (CVA) tenderness.",
+        "Assessing for Murphy's Sign (inspiratory arrest during RUQ palpation).",
+        "Auscultating for a renal artery bruit."
+      ],
+      "rationale": "Appendicitis tests: **==Rebound tenderness, Iliopsoas, Obturator==**. CVA is Kidney. Murphy's is Gallbladder.\nStudy Tip: Appendix is Right Lower. Leg movements (Psoas/Obturator) irritate it.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "ha-exam-4-q59",
+      "type": "mcq",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A nurse is performing a neurological assessment. The patient is alert but thinks the year is 1995 and they are at a grocery store (they are in the hospital). How should the nurse document the patient's orientation status?",
+      "options": [
+        "Alert and Oriented x 4.",
+        "Alert and Oriented x 1 (Person only).",
+        "Alert and Oriented x 3 (Person, Place, Time).",
+        "Comatose."
+      ],
+      "rationale": "==The patient knows who they are (implied alert), but is wrong about Time and Place.== They are Oriented x 1.\nStudy Tip: Person, Place, Time, Situation. You lose them in reverse order (Time goes first).",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "ha-exam-4-q60",
+      "type": "sata",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A female patient is scheduled for a pelvic exam and Pap smear. Which preparations are required before the exam? (Select All That Apply)",
+      "options": [
+        "The speculum should be lubricated with a large amount of bacteriostatic gel.",
+        "The nurse should ensure a chaperone is present if requested or per policy.",
+        "The patient should be placed in the lithotomy position with feet in stirrups.",
+        "The patient should empty her bladder before the exam.",
+        "The nurse should provide privacy and a drape to cover the patient.",
+        "The patient should be instructed to douche immediately before the appointment."
+      ],
+      "rationale": "Empty bladder, Lithotomy, Chaperone, Privacy. Gel should be water-soluble/sparing. **==Douching is contraindicated==**.\nStudy Tip: Pelvic Exam Prep: Empty bladder, Privacy, No douching.",
+      "source": "author-original",
+      "correctIndices": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "ha-exam-4-q61",
+      "type": "mcq",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A nurse is auscultating the heart sounds of a 50-year-old patient during a routine physical. To best hear the mitral valve closure and the point of maximal impulse (PMI), where should the nurse place the stethoscope?",
+      "options": [
+        "Second intercostal space, left sternal border.",
+        "Fourth intercostal space, left sternal border.",
+        "Second intercostal space, right sternal border.",
+        "Fifth intercostal space, left midclavicular line."
+      ],
+      "rationale": "The **Mitral valve and PMI** are heard best at the Apex of the heart: 5th intercostal space, left midclavicular line.\nStudy Tip: APE To Man: Aortic, Pulmonic, Erb's, Tricuspid, **==Mitral (5th Mid-Clavicular)==**.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "ha-exam-4-q62",
+      "type": "mcq",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A pregnant patient asks the nurse why she needs to take Folic Acid supplements. Which response by the nurse is the most accurate based on current health guidelines?",
+      "options": [
+        "\"It helps increase your iron absorption to prevent pregnancy-related anemia.\"",
+        "\"It reduces the nausea and vomiting associated with morning sickness.\"",
+        "\"It is essential for preventing neural tube defects like spina bifida in the baby.\"",
+        "\"Folic acid prevents you from developing gestational diabetes later in pregnancy.\""
+      ],
+      "rationale": "Folic acid is critical for preventing Neural Tube Defects (brain/spine defects).\nStudy Tip: Folate = **==Formation==**. Formation of the neural tube/spinal cord.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "ha-exam-4-q63",
+      "type": "mcq",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A 24-year-old male presents with a cluster of painful, fluid-filled vesicles (blisters) on the shaft of his penis. He reports they \"burn\" when they break open. This presentation is most consistent with:",
+      "options": [
+        "Primary Syphilis.",
+        "Genital Warts (HPV).",
+        "Chancroid.",
+        "Genital Herpes (HSV-2)."
+      ],
+      "rationale": "**Herpes** presents as painful vesicles (blisters). Syphilis presents as a painless ulcer (chancre). Warts are cauliflower-like.\nStudy Tip: **==Herpes Hurts==**. Syphilis is Silent (Painless).",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "ha-exam-4-q64",
+      "type": "mcq",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A nurse is documenting a patient assessment using the SBAR format to call a physician about a patient's rapid decline. Which statement represents the \"B\" (Background) component?",
+      "options": [
+        "\"I am calling because Mr. Jones has a sudden drop in blood pressure to 80/50.\"",
+        "\"I think he might be bleeding internally from the surgical site.\"",
+        "\"I need you to come assess him immediately and order a fluid bolus.\"",
+        "\"Mr. Jones is a 65-year-old male admitted yesterday for a total knee replacement.\""
+      ],
+      "rationale": "**==Background==** provides the context: Who is the patient? Why are they here? (Diagnosis, Admission date).\nStudy Tip: SBAR: Situation (Now), Background (History), Assessment (My thoughts), Recommendation (Plan).",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "ha-exam-4-q65",
+      "type": "mcq",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "During a nutritional assessment, a patient reports they have \"trouble driving at night\" due to poor vision. Which vitamin deficiency should the nurse suspect?",
+      "options": [
+        "Vitamin C.",
+        "Vitamin D.",
+        "Vitamin K.",
+        "Vitamin A."
+      ],
+      "rationale": "**==Vitamin A==** is essential for vision, especially adaptation to darkness.\nStudy Tip: A for Adaptation (to light/dark).",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "ha-exam-4-q66",
+      "type": "mcq",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A nurse is assessing a patient's respiratory status and hears low-pitched, snoring/rattling sounds that clear after the patient coughs. How should the nurse document this finding?",
+      "options": [
+        "Stridor.",
+        "Rhonchi (Sonorous wheezes).",
+        "Fine Crackles (Rales).",
+        "Wheezes (Sibilant)."
+      ],
+      "rationale": "**Rhonchi** are low-pitched, snoring sounds caused by mucus in larger airways; they often clear with coughing.\nStudy Tip: Rhonchi = **==Rattle/Rumble==**. (Like a snore).",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "ha-exam-4-q67",
+      "type": "mcq",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A 70-year-old patient scores a 20 on the Mini-Mental State Examination (MMSE). How should the nurse interpret this score?",
+      "options": [
+        "The patient is showing signs of delirium rather than dementia.",
+        "The patient has normal cognitive function for their age.",
+        "The patient has mild-to-moderate cognitive impairment requiring further evaluation.",
+        "The patient has severe cognitive impairment and likely late-stage dementia."
+      ],
+      "rationale": "MMSE Normal = 24-30. Scores below 24 indicate impairment. ==A score of 20 suggests mild-to-moderate impairment.==\nStudy Tip: **",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "ha-exam-4-q68",
+      "type": "mcq",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A female patient reports she is taking an antibiotic (Tetracycline) for acne. Which dietary instruction is crucial for this specific medication?",
+      "options": [
+        "\"You must eat a high-fat meal when taking this pill to ensure absorption.\"",
+        "\"Take this medication with a full glass of milk to prevent stomach upset.\"",
+        "\"Avoid dairy products for 2 hours before and after taking the medication.\"",
+        "\"Avoid leafy green vegetables as they will inactivate the drug.\""
+      ],
+      "rationale": "Dairy products (Calcium) bind to Tetracyclines and prevent absorption. They should be **==separated by 2 hours==**.\nStudy Tip: Tetra = No Teeth/No Milk. (Tetracycline stains teeth and hates milk).",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "ha-exam-4-q69",
+      "type": "mcq",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A nurse is performing a skin assessment using the \"ABCDE\" rule for melanoma screening. What does the \"D\" stand for?",
+      "options": [
+        "Diameter (greater than 6mm).",
+        "Depth (how deep the lesion feels).",
+        "Darkness (how black the lesion is).",
+        "Distribution (where it is on the body)."
+      ],
+      "rationale": "ABCDE: Asymmetry, Border, Color, **==Diameter (>6mm)==**, Evolution.\nStudy Tip: D = Diameter. Think of a pencil eraser size.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "ha-exam-4-q70",
+      "type": "mcq",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A patient in the emergency department is aggressive, pacing, and clenching their fists. The nurse attempts verbal de-escalation. What is the most appropriate safety position for the nurse?",
+      "options": [
+        "Move within 12 inches of the patient to establish a sense of intimacy and trust.",
+        "Stand directly in front of the patient, blocking the door to prevent escape.",
+        "Sit down on the bed next to the patient to show you are not a threat.",
+        "Stand to the side of the patient, maintaining an open posture and ensuring an exit route."
+      ],
+      "rationale": "Always ensure an exit route. Standing in front or sitting makes you vulnerable. Getting too close escalates aggression.\nStudy Tip: Safety First: **==Don't get cornered==**.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "ha-exam-4-q71",
+      "type": "sata",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A nurse is assessing a patient for signs of a stroke. Which findings are consistent with the \"FAST\" stroke assessment? (Select All That Apply)",
+      "options": [
+        "Facial drooping (asymmetry when smiling).",
+        "Tachycardia (heart rate over 100 bpm).",
+        "Time (noting exactly when symptoms started).",
+        "Temperature spike (fever over 101°F).",
+        "Arm weakness (one arm drifts downward when raised).",
+        "Slurred speech (inability to repeat a simple sentence)."
+      ],
+      "rationale": "FAST: Face drooping, Arm weakness, Speech difficulty, Time to call 911 (note time of onset).\nStudy Tip: **==FAST = Face, Arm, Speech, Time==**.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        2,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "ha-exam-4-q72",
+      "type": "sata",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A nurse is teaching a patient with heart failure about a Low-Sodium Diet (2g/day). Which foods should the patient avoid? (Select All That Apply)",
+      "options": [
+        "Fresh spinach and kale.",
+        "Frozen dinners (TV dinners).",
+        "Soy sauce and ketchup.",
+        "Processed deli meats (ham, turkey, salami).",
+        "Dried beans and lentils.",
+        "Canned soups and broths.",
+        "Unsalted nuts."
+      ],
+      "rationale": "High Sodium Sources: Canned foods, Cured/Deli meats, Processed/Frozen meals, Condiments.\nStudy Tip: If it's in a **==Can or a Box==**, check the Sodium rocks.",
+      "source": "author-original",
+      "correctIndices": [
+        1,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "id": "ha-exam-4-q73",
+      "type": "sata",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A nurse is screening a 60-year-old male for Prostate Cancer risk factors. Which findings in the patient's history heighten his risk? (Select All That Apply)",
+      "options": [
+        "Father and brother both had prostate cancer.",
+        "History of Testicular Torsion as a teenager.",
+        "African American ethnicity.",
+        "Age over 50.",
+        "History of Benign Prostatic Hyperplasia (BPH).",
+        "Diet high in red meat and saturated fats."
+      ],
+      "rationale": "Key risk factors: African American, Family History, Diet (High fat/red meat), Age >50. BPH is not a precursor to cancer.\nStudy Tip: **==Old, Black, Family, Fat==**. (The 4 big risks).",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "id": "ha-exam-4-q74",
+      "type": "sata",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A nurse is documenting care in a patient's electronic health record. Which entries follow legal and professional documentation standards? (Select All That Apply)",
+      "options": [
+        "\"Dr. Smith notified of BP 180/100 at 14:00. No new orders received.\"",
+        "\"Abdominal dressing dry and intact. No drainage noted.\"",
+        "\"Incident report filed regarding patient fall.\" (Written in the nursing notes).",
+        "\"Patient states, 'I feel like an elephant is sitting on my chest.'\"",
+        "\"Administered 5mg Oxycodone PO for reported pain of 7/10.\"",
+        "\"Patient appears to be sleeping comfortably.\"",
+        "\"Patient is non-compliant and refuses to take meds.\""
+      ],
+      "rationale": "Documentation must be **Objective**, include Interventions/Response, use Quotes, and detail Provider Notification. Avoid subjective words (\"appears\", \"non-compliant\") and NEVER mention incident reports in the chart.\nStudy Tip: If you didn't document it, you didn't do it. Be **==Specific and Objective==**.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "ha-exam-4-q75",
+      "type": "sata",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A nurse is using an interpreter to assess a patient who does not speak English. Which actions demonstrate cultural competence and correct technique? (Select All That Apply)",
+      "options": [
+        "Look directly at the patient, not the interpreter, when speaking.",
+        "Use a family member (e.g., the patient's daughter) to interpret sensitive questions.",
+        "Ask the interpreter to translate word-for-word without explaining cultural context.",
+        "Avoid using medical jargon or complex idioms.",
+        "Verify the patient's understanding by asking them to teach back the information.",
+        "Speak in short sentences and pause frequently for interpretation."
+      ],
+      "rationale": "Look at the patient, use short sentences, avoid jargon, use Teach-Back. NEVER use family members for medical interpretation.\nStudy Tip: **==Eye to Eye==**. Look at the patient, treat the interpreter as a voice box.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "ha-exam-4-q76",
+      "type": "sata",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A nurse is assessing the Cranial Nerves as part of a neurological exam. Which assessments are paired correctly with the nerve? (Select All That Apply)",
+      "options": [
+        "Cranial Nerve II (Optic) – Assess visual acuity using a Snellen chart.",
+        "Cranial Nerve III, IV, VI – Assess extraocular movements (follow the finger).",
+        "Cranial Nerve VII (Facial) – Ask the patient to smile, frown, and puff out cheeks.",
+        "Cranial Nerve XII (Hypoglossal) – Assess shoulder shrug against resistance.",
+        "Cranial Nerve V (Trigeminal) – Assess sticking out the tongue.",
+        "Cranial Nerve VIII (Acoustic) – Assess hearing (Whisper test)."
+      ],
+      "rationale": "II=Vision, III/IV/VI=Eye Movement, VII=Face Muscles, VIII=Hearing. V (Trigeminal) is Sensation/Chewing. XII (Hypoglossal) is Tongue.\nStudy Tip: Oh Oh Oh To Touch And Feel... ==Review your Cranial Nerve mnemonic.==",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        2,
+        5
+      ]
+    },
+    {
+      "id": "ha-exam-4-q77",
+      "type": "sata",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A female patient is concerned about breast cancer risks. Which recommendations regarding screening are consistent with general health promotion guidelines? (Select All That Apply)",
+      "options": [
+        "Pain in the breast is the primary early sign of breast cancer.",
+        "Know how your breasts normally look and feel to detect changes.",
+        "Clinical Breast Exams (CBE) are no longer recommended at any age.",
+        "Report any dimpling, retraction, or discharge immediately.",
+        "Screening mammograms usually begin between ages 40-50, depending on risk.",
+        "Perform a breast self-exam (BSE) daily in the shower."
+      ],
+      "rationale": "Report changes, Mammograms 40-50+, Self-awareness. Daily exams are not recommended (Monthly is). Pain is rarely an early sign.\nStudy Tip: ==Know your Normal.== Painless lumps are scarier than painful ones.",
+      "source": "author-original",
+      "correctIndices": [
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "ha-exam-4-q78",
+      "type": "sata",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A nurse is caring for a patient with dysphagia (difficulty swallowing). Which interventions are appropriate to prevent aspiration? (Select All That Apply)",
+      "options": [
+        "Provide thin liquids like water and clear juice.",
+        "Encourage the patient to tilt their head backward when swallowing.",
+        "Feed the patient quickly to ensure they finish the meal while it is warm.",
+        "Keep the head of the bed elevated at 90 degrees during meals.",
+        "Encourage \"chin tuck\" maneuvers when swallowing.",
+        "Keep the patient upright for at least 30 minutes after eating."
+      ],
+      "rationale": "High Fowlers (90 deg), Stay upright 30 mins, **==Chin Tuck closes airway==**. Head back opens airway (bad). Thin liquids are dangerous (thicken them).\nStudy Tip: Chin Tuck + Thick Fluids = Safety.",
+      "source": "author-original",
+      "correctIndices": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "ha-exam-4-q79",
+      "type": "sata",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A nurse is assessing a patient's Pain. Which components must be included in a comprehensive pain assessment (PQRST)? (Select All That Apply)",
+      "options": [
+        "Timing (When did it start? Is it constant?).",
+        "Region/Radiation (Where is it? Does it travel?).",
+        "Quality (Is it sharp, dull, burning?).",
+        "Tolerance (How much pain medicine can you handle?).",
+        "Provoking factors (What makes it worse/better?).",
+        "Severity (Rate it on a scale of 0-10)."
+      ],
+      "rationale": "PQRST: Provoking, Quality, Region/Radiation, Severity, Timing. Tolerance is not part of the standard assessment.\nStudy Tip: PQRST = **==The Pain Alphabet==**.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        2,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "ha-exam-4-q80",
+      "type": "sata",
+      "category": "Health Assessment",
+      "difficulty": "medium",
+      "stem": "A nurse is prioritizing care for four patients. Based on the \"Airway, Breathing, Circulation, Safety\" framework, Patient B (Respiratory rate of 28, audible wheezing, use of accessory muscles) is the priority. Which specific cues make them the priority? (Select All That Apply)",
+      "options": [
+        "Respiratory Rate 28.",
+        "Blood pressure 150/90.",
+        "Requesting pain medication.",
+        "Wheezing.",
+        "Use of accessory muscles."
+      ],
+      "rationale": "**==Airway/Breathing==** is the priority. Wheezing, accessory muscle use, and tachypnea (RR 28) indicate respiratory distress. Pain and BP are lower priorities than Airway.\nStudy Tip: ABCs. Airway beats Breathing. Breathing beats Circulation.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        3,
+        4
+      ]
+    }
+  ]
+}

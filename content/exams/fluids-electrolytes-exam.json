@@ -1,0 +1,238 @@
+{
+  "year": 1,
+  "semester": "spring",
+  "course": "health-restoration",
+  "courseLabel": "Health Restoration Nursing",
+  "examId": "fluids-electrolytes-exam",
+  "examName": "Fluids & Electrolytes",
+  "subject": "Health Restoration Nursing",
+  "examDate": "",
+  "targetQuestions": 100,
+  "questions": [
+    {
+      "id": "FE-001",
+      "category": "Electrolytes",
+      "difficulty": "medium",
+      "stem": "A patient with heart failure is receiving furosemide 40 mg IV twice daily. Which electrolyte imbalance is most likely to develop?",
+      "options": [
+        "Hypokalemia",
+        "Hypernatremia",
+        "Hypermagnesemia",
+        "Hypercalcemia"
+      ],
+      "correctIndex": 0,
+      "rationale": "Loop diuretics like furosemide cause potassium wasting through increased distal tubular flow and sodium delivery. ==Hypokalemia is the most common and dangerous electrolyte imbalance with loop diuretics.==",
+      "source": "author-original"
+    },
+    {
+      "id": "FE-002",
+      "category": "Electrolytes",
+      "difficulty": "hard",
+      "stem": "A patient with chronic kidney disease presents with muscle weakness, constipation, and U waves on ECG. Which electrolyte imbalance is most likely?",
+      "options": [
+        "Hyponatremia",
+        "Hyperkalemia",
+        "Hypercalcemia",
+        "Hypokalemia"
+      ],
+      "correctIndex": 3,
+      "rationale": "==U waves on ECG are pathognomonic for hypokalemia.== Muscle weakness and constipation are also classic signs. CKD patients can develop hypokalemia from poor intake, diuretics, or GI losses.",
+      "source": "author-original"
+    },
+    {
+      "id": "FE-003",
+      "category": "Electrolytes",
+      "difficulty": "medium",
+      "stem": "The nurse is preparing to administer potassium chloride IV to a patient with a serum potassium of 2.8 mEq/L. What is the highest priority nursing action?",
+      "options": [
+        "Verify the patient has a patent peripheral IV line",
+        "Ensure continuous cardiac monitoring is in place",
+        "Confirm the order is written as PO, not IV",
+        "Check the patient's most recent magnesium level"
+      ],
+      "correctIndex": 1,
+      "rationale": "Potassium replacement can cause fatal cardiac dysrhythmias. ==Continuous cardiac monitoring is essential.== The infusion should also be on a pump, diluted, and never exceed safe rates.",
+      "source": "author-original"
+    },
+    {
+      "id": "FE-004",
+      "category": "Electrolytes",
+      "difficulty": "hard",
+      "stem": "A patient post-thyroidectomy develops carpal spasm when the nurse inflates a BP cuff. Which electrolyte should the nurse anticipate replacing?",
+      "options": [
+        "Potassium",
+        "Sodium",
+        "Calcium",
+        "Phosphorus"
+      ],
+      "correctIndex": 2,
+      "rationale": "==Carpal spasm with BP cuff inflation is Trousseau's sign, indicating hypocalcemia.== Thyroidectomy can damage parathyroid glands, causing hypocalcemia. Chvostek's sign (facial twitching) would also be present.",
+      "source": "author-original"
+    },
+    {
+      "id": "FE-005",
+      "category": "Fluids",
+      "difficulty": "medium",
+      "stem": "A patient with severe burns has edema, low urine output, and stable vital signs. The nurse recognizes this as:",
+      "options": [
+        "Fluid overload requiring diuretics",
+        "Dehydration requiring oral rehydration",
+        "Anaphylaxis requiring epinephrine",
+        "Third-spacing requiring fluid resuscitation"
+      ],
+      "correctIndex": 3,
+      "rationale": "==Burns cause massive fluid shifts from intravascular to interstitial spaces (third-spacing).== Despite edema, the patient is intravascularly depleted and needs aggressive fluid resuscitation, not diuretics.",
+      "source": "author-original"
+    },
+    {
+      "id": "FE-006",
+      "category": "Electrolytes",
+      "difficulty": "medium",
+      "stem": "A patient with diabetic ketoacidosis has peaked T waves on ECG. Which electrolyte imbalance is present, and what is the priority intervention?",
+      "options": [
+        "Hypokalemia — replace potassium immediately",
+        "Hypernatremia — give hypotonic fluids",
+        "Hyponatremia — restrict free water",
+        "Hyperkalemia — give calcium gluconate first"
+      ],
+      "correctIndex": 3,
+      "rationale": "Peaked T waves indicate hyperkalemia, common in DKA due to acidosis shifting K+ out of cells. ==Priority is calcium gluconate to stabilize cardiac membranes, then insulin/glucose to shift K+ intracellularly.==",
+      "source": "author-original"
+    },
+    {
+      "id": "FE-007",
+      "category": "Fluids",
+      "difficulty": "easy",
+      "stem": "Which assessment finding is the most reliable indicator of a patient's daily fluid balance?",
+      "options": [
+        "Moisture of mucous membranes",
+        "Daily weight measured at the same time",
+        "Urine output over 24 hours",
+        "Presence or absence of ankle edema"
+      ],
+      "correctIndex": 1,
+      "rationale": "Daily weight is the most reliable indicator of fluid status because 1 kg = 1 L of fluid. ==It must be measured at the same time, on the same scale, with similar clothing for accuracy.==",
+      "source": "author-original"
+    },
+    {
+      "id": "FE-008",
+      "category": "Electrolytes",
+      "difficulty": "hard",
+      "stem": "A patient with hypoalbuminemia has a total calcium of 7.8 mg/dL. What is the nurse's best interpretation?",
+      "options": [
+        "The patient has symptomatic hypocalcemia requiring immediate calcium replacement",
+        "The patient needs vitamin D supplementation",
+        "The total calcium is falsely low; ionized calcium must be checked",
+        "The calcium is normal for a patient with low albumin"
+      ],
+      "correctIndex": 2,
+      "rationale": "Albumin binds calcium. ==With low albumin, total calcium is low but ionized (free, active) calcium may be normal.== Always verify with ionized calcium before treating. Formula: corrected Ca = measured Ca + 0.8(4 - albumin).",
+      "source": "author-original"
+    },
+    {
+      "id": "FE-009",
+      "category": "Electrolytes",
+      "difficulty": "medium",
+      "stem": "A patient receiving large-volume normal saline resuscitation develops metabolic acidosis. What is the most likely cause?",
+      "options": [
+        "Lactic acidosis from poor perfusion",
+        "Dilutional hyponatremia",
+        "Hyperchloremic metabolic acidosis from high chloride content",
+        "Respiratory compensation for alkalosis"
+      ],
+      "correctIndex": 2,
+      "rationale": "NS contains 154 mEq/L chloride (higher than plasma ~100). ==Large volumes cause hyperchloremic metabolic acidosis.== Lactated Ringer's is more physiologic for massive resuscitation.",
+      "source": "author-original"
+    },
+    {
+      "id": "FE-010",
+      "category": "Electrolytes",
+      "difficulty": "hard",
+      "stem": "A patient has refractory hypokalemia and hypocalcemia despite replacement. Which additional electrolyte should the nurse check?",
+      "options": [
+        "Chloride",
+        "Sodium",
+        "Phosphorus",
+        "Magnesium"
+      ],
+      "correctIndex": 3,
+      "rationale": "==Hypomagnesemia makes hypokalemia and hypocalcemia refractory to treatment because magnesium is required for potassium retention and parathyroid hormone function.== Correct magnesium first.",
+      "source": "author-original"
+    },
+    {
+      "id": "FE-011",
+      "category": "Fluids",
+      "difficulty": "medium",
+      "stem": "A patient with sepsis has a central venous pressure (CVP) of 2 mmHg and mean arterial pressure (MAP) of 55 mmHg. What type of fluid is most appropriate for initial resuscitation?",
+      "options": [
+        "5% albumin colloid",
+        "Normal saline or lactated Ringer's crystalloid",
+        "Hypertonic saline",
+        "D5W to provide free water"
+      ],
+      "correctIndex": 1,
+      "rationale": "==Low CVP and MAP indicate hypovolemia.== Isotonic crystalloids (NS or LR) are first-line for sepsis resuscitation per Surviving Sepsis guidelines. Colloids are reserved for specific situations.",
+      "source": "author-original"
+    },
+    {
+      "id": "FE-012",
+      "category": "Electrolytes",
+      "difficulty": "medium",
+      "stem": "A patient on thiazide diuretics presents with confusion, muscle weakness, and nausea. Serum sodium is 128 mEq/L. What is the priority nursing intervention?",
+      "options": [
+        "Restrict all oral fluids immediately",
+        "Assess neurologic status and implement seizure precautions",
+        "Administer potassium supplements",
+        "Replace sodium rapidly with hypertonic saline"
+      ],
+      "correctIndex": 1,
+      "rationale": "Hyponatremia (<130) with neuro symptoms is dangerous. ==Priority is neurologic assessment and seizure precautions.== Sodium correction must be slow (<10-12 mEq/L in 24 hours) to prevent osmotic demyelination.",
+      "source": "author-original"
+    },
+    {
+      "id": "FE-013",
+      "category": "Electrolytes",
+      "difficulty": "hard",
+      "stem": "A patient with hyperparathyroidism presents with fatigue, bone pain, and kidney stones. Which electrolyte imbalance is expected?",
+      "options": [
+        "Hypercalcemia",
+        "Both B and C",
+        "Hypocalcemia",
+        "Hypophosphatemia"
+      ],
+      "correctIndex": 1,
+      "rationale": "==Hyperparathyroidism causes hypercalcemia (PTH releases calcium from bone) and hypophosphatemia (PTH promotes phosphorus excretion).== Remember: calcium and phosphorus have an inverse relationship.",
+      "source": "author-original"
+    },
+    {
+      "id": "FE-014",
+      "category": "Fluids",
+      "difficulty": "medium",
+      "stem": "A nurse is caring for a patient receiving D5W at 125 mL/hr. What is the primary concern with prolonged D5W administration?",
+      "options": [
+        "Fluid overload from excess volume",
+        "Metabolic acidosis from chloride content",
+        "Dilutional hyponatremia once dextrose is metabolized",
+        "Hyperglycemia from dextrose content"
+      ],
+      "correctIndex": 2,
+      "rationale": "==D5W is isotonic initially but becomes hypotonic once dextrose is metabolized.== Free water distributes into cells and can cause dilutional hyponatremia with prolonged use. D5NS is preferred for maintenance with sodium needs.",
+      "source": "author-original"
+    },
+    {
+      "id": "FE-015",
+      "category": "Electrolytes",
+      "difficulty": "medium",
+      "stem": "A patient's ECG shows widened QRS, flattened P waves, and peaked T waves. Which electrolyte imbalance should the nurse anticipate?",
+      "options": [
+        "Hypocalcemia",
+        "Hyperkalemia",
+        "Hyponatremia",
+        "Hypokalemia"
+      ],
+      "correctIndex": 1,
+      "rationale": "==The triad of peaked T waves, widened QRS, and flattened/absent P waves is classic for hyperkalemia.== This is a medical emergency requiring immediate cardiac membrane stabilization with calcium.",
+      "source": "author-original"
+    }
+  ]
+}

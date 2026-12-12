@@ -1,0 +1,238 @@
+{
+  "examId": "somatic-disorders-exam",
+  "examName": "Conversion & Nursing Care & Somatic Symptom Disorder",
+  "subject": "Mental Health Nursing",
+  "examDate": "",
+  "targetQuestions": 100,
+  "year": 1,
+  "semester": "spring",
+  "course": "mental-health-nursing",
+  "courseLabel": "Mental Health Nursing",
+  "questions": [
+    {
+      "id": "SOM-001",
+      "category": "Somatic Symptom Disorder",
+      "difficulty": "easy",
+      "stem": "A patient has chronic back pain that has been thoroughly evaluated with no organic cause found. They spend excessive time researching symptoms online and have seen 5 specialists in 3 months. What is the most likely diagnosis?",
+      "options": [
+        "Malingering",
+        "Somatic symptom disorder",
+        "Factitious disorder",
+        "Conversion disorder"
+      ],
+      "correctIndex": 1,
+      "rationale": "==Somatic symptom disorder involves one or more distressing somatic symptoms plus excessive thoughts, feelings, or behaviors related to those symptoms (disproportionate time/energy, persistent anxiety,== excessive medical care seeking). The patient is not faking (malingering/factitious) and does not have neurological symptoms (conversion).",
+      "source": "author-original"
+    },
+    {
+      "id": "SOM-002",
+      "category": "Differential",
+      "difficulty": "medium",
+      "stem": "A patient intentionally injects insulin to cause hypoglycemia, seeking hospitalization and sympathetic attention from staff. They deny any external incentive such as disability benefits. What is the most likely diagnosis?",
+      "options": [
+        "Conversion disorder",
+        "Somatic symptom disorder",
+        "Malingering",
+        "Factitious disorder"
+      ],
+      "correctIndex": 3,
+      "rationale": "==Factitious disorder involves intentionally producing or feigning symptoms for the purpose of assuming the sick role (internal gain/attention).== There is no external reward (distinguishes from malingering). The behavior is consciously deceptive but the motivation is unconscious. Somatic symptom disorder involves genuine distress without intentional production of symptoms.",
+      "source": "author-original"
+    },
+    {
+      "id": "SOM-003",
+      "category": "Conversion",
+      "difficulty": "medium",
+      "stem": "A patient presents with sudden paralysis of the left leg after an argument with their spouse. Neurological examination reveals normal reflexes and the Hoover test is positive. What does this indicate?",
+      "options": [
+        "Guillain-Barré syndrome",
+        "Upper motor neuron lesion",
+        "Multiple sclerosis",
+        "Functional neurological disorder (conversion disorder)"
+      ],
+      "correctIndex": 3,
+      "rationale": "A positive Hoover test (involuntary extension of the 'paralyzed' leg when the contralateral leg is actively extended against resistance) demonstrates intact motor pathways, inconsistent with organic paralysis. ==This is diagnostic of functional neurological disorder (conversion disorder).== The symptom is genuine but the mechanism is functional, not structural.",
+      "source": "author-original"
+    },
+    {
+      "id": "SOM-004",
+      "category": "Nursing Care",
+      "difficulty": "medium",
+      "stem": "A nurse is caring for a patient with somatic symptom disorder who requests additional testing after negative workup. What is the most appropriate nursing response?",
+      "options": [
+        "Tell the patient the symptoms are 'all in their head'",
+        "Acknowledge the patient's distress while redirecting focus to functioning and coping",
+        "Arrange the testing to reassure the patient",
+        "Refer the patient to a different hospital for a second opinion"
+      ],
+      "correctIndex": 1,
+      "rationale": "==The most effective approach to somatic symptom disorder is validating the real distress while redirecting from symptom elimination to functional improvement.== Additional testing reinforces illness behavior and increases healthcare costs. Dismissing symptoms as imaginary damages the therapeutic alliance. Single-provider continuity of care is preferred.",
+      "source": "author-original"
+    },
+    {
+      "id": "SOM-005",
+      "category": "Conversion",
+      "difficulty": "hard",
+      "stem": "A patient with functional neurological disorder (FND) asks if their paralysis is 'real.' What is the nurse's best response?",
+      "options": [
+        "'The symptom is absolutely real, but the cause is different from a stroke or nerve damage. Your brain is producing the symptom through a different mechanism.'",
+        "'No, it's all psychological and you can walk if you try hard enough.'",
+        "'It doesn't matter if it's real; what matters is that you accept it.' (a lower-priority consideration that does not address the client's immediate needs)",
+        "'We need more tests to determine if this is real or fake.'"
+      ],
+      "correctIndex": 0,
+      "rationale": "Patients with FND experience genuine disability. ==The therapeutic approach is validating the symptom as real while explaining that the mechanism is functional (software problem, not hardware).== This framing reduces stigma and improves prognosis. Calling it fake or purely psychological worsens outcomes. Calling it 'not real' causes the patient to feel accused of deception.",
+      "source": "author-original"
+    },
+    {
+      "id": "SOM-006",
+      "category": "Illness Anxiety",
+      "difficulty": "medium",
+      "stem": "A patient has been convinced they have brain cancer for 6 months despite normal MRI and neurological examination. They check their pupils hourly and take daily photos of their face to detect 'asymmetry.' What is this most consistent with?",
+      "options": [
+        "Somatic symptom disorder",
+        "Conversion disorder",
+        "Obsessive-compulsive disorder",
+        "Illness anxiety disorder"
+      ],
+      "correctIndex": 3,
+      "rationale": "==Illness anxiety disorder (formerly hypochondriasis) is characterized by preoccupation with having or acquiring a serious illness with minimal or absent somatic symptoms.== The patient engages in excessive health-related behaviors (body checking, doctor visits, internet searching). Unlike SSD, there is no prominent somatic symptom — the focus is fear of illness itself.",
+      "source": "author-original"
+    },
+    {
+      "id": "SOM-007",
+      "category": "Conversion",
+      "difficulty": "hard",
+      "stem": "A 16-year-old patient has non-epileptic seizures (PNES) that occur only when family members are present. Video-EEG monitoring shows no epileptiform activity during events. What is the priority treatment?",
+      "options": [
+        "Refer to a psychologist for psychotherapy focused on the underlying stressors",
+        "Start antiepileptic medication to prevent seizures",
+        "Admit to ICU for continuous monitoring",
+        "Tell the family to ignore the seizures so the patient stops doing them for attention"
+      ],
+      "correctIndex": 0,
+      "rationale": "==Psychogenic non-epileptic seizures (PNES) are treated with psychotherapy (CBT, psychodynamic therapy) addressing underlying trauma, stress, or conflict.== Antiepileptic drugs do not help PNES and may cause side effects. Telling the family to ignore events dismisses the patient's genuine distress. ICU admission is unnecessary for diagnosed PNES.",
+      "source": "author-original"
+    },
+    {
+      "id": "SOM-008",
+      "category": "Theory",
+      "difficulty": "medium",
+      "stem": "Which concept best explains why patients with somatic symptom disorders often have comorbid depression and anxiety?",
+      "options": [
+        "They are malingering for secondary psychiatric benefits",
+        "Depression causes the somatic symptoms directly",
+        "Shared neurobiological pathways (serotonin, autonomic dysregulation) and common psychological vulnerabilities",
+        "Anxiety medication side effects produce physical symptoms"
+      ],
+      "correctIndex": 2,
+      "rationale": "==Somatic symptom disorders, depression, and anxiety share neurobiological mechanisms including serotonin dysregulation, HPA axis abnormalities, and autonomic dysfunction.== Additionally, catastrophizing illness beliefs and trauma history are common risk factors. This explains the high comorbidity rates (>50%).",
+      "source": "author-original"
+    },
+    {
+      "id": "SOM-009",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "Which class of medications is most appropriate as first-line treatment for somatic symptom disorder with prominent pain?",
+      "options": [
+        "Opioids for pain control",
+        "Antipsychotics for delusional beliefs about illness",
+        "Benzodiazepines for anxiety reduction",
+        "SNRIs (duloxetine, venlafaxine) for both mood and pain modulation"
+      ],
+      "correctIndex": 3,
+      "rationale": "==SNRIs are first-line for somatic symptom disorders, especially pain-dominant presentations, because they modulate both mood and pain pathways (serotonin and norepinephrine).== Duloxetine is FDA-approved for fibromyalgia and chronic musculoskeletal pain. Benzodiazepines carry addiction risk. Opioids are contraindicated for chronic non-cancer pain. Antipsychotics are not indicated unless psychotic features are present.",
+      "source": "author-original"
+    },
+    {
+      "id": "SOM-010",
+      "category": "Neurobiology",
+      "difficulty": "hard",
+      "stem": "A patient with somatic symptom disorder has increased activation of the anterior cingulate cortex and insula on functional MRI during pain anticipation. What does this suggest about their condition?",
+      "options": [
+        "The patient is consciously fabricating the pain",
+        "There is abnormal central processing of pain signals (central sensitization)",
+        "The patient has an undiagnosed brain tumor",
+        "The fMRI findings are normal and unrelated to symptoms"
+      ],
+      "correctIndex": 1,
+      "rationale": "Functional neuroimaging in somatic symptom disorders shows altered brain activity in pain processing regions (anterior cingulate, insula, prefrontal cortex) without structural damage. ==This demonstrates that the symptoms have a genuine neurobiological basis — central sensitization and altered pain modulation.== It does not indicate fabrication, normality, or tumor.",
+      "source": "author-original"
+    },
+    {
+      "id": "SOM-011",
+      "category": "Culture",
+      "difficulty": "medium",
+      "stem": "A patient from a culture where emotional distress is commonly expressed as physical symptoms ('heart distress,' 'nervous stomach') presents with chest pain and palpitations. Medical workup is negative. What is the nurse's best approach?",
+      "options": [
+        "Validate the symptoms as real while exploring emotional contributors with cultural sensitivity",
+        "Insist the patient see a psychiatrist instead of a medical doctor",
+        "Discharge the patient since there is no organic cause",
+        "Tell the patient their culture causes them to express emotions physically"
+      ],
+      "correctIndex": 0,
+      "rationale": "Cultural idioms of distress (somatization) are valid expressions of suffering. ==The nurse should validate the physical symptoms as real while sensitively exploring emotional and psychosocial factors.== Cultural formulation improves diagnosis and treatment. Dismissing symptoms, forcing psychiatric referral, or premature discharge are not culturally competent.",
+      "source": "author-original"
+    },
+    {
+      "id": "SOM-012",
+      "category": "Nursing Care",
+      "difficulty": "medium",
+      "stem": "A patient with factitious disorder is admitted for the third time this month with self-induced infections. What is the most important nursing intervention?",
+      "options": [
+        "Refuse to care for the patient to avoid enabling the behavior",
+        "Allow unlimited access to medical supplies to build trust",
+        "Maintain a non-judgmental approach, document objectively, and set clear therapeutic boundaries",
+        "Confront the patient about their behavior and demand they stop"
+      ],
+      "correctIndex": 2,
+      "rationale": "==Factitious disorder requires a therapeutic but boundaried approach.== Confrontation causes the patient to flee to another hospital. Objective documentation prevents unnecessary procedures. Clear boundaries prevent staff burnout. Unlimited access enables self-harm. Refusing care abandons the patient. The goal is consistent, non-punitive care with psychiatric referral.",
+      "source": "author-original"
+    },
+    {
+      "id": "SOM-013",
+      "category": "Conversion",
+      "difficulty": "medium",
+      "stem": "A patient with functional weakness of the right arm is referred for physical therapy. What is the specialized approach used in FND rehabilitation?",
+      "options": [
+        "Electrical stimulation to force muscle contraction",
+        "Standard strengthening exercises to build muscle mass",
+        "Motor relearning with distraction, entrainment, and sensory tricks to restore normal movement",
+        "Complete rest of the affected limb to prevent further injury"
+      ],
+      "correctIndex": 2,
+      "rationale": "FND-specific physical therapy focuses on motor relearning rather than strength training. ==Techniques include distraction (focusing attention elsewhere while moving), entrainment (mirroring normal movement), and sensory tricks (touching the limb facilitates movement).== Standard PT focusing on weakness is ineffective because the problem is motor programming, not muscle atrophy.",
+      "source": "author-original"
+    },
+    {
+      "id": "SOM-014",
+      "category": "Comorbidity",
+      "difficulty": "easy",
+      "stem": "Which psychiatric disorder has the highest comorbidity rate with somatic symptom disorder?",
+      "options": [
+        "Major depressive disorder and anxiety disorders",
+        "Substance use disorder only",
+        "Schizophrenia",
+        "Bipolar disorder"
+      ],
+      "correctIndex": 0,
+      "rationale": "==Major depressive disorder and anxiety disorders (panic disorder, generalized anxiety) have the highest comorbidity with somatic symptom disorder, exceeding 50% in most studies.== Shared neurobiological pathways, common psychological risk factors (catastrophizing, trauma), and overlapping symptom profiles explain this. Treating depression and anxiety often improves somatic symptoms.",
+      "source": "author-original"
+    },
+    {
+      "id": "SOM-015",
+      "category": "Assessment",
+      "difficulty": "medium",
+      "stem": "A patient presents with new-onset blindness but navigates the room without difficulty, reaches accurately for objects, and has intact pupillary reflexes. What should the nurse suspect?",
+      "options": [
+        "Malingering for disability benefits",
+        "Cortical blindness from occipital lobe stroke",
+        "Functional neurological disorder (conversion disorder)",
+        "Early-onset dementia"
+      ],
+      "correctIndex": 2,
+      "rationale": "==Intact navigation and reaching with reported blindness suggests functional vision loss (conversion disorder).== Pupillary reflexes are subcortical and remain intact in cortical blindness too, but accurate reaching without vision is inconsistent with organic blindness. Malingering is possible but conversion disorder is more likely in the absence of external incentive. Dementia does not cause acute blindness.",
+      "source": "author-original"
+    }
+  ]
+}

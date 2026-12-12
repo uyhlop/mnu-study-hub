@@ -1,0 +1,20 @@
+{
+  "note": "Test-only demo catalog. Read only when NEXT_PUBLIC_TEST_BUILD=1.",
+  "classes": [
+    {
+      "slug": "demo-course",
+      "title": "Demo Course",
+      "code": "DEMO-0001",
+      "exams": [
+        {
+          "slug": "demo-exam",
+          "title": "Demo Exam",
+          "shortTitle": "Demo Exam",
+          "examDate": null,
+          "status": "aligned-pending",
+          "sourceText": "Test-only demo data"
+        }
+      ]
+    }
+  ]
+}

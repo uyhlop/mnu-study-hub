@@ -1,0 +1,1841 @@
+{
+  "examId": "import-patho-ex-5-quiz",
+  "examName": "Exam 5 — Clinical Quiz",
+  "targetQuestions": 100,
+  "year": 1,
+  "semester": "fall",
+  "course": "pathophysiology",
+  "courseLabel": "Pathophysiology",
+  "subject": "Pathophysiology",
+  "sourceUrl": "https://codepen.io/Ray-Kosgei/pen/QwNboQm",
+  "questions": [
+    {
+      "id": "patho-ex-5-quiz-q1",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "A client with Type 1 DM presents with fruity breath, Kussmaul respirations, and abdominal pain. Which condition is most likely?",
+      "options": [
+        "HHNK",
+        "Dawn phenomenon",
+        "Hypoglycemia",
+        "DKA"
+      ],
+      "rationale": "Think **D-K-A**:\n• **==Deep, rapid breathing (Kussmaul)==**\n• Ketones (fruity breath, abdominal pain)\n• **Acidosis (low pH)**HHNK is wrong because it has **No Ketones**. Hypoglycemia is wrong because it's low sugar (sweaty, shaky).",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "patho-ex-5-quiz-q2",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Which lab finding is most consistent with Hyperglycemic Hyperosmolar Nonketotic Syndrome (HHNK)?",
+      "options": [
+        "Blood glucose 330 mg per dL with ketones",
+        "Ketones and severe metabolic acidosis",
+        "Hypoglycemia with seizures",
+        "Blood glucose 900 mg per dL without ketones"
+      ],
+      "rationale": "Think **H-H-N-K**:\n• Heavenly High sugar (>600-900)\n• **==No Ketones (or acidosis)==**Options A & C describe DKA (which has Ketones). Option D is hypoglycemia (low sugar).",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "patho-ex-5-quiz-q3",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "A patient with Type 1 DM took too much insulin overnight. Morning blood sugar is 290 mg per dL. Which phenomenon explains this?",
+      "options": [
+        "Insulin resistance",
+        "Dawn phenomenon",
+        "Hypoglycemia",
+        "Somogyi effect"
+      ],
+      "rationale": "Think \"Oh SO-MOch insulin!\" Too much insulin at night makes the sugar go low. The body \"goes high\" (**rebounds**) to compensate, leading to high morning sugar.\n**Dawn phenomenon** is the dawning of hormones that naturally raise blood sugar, with **==no preceding low==**.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "patho-ex-5-quiz-q4",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Which symptom is most specific to hypoglycemia rather than hyperglycemia?",
+      "options": [
+        "Polydipsia",
+        "Polyuria",
+        "Polyphagia",
+        "Tremors and sweating"
+      ],
+      "rationale": "**HYPOglycemia** = low sugar. Your body hits the panic button (epinephrine), causing the \"adrenergic\" symptoms: Shaking (tremors), **Sweating**, and anxiety. The \"3 P's\" (A, B, and D) are classic signs of **==HYPERglycemia==** (high sugar).",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "patho-ex-5-quiz-q5",
+      "type": "sata",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Select all that apply. Which manifestations belong to DKA?",
+      "options": [
+        "Fruity breath",
+        "Ketones in urine",
+        "Extremely high osmolality",
+        "pH below 7.35",
+        "No change in respiratory rate",
+        "Severe dehydration",
+        "Kussmaul respirations"
+      ],
+      "rationale": "DKA is a \"**Key-Acid**\" mess:\n• **Ketones** (Fruity breath, Ketones in urine)\n• **Acidosis** (pH The body tries to fix the acid by blowing off CO2 (Kussmaul respirations). This whole mess also causes **==Severe dehydration==**. Extremely high osmolality is the hallmark of HHNK.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        3,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "patho-ex-5-quiz-q6",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "What is the main cause of polyuria in uncontrolled diabetes?",
+      "options": [
+        "Renal failure",
+        "Osmotic diuresis",
+        "Dehydration",
+        "Elevated aldosterone"
+      ],
+      "rationale": "Sugar is \"sticky\" and acts like a magnet. When there's too much sugar in the blood, it spills into the urine and pulls water with it. This \"sugar-pulling-water\" is osmotic diuresis. Dehydration is the **==result==**, not the cause.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "patho-ex-5-quiz-q7",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Which diabetes complication is due to sorbitol accumulation from aldose reductase?",
+      "options": [
+        "Foot ulcers",
+        "Stroke",
+        "Dawn phenomenon",
+        "Neuropathy"
+      ],
+      "rationale": "Sorbitol sounds like \"Sore-bit-all-over.\" It builds up in nerves (and eyes), making them \"sore\" and damaged. This is **==neuropathy==**. Foot ulcers are a result of neuropathy, and stroke is a macrovascular (big vessel) problem.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "patho-ex-5-quiz-q8",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "A patient has blurry vision from diabetic retinopathy. What underlying process caused this?",
+      "options": [
+        "Macrovascular disease",
+        "Microvascular damage",
+        "RAAS activation",
+        "Ketone buildup"
+      ],
+      "rationale": "The Retina is tiny. The damage is to the tiny blood vessels = **==Microvascular==** damage. Macrovascular (big) disease causes strokes and heart attacks.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "patho-ex-5-quiz-q9",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Which complication is most associated with Type 2 DM rather than Type 1?",
+      "options": [
+        "Ketones",
+        "Polyuria",
+        "DKA",
+        "HHNK"
+      ],
+      "rationale": "Type 2 DM patients still make **==some insulin==**. This \"little bit\" of insulin is enough to prevent Ketones (DKA is rare), but not enough to stop Heavenly High sugar. Therefore, they get **HHNK**.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "patho-ex-5-quiz-q10",
+      "type": "sata",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Select all that apply. Which manifestations suggest hypoglycemia with neuroglycopenia?",
+      "options": [
+        "Hunger",
+        "Slurred speech",
+        "Confusion",
+        "Coma",
+        "Seizures",
+        "Sweating",
+        "Anxiety"
+      ],
+      "rationale": "**==Neuroglycopenia==** = Brain + Low Sugar. These are symptoms showing the brain is shutting down. Sweating, Anxiety, and Hunger are \"adrenergic\" (panic button) symptoms, which are early warnings **before** the brain is severely affected.",
+      "source": "author-original",
+      "correctIndices": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "patho-ex-5-quiz-q11",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Which hormone increases blood sugar?",
+      "options": [
+        "Gastrin",
+        "Somatostatin",
+        "Glucagon",
+        "Insulin"
+      ],
+      "rationale": "==When the glucose is **gone**, glucagon comes along (to raise it).== Insulin puts glucose \"in\" to the cells, lowering blood sugar.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "patho-ex-5-quiz-q12",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "What is the best test to evaluate long-term glucose control?",
+      "options": [
+        "Fasting glucose",
+        "Random glucose",
+        "Urine ketones",
+        "HbA1c"
+      ],
+      "rationale": "==**HbA1c** is the \"**A-ha!**\" test.== It tells you the average sugar for the last 3 months (the life of a red blood cell). Random and Fasting glucose are just a \"snapshot\" of the sugar right now.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "patho-ex-5-quiz-q13",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "A Type 2 DM patient has chronic leg pain during walking that improves with rest. What condition is this?",
+      "options": [
+        "Hypoglycemia",
+        "DVT",
+        "Intermittent claudication",
+        "Neuropathy"
+      ],
+      "rationale": "Intermittent claudication = \"intermittent\" (on-and-off) pain. It's caused by **==clogged arteries==** in the legs (PAD). The muscles \"cry\" (pain) when you walk (need oxygen) and \"calm down\" when you rest. Neuropathy is nerve pain (burning, tingling) that is usually constant.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "patho-ex-5-quiz-q14",
+      "type": "sata",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Select all that apply. Which conditions are microvascular complications?",
+      "options": [
+        "CAD",
+        "Retinopathy",
+        "Nephropathy",
+        "Neuropathy",
+        "Stroke",
+        "PAD"
+      ],
+      "rationale": "The \"**micro**\" (tiny) complications affect the:\n• Eyes (Retinopathy)\n• Kidneys (**==Nephropathy==**)\n• Nerves (**Neuropathy**)CAD, Stroke, and PAD are **MACRO** (big vessel) diseases.",
+      "source": "author-original",
+      "correctIndices": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "patho-ex-5-quiz-q15",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "What symptom differentiates HHNK from DKA?",
+      "options": [
+        "Tachycardia",
+        "Absent ketones",
+        "High glucose",
+        "Dehydration"
+      ],
+      "rationale": "The \"**N**\" and \"**K**\" in HhNK stand for **==Non-Ketotic==**. The \"K\" in DKA stands for Ketoacidosis. The lack of ketones is the key difference. Both conditions cause dehydration, high glucose, and tachycardia.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "patho-ex-5-quiz-q16",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "A Type 1 DM patient is unconscious. What is the priority?",
+      "options": [
+        "Give glucagon only",
+        "Give IV dextrose",
+        "Give oral glucose",
+        "Call the provider"
+      ],
+      "rationale": "Unconscious? Can't swallow! Giving anything oral is an aspiration risk. They need sugar **==fast and safe==**. IV Dextrose is the fastest, most direct way. Glucagon is an option (especially at home), but IV is preferred in a clinical setting.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "patho-ex-5-quiz-q17",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "What causes the acidosis in DKA?",
+      "options": [
+        "Sodium loss",
+        "Ketone accumulation",
+        "Hyperinsulinemia",
+        "Protein breakdown"
+      ],
+      "rationale": "DKA = KetoAcidosis. ==The name says it all!== Ketones (which are acidic) accumulate in the blood, causing the pH to drop (acidosis).",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "patho-ex-5-quiz-q18",
+      "type": "sata",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Select all that apply. What findings belong to Hyperglycemia?",
+      "options": [
+        "Fatigue",
+        "Sweating",
+        "Confusion",
+        "Polyuria",
+        "Polydipsia",
+        "Tremors",
+        "Polyphagia"
+      ],
+      "rationale": "The \"**3 P's**\" are the classic signs: **Polyuria**, **==Polydipsia==**, and **Polyphagia**. High sugar also causes **Fatigue** and **Confusion**. Tremors and Sweating are the \"panic\" symptoms of HYPOglycemia.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        2,
+        3,
+        4,
+        6
+      ]
+    },
+    {
+      "id": "patho-ex-5-quiz-q19",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Which cell type secretes insulin?",
+      "options": [
+        "Beta cells",
+        "Delta cells",
+        "PP cells",
+        "Alpha cells"
+      ],
+      "rationale": "==Think \"**Beta**\" = Builds up (stores sugar).== Alpha cells secrete Glucagon (the \"A\" sound).",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "patho-ex-5-quiz-q20",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Which condition results from destruction of beta cells?",
+      "options": [
+        "Gestational DM",
+        "Type 1 DM",
+        "Hypoglycemia",
+        "Type 2 DM"
+      ],
+      "rationale": "In **Type 1**, the body's immune system destroys the Beta cells. No Beta cells = **==No Insulin==**. Type 2 is about resistance to insulin, not destruction of the cells (at first).",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "patho-ex-5-quiz-q21",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "A patient complains of morning hyperglycemia due to nighttime hormone release. What is this called?",
+      "options": [
+        "Hypoglycemia",
+        "Somogyi effect",
+        "Ketogenesis",
+        "Dawn phenomenon"
+      ],
+      "rationale": "==Think of the sun rising at **dawn**.== When the sun comes up, so do your \"wake up\" hormones (Cortisol, Growth Hormone), and so does your blood sugar. Somogyi is a **Swing** from low to high caused by too much insulin.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "patho-ex-5-quiz-q22",
+      "type": "sata",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Select all that apply. Which hormones create the dawn phenomenon?",
+      "options": [
+        "Aldosterone",
+        "Insulin",
+        "Prolactin",
+        "Epinephrine",
+        "Growth hormone",
+        "Glucagon",
+        "Cortisol"
+      ],
+      "rationale": "Think of your \"wake up\" or \"stress\" hormones. These are the counter-regulatory hormones that fight insulin and raise sugar: **Cortisol** (stress), **==Growth Hormone==** (growth/repair), **Glucagon** (glucose gone?), and **Epinephrine** (fight-or-flight). Insulin lowers sugar.",
+      "source": "author-original",
+      "correctIndices": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "patho-ex-5-quiz-q23",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Which finding indicates nephropathy?",
+      "options": [
+        "Albumin in urine",
+        "Ketones in urine",
+        "Hypercapnia",
+        "High insulin levels"
+      ],
+      "rationale": "**Nephropathy** = **==Nasty Kidney==** problem. The kidney's filter (glomerulus) gets damaged and \"leaky,\" letting big proteins like Albumin (microalbuminuria) spill into the urine. Ketones in urine = DKA.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "patho-ex-5-quiz-q24",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "What describes glycosylation?",
+      "options": [
+        "Ketone formation",
+        "Normal insulin storage",
+        "Glucose breakdown",
+        "Glucose sticking to proteins"
+      ],
+      "rationale": "Think \"**==Glyco-==**\" (sugar) + \"sylation\" (sticking). High blood sugar is \"sticky\" and permanently attaches to proteins, like hemoglobin (making HbA1c). This \"sugar-coating\" damages the protein.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "patho-ex-5-quiz-q25",
+      "type": "sata",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Select all that apply. Which complications come from glycosylation damage?",
+      "options": [
+        "Stiff blood vessels",
+        "DVT",
+        "Retinopathy",
+        "Emphysema",
+        "Shock",
+        "Nephropathy",
+        "Neuropathy"
+      ],
+      "rationale": "Glycosylation (sugar-sticking) damages proteins everywhere:\n• It makes blood vessels **Stiff** (atherosclerosis).\n• It damages the micro vessels in the **Eyes**, **==Kidneys==**, and **Nerves**.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        2,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "patho-ex-5-quiz-q26",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "What is the earliest symptom of hypoglycemia?",
+      "options": [
+        "Seizure",
+        "Slurred speech",
+        "Sweating",
+        "Coma"
+      ],
+      "rationale": "The earliest signs are the \"panic button\" (adrenergic) symptoms: **==Sweating==**, shaking, anxiety, and hunger. The body is warning you! Coma, Seizure, and Slurred speech are late \"neuro\" signs, when the brain is already out of fuel.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "patho-ex-5-quiz-q27",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Which patient is most at risk for HHNK?",
+      "options": [
+        "Young Type 1 DM",
+        "Pregnant woman",
+        "Athlete",
+        "Elderly Type 2 DM"
+      ],
+      "rationale": "**HHNK** is the classic complication for Type 2 DM. It's especially dangerous in the **==elderly==** because they may have a decreased thirst sensation and not drink enough water to fight the severe dehydration.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "patho-ex-5-quiz-q28",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Which complication arises from uncontrolled Type 2 DM?",
+      "options": [
+        "Type 1 DM",
+        "DKA",
+        "HHNK",
+        "Ketoacidosis"
+      ],
+      "rationale": "==Type 2 DM = HHNK.== They make just enough insulin to prevent Ketones (DKA/Ketoacidosis), but not enough to stop Heavenly High sugar.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "patho-ex-5-quiz-q29",
+      "type": "sata",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Select all that apply. What findings belong to neuropathy?",
+      "options": [
+        "Numbness",
+        "Vision loss",
+        "Tingling",
+        "Impaired sensation",
+        "Wheezing",
+        "Burning pain",
+        "Foot ulcers"
+      ],
+      "rationale": "**Neuropathy** = **Nerve damage**. Think of all the weird feelings (or no feelings) you'd have: **==burning, tingling==** (\"pins and needles\"), **numbness**, and impaired sensation. Foot ulcers are a result of neuropathy, and vision loss is retinopathy.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "id": "patho-ex-5-quiz-q30",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "What is the primary cause of chronic diabetic complications?",
+      "options": [
+        "Hyperinsulinemia",
+        "Chronic hyperglycemia",
+        "Beta cell reactivation",
+        "Low potassium"
+      ],
+      "rationale": "==The root of all evil in diabetes is chronic high blood sugar (hyperglycemia).== This high sugar is what causes glycosylation, sorbitol buildup, and all the micro/macrovascular damage over time.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "patho-ex-5-quiz-q31",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Which condition is characterized by reversible airway obstruction?",
+      "options": [
+        "Emphysema",
+        "Chronic bronchitis",
+        "ARDS",
+        "Asthma"
+      ],
+      "rationale": "==Asthma is reversible.== An \"asthma attack\" comes and goes, and a bronchodilator (like albuterol) can reverse the bronchospasm. Emphysema and Chronic Bronchitis (COPD) are not fully reversible.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "patho-ex-5-quiz-q32",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "What is the hallmark of emphysema?",
+      "options": [
+        "Hypersecretion of surfactant",
+        "Mucus hypersecretion",
+        "Consolidation",
+        "Alveolar wall destruction"
+      ],
+      "rationale": "**==Emphysema==** = Enlarged, Empty air sacs. The alveolar walls (the \"grapes\") are destroyed, leaving big, floppy, useless \"balloons\" (blebs). Mucus is the hallmark of Chronic Bronchitis. Consolidation is the hallmark of Pneumonia.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "patho-ex-5-quiz-q33",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "A patient with COPD is barrel chested due to which mechanism?",
+      "options": [
+        "Air trapping",
+        "Atelectasis",
+        "Chronic coughing",
+        "Increased surfactant"
+      ],
+      "rationale": "In COPD (especially emphysema), the airways collapse on exhale. This **==traps air==** inside the lungs (hyperinflation). Over time, the lungs become permanently hyperinflated (like a \"barrel\").",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "patho-ex-5-quiz-q34",
+      "type": "sata",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Select all that apply. Which findings belong to Chronic Bronchitis?",
+      "options": [
+        "Blue tinted skin",
+        "Productive cough",
+        "Barrel chest",
+        "Wheezing",
+        "Low diffusion capacity",
+        "Purulent sputum",
+        "Air trapping"
+      ],
+      "rationale": "Think of the \"**Blue Bloater**.\"\n• **Blue** (cyanosis from hypoxia)\n• **Bloater** (from edema)They have a chronic, productive cough with **==purulent sputum==** from all the mucus, which causes **wheezing**. Air trapping, low diffusion capacity, and barrel chest are the classic signs of Emphysema (the \"Pink Puffer\").",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "id": "patho-ex-5-quiz-q35",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Which clinical model involves loss of elastic recoil?",
+      "options": [
+        "Emphysema",
+        "Asthma",
+        "ARDS",
+        "Pneumonia"
+      ],
+      "rationale": "In **==Emphysema==**, the alveolar walls (which are like rubber bands) are destroyed. Without that elastic recoil, the lungs don't \"snap back\" to push air out, leading to air trapping.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "patho-ex-5-quiz-q36",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Which condition shows diffuse alveolar damage and refractory hypoxemia?",
+      "options": [
+        "ARDS",
+        "Chronic bronchitis",
+        "Aspiration pneumonia",
+        "Emphysema"
+      ],
+      "rationale": "**ARDS** = Awful Respiratory Distress Syndrome. It's a massive, diffuse inflammation that wrecks the alveoli. This leads to **==refractory hypoxemia==**—meaning O2 is low and **refuses to come up**, even with 100% oxygen.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "patho-ex-5-quiz-q37",
+      "type": "sata",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Select all that apply. Which findings indicate ARDS?",
+      "options": [
+        "Rapid improvement with oxygen",
+        "Refractory hypoxemia",
+        "Diffuse crackles",
+        "Hyaline membranes",
+        "Surfactant destruction",
+        "Productive cough",
+        "Noncardiogenic pulmonary edema"
+      ],
+      "rationale": "ARDS is a wet, stiff, \"broken\" lung:\n• **Broken**: (A) **Refractory hypoxemia** (doesn't respond to O2).\n• **Wet**: (G) Noncardiogenic pulmonary edema and (F) **Diffuse crackles**.\n• **Stiff**: (C) **==Surfactant destruction==** and (B) **Hyaline membranes** (protein gunk) line the alveoli.The key is that they do **NOT** improve with oxygen (E is wrong).",
+      "source": "author-original",
+      "correctIndices": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ]
+    },
+    {
+      "id": "patho-ex-5-quiz-q38",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "A patient breathes fast and deep to compensate for acidosis. What is this?",
+      "options": [
+        "Kussmaul respirations",
+        "Retractions",
+        "Cheyne Stokes",
+        "Orthopnea"
+      ],
+      "rationale": "Remember **==Kussmaul==** from DKA. The body is in **Acidosis**, so it tries to blow off the Acid (CO2) with Krazy-fast, deep breaths. Cheyne-Stokes is a \"crescendo-decrescendo\" breathing pattern seen in head injury or end-of-life.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "patho-ex-5-quiz-q39",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Which disorder presents with consolidation on x-ray?",
+      "options": [
+        "Asthma",
+        "Emphysema",
+        "Pneumonia",
+        "Chronic bronchitis"
+      ],
+      "rationale": "Consolidation = solid. In **==Pneumonia==**, the alveoli fill up with \"pus and gunk\" (fluid, bacteria, WBCs), making the lung appear solid (white) on an X-ray. Emphysema looks black and \"empty\" (hyperinflated).",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "patho-ex-5-quiz-q40",
+      "type": "sata",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Select all that apply. Which symptoms appear in pneumonia?",
+      "options": [
+        "Rales (Crackles)",
+        "Wheezing",
+        "Purulent sputum",
+        "Low V/Q",
+        "Fever",
+        "Consolidation",
+        "Hyperresonance"
+      ],
+      "rationale": "Pneumonia is an infection in the alveoli:\n• **Infection** = Fever, Purulent sputum.\n• **Alveoli** = Consolidation, Rales/Crackles.\n• **==Gas Exchange==** = **Low V/Q** (shunt: perfusion but no ventilation).Hyperresonance is wrong; you hear dullness (like tapping a table) over consolidation.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "patho-ex-5-quiz-q41",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "In which condition is FEV1 most decreased?",
+      "options": [
+        "Chronic bronchitis",
+        "Asthma",
+        "All of the above",
+        "Emphysema"
+      ],
+      "rationale": "**FEV1** = Forced Expiratory Volume in 1 second (how fast you can blow air out). All obstructive diseases (Asthma, Emphysema, Chronic Bronchitis) make it hard to get air out, so they all have a **==low FEV1==**.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "patho-ex-5-quiz-q42",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "A child has loud wheezing and difficulty exhaling. What is the diagnosis?",
+      "options": [
+        "Pneumonia",
+        "ARDS",
+        "COPD",
+        "Asthma"
+      ],
+      "rationale": "**Asthma** = **==Wheezing==** (a high-pitched whistling) + Difficulty Exhaling. The airways are squeezed (bronchospasm), trapping air on the way out. COPD is a disease of older adults.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "patho-ex-5-quiz-q43",
+      "type": "sata",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Select all that apply. Which findings are specific to Emphysema?",
+      "options": [
+        "Productive cough",
+        "Clubbing",
+        "Pursed lip breathing",
+        "Air trapping",
+        "Decreased diffusion capacity",
+        "Pink skin tone",
+        "Hyperresonance"
+      ],
+      "rationale": "Think of the \"**Pink Puffer**.\"\n• **Pink** (they keep O2 up) and **Puffer** (**==Pursed-lip breathing==**).\n• **Air trapping** leads to **Hyperresonance** and a barrel chest.\n• Decreased diffusion capacity because alveolar walls are destroyed.Cough and clubbing are classic for Chronic Bronchitis.",
+      "source": "author-original",
+      "correctIndices": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "patho-ex-5-quiz-q44",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Which disorder causes barrel chest from hyperinflation?",
+      "options": [
+        "Asthma",
+        "Emphysema",
+        "ARDS",
+        "Pneumonia"
+      ],
+      "rationale": "==Emphysema = Air Trapping = Hyperinflation = Barrel Chest.== The lungs are chronically over-filled with \"trapped\" air, pushing the chest wall into a round barrel shape.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "patho-ex-5-quiz-q45",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "What causes low V/Q in pneumonia?",
+      "options": [
+        "High perfusion",
+        "Shunting",
+        "Dead space",
+        "Hyperventilation"
+      ],
+      "rationale": "==In pneumonia, the alveoli are filled with gunk.== So, you have **no V** (no air) but you still have **Q** (blood is flowing past). This is called a Shunt. Dead space is the opposite (High V/Q): you have air but no blood (like a PE).",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "patho-ex-5-quiz-q46",
+      "type": "sata",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Select all that apply. Which findings belong to status asthmaticus?",
+      "options": [
+        "Bradycardia",
+        "Silent chest",
+        "Severe wheezing",
+        "Hypoxemia",
+        "Normal breathing",
+        "Unresponsive to bronchodilators",
+        "Hypercapnia"
+      ],
+      "rationale": "**==Status asthmaticus==** is an asthma attack that won't stop (Unresponsive to bronchodilators).\n• It causes **Severe wheezing** initially.\n• As it worsens, O2 drops (**Hypoxemia**) and CO2 rises (**Hypercapnia**).\n• The most dangerous sign is a **Silent Chest**, meaning airflow has nearly stopped.",
+      "source": "author-original",
+      "correctIndices": [
+        1,
+        2,
+        3,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "patho-ex-5-quiz-q47",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Which organism is most common in typical pneumonia?",
+      "options": [
+        "MRSA",
+        "Influenza virus",
+        "Streptococcus pneumoniae",
+        "Mycoplasma"
+      ],
+      "rationale": "Streptococcus pneumoniae is the **==Super-common, Standard==** cause of \"typical\" (community-acquired) pneumonia. Mycoplasma causes \"atypical\" or \"walking\" pneumonia.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "patho-ex-5-quiz-q48",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "In ARDS, what is the main mechanism of hypoxemia?",
+      "options": [
+        "Bronchoconstriction",
+        "Alveolar collapse",
+        "High airway resistance",
+        "Pulmonary embolus"
+      ],
+      "rationale": "In **ARDS**, surfactant is destroyed. Surfactant is the \"soap\" that keeps the alveolus open. Without it, the alveoli collapse (**==atelectasis==**). Collapsed alveoli can't exchange gas, leading to a massive shunt and hypoxemia.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "patho-ex-5-quiz-q49",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Which condition affects chloride channels and causes thick mucus?",
+      "options": [
+        "Chronic bronchitis",
+        "Asthma",
+        "Cystic fibrosis",
+        "Emphysema"
+      ],
+      "rationale": "**Cystic Fibrosis** = **==Chloride F-ed up==**. A broken chloride channel (CFTR gene) means salt can't move properly, which dries out the mucus. This creates the thick, sticky mucus that clogs the lungs and pancreas.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "patho-ex-5-quiz-q50",
+      "type": "sata",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Select all that apply. Which findings are associated with cystic fibrosis?",
+      "options": [
+        "Barrel chest",
+        "Productive cough",
+        "High risk of bronchiectasis",
+        "Pancreatic insufficiency",
+        "Surfactant deficiency",
+        "Salty sweat",
+        "Thick mucus"
+      ],
+      "rationale": "CF is a \"**thick mucus**\" problem:\n• **Thick mucus** clogs lungs (causing Productive cough, **==Bronchiectasis==**, and **Barrel chest**) and **pancreas** (blocking enzymes).\n• The broken chloride channel also means sweat is extra **Salty**.Surfactant deficiency is seen in premature babies (IRDS).",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "patho-ex-5-quiz-q51",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "What finding differentiates emphysema from chronic bronchitis?",
+      "options": [
+        "Sputum production",
+        "Hypoxemia",
+        "Wheezing",
+        "Decreased diffusion capacity (DLCO)"
+      ],
+      "rationale": "In **Emphysema**, the alveolar walls are destroyed, meaning the surface area for diffusion (gas exchange) is gone. Therefore, **==DLCO is decreased==**. In Chronic Bronchitis, the airways are the problem, but diffusion is mostly normal.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "patho-ex-5-quiz-q52",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Which condition presents with a high V/Q mismatch?",
+      "options": [
+        "Pulmonary embolus",
+        "Emphysema",
+        "ARDS",
+        "Pneumonia"
+      ],
+      "rationale": "In a Pulmonary Embolus (PE), a clot blocks blood flow. So, you have **V** (air) but **no Q** (no blood). This is **==V/q or High V/Q==**. It's also called \"dead space.\" Pneumonia and ARDS cause low V/Q (shunting).",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "patho-ex-5-quiz-q53",
+      "type": "sata",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Select all that apply. Which conditions cause restrictive lung disease?",
+      "options": [
+        "ARDS",
+        "Sarcoidosis",
+        "Asthma",
+        "Pulmonary fibrosis",
+        "Pleural effusion",
+        "Emphysema",
+        "Pneumonia"
+      ],
+      "rationale": "**==Restrictive disease==** = \"Can't get air **IN**.\" The lungs are restricted from expanding.\n• \"Stiff\" lungs (ARDS, Fibrosis, Sarcoidosis)\n• \"Squeezed\" lungs (**Pleural Effusion**)\n• Lungs full of gunk (**Pneumonia**)Asthma and Emphysema are obstructive (\"Can't get air **OUT**\").",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        3,
+        4,
+        6
+      ]
+    },
+    {
+      "id": "patho-ex-5-quiz-q54",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "What is the hallmark sign of pleural effusion?",
+      "options": [
+        "Dullness on percussion",
+        "Increased breath sounds",
+        "Hyperresonance",
+        "Loud wheezing"
+      ],
+      "rationale": "==A pleural effusion is a layer of **fluid** outside the lung.== Tapping on a container of fluid sounds **dull**. Hyperresonance is for air (emphysema, pneumothorax). Breath sounds are decreased or absent.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "patho-ex-5-quiz-q55",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "A patient with right-sided heart failure due to COPD has which condition?",
+      "options": [
+        "Left heart failure",
+        "Cardiogenic shock",
+        "Cor pulmonale",
+        "ARDS"
+      ],
+      "rationale": "**==Cor Pulmonale==** = **Cor** (Heart) + **Pulmonale** (Lungs). It's right-sided heart failure caused by a chronic lung problem (like COPD or pulmonary hypertension).",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "patho-ex-5-quiz-q56",
+      "type": "sata",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Select all that apply. Which findings suggest a pulmonary embolus?",
+      "options": [
+        "Crackles",
+        "Tachycardia",
+        "Productive cough",
+        "Sharp chest pain",
+        "High V/Q",
+        "Low V/Q",
+        "Sudden dyspnea"
+      ],
+      "rationale": "A PE is a clot that **suddenly blocks** a lung artery, causing Sudden shortness of breath, **==Sharp chest pain==**, and **Tachycardia**. It causes a **High V/Q** mismatch (dead space). The lungs are usually clear on exam (no cough or crackles).",
+      "source": "author-original",
+      "correctIndices": [
+        1,
+        3,
+        4,
+        6
+      ]
+    },
+    {
+      "id": "patho-ex-5-quiz-q57",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "What breath sound indicates fluid in alveoli?",
+      "options": [
+        "Crackles (Rales)",
+        "Stridor",
+        "Wheezing",
+        "Pleural rub"
+      ],
+      "rationale": "**==Crackles==** (or Rales) sound like Velcro ripping or hair being rolled. It's the sound of fluid-filled alveoli popping open at the end of inspiration. Think: pneumonia, heart failure, ARDS. Wheezing = narrowed airways.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "patho-ex-5-quiz-q58",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Which breath sound suggests narrowed airways?",
+      "options": [
+        "Rhonchi",
+        "Stridor",
+        "Wheezing",
+        "Crackles"
+      ],
+      "rationale": "**==Wheezing==** is a high-pitched whistling sound. It's caused by air being forced through squeezed or narrowed airways (like in asthma or COPD). Rhonchi are low-pitched \"snoring\" sounds from mucus in the large airways.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "patho-ex-5-quiz-q59",
+      "type": "sata",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Select all that apply. Which findings are associated with aspiration pneumonia?",
+      "options": [
+        "Right lung involvement",
+        "Low V/Q",
+        "Wheezing",
+        "Hyperinflation",
+        "Fever",
+        "Difficulty swallowing",
+        "Consolidation"
+      ],
+      "rationale": "Aspiration = something \"went down the wrong pipe.\"\n• Risk factor: Difficulty swallowing (dysphagia).\n• It usually goes into the **Right lung** because the right main bronchus is wider and more vertical.\n• It's still pneumonia, so you get **fever**, **==consolidation==**, and a **low V/Q** shunt.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "patho-ex-5-quiz-q60",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "A patient has grating chest sounds on inspiration. What is this?",
+      "options": [
+        "Crackles",
+        "Rhonchi",
+        "Wheezing",
+        "Pleural friction rub"
+      ],
+      "rationale": "A **==Pleural Friction Rub==** sounds like leather rubbing together or \"creaky\" snow. It's caused by the two inflamed layers of the pleura (lung lining) grating against each other.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "patho-ex-5-quiz-q61",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Which condition shows protein-rich hyaline membranes lining alveoli?",
+      "options": [
+        "Asthma",
+        "Pneumonia",
+        "COPD",
+        "ARDS"
+      ],
+      "rationale": "==Hyaline membranes are the pathologic hallmark of **ARDS**.== They are a \"gunk\" made of dead cells and leaked proteins that coat the alveoli, making gas exchange impossible.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "patho-ex-5-quiz-q62",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Which disease features permanent dilation of airways?",
+      "options": [
+        "ARDS",
+        "Pneumonia",
+        "Bronchiectasis",
+        "Asthma"
+      ],
+      "rationale": "**Bronchi-ectasis** = Bronchial-Dilation. It's an irreversible, **==permanent widening==** of the airways, often from chronic infections (like in CF) that destroy the airway walls.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "patho-ex-5-quiz-q63",
+      "type": "sata",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Select all that apply. Which findings belong to obstructive disease?",
+      "options": [
+        "Increased TLC",
+        "Decreased FEV1",
+        "Fast resolution",
+        "Air trapping",
+        "Normal diffusion",
+        "Hypercapnia",
+        "Respiratory alkalosis"
+      ],
+      "rationale": "**Obstructive** = \"Can't get air **OUT**.\"\n• It's slow to get out = Decreased FEV1.\n• You can't get it all out = **Air Trapping**, leading to **==Increased TLC==** (hyperinflation).\n• Trapping CO2 leads to **Hypercapnia** (high CO2).",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "id": "patho-ex-5-quiz-q64",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Which type of emphysema is caused by alpha-1 antitrypsin deficiency?",
+      "options": [
+        "Apical",
+        "Fibrotic",
+        "Centrilobular",
+        "Panacinar"
+      ],
+      "rationale": "Alpha-1 Antitrypsin protects the entire alveolus. A deficiency causes the entire alveolus (the whole \"acinus\") to be destroyed. ==This is Panacinar (**Pan** = All).== Centrilobular is caused by cigarette smoking.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "patho-ex-5-quiz-q65",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Which disorder presents with slow onset, dry cough, and diffuse crackles?",
+      "options": [
+        "Asthma",
+        "Atypical pneumonia",
+        "Typical pneumonia",
+        "Emphysema"
+      ],
+      "rationale": "Atypical pneumonia is \"walking pneumonia\" (Mycoplasma). It has a **slow onset**, a **dry** (non-productive) **cough**, and affects the whole lung (**==diffuse crackles==**). Typical pneumonia is fast onset, wet cough, and focal consolidation.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "patho-ex-5-quiz-q66",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Which condition is caused by plaque buildup in coronary arteries?",
+      "options": [
+        "Thrombocytopenia",
+        "Atherosclerosis",
+        "Heart failure",
+        "PVD"
+      ],
+      "rationale": "**Athero-** (plaque/gunk) + **==sclerosis==** (hardening). Atherosclerosis is the \"hardening of the arteries\" from plaque buildup. Heart failure is a result of this.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "patho-ex-5-quiz-q67",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "A patient has crushing chest pain that does not resolve with rest. What is the likely diagnosis?",
+      "options": [
+        "Heart block",
+        "Heart failure",
+        "MI",
+        "Angina"
+      ],
+      "rationale": "**MI** (Myocardial Infarction/Heart Attack) = Ischemia (no O2) leading to Infarction (cell death). This pain is **==permanent damage==** and will not stop with rest. Angina (stable) is just pain (ischemia) that Always stops with rest.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "patho-ex-5-quiz-q68",
+      "type": "sata",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Select all that apply. Which findings belong to MI?",
+      "options": [
+        "New Q waves",
+        "Nausea",
+        "Relief with rest",
+        "Radiating pain",
+        "ST elevation",
+        "Chest pain > 20 minutes",
+        "Decreased troponin"
+      ],
+      "rationale": "MI = Heart muscle is dying:\n• **Pain > 20 min** and **==Radiating pain==** (to jaw, arm, back).\n• **Nausea**, sweating, impending doom.\n• EKG: ST-Elevation (STEMI) = active injury. **New Q waves** = permanent scar.Relief with rest is wrong (that's angina). Decreased troponin is wrong (it's increased).",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "patho-ex-5-quiz-q69",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Which stroke occurs when a clot forms in the brain vessel itself?",
+      "options": [
+        "Embolic stroke",
+        "Thrombotic stroke",
+        "TIA",
+        "Hemorrhagic stroke"
+      ],
+      "rationale": "A Thrombotic stroke is when a thrombus (clot) forms **==right there==** (on top of plaque), \"throwing\" the brain into a stroke. Embolic stroke is from an \"Elsewhere\" traveling clot. Hemorrhagic = bleeding.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "patho-ex-5-quiz-q70",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Which stroke is caused by a traveling clot?",
+      "options": [
+        "Hemorrhagic",
+        "Lacunar",
+        "Thrombotic",
+        "Embolic"
+      ],
+      "rationale": "An Embolic stroke is like an \"**==Embolism==**\" — a \"missile\" clot that travels from somewhere **Else** (like the heart in A-Fib) and gets lodged in a brain artery.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "patho-ex-5-quiz-q71",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Which rhythm is most associated with embolic stroke?",
+      "options": [
+        "Atrial fibrillation",
+        "PVCs",
+        "Normal sinus rhythm",
+        "Ventricular tachycardia"
+      ],
+      "rationale": "In Atrial Fibrillation (A-Fib), the atria just \"quiver.\" This lets blood pool and form clots. These clots then \"take a trip\" (**==embolize==**) to the brain, causing a stroke.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "patho-ex-5-quiz-q72",
+      "type": "sata",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Select all that apply. What findings belong to left heart failure?",
+      "options": [
+        "Tachypnea",
+        "Pulmonary edema",
+        "JVD",
+        "Peripheral edema",
+        "Orthopnea",
+        "Frothy sputum",
+        "Crackles"
+      ],
+      "rationale": "Left Heart Failure = Lung. Blood backs up into the **==Pulmonary Circulation==**.\n• **Pulmonary Edema** (fluid in lungs)\n• **Crackles** and **Frothy sputum**\n• **Orthopnea** (can't lie flat) and **Tachypnea**.JVD and Peripheral edema are signs of Right heart failure (backup into the body).",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "patho-ex-5-quiz-q73",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Which condition is caused by the heart’s inability to relax?",
+      "options": [
+        "Diastolic failure",
+        "Cardiogenic shock",
+        "Atrial fibrillation",
+        "Systolic failure"
+      ],
+      "rationale": "**Diastole** = **==Dilate / Relax / Fill==**. **Diastolic failure** is a Diseased, stiff ventricle that can't relax or fill properly. Systolic failure is when the heart can't Squeeze (contract) properly.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "patho-ex-5-quiz-q74",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Which condition results from chronic high pressure in the pulmonary arteries?",
+      "options": [
+        "Left heart failure",
+        "Pneumonia",
+        "MI",
+        "Cor pulmonale"
+      ],
+      "rationale": "**==Cor Pulmonale==** = **Cor** (Heart) + **Pulmonale** (Lungs). It's right-sided heart failure caused by a chronic lung problem (like COPD or pulmonary hypertension).",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "patho-ex-5-quiz-q75",
+      "type": "sata",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Select all that apply. Which findings suggest right heart failure?",
+      "options": [
+        "Ascites",
+        "Peripheral edema",
+        "Hepatomegaly",
+        "Frothy sputum",
+        "JVD",
+        "Crackles",
+        "Orthopnea"
+      ],
+      "rationale": "Right Heart Failure = Rest of Body. Blood backs up into the **==Systemic Venous Circulation==**.\n• Elevated pressure in the veins (**JVD**)\n• Fluid accumulation (**Peripheral edema, Ascites**)\n• Organ congestion (**Hepatomegaly**)Crackles, Orthopnea, and Frothy sputum are all Lung symptoms (Left failure).",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "id": "patho-ex-5-quiz-q76",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "What is the first step of RAAS activation?",
+      "options": [
+        "Aldosterone release",
+        "Angiotensin II production",
+        "Renin release",
+        "Sodium retention"
+      ],
+      "rationale": "==The **R** in **RAAS** stands for **Renin**.== Renin is the first thing released (by the kidney) when blood pressure is low. It's the \"starter pistol\" for the whole cascade.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "patho-ex-5-quiz-q77",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Which hormone raises blood pressure by vasoconstriction?",
+      "options": [
+        "Aldosterone",
+        "Angiotensin I",
+        "Renin",
+        "Angiotensin II"
+      ],
+      "rationale": "**==Angiotensin II==** is the \"Terminator 2\" of hormones. It's the most potent vasoconstrictor in the body. It \"tenses\" the \"angio\" (vessels) to raise BP. Aldosterone saves Salt and Water, raising volume, not causing vasoconstriction.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "patho-ex-5-quiz-q78",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "What is the definition of stroke volume?",
+      "options": [
+        "Blood oxygen capacity",
+        "Blood pumped per beat",
+        "Blood left in ventricle",
+        "Blood pumped per minute"
+      ],
+      "rationale": "==Stroke Volume = The volume of blood \"stroked\" (pumped) out of the heart with every single **beat** (or \"stroke\").== Blood pumped per minute is Cardiac Output (CO = HR × SV).",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "patho-ex-5-quiz-q79",
+      "type": "sata",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Select all that apply. Which findings are seen in shock?",
+      "options": [
+        "Bounding pulses",
+        "Tachycardia",
+        "Altered mental status",
+        "Increased perfusion",
+        "Hypotension",
+        "Cold skin",
+        "Warm extremities"
+      ],
+      "rationale": "Shock = **==No perfusion==**.\n• Hallmark: **Hypotension** (low BP).\n• Compensation: **Tachycardia** (fast HR).\n• End-organ failure: Altered mental status.\n• Shunting blood away from periphery: **Cold skin** (classic for cardiogenic/hypovolemic shock).Warm extremities/Bounding pulses are typically signs of septic (distributive) shock.",
+      "source": "author-original",
+      "correctIndices": [
+        1,
+        2,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "patho-ex-5-quiz-q80",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Which type of shock involves infection and vasodilation?",
+      "options": [
+        "Hypovolemic",
+        "Neurogenic",
+        "Septic",
+        "Cardiogenic"
+      ],
+      "rationale": "**==Septic shock==** = Sepsis (infection). The infection releases toxins that cause massive **vasodilation** (vessels get \"leaky\" and \"floppy\"), causing BP to crash. This is \"warm shock\" because the skin is flushed.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "patho-ex-5-quiz-q81",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Which condition is defined as death of myocardial tissue from ischemia?",
+      "options": [
+        "Aneurysm",
+        "CHF",
+        "Angina",
+        "MI"
+      ],
+      "rationale": "Myocardial Infarction = **==Muscle Is-dead==**. \"Infarction\" is the medical term for **cell death** caused by **ischemia** (lack of oxygen). Angina is just pain (Alarm), not death.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "patho-ex-5-quiz-q82",
+      "type": "sata",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Select all that apply. Which are classic symptoms of stroke?",
+      "options": [
+        "Slurred speech",
+        "Ataxia",
+        "Aphasia",
+        "Chest pain",
+        "Facial droop",
+        "Arm weakness",
+        "Sudden nausea"
+      ],
+      "rationale": "Think F-A-S-T:\n• **Face** (Facial droop)\n• **Arms** (Arm weakness)\n• **==Speech==** (Slurred speech, Aphasia - no speech)Also **Ataxia** (loss of balance/coordination). Chest pain is a heart attack (MI).",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        2,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "patho-ex-5-quiz-q83",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Which type of stroke involves bleeding into the brain?",
+      "options": [
+        "Hemorrhagic",
+        "Embolic",
+        "Thrombotic",
+        "Ischemic"
+      ],
+      "rationale": "Hemorrhagic = **==Hemorrhage==** (to bleed). A blood vessel bursts and bleeds into the brain. Embolic, Thrombotic, and Ischemic are all clot-based strokes.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "patho-ex-5-quiz-q84",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Which condition shows high blood pressure with no diagnosis of cause?",
+      "options": [
+        "Secondary hypertension",
+        "Primary hypertension",
+        "Emergency hypertension",
+        "Diastolic hypertension"
+      ],
+      "rationale": "Primary (or \"Essential\") Hypertension = It's the **==primary problem==**. There is no other identifiable cause (95% of cases). Secondary hypertension is secondary to another problem (like kidney disease).",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "patho-ex-5-quiz-q85",
+      "type": "sata",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Select all that apply. Which are complications of uncontrolled hypertension?",
+      "options": [
+        "MI",
+        "Kidney damage",
+        "Emphysema",
+        "Stroke",
+        "Retinopathy",
+        "Aneurysm",
+        "GERD"
+      ],
+      "rationale": "==High BP is a \"pressure washer\" that damages the pipes (vessels) everywhere==:\n• **Heart**: MI\n• **Brain**: Stroke, Aneurysm\n• Kidneys: Kidney damage\n• **Eyes**: Retinopathy",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "patho-ex-5-quiz-q86",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Which rhythm is life-threatening and requires defibrillation?",
+      "options": [
+        "Sinus bradycardia",
+        "Ventricular fibrillation",
+        "Atrial fibrillation",
+        "PACs"
+      ],
+      "rationale": "**V-Fib** = **==Very F-ing Bad==**. The ventricles are just \"quivering\" (fibrillating). No blood is being pumped. This is cardiac arrest, and the only fix is to D-Fib (defibrillate).",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "patho-ex-5-quiz-q87",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Which process describes the firing phase of cardiac muscle cells?",
+      "options": [
+        "Depolarization",
+        "Repolarization",
+        "Refractory period",
+        "Plateau phase"
+      ],
+      "rationale": "**==Depolarization==** = Discharge / Do-it! This is the \"spark\" or firing phase when the cell contracts (systole). Repolarization = Recharge / Relax (diastole).",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "patho-ex-5-quiz-q88",
+      "type": "sata",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Select all that apply. Which factors contribute to Virchow Triad?",
+      "options": [
+        "Venous stasis",
+        "Hypercoagulability",
+        "Normal blood flow",
+        "Low blood pressure",
+        "High potassium",
+        "Vessel injury",
+        "High oxygenation"
+      ],
+      "rationale": "**==Virchow's Triad==** = The 3 reasons you get a clot (DVT):\n• **Stasis** (blood sits there - long flight)\n• **Injury** (injury to the vessel wall - surgery)\n• Hypercoagulability (blood is too \"sticky\" - cancer, genetics, pregnancy)",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        5
+      ]
+    },
+    {
+      "id": "patho-ex-5-quiz-q89",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "What ECG finding represents ventricular depolarization?",
+      "options": [
+        "U wave",
+        "T wave",
+        "P wave",
+        "QRS complex"
+      ],
+      "rationale": "The **==QRS Complex==** is the big, sharp spike. This represents the powerful ventricular \"squeeze\" or depolarization. P wave = Atrial depolarization. T wave = Ventricular repolarization (relaxing).",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "patho-ex-5-quiz-q90",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Which condition is caused by plaque rupture in a coronary artery?",
+      "options": [
+        "Chronic angina",
+        "Heart block",
+        "Left heart failure",
+        "MI"
+      ],
+      "rationale": "==An MI (heart attack) is a plaque rupture.== The plaque \"cap\" breaks open, the body forms a clot on top, and this clot completely blocks the artery, causing cell death.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "patho-ex-5-quiz-q91",
+      "type": "sata",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Select all that apply. Which symptoms are expected in a pulmonary embolus?",
+      "options": [
+        "Anxiety",
+        "Productive cough",
+        "Tachypnea",
+        "Bradycardia",
+        "Chest pain",
+        "High V/Q mismatch",
+        "Hypoxia"
+      ],
+      "rationale": "PE = **==Panic & Pain==**.\n• **Anxiety** / \"Impending doom.\"\n• **Chest Pain** (pleuritic).\n• **Tachypnea** (sudden fast breathing) and **Hypoxia**.\n• Caused by a High V/Q mismatch (dead space).They will have tachycardia (fast HR), not bradycardia.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        2,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "patho-ex-5-quiz-q92",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "What is the minimal MAP required for organ perfusion?",
+      "options": [
+        "30",
+        "80",
+        "45",
+        "60"
+      ],
+      "rationale": "MAP (Mean Arterial Pressure) = Average pressure. You need an average pressure of at least **==60 mmHg==** to \"push\" blood into the vital organs (brain, kidneys). Below 60 = SHOCK.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "patho-ex-5-quiz-q93",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Which condition causes backflow of blood through a valve?",
+      "options": [
+        "Stenosis",
+        "Regurgitation",
+        "Infarction",
+        "Tamponade"
+      ],
+      "rationale": "**==Regurgitation==** = \"To flow back.\" A \"leaky\" valve doesn't close tightly, so blood regurgitates backward. Stenosis = Stiff / Stuck. The valve is narrow and can't open properly.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "patho-ex-5-quiz-q94",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Which condition features stiff, noncompliant arteries with preserved diastolic pressure?",
+      "options": [
+        "Isolated systolic hypertension",
+        "Coronary disease",
+        "Primary hypertension",
+        "Isolated diastolic hypertension"
+      ],
+      "rationale": "The \"pipes\" (arteries) get **stiff** (atherosclerosis). When the heart squeezes (Systole), the pressure **==skyrockets==**. When the heart relaxes (Diastole), the pressure is normal. This results in Isolated Systolic Hypertension (e.g., 170/80).",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "patho-ex-5-quiz-q95",
+      "type": "sata",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Select all that apply. What findings belong to hypovolemic shock?",
+      "options": [
+        "Warm extremities",
+        "Bounding pulses",
+        "Tachycardia",
+        "Confusion",
+        "Low blood pressure",
+        "Cold skin",
+        "High urine output"
+      ],
+      "rationale": "Hypovolemic shock = The \"tank\" is empty.\n• Empty tank = **Low BP**.\n• Compensation = **Tachycardia**.\n• Shunting blood to core = **Cold skin**.\n• Brain isn't perfused = **Confusion**.Kidneys shut down = **==Low urine output==** (oliguria), so G is wrong.",
+      "source": "author-original",
+      "correctIndices": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "patho-ex-5-quiz-q96",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "A patient has asymmetrical pupils and severe headache. Which stroke is most likely?",
+      "options": [
+        "Hemorrhagic",
+        "TIA",
+        "Thrombotic",
+        "Embolic"
+      ],
+      "rationale": "Hemorrhagic (bleed) = **Pressure**. A bleed in the brain builds pressure, causing a \"thunderclap\" headache (\"worst headache of my life\") and pushing on brain structures (like cranial nerves), leading to **==asymmetrical pupils==**. Clot-based strokes don't build this kind of pressure.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "patho-ex-5-quiz-q97",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Which valve disorder causes the heart to pump harder due to narrow openings?",
+      "options": [
+        "Regurgitation",
+        "CHF",
+        "Stenosis",
+        "Tamponade"
+      ],
+      "rationale": "**==Stenosis==** = Stiff / Stuck / Small opening. The heart has to pump much harder (generates high pressure) to \"push\" the blood through that narrow opening. Regurgitation is a leaky valve.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "patho-ex-5-quiz-q98",
+      "type": "sata",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Select all that apply. Which findings belong to an embolic stroke?",
+      "options": [
+        "Occurs during rest",
+        "History of atrial fibrillation",
+        "Severe headache",
+        "Sudden onset",
+        "Gradual worsening",
+        "Aphasia",
+        "Flaccid paralysis"
+      ],
+      "rationale": "Embolic = Clot from elsewhere (**A-Fib**) travels and **hits**.\n• Because it \"hits,\" the onset is **Sudden** (deficits are maximal at onset).\n• It causes classic stroke symptoms like **==aphasia==** and paralysis.Gradual worsening is typical of a thrombotic stroke. Severe headache is a hemorrhagic stroke hallmark.",
+      "source": "author-original",
+      "correctIndices": [
+        1,
+        3,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "patho-ex-5-quiz-q99",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Which factor increases risk for thrombosis due to endothelial injury?",
+      "options": [
+        "Smoking",
+        "High oxygen",
+        "Low sodium",
+        "Albuterol use"
+      ],
+      "rationale": "**Smoking** is \"sandpaper\" for your blood vessels. The toxins directly injure the endothelium (the smooth inner lining), creating a \"rough patch\" where clots (**==thrombosis==**) love to form. This is part of Virchow's Triad.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "patho-ex-5-quiz-q100",
+      "type": "mcq",
+      "category": "Pathophysiology",
+      "difficulty": "medium",
+      "stem": "Which condition results from prolonged myocardial ischemia?",
+      "options": [
+        "Cor pulmonale",
+        "Asthma",
+        "Angina",
+        "MI"
+      ],
+      "rationale": "==Ischemia = Not enough O2.==\n• Brief ischemia = Angina (pain/warning).\n• Prolonged ischemia = MI (cell death / infarction).If the lack of O2 lasts too long, the tissue dies.",
+      "source": "author-original",
+      "correctIndex": 3
+    }
+  ]
+}

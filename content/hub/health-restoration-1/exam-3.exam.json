@@ -1,0 +1,4860 @@
+{
+ "schema": "mnu-hub/exam@1",
+ "id": "health-restoration-1/exam-3",
+ "class": "Health Restoration 1",
+ "classSlug": "health-restoration-1",
+ "examTitle": "Exam 3",
+ "examSlug": "exam-3",
+ "title": "Health Restoration 1 Exam 3",
+ "status": "aligned-pending",
+ "disclaimer": null,
+ "sources": [
+  "pens/Health Restoration 1/HR1 exam 3- practice",
+  "pens/Health Restoration 1/hr 1 exam 3 terms"
+ ],
+ "exam": {
+  "mcq": [
+   {
+    "id": "HR1-EXAM-3-MCQ-001",
+    "type": "MCQ",
+    "topic": "Oncology",
+    "stem": "A nurse is educating a community group on cancer prevention. Which behavior most effectively reduces overall cancer risk?",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MCQ-001-O1",
+      "letter": "A",
+      "text": "Maintaining a healthy body weight, staying physically active, and abstaining from tobacco use",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-001-O2",
+      "letter": "B",
+      "text": "Taking a daily multivitamin supplement and limiting red meat intake to twice weekly",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-001-O3",
+      "letter": "C",
+      "text": "Scheduling annual laboratory bloodwork and avoiding all processed foods indefinitely",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-001-O4",
+      "letter": "D",
+      "text": "Using sunscreen every day and limiting UV exposure to less than thirty minutes daily",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR1-EXAM-3-MCQ-001-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Modifiable lifestyle factors provide the best protection against malignancy. <span class='keyword-emphasis'>Abstaining from tobacco</span> and maintaining a healthy body mass index (BMI) are the primary, most effective preventive measures across multiple organ systems.",
+    "incorrectRationale": "Vitamins (B) do not replace dietary deficits. Routine bloodwork (C) detects, but does not prevent, disease. Sunscreen (D) prevents skin cancer, but tobacco cessation has a broader systemic impact on overall mortality.",
+    "trap": "Students often select specific localized interventions (like sunscreen) over broad systemic interventions. Always prioritize the intervention that affects the most body systems.",
+    "takeaway": "Tobacco avoidance is the single most preventable cause of cancer and mortality.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "1"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MCQ-002",
+    "type": "MCQ",
+    "topic": "Oncology",
+    "stem": "A 52-year-old male patient asks when he should begin colorectal cancer screening. Which response by the nurse is most accurate?",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MCQ-002-O1",
+      "letter": "A",
+      "text": "Colorectal screening should begin at age 40 with annual fecal occult blood testing",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-002-O2",
+      "letter": "B",
+      "text": "Colonoscopy is recommended beginning at age 45 for average-risk individuals",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-002-O3",
+      "letter": "C",
+      "text": "Flexible sigmoidoscopy every three years is the preferred method starting at age 50",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-002-O4",
+      "letter": "D",
+      "text": "Colorectal screening is only necessary for patients with a direct family history of colon cancer",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR1-EXAM-3-MCQ-002-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Current clinical guidelines indicate that a <span class='keyword-emphasis'>colonoscopy</span> should begin at <span class='keyword-emphasis'>age 45</span> for average-risk adults to detect precancerous polyps early.",
+    "incorrectRationale": "Age 40 (A) is too early for average risk, though used for high-risk. Age 50 (C) is outdated. Family history (D) increases risk, but screening is required for everyone.",
+    "trap": "Textbooks frequently update age parameters. Remember that the colorectal screening age dropped from 50 to 45 recently.",
+    "takeaway": "Average-risk colorectal screening begins at age 45.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "2"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MCQ-003",
+    "type": "MCQ",
+    "topic": "Oncology",
+    "stem": "A patient newly diagnosed with lung cancer asks how cancer spreads to other parts of the body. Which statement by the nurse best explains metastasis?",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MCQ-003-O1",
+      "letter": "A",
+      "text": "Cancer cells mutate locally and release toxins that trigger cell death in distant organs",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-003-O2",
+      "letter": "B",
+      "text": "Cancer spreads only through direct tissue contact with surrounding lymph nodes",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-003-O3",
+      "letter": "C",
+      "text": "Cancer cells invade local tissue, enter the bloodstream or lymphatic system, and colonize distant organs",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-003-O4",
+      "letter": "D",
+      "text": "Metastasis occurs when immune cells carry malignant DNA to distant organ sites",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR1-EXAM-3-MCQ-003-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "The <span class='keyword-emphasis'>mechanism of metastasis</span> involves malignant cells breaking off from the primary tumor, invading the lymphatic or circulatory system, and traveling to colonize distant sites (like the brain, liver, or bone).",
+    "incorrectRationale": "Toxins do not cause distant tumors (A). Spread is not limited to direct contact (B). Immune cells do not transport malignant DNA (D).",
+    "trap": "Metastasis specifically requires vascular or lymphatic transport. Do not confuse it with local tissue invasion.",
+    "takeaway": "Metastasis = Hematogenous (blood) or Lymphatic spread.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "3"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MCQ-004",
+    "type": "MCQ",
+    "topic": "Oncology",
+    "stem": "A nurse is preparing to administer intravenous chemotherapy. Which personal protective equipment is required prior to handling the drug?",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MCQ-004-O1",
+      "letter": "A",
+      "text": "Standard exam gloves, a procedure mask, and a waterproof apron",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-004-O2",
+      "letter": "B",
+      "text": "Double standard gloves, a surgical mask, and a standard isolation gown",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-004-O3",
+      "letter": "C",
+      "text": "A single chemo-rated glove, eye protection, and a standard gown",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-004-O4",
+      "letter": "D",
+      "text": "Chemo-rated double gloves, a chemo gown, and eye or face shield protection",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "HR1-EXAM-3-MCQ-004-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "Safety standards require <span class='keyword-emphasis'>chemo-rated double gloves</span>, a fluid-resistant chemo gown, and eye/face shields to prevent hazardous mucosal or skin exposure to cytotoxic agents.",
+    "incorrectRationale": "Standard gloves (A, B) and standard isolation gowns (B, C) are permeable to cytotoxic drugs and provide inadequate protection.",
+    "trap": "Standard PPE is never enough for chemotherapy. It must explicitly state 'chemo-rated'.",
+    "takeaway": "Chemotherapy handling requires strict specialized PPE to prevent nurse toxicity.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "4"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MCQ-005",
+    "type": "MCQ",
+    "topic": "Oncology",
+    "stem": "A patient undergoing external beam radiation therapy tells the nurse that she has been washing off the ink markings on her skin because they look dirty. What is the nurse's priority response?",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MCQ-005-O1",
+      "letter": "A",
+      "text": "Instruct the patient not to remove radiation field markings, as they guide accurate treatment delivery",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-005-O2",
+      "letter": "B",
+      "text": "Reassure the patient that the marks can be redrawn before each treatment session without consequence",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-005-O3",
+      "letter": "C",
+      "text": "Advise the patient to use gentle soap and water so the markings are not fully removed",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-005-O4",
+      "letter": "D",
+      "text": "Document the finding and notify radiation oncology at the next scheduled appointment",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR1-EXAM-3-MCQ-005-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "<span class='keyword-emphasis'>Radiation field markings</span> are critical boundaries placed by the radiologist for precise targeting. Removing them alters therapy accuracy, making washing them a strict <span class='keyword-emphasis'>contraindication</span>.",
+    "incorrectRationale": "Marks cannot simply be redrawn by bedside nurses (B). Soap and water (C) will fade the lines and damage fragile irradiated skin. Documenting without intervening (D) allows unsafe practice to continue.",
+    "trap": "Never permit the application of unapproved lotions, vigorous scrubbing, or removal of markings on an irradiated site.",
+    "takeaway": "Irradiated skin care: No scrubbing, no unapproved lotions, do not wash off target markings.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "5"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MCQ-006",
+    "type": "MCQ",
+    "topic": "Oncology",
+    "stem": "A patient with terminal ovarian cancer begins to cry and states, 'I just don't understand why this is happening to me.' Which response by the nurse demonstrates therapeutic communication?",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MCQ-006-O1",
+      "letter": "A",
+      "text": "Say, 'I know exactly how you feel. This must be so devastating for your whole family.'",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-006-O2",
+      "letter": "B",
+      "text": "Sit quietly with the patient, maintain eye contact, and say, 'It sounds like you are carrying a great deal right now.'",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-006-O3",
+      "letter": "C",
+      "text": "Reassure the patient by saying, 'Many people survive ovarian cancer with the right treatment plan.'",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-006-O4",
+      "letter": "D",
+      "text": "Quickly redirect the conversation by asking about the patient's pain level and medication needs",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR1-EXAM-3-MCQ-006-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "<span class='keyword-emphasis'>Therapeutic communication</span> requires active listening, offering self, and validating the patient's feelings without providing false reassurance or trying to 'fix' the unfixable.",
+    "incorrectRationale": "Saying 'I know how you feel' minimizes their unique experience (A). False reassurance closes communication (C). Redirecting ignores their emotional needs (D).",
+    "trap": "Never say 'Don't worry' or 'I know how you feel' in mental health or end-of-life questions.",
+    "takeaway": "Therapeutic response = Validate feelings and offer supportive presence.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "6"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MCQ-007",
+    "type": "MCQ",
+    "topic": "Pancytopenia",
+    "stem": "A patient receiving chemotherapy has the following laboratory values: WBC 1.8 x10^9/L, platelets 42,000/mm^3, hemoglobin 7.2 g/dL. Which clinical manifestation would the nurse anticipate first?",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MCQ-007-O1",
+      "letter": "A",
+      "text": "Purulent wound drainage and a productive cough indicating active infection",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-007-O2",
+      "letter": "B",
+      "text": "Severe fatigue and exertional dyspnea related to low red blood cell counts",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-007-O3",
+      "letter": "C",
+      "text": "Spontaneous bruising and petechiae indicating dangerously low platelet counts",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-007-O4",
+      "letter": "D",
+      "text": "Peripheral edema and weight gain indicating fluid retention from renal impairment",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR1-EXAM-3-MCQ-007-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "With a <span class='keyword-emphasis'>critical lab value of 42,000 platelets</span> (normal is 150k-400k), the patient is at severe risk for hemorrhage. <span class='keyword-emphasis'>Spontaneous bruising and petechiae</span> are hallmark symptoms of severe thrombocytopenia.",
+    "incorrectRationale": "While WBCs are low, neutropenic patients often lack the immune response to create purulent drainage (A). Fatigue is expected (B), but spontaneous bleeding is more immediately life-threatening. Edema (D) is unrelated.",
+    "trap": "Do not expect typical signs of infection (like pus) in a neutropenic patient; their immune system cannot generate that response. Fever is often their only sign.",
+    "takeaway": "Platelets < 50,000 = High bleeding risk (petechiae, gums, bruising). Initiate bleeding precautions.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "7"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MCQ-008",
+    "type": "MCQ",
+    "topic": "Oncology",
+    "stem": "A patient with lung cancer suddenly develops severe facial swelling, distended neck veins, and increasing dyspnea. Which oncologic emergency does the nurse suspect?",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MCQ-008-O1",
+      "letter": "A",
+      "text": "Hypercalcemia of malignancy related to bone destruction and calcium release",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-008-O2",
+      "letter": "B",
+      "text": "Spinal cord compression related to vertebral tumor invasion and nerve impingement",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-008-O3",
+      "letter": "C",
+      "text": "Disseminated intravascular coagulation related to systemic clotting factor consumption",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-008-O4",
+      "letter": "D",
+      "text": "Superior vena cava syndrome related to tumor compression of the superior vena cava",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "HR1-EXAM-3-MCQ-008-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "Facial edema and distended neck veins are the <span class='keyword-emphasis'>hallmark symptoms</span> of <span class='keyword-emphasis'>Superior Vena Cava (SVC) Syndrome</span>, caused by a tumor compressing the vessel and blocking venous return from the head/neck.",
+    "incorrectRationale": "Hypercalcemia (A) presents with lethargy and constipation. Spinal cord compression (B) presents with intense back pain. DIC (C) presents with systemic bleeding/clotting.",
+    "trap": "Look for 'worsens when lying flat' or 'facial engorgement' as classic descriptors for SVC syndrome in lung cancer or lymphoma patients.",
+    "takeaway": "SVC Syndrome = Upper body venous congestion (Facial swelling + JVD).",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "8"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MCQ-009",
+    "type": "MCQ",
+    "topic": "Oncology",
+    "stem": "A patient's pathology report states T2 N1 M0. How should the nurse interpret this finding?",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MCQ-009-O1",
+      "letter": "A",
+      "text": "The tumor has grown beyond its original site and spread to regional lymph nodes but has no distant metastasis",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-009-O2",
+      "letter": "B",
+      "text": "The tumor is very small, has spread widely to multiple lymph node groups, and shows no distant metastasis",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-009-O3",
+      "letter": "C",
+      "text": "The tumor is contained to its original site, nodes are not involved, and distant metastasis is present",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-009-O4",
+      "letter": "D",
+      "text": "The tumor has fully invaded surrounding tissue, no lymph nodes are involved, and spread is distant",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR1-EXAM-3-MCQ-009-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "In TNM Staging: <span class='keyword-emphasis'>T2</span> refers to tumor size/extent, <span class='keyword-emphasis'>N1</span> indicates positive regional nodes, and <span class='keyword-emphasis'>M0</span> means there is no distant metastasis.",
+    "incorrectRationale": "If nodes were negative, it would be N0 (C, D). If there was distant spread, it would be M1 (C, D). T2 is not 'very small' (B).",
+    "trap": "M0 always means NO metastasis. M1 means metastasis. Do not confuse N (nodes) with M (metastasis).",
+    "takeaway": "TNM: T = Tumor, N = Nodes, M = Metastasis.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "9"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MCQ-010",
+    "type": "MCQ",
+    "topic": "Oncology",
+    "stem": "A patient with advanced cancer reports a pain level of 8 out of 10 despite scheduled acetaminophen. Using the WHO pain ladder, which intervention does the nurse anticipate?",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MCQ-010-O1",
+      "letter": "A",
+      "text": "Increasing the dose of scheduled acetaminophen and adding a topical NSAID cream",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-010-O2",
+      "letter": "B",
+      "text": "Initiating a mild opioid such as codeine or tramadol as the next step in pain management",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-010-O3",
+      "letter": "C",
+      "text": "Immediately beginning strong opioid therapy with intravenous morphine infusion",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-010-O4",
+      "letter": "D",
+      "text": "Requesting a physical therapy consult for nonpharmacologic pain management techniques",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR1-EXAM-3-MCQ-010-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Following the WHO pain ladder, the <span class='keyword-emphasis'>key intervention</span> for uncontrolled pain after non-opioids fail is to step up to a <span class='keyword-emphasis'>mild opioid</span> (Step 2).",
+    "incorrectRationale": "Maxing out Tylenol risks hepatotoxicity (A). Jumping straight to IV morphine skips Step 2 (C). Physical therapy does not address immediate acute 8/10 cancer pain (D).",
+    "trap": "The WHO ladder requires step-wise progression: Non-opioid -> Mild Opioid -> Strong Opioid. Do not skip steps unless explicitly directed.",
+    "takeaway": "WHO Pain Ladder: Step up sequentially for chronic cancer pain.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "10"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MCQ-011",
+    "type": "MCQ",
+    "topic": "Oncology",
+    "stem": "A patient receiving cisplatin-based chemotherapy has a creatinine level of 2.8 mg/dL, up from a baseline of 0.9 mg/dL. Which intervention does the nurse prioritize?",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MCQ-011-O1",
+      "letter": "A",
+      "text": "Administer a dose of furosemide to promote diuresis and reduce fluid accumulation",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-011-O2",
+      "letter": "B",
+      "text": "Hold the next scheduled chemotherapy dose and notify the physician of the elevated creatinine",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-011-O3",
+      "letter": "C",
+      "text": "Initiate aggressive IV hydration and closely monitor intake and output every hour",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-011-O4",
+      "letter": "D",
+      "text": "Obtain a 24-hour urine collection and schedule a renal ultrasound for further evaluation",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR1-EXAM-3-MCQ-011-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "<span class='keyword-emphasis'>Cisplatin</span> is highly nephrotoxic. A <span class='keyword-emphasis'>critical creatinine of 2.8</span> indicates acute kidney injury, requiring the nurse to hold the drug to prevent irreversible kidney failure.",
+    "incorrectRationale": "Diuretics (A) do not fix the toxicity. IV hydration (C) is preventative, not a fix once AKI occurs. A 24-hr urine (D) delays the critical intervention.",
+    "trap": "Never administer a nephrotoxic medication if the Creatinine is > 1.3 mg/dL without explicit physician clearance.",
+    "takeaway": "Cisplatin = Nephrotoxic. Monitor BUN and Creatinine closely.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "11"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MCQ-012",
+    "type": "MCQ",
+    "topic": "Oncology",
+    "stem": "A patient with cancer is diagnosed with tumor lysis syndrome. Which laboratory finding is consistent with this oncologic emergency?",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MCQ-012-O1",
+      "letter": "A",
+      "text": "Hypocalcemia, hypokalemia, hypophosphatemia, and elevated serum sodium",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-012-O2",
+      "letter": "B",
+      "text": "Hypernatremia, elevated BUN, metabolic alkalosis, and decreased phosphate levels",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-012-O3",
+      "letter": "C",
+      "text": "Low uric acid, normal potassium, elevated calcium, and decreased white blood cell count",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-012-O4",
+      "letter": "D",
+      "text": "Hyperkalemia, hyperphosphatemia, hyperuricemia, and hypocalcemia",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "HR1-EXAM-3-MCQ-012-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "Rapid cell destruction releases intracellular contents causing <span class='keyword-emphasis'>Hyperkalemia</span>, <span class='keyword-emphasis'>Hyperphosphatemia</span>, <span class='keyword-emphasis'>Hyperuricemia</span>, and secondary <span class='keyword-emphasis'>Hypocalcemia</span> (due to calcium binding with the excess phosphate).",
+    "incorrectRationale": "Potassium and phosphate live inside cells; they go UP, not down, when cells burst (A). Uric acid goes up from DNA breakdown (C).",
+    "trap": "Remember that in Tumor Lysis Syndrome, Calcium is the ONLY electrolyte that drops.",
+    "takeaway": "TLS = High K, High Phos, High Uric Acid, LOW Calcium.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "12"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MCQ-013",
+    "type": "MCQ",
+    "topic": "Pancytopenia",
+    "stem": "A neutropenic patient on a chemotherapy protocol develops a temperature of 101.2°F. What is the nurse's priority action?",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MCQ-013-O1",
+      "letter": "A",
+      "text": "Notify the physician immediately and prepare to administer broad-spectrum antibiotics",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-013-O2",
+      "letter": "B",
+      "text": "Encourage oral fluids, reassess the temperature in one hour, and document the finding",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-013-O3",
+      "letter": "C",
+      "text": "Administer acetaminophen per protocol and monitor for a reduction in fever over four hours",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-013-O4",
+      "letter": "D",
+      "text": "Collect blood cultures and urine culture before initiating any further clinical interventions",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR1-EXAM-3-MCQ-013-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "A fever in a neutropenic patient is a medical emergency. Because they lack WBCs, sepsis develops rapidly. The priority is notifying the provider for <span class='keyword-emphasis'>rapid broad-spectrum antibiotic administration</span>.",
+    "incorrectRationale": "Waiting (B) or masking the fever with Tylenol (C) allows untreated sepsis to kill the patient. While cultures must be drawn (D), you do not delay notifying the provider.",
+    "trap": "Never dismiss a low-grade fever in an immunocompromised patient. A temp of 100.4F (38C) is considered a critical finding.",
+    "takeaway": "Febrile Neutropenia = Emergency. Culture quickly, then start IV antibiotics immediately.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "13"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MCQ-014",
+    "type": "MCQ",
+    "topic": "Pancytopenia",
+    "stem": "A patient with thrombocytopenia has a platelet count of 18,000/mm^3. Which nursing intervention is most appropriate for this patient?",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MCQ-014-O1",
+      "letter": "A",
+      "text": "Encourage moderate ambulation in the hallway to maintain functional mobility and prevent deconditioning",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-014-O2",
+      "letter": "B",
+      "text": "Implement fall precautions, use an electric razor, provide a soft toothbrush, and avoid all IM injections",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-014-O3",
+      "letter": "C",
+      "text": "Administer aspirin 325 mg for mild headache as ordered and monitor neurological status closely",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-014-O4",
+      "letter": "D",
+      "text": "Prepare the patient for arterial blood gas sampling as ordered to assess respiratory status",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR1-EXAM-3-MCQ-014-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "A <span class='keyword-emphasis'>critical lab value of 18,000 platelets</span> mandates strict <span class='keyword-emphasis'>bleeding precautions</span> to prevent fatal hemorrhage.",
+    "incorrectRationale": "Ambulation risks falls/trauma (A). Aspirin irreversibly inhibits platelets and is strictly contraindicated (C). ABGs require deep arterial punctures which cause massive bleeding (D).",
+    "trap": "Watch for hidden NSAIDs or Aspirin in medication questions for thrombocytopenic patients.",
+    "takeaway": "Platelets < 50k = Strict Bleeding Precautions (No IMs, soft brush, electric razor).",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "14"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MCQ-015",
+    "type": "MCQ",
+    "topic": "Pancytopenia",
+    "stem": "A patient with anemia secondary to chemotherapy reports feeling dizzy when standing. Which priority nursing intervention does the nurse implement?",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MCQ-015-O1",
+      "letter": "A",
+      "text": "Administer epoetin alfa as ordered and schedule a blood transfusion for later in the day",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-015-O2",
+      "letter": "B",
+      "text": "Instruct the patient to increase dietary iron intake and schedule high-protein meals",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-015-O3",
+      "letter": "C",
+      "text": "Teach the patient to change positions slowly and plan activities to include scheduled rest periods",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-015-O4",
+      "letter": "D",
+      "text": "Place the patient on strict bed rest and limit all ambulation until hemoglobin levels normalize",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR1-EXAM-3-MCQ-015-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Anemia causes hypoxia-induced orthostatic hypotension and fatigue. The priority is <span class='keyword-emphasis'>safety education</span> on slow position changes to prevent syncope and falls.",
+    "incorrectRationale": "Epoetin takes weeks to work (A). Iron intake will not fix acute chemo-induced anemia quickly (B). Strict bed rest causes DVTs and deconditioning (D).",
+    "trap": "Prioritize immediate physical safety (preventing falls) over long-term pharmacological fixes in acute symptomatic scenarios.",
+    "takeaway": "Anemia = Hypoxia = Orthostasis. Change positions slowly.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "15"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MCQ-016",
+    "type": "MCQ",
+    "topic": "Pancytopenia",
+    "stem": "A patient is admitted with a hemoglobin of 6.8 g/dL, WBC of 0.9 x10^9/L, and platelets of 22,000/mm^3. Which condition is described by these findings?",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MCQ-016-O1",
+      "letter": "A",
+      "text": "Leukocytosis with isolated thrombocytopenia requiring immediate platelet transfusion",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-016-O2",
+      "letter": "B",
+      "text": "Neutrophilia with concurrent anemia suggesting bone marrow hyperactivity",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-016-O3",
+      "letter": "C",
+      "text": "Isolated anemia related to chronic disease requiring erythropoietin supplementation",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-016-O4",
+      "letter": "D",
+      "text": "Pancytopenia with suppression of all three major blood cell lines simultaneously",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "HR1-EXAM-3-MCQ-016-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "Low RBCs (anemia), low WBCs (leukopenia/neutropenia), and low Platelets (thrombocytopenia) together indicate <span class='keyword-emphasis'>Pancytopenia</span>, typically due to severe bone marrow suppression.",
+    "incorrectRationale": "Leukocytosis means high WBCs, but here they are low (A). Neutrophilia means high neutrophils, but here they are low (B). It is not isolated to just RBCs (C).",
+    "trap": "Recognize the prefixes and suffixes. 'Pan-' means all. '-penia' means deficiency.",
+    "takeaway": "Pancytopenia = Bone marrow failure across all three cell lines.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "16"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MCQ-017",
+    "type": "MCQ",
+    "topic": "Pancytopenia",
+    "stem": "A nurse is teaching a patient about neutropenia precautions. Which instruction is most important for preventing infection?",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MCQ-017-O1",
+      "letter": "A",
+      "text": "Avoid fresh flowers, raw fruits, raw vegetables, and report any fever above 100.4°F immediately",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-017-O2",
+      "letter": "B",
+      "text": "Limit visitors to immediate family members and wear a surgical mask during all interactions",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-017-O3",
+      "letter": "C",
+      "text": "Use disposable gloves when touching any surface and change bed linens at least twice weekly",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-017-O4",
+      "letter": "D",
+      "text": "Avoid large crowds and wear an N95 respirator whenever leaving the hospital room",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR1-EXAM-3-MCQ-017-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "A neutropenic diet avoids <span class='keyword-emphasis'>raw foods</span> and soil (flowers) because they harbor bacteria/fungi. Reporting a fever immediately is the ultimate <span class='keyword-emphasis'>key intervention</span> for survival.",
+    "incorrectRationale": "Family members can still transmit illness (B). Gloves do not replace hand hygiene (C). N95s are for airborne precautions, a standard mask is fine for neutropenic transport (D).",
+    "trap": "Do not let family bring fresh flowers or potted plants into a neutropenic patient's room. The soil contains Aspergillus.",
+    "takeaway": "Neutropenic Precautions: No fresh fruit/flowers, strict hand hygiene, report fever > 100.4F.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "17"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MCQ-018",
+    "type": "MCQ",
+    "topic": "End_of_Life",
+    "stem": "A patient asks the nurse about the difference between a living will and a durable power of attorney for healthcare. Which response by the nurse is most accurate?",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MCQ-018-O1",
+      "letter": "A",
+      "text": "A living will designates a trusted person to make all financial and medical decisions for the patient",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-018-O2",
+      "letter": "B",
+      "text": "A living will documents the patient's specific treatment wishes, while a durable power of attorney designates a healthcare proxy",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-018-O3",
+      "letter": "C",
+      "text": "Both documents serve identical purposes and either one is sufficient to protect the patient's wishes",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-018-O4",
+      "letter": "D",
+      "text": "A durable power of attorney is only activated when the patient is declared legally incompetent by the court",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR1-EXAM-3-MCQ-018-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "A <span class='keyword-emphasis'>Living Will</span> dictates specific medical treatments the patient desires (e.g., no ventilator). A <span class='keyword-emphasis'>Durable Power of Attorney (DPOA)</span> assigns a proxy person to make decisions if the patient becomes incapacitated.",
+    "incorrectRationale": "A living will does not designate a person (A). They serve entirely different legal purposes (C). A DPOA is activated by clinical incapacity determined by physicians, not a court (D).",
+    "trap": "Differentiate between medical DPOA and financial DPOA. A medical proxy cannot legally manage the patient's bank accounts.",
+    "takeaway": "Living Will = The Paper (Wishes). DPOA = The Person (Proxy).",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "18"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MCQ-019",
+    "type": "MCQ",
+    "topic": "End_of_Life",
+    "stem": "A dying patient's family member states, 'I cannot accept that she is leaving us. She is going to get through this.' Which stage of grief does the nurse recognize?",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MCQ-019-O1",
+      "letter": "A",
+      "text": "Depression, characterized by sadness, withdrawal, and anticipatory mourning of the loss",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-019-O2",
+      "letter": "B",
+      "text": "Anger, characterized by frustration directed toward healthcare providers and the situation",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-019-O3",
+      "letter": "C",
+      "text": "Denial, characterized by an inability to accept the reality of the impending death",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-019-O4",
+      "letter": "D",
+      "text": "Bargaining, characterized by attempts to negotiate outcomes with a higher power or providers",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR1-EXAM-3-MCQ-019-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Refusing to accept the clinical reality of impending death represents <span class='keyword-emphasis'>Denial</span> in the Kubler-Ross stages of grief. It is a psychological defense mechanism against overwhelming shock.",
+    "incorrectRationale": "There is no expression of deep sadness (A), hostility (B), or attempting to make a deal with God/doctors (D).",
+    "trap": "Denial is normal. Do not force reality onto the family aggressively. Support them therapeutically.",
+    "takeaway": "Kubler-Ross Denial = Disbelief and rejection of factual prognosis.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "19"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MCQ-020",
+    "type": "MCQ",
+    "topic": "End_of_Life",
+    "stem": "A dying patient requests that the nurse call the hospital chaplain for prayer. The nurse does not share the same religious beliefs. What is the most appropriate nursing response?",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MCQ-020-O1",
+      "letter": "A",
+      "text": "Explain to the patient that chaplain services must be arranged through the care team in advance",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-020-O2",
+      "letter": "B",
+      "text": "Offer to lead a brief nondenominational prayer personally to meet the patient's spiritual needs",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-020-O3",
+      "letter": "C",
+      "text": "Provide the patient with written religious materials that reflect the patient's stated belief system",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-020-O4",
+      "letter": "D",
+      "text": "Contact the hospital chaplain immediately and remain present to support the patient's spiritual request",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "HR1-EXAM-3-MCQ-020-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "The nurse supports the patient's <span class='keyword-emphasis'>spiritual needs</span> by utilizing the appropriate resource (chaplain) while maintaining a supportive presence, regardless of personal beliefs.",
+    "incorrectRationale": "Delaying the request (A) ignores holistic care. Leading a prayer (B) may cross professional boundaries. Reading materials (C) do not replace human presence.",
+    "trap": "Nurses should not impose their own beliefs, but they should absolutely facilitate the patient's spiritual requests.",
+    "takeaway": "Spiritual care is patient-centered. Utilize chaplains as part of the interdisciplinary team.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "20"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MCQ-021",
+    "type": "MCQ",
+    "topic": "End_of_Life",
+    "stem": "A nurse is assessing a patient who is actively dying. Which finding indicates that death is imminent?",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MCQ-021-O1",
+      "letter": "A",
+      "text": "Mottled extremities, Cheyne-Stokes respirations, and a gurgling death rattle",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-021-O2",
+      "letter": "B",
+      "text": "Agitation, restlessness, and an elevated temperature with diaphoresis",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-021-O3",
+      "letter": "C",
+      "text": "Increased oral intake, stronger peripheral pulses, and improving mentation",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-021-O4",
+      "letter": "D",
+      "text": "Bradycardia, hypertension, and widening pulse pressure",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR1-EXAM-3-MCQ-021-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "<span class='keyword-emphasis'>Cheyne-Stokes respirations</span> and mottling are classic hallmark signs of imminent death.",
+    "incorrectRationale": "Agitation (B) is common but less specific than mottling. Increased intake (C) suggests improvement. Widening pulse pressure (D) indicates Cushing's triad (head injury).",
+    "trap": "Do not suction a death rattle deeply; it causes distress.",
+    "takeaway": "Imminent death signs: Mottling, Cheyne-Stokes, Death Rattle.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "21"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MCQ-022",
+    "type": "MCQ",
+    "topic": "End_of_Life",
+    "stem": "A nurse is caring for a dying patient who is experiencing labored breathing and audible gurgling secretions. Which intervention does the nurse implement first?",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MCQ-022-O1",
+      "letter": "A",
+      "text": "Perform deep oropharyngeal suctioning to remove pooled secretions",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-022-O2",
+      "letter": "B",
+      "text": "Reposition the patient to the side and elevate the head of bed",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-022-O3",
+      "letter": "C",
+      "text": "Administer high-flow oxygen via non-rebreather mask",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-022-O4",
+      "letter": "D",
+      "text": "Request an urgent respiratory therapy consult for mechanical ventilation",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR1-EXAM-3-MCQ-022-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "<span class='keyword-emphasis'>Lateral positioning</span> facilitates secretion drainage naturally without causing distress.",
+    "incorrectRationale": "Deep suctioning (A) causes severe discomfort. High-flow oxygen (C) and mechanical ventilation (D) are inappropriate for comfort care.",
+    "trap": "Avoid invasive procedures in actively dying patients.",
+    "takeaway": "Death rattle treatment = Repositioning and Anticholinergics.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "22"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MCQ-023",
+    "type": "MCQ",
+    "topic": "End_of_Life",
+    "stem": "A patient from a cultural background that emphasizes group decision-making is near death. Which action reflects culturally sensitive care?",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MCQ-023-O1",
+      "letter": "A",
+      "text": "Ask the patient how they would like family involved in care decisions",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-023-O2",
+      "letter": "B",
+      "text": "Speak exclusively with the patient to maintain autonomy",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-023-O3",
+      "letter": "C",
+      "text": "Consult the ethics committee to mediate",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-023-O4",
+      "letter": "D",
+      "text": "Document that the family is making decisions and defer discussion",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR1-EXAM-3-MCQ-023-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "<span class='keyword-emphasis'>Cultural humility</span> requires asking the patient their preference regarding family involvement.",
+    "incorrectRationale": "Forcing western autonomy (B) violates cultural norms. Ethics (C) is an overreaction. Deferring entirely without asking (D) abandons advocacy.",
+    "trap": "Never assume cultural preferences; always ask.",
+    "takeaway": "Honor patient preferences for family involvement in decision-making.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "23"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MCQ-024",
+    "type": "MCQ",
+    "topic": "End_of_Life",
+    "stem": "After a patient dies, which action is correct when performing postmortem care?",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MCQ-024-O1",
+      "letter": "A",
+      "text": "Close eyes and mouth, bathe, position supine, place ID tags",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-024-O2",
+      "letter": "B",
+      "text": "Remove all intravenous lines regardless of autopsy plans",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-024-O3",
+      "letter": "C",
+      "text": "Immediately transport the body to the morgue before family views it",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-024-O4",
+      "letter": "D",
+      "text": "Document time of death and notify charge nurse before any care",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR1-EXAM-3-MCQ-024-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Preparing the body respectfully allows the family proper viewing and closure.",
+    "incorrectRationale": "Do not remove tubes if an autopsy is planned (B). Do not rush transport before viewing (C).",
+    "trap": "Tubes stay IN if an autopsy or medical examiner case is pending.",
+    "takeaway": "Postmortem care ensures dignity and preserves evidence if needed.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "24"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MCQ-025",
+    "type": "MCQ",
+    "topic": "Chest_Tube",
+    "stem": "A nurse assesses a chest tube and observes the water level in the water seal chamber rising with inspiration and falling with expiration. How does the nurse interpret this?",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MCQ-025-O1",
+      "letter": "A",
+      "text": "Normal finding called tidaling, indicating tube patency",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-025-O2",
+      "letter": "B",
+      "text": "Indicates a significant air leak requiring physician notification",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-025-O3",
+      "letter": "C",
+      "text": "The chest tube is kinked or clamped",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-025-O4",
+      "letter": "D",
+      "text": "The patient is developing a tension pneumothorax",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR1-EXAM-3-MCQ-025-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "<span class='keyword-emphasis'>Tidaling</span> reflects normal intrapleural pressure changes during respiration.",
+    "incorrectRationale": "Air leaks cause bubbling (B). Kinking stops tidaling entirely (C).",
+    "trap": "Tidaling is ALWAYS normal. Do not intervene.",
+    "takeaway": "Tidaling in water seal = Normal patency.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "25"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MCQ-026",
+    "type": "MCQ",
+    "topic": "Chest_Tube",
+    "stem": "A nurse observes continuous bubbling in the water seal chamber of a chest tube. What action does the nurse take?",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MCQ-026-O1",
+      "letter": "A",
+      "text": "Assess for an air leak in the tubing connections",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-026-O2",
+      "letter": "B",
+      "text": "Document the finding as expected tidaling",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-026-O3",
+      "letter": "C",
+      "text": "Increase the suction level on the drainage system",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-026-O4",
+      "letter": "D",
+      "text": "Clamp the chest tube immediately at the insertion site",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR1-EXAM-3-MCQ-026-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "<span class='keyword-emphasis'>Continuous bubbling</span> indicates a pathological air leak in the system or patient.",
+    "incorrectRationale": "It is not normal tidaling (B). Increasing suction (C) worsens the leak. Clamping (D) causes tension pneumothorax.",
+    "trap": "Never routinely clamp a chest tube.",
+    "takeaway": "Continuous bubbling in water seal = Air Leak.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "26"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MCQ-027",
+    "type": "MCQ",
+    "topic": "Respiratory_Infection",
+    "stem": "A patient develops a large pleural effusion secondary to heart failure. Which mechanism explains this type of effusion?",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MCQ-027-O1",
+      "letter": "A",
+      "text": "Elevated hydrostatic pressure forces fluid across the capillary membrane",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-027-O2",
+      "letter": "B",
+      "text": "Infectious organisms stimulate an inflammatory exudate response",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-027-O3",
+      "letter": "C",
+      "text": "Malignant cells stimulate overproduction of protein-rich fluid",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-027-O4",
+      "letter": "D",
+      "text": "Decreased plasma oncotic pressure allows fluid leak",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR1-EXAM-3-MCQ-027-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Heart failure causes <span class='keyword-emphasis'>transudative effusions</span> via increased hydrostatic pressure.",
+    "incorrectRationale": "Infection (B) and Malignancy (C) cause exudative effusions. Malnutrition (D) causes oncotic issues.",
+    "trap": "HF = Hydrostatic pressure. Inflammation = Exudative.",
+    "takeaway": "Heart Failure Pleural Effusion = Transudative.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "27"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MCQ-028",
+    "type": "MCQ",
+    "topic": "Chest_Tube",
+    "stem": "A nurse is assisting with a thoracentesis. Which position does the nurse place the patient in?",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MCQ-028-O1",
+      "letter": "A",
+      "text": "Sitting upright and leaning forward over a bedside table",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-028-O2",
+      "letter": "B",
+      "text": "Flat and supine with arms extended above the head",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-028-O3",
+      "letter": "C",
+      "text": "Left lateral decubitus with the right arm elevated",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-028-O4",
+      "letter": "D",
+      "text": "Semi-Fowler's position at 30 degrees",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR1-EXAM-3-MCQ-028-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "This <span class='keyword-emphasis'>upright, forward-leaning position</span> expands the rib cage and pleural space for optimal needle access.",
+    "incorrectRationale": "Laying flat (B, C) or semi-fowlers (D) compresses the ribs.",
+    "trap": "If the patient cannot sit up, the alternative is side-lying on the unaffected side.",
+    "takeaway": "Thoracentesis position: Orthopneic (sitting over bedside table).",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "28"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MCQ-029",
+    "type": "MCQ",
+    "topic": "Chest_Tube",
+    "stem": "Following a thoracentesis, which assessment finding requires the nurse to notify the physician immediately?",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MCQ-029-O1",
+      "letter": "A",
+      "text": "Absent breath sounds on the affected side",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-029-O2",
+      "letter": "B",
+      "text": "Mild procedural site soreness rated 2 out of 10",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-029-O3",
+      "letter": "C",
+      "text": "Serosanguineous drainage of 10 mL from the site",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-029-O4",
+      "letter": "D",
+      "text": "Fatigue and a desire to rest immediately",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR1-EXAM-3-MCQ-029-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "<span class='keyword-emphasis'>Absent breath sounds</span> indicate a pneumothorax, a major complication requiring a chest tube.",
+    "incorrectRationale": "Mild soreness (B), slight drainage (C), and fatigue (D) are expected.",
+    "trap": "Always assess lung sounds post-thoracentesis to rule out lung puncture.",
+    "takeaway": "Absent breath sounds post-lung procedure = Pneumothorax.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "29"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MCQ-030",
+    "type": "MCQ",
+    "topic": "TB",
+    "stem": "A nurse is caring for a patient with active tuberculosis on airborne precautions. Which intervention is used when transporting the patient?",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MCQ-030-O1",
+      "letter": "A",
+      "text": "Place a standard surgical mask on the patient",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-030-O2",
+      "letter": "B",
+      "text": "Place an N95 respirator on the nurse and transport without mask on patient",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-030-O3",
+      "letter": "C",
+      "text": "Cancel the transport and request portable X-ray",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-030-O4",
+      "letter": "D",
+      "text": "Place the patient in a wheelchair with a standard gown",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR1-EXAM-3-MCQ-030-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "The patient wears a <span class='keyword-emphasis'>standard surgical mask</span> to contain expelled droplets during transport.",
+    "incorrectRationale": "The patient does not wear an N95 (B). Transport is allowed if necessary (C).",
+    "trap": "Staff wears N95 inside the room. Patient wears surgical mask outside the room.",
+    "takeaway": "Transporting Airborne patient: Put a surgical mask on them.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "30"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MCQ-031",
+    "type": "MCQ",
+    "topic": "TB",
+    "stem": "A patient is newly diagnosed with latent tuberculosis infection and prescribed isoniazid. Which instruction is most important?",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MCQ-031-O1",
+      "letter": "A",
+      "text": "Avoid all alcohol consumption and report yellowing of skin",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-031-O2",
+      "letter": "B",
+      "text": "Take the medication only when TB symptoms are present",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-031-O3",
+      "letter": "C",
+      "text": "The medication changes urine to an orange color",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-031-O4",
+      "letter": "D",
+      "text": "Take vitamin K supplements daily to prevent neuropathy",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR1-EXAM-3-MCQ-031-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "<span class='keyword-emphasis'>Isoniazid (INH)</span> causes severe <span class='keyword-emphasis'>hepatotoxicity</span>. Alcohol is strictly contraindicated.",
+    "incorrectRationale": "Latent TB is asymptomatic but requires daily meds (B). Orange urine is Rifampin (C). INH requires Vitamin B6, not K (D).",
+    "trap": "INH = Liver damage. Watch for jaundice and avoid alcohol.",
+    "takeaway": "INH Side Effects: Hepatotoxicity and Peripheral Neuropathy.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "31"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MCQ-032",
+    "type": "MCQ",
+    "topic": "TB",
+    "stem": "A tuberculin skin test shows 8 mm of induration in a patient who is HIV positive. How does the nurse interpret this result?",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MCQ-032-O1",
+      "letter": "A",
+      "text": "Positive, because >5 mm is positive in immunocompromised patients",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-032-O2",
+      "letter": "B",
+      "text": "Negative, because the induration is below 10 mm",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-032-O3",
+      "letter": "C",
+      "text": "Borderline, should be repeated in two weeks",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-032-O4",
+      "letter": "D",
+      "text": "Negative, because only >15 mm is considered positive",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR1-EXAM-3-MCQ-032-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "In highly immunocompromised patients (HIV+), an induration of <span class='keyword-emphasis'>>5mm</span> is considered positive.",
+    "incorrectRationale": "10mm is for high-risk workers (B). 15mm is for low-risk general public (D).",
+    "trap": "Immunosuppressed patients cannot mount a large immune response, hence the lower threshold.",
+    "takeaway": "PPD Positive: >5mm (HIV), >10mm (Healthcare), >15mm (General).",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "32"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MCQ-033",
+    "type": "MCQ",
+    "topic": "Asthma_COPD",
+    "stem": "A patient with asthma asks why they need to take an inhaled corticosteroid every day when they feel fine. Which explanation is most accurate?",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MCQ-033-O1",
+      "letter": "A",
+      "text": "Controller medications reduce ongoing airway inflammation",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-033-O2",
+      "letter": "B",
+      "text": "The corticosteroid opens airways quickly during an acute episode",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-033-O3",
+      "letter": "C",
+      "text": "Daily use builds tolerance so the rescue inhaler works faster",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-033-O4",
+      "letter": "D",
+      "text": "It boosts the immune system to prevent infections",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR1-EXAM-3-MCQ-033-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "<span class='keyword-emphasis'>Inhaled corticosteroids</span> are controllers; their <span class='keyword-emphasis'>mechanism of action</span> is the long-term suppression of inflammation.",
+    "incorrectRationale": "Steroids do not work quickly for acute attacks (B). They do not boost the immune system (D).",
+    "trap": "Never use a steroid inhaler as a rescue inhaler.",
+    "takeaway": "ICS = Daily controller to prevent inflammation.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "33"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MCQ-034",
+    "type": "MCQ",
+    "topic": "Asthma_COPD",
+    "stem": "A patient with asthma is having an acute attack and has used the rescue inhaler twice with no improvement. Which finding indicates status asthmaticus?",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MCQ-034-O1",
+      "letter": "A",
+      "text": "Absent breath sounds bilaterally with no air movement",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-034-O2",
+      "letter": "B",
+      "text": "Mild expiratory wheezing that resolves briefly",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-034-O3",
+      "letter": "C",
+      "text": "Productive cough with clear sputum and SpO2 94%",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-034-O4",
+      "letter": "D",
+      "text": "Heart rate of 100 with mild accessory muscle use",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR1-EXAM-3-MCQ-034-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "A <span class='keyword-emphasis'>'silent chest'</span> is a hallmark symptom of complete airway obstruction and impending respiratory arrest.",
+    "incorrectRationale": "Mild wheezing (B) and productive cough (C) indicate air is still moving.",
+    "trap": "If a loudly wheezing patient suddenly stops wheezing without treatment, they are crashing, not improving.",
+    "takeaway": "Status Asthmaticus = Silent Chest = Prepare to intubate.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "34"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MCQ-035",
+    "type": "MCQ",
+    "topic": "Asthma_COPD",
+    "stem": "An asthmatic patient's ABG results show a PaCO2 of 52 mmHg, rising from 38 mmHg. What is the priority interpretation?",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MCQ-035-O1",
+      "letter": "A",
+      "text": "Rising CO2 indicates respiratory muscle fatigue and impending failure",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-035-O2",
+      "letter": "B",
+      "text": "The patient is improving because higher CO2 indicates airways are opening",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-035-O3",
+      "letter": "C",
+      "text": "This is an expected finding in an asthma attack",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-035-O4",
+      "letter": "D",
+      "text": "This finding suggests the patient is hyperventilating",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR1-EXAM-3-MCQ-035-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Asthmatics typically hyperventilate (low CO2). A <span class='keyword-emphasis'>rising CO2</span> indicates severe respiratory muscle fatigue and ventilatory collapse.",
+    "incorrectRationale": "It is a sign of deterioration, not improvement (B).",
+    "trap": "A 'normal' CO2 in a severe asthma attack is a major danger sign.",
+    "takeaway": "Rising PaCO2 in asthma = Fatigue and respiratory failure.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "35"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MCQ-036",
+    "type": "MCQ",
+    "topic": "Asthma_COPD",
+    "stem": "Which instruction best reduces exposure to common asthma triggers?",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MCQ-036-O1",
+      "letter": "A",
+      "text": "Use dust-mite-proof covers, avoid smoke, remove pets if allergic",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-036-O2",
+      "letter": "B",
+      "text": "Keep indoor humidity above 60% to prevent dry air",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-036-O3",
+      "letter": "C",
+      "text": "Exercise only in cold outdoor air",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-036-O4",
+      "letter": "D",
+      "text": "Use petroleum-based cleaning products weekly",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR1-EXAM-3-MCQ-036-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "<span class='keyword-emphasis'>Allergen avoidance</span> is a key intervention in asthma management.",
+    "incorrectRationale": "High humidity (>50%) breeds dust mites (B). Cold air triggers bronchospasm (C). Strong chemicals trigger asthma (D).",
+    "trap": "Keep humidity between 30-50% to prevent mold and dust mites.",
+    "takeaway": "Asthma Trigger Control: Avoid smoke, dust, dander, and cold air.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "36"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MCQ-037",
+    "type": "MCQ",
+    "topic": "Asthma_COPD",
+    "stem": "A patient with COPD is started on oxygen. What is the nurse's target oxygen saturation for this patient?",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MCQ-037-O1",
+      "letter": "A",
+      "text": "Maintain SpO2 between 88% and 92% to preserve hypoxic drive",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-037-O2",
+      "letter": "B",
+      "text": "Increase oxygen until SpO2 reaches 98%",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-037-O3",
+      "letter": "C",
+      "text": "Keep SpO2 at exactly 85%",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-037-O4",
+      "letter": "D",
+      "text": "Maintain SpO2 above 95%",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR1-EXAM-3-MCQ-037-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "COPD patients need <span class='keyword-emphasis'>controlled oxygen</span> (88-92%) to avoid blunting their hypoxic drive to breathe.",
+    "incorrectRationale": "Targeting 98% (B) or 95% (D) will cause CO2 retention and apnea.",
+    "trap": "Do not withhold oxygen if a COPD patient is in severe distress, but titrate carefully.",
+    "takeaway": "COPD Target SpO2 = 88% - 92%.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "37"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MCQ-038",
+    "type": "MCQ",
+    "topic": "Asthma_COPD",
+    "stem": "Which statement accurately describes the 'blue bloater' phenotype of COPD?",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MCQ-038-O1",
+      "letter": "A",
+      "text": "Chronic productive cough, cyanosis, and cor pulmonale",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-038-O2",
+      "letter": "B",
+      "text": "Barrel chest, air trapping, and pursed-lip breathing",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-038-O3",
+      "letter": "C",
+      "text": "Severe weight loss with intact skin color",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-038-O4",
+      "letter": "D",
+      "text": "Alveolar destruction with loss of lung elasticity",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR1-EXAM-3-MCQ-038-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "<span class='keyword-emphasis'>Blue bloater</span> refers to Chronic Bronchitis, characterized by chronic productive cough and secondary <span class='keyword-emphasis'>cor pulmonale</span> (edema).",
+    "incorrectRationale": "Barrel chest and weight loss describe Emphysema / Pink Puffer (B, C, D).",
+    "trap": "Blue = Cyanosis (Bronchitis). Pink = Pursed lip breathing to stay pink (Emphysema).",
+    "takeaway": "Blue Bloater = Chronic Bronchitis.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "38"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MCQ-039",
+    "type": "MCQ",
+    "topic": "Asthma_COPD",
+    "stem": "A nurse is planning a teaching session for a patient with COPD. Which approach best prevents fatigue?",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MCQ-039-O1",
+      "letter": "A",
+      "text": "Limit sessions to 10 to 15 minutes, schedule when rested",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-039-O2",
+      "letter": "B",
+      "text": "Schedule a 90-minute teaching session in the morning",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-039-O3",
+      "letter": "C",
+      "text": "Teach all content in one session",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-039-O4",
+      "letter": "D",
+      "text": "Teach while the patient ambulates",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR1-EXAM-3-MCQ-039-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Short, paced teaching prevents <span class='keyword-emphasis'>exertional dyspnea</span> and enhances learning retention.",
+    "incorrectRationale": "Long sessions (B, C) or teaching during exercise (D) will cause severe fatigue and hypoxia.",
+    "trap": "Always cluster care and space activities for COPD patients.",
+    "takeaway": "COPD Education: Short, frequent sessions.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "39"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MCQ-040",
+    "type": "MCQ",
+    "topic": "Asthma_COPD",
+    "stem": "A patient with COPD presents with increased dyspnea, purulent sputum, and decreased exercise tolerance. The nurse recognizes this as:",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MCQ-040-O1",
+      "letter": "A",
+      "text": "An acute exacerbation of COPD requiring prompt assessment",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-040-O2",
+      "letter": "B",
+      "text": "A new diagnosis of pneumonia requiring isolation",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-040-O3",
+      "letter": "C",
+      "text": "A typical morning exacerbation pattern",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-040-O4",
+      "letter": "D",
+      "text": "Cor pulmonale related to chronic right-sided heart failure",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR1-EXAM-3-MCQ-040-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "A change in baseline dyspnea, cough, or sputum purulence defines an <span class='keyword-emphasis'>acute COPD exacerbation</span>.",
+    "incorrectRationale": "Pneumonia presents with fever and infiltrates (B). It is not a typical morning pattern (C).",
+    "trap": "Increased sputum purulence (color change) is the classic sign of an infectious exacerbation.",
+    "takeaway": "COPD Exacerbation = Worsening dyspnea + Purulent sputum.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "40"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MCQ-041",
+    "type": "MCQ",
+    "topic": "Sleep_CF",
+    "stem": "Which patient characteristic increases risk for obstructive sleep apnea using the STOP-BANG tool?",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MCQ-041-O1",
+      "letter": "A",
+      "text": "Male sex, obesity, large neck circumference, history of hypertension",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-041-O2",
+      "letter": "B",
+      "text": "Female sex, underweight BMI, small neck circumference",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-041-O3",
+      "letter": "C",
+      "text": "Young age, normal weight, no snoring history",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-041-O4",
+      "letter": "D",
+      "text": "Regular exercise, alcohol abstinence, BMI of 22",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR1-EXAM-3-MCQ-041-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "The <span class='keyword-emphasis'>STOP-BANG</span> questionnaire targets Snoring, Tiredness, Observed apnea, Pressure (HTN), BMI, Age, Neck size, and Gender (Male).",
+    "incorrectRationale": "Low BMI and female sex (B) are low risk.",
+    "trap": "Neck circumference > 40cm (16 inches) is a major physical predictor of OSA.",
+    "takeaway": "OSA Risk: Male, Obese, Large Neck, HTN.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "41"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MCQ-042",
+    "type": "MCQ",
+    "topic": "Sleep_CF",
+    "stem": "Which nonsurgical treatment does the nurse identify as most effective for obstructive sleep apnea?",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MCQ-042-O1",
+      "letter": "A",
+      "text": "Continuous positive airway pressure therapy (CPAP)",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-042-O2",
+      "letter": "B",
+      "text": "Sleeping in the prone position",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-042-O3",
+      "letter": "C",
+      "text": "Bilevel positive airway pressure (BiPAP) as first-line",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-042-O4",
+      "letter": "D",
+      "text": "Weight loss combined with oral appliances",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR1-EXAM-3-MCQ-042-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "<span class='keyword-emphasis'>CPAP</span> is the gold standard intervention, acting as a pneumatic splint to keep the airway open.",
+    "incorrectRationale": "BiPAP is second-line if CPAP is intolerable (C). Prone sleeping is not standard (B).",
+    "trap": "Weight loss helps, but CPAP is the most effective immediate mechanical treatment.",
+    "takeaway": "CPAP = First-line treatment for Obstructive Sleep Apnea.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "42"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MCQ-043",
+    "type": "MCQ",
+    "topic": "Sleep_CF",
+    "stem": "What is the primary difference between CPAP and BiPAP therapy?",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MCQ-043-O1",
+      "letter": "A",
+      "text": "CPAP delivers one continuous pressure; BiPAP delivers a higher pressure on inhalation and lower on exhalation",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-043-O2",
+      "letter": "B",
+      "text": "CPAP delivers two different pressures while BiPAP delivers one",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-043-O3",
+      "letter": "C",
+      "text": "BiPAP is used exclusively for sleep apnea",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-043-O4",
+      "letter": "D",
+      "text": "Both devices function identically",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR1-EXAM-3-MCQ-043-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "<span class='keyword-emphasis'>BiPAP</span> provides two pressure settings, making exhalation easier and improving CO2 clearance.",
+    "incorrectRationale": "CPAP is single pressure (B). BiPAP is heavily used in COPD, not just sleep apnea (C).",
+    "trap": "BiPAP is often used for COPD exacerbations to blow off CO2.",
+    "takeaway": "CPAP = 1 Pressure. BiPAP = 2 Pressures (Inhale/Exhale).",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "43"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MCQ-044",
+    "type": "MCQ",
+    "topic": "Sleep_CF",
+    "stem": "A patient with cystic fibrosis asks about daily airway clearance. Which response by the nurse is most accurate?",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MCQ-044-O1",
+      "letter": "A",
+      "text": "Daily chest physiotherapy or oscillating vest therapy mobilizes thick secretions",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-044-O2",
+      "letter": "B",
+      "text": "Airway clearance techniques are only needed during infections",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-044-O3",
+      "letter": "C",
+      "text": "Coughing exercises three times per day are sufficient",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-044-O4",
+      "letter": "D",
+      "text": "Airway clearance is completed after inhaled medications to maximize benefit",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR1-EXAM-3-MCQ-044-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Due to excessively thick secretions, <span class='keyword-emphasis'>daily mechanical clearance</span> is a mandatory key intervention for CF.",
+    "incorrectRationale": "It is required daily, not just during infection (B). Coughing alone is insufficient (C).",
+    "trap": "Bronchodilators are given BEFORE airway clearance to open airways so secretions can be mobilized.",
+    "takeaway": "Cystic Fibrosis requires aggressive daily chest physiotherapy.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "44"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MCQ-045",
+    "type": "MCQ",
+    "topic": "Oxygen_Trach",
+    "stem": "A patient requires oxygen and has a target FiO2 of 28%. Which oxygen delivery device does the nurse select?",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MCQ-045-O1",
+      "letter": "A",
+      "text": "A Venturi mask with the appropriate color-coded adapter",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-045-O2",
+      "letter": "B",
+      "text": "A simple face mask set to 3 liters per minute",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-045-O3",
+      "letter": "C",
+      "text": "A nasal cannula set at 6 liters per minute",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-045-O4",
+      "letter": "D",
+      "text": "A non-rebreather mask fully inflated at 15 liters per minute",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR1-EXAM-3-MCQ-045-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "The <span class='keyword-emphasis'>Venturi mask</span> delivers a guaranteed, precise FiO2 regardless of the patient's breathing pattern.",
+    "incorrectRationale": "Simple masks require >5L (B). Nasal cannula FiO2 is variable (C). Non-rebreather gives ~100% (D).",
+    "trap": "Venturi is the ONLY mask that guarantees exact FiO2 percentages.",
+    "takeaway": "Venturi Mask = Most precise oxygen delivery.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "45"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MCQ-046",
+    "type": "MCQ",
+    "topic": "Oxygen_Trach",
+    "stem": "A nurse enters a patient's room and finds the reservoir bag of a non-rebreather mask completely deflated. What action does the nurse take immediately?",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MCQ-046-O1",
+      "letter": "A",
+      "text": "Reinflate the reservoir bag before placing the mask back on the patient",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-046-O2",
+      "letter": "B",
+      "text": "Remove the mask and apply a nasal cannula",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-046-O3",
+      "letter": "C",
+      "text": "Increase the oxygen flow rate while the bag is deflated",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-046-O4",
+      "letter": "D",
+      "text": "Notify the respiratory therapist and document",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR1-EXAM-3-MCQ-046-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "A deflated reservoir bag is a <span class='keyword-emphasis'>contraindication</span> because the patient will inhale exhaled CO2, creating an asphyxiation risk.",
+    "incorrectRationale": "You must fix the bag, not just increase flow (C) or switch devices without orders (B).",
+    "trap": "The bag MUST remain 1/3 to 1/2 full during inspiration.",
+    "takeaway": "Non-rebreather bag MUST stay inflated to prevent CO2 rebreathing.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "46"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MCQ-047",
+    "type": "MCQ",
+    "topic": "Oxygen_Trach",
+    "stem": "Which statement by a patient on home oxygen therapy indicates a need for further teaching?",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MCQ-047-O1",
+      "letter": "A",
+      "text": "I sometimes smoke a cigarette outside while wearing my oxygen cannula",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-047-O2",
+      "letter": "B",
+      "text": "I make sure to post 'No Smoking' signs around my home",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-047-O3",
+      "letter": "C",
+      "text": "I keep my oxygen tank away from the stove",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-047-O4",
+      "letter": "D",
+      "text": "I checked with my doctor before using aerosol sprays",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR1-EXAM-3-MCQ-047-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Oxygen violently supports combustion. <span class='keyword-emphasis'>Smoking near oxygen</span> is a severe fire hazard and strict contraindication.",
+    "incorrectRationale": "Posting signs, avoiding stoves, and avoiding aerosols are correct actions (B, C, D).",
+    "trap": "Patients cannot smoke 'outside' while wearing oxygen; the gas saturates their clothing and hair.",
+    "takeaway": "Oxygen + Smoking = Explosion hazard.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "47"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MCQ-048",
+    "type": "MCQ",
+    "topic": "Oxygen_Trach",
+    "stem": "A nurse notes SpO2 of 91%, lethargy, flushed skin, and a PaCO2 of 62 mmHg. Which condition does the nurse recognize?",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MCQ-048-O1",
+      "letter": "A",
+      "text": "Hypercarbia with CO2 retention",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-048-O2",
+      "letter": "B",
+      "text": "Hypoxemia without hypercarbia",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-048-O3",
+      "letter": "C",
+      "text": "Respiratory alkalosis",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-048-O4",
+      "letter": "D",
+      "text": "Metabolic acidosis",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR1-EXAM-3-MCQ-048-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Lethargy and flushed skin alongside a <span class='keyword-emphasis'>critical PaCO2 of 62</span> indicate severe CO2 narcosis (hypercarbia).",
+    "incorrectRationale": "High CO2 is acidosis, not alkalosis (C). SpO2 measures oxygen, not CO2 (B).",
+    "trap": "Pulse oximetry (SpO2) looks normal but the patient is dying of CO2 poisoning.",
+    "takeaway": "Lethargy + High PaCO2 = CO2 Narcosis.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "48"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MCQ-049",
+    "type": "MCQ",
+    "topic": "Oxygen_Trach",
+    "stem": "Before placing a speaking valve on a tracheostomy, which assessment must be completed?",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MCQ-049-O1",
+      "letter": "A",
+      "text": "Ensure the tracheostomy cuff is fully deflated",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-049-O2",
+      "letter": "B",
+      "text": "Confirm the patient has a cuffed tracheostomy and inflate the cuff",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-049-O3",
+      "letter": "C",
+      "text": "Obtain a speech therapy consult",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-049-O4",
+      "letter": "D",
+      "text": "Test the patient's voice quality by having them hum",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR1-EXAM-3-MCQ-049-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "If the cuff is inflated with a speaking valve in place, the patient cannot exhale, creating a severe <span class='keyword-emphasis'>suffocation risk</span>.",
+    "incorrectRationale": "Inflating the cuff with a valve will kill the patient (B).",
+    "trap": "Passy-Muir Valve = Cuff MUST be deflated.",
+    "takeaway": "Never put a speaking valve on an inflated trach cuff.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "49"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MCQ-050",
+    "type": "MCQ",
+    "topic": "Oxygen_Trach",
+    "stem": "Before inserting a suction catheter into a tracheostomy, which step must occur?",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MCQ-050-O1",
+      "letter": "A",
+      "text": "Pre-oxygenate the patient with 100% oxygen",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-050-O2",
+      "letter": "B",
+      "text": "Apply suction pressure to the catheter before insertion",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-050-O3",
+      "letter": "C",
+      "text": "Insert the catheter with suction applied",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-050-O4",
+      "letter": "D",
+      "text": "Set the suction pressure to the highest available level",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR1-EXAM-3-MCQ-050-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "<span class='keyword-emphasis'>Pre-oxygenation</span> (hyperoxygenation) prevents severe hypoxemia and cardiac arrhythmias during the suctioning procedure.",
+    "incorrectRationale": "Applying suction during insertion damages the tracheal mucosa (B, C).",
+    "trap": "Always pre-oxygenate for at least 30 seconds before suctioning.",
+    "takeaway": "Suctioning causes hypoxia; pre-oxygenate first.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "50"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MCQ-051",
+    "type": "MCQ",
+    "topic": "Oxygen_Trach",
+    "stem": "Which technique reflects correct tracheostomy suctioning practice?",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MCQ-051-O1",
+      "letter": "A",
+      "text": "Insert without suction, apply suction only while withdrawing in a rotating motion for 10-15 seconds",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-051-O2",
+      "letter": "B",
+      "text": "Insert the catheter with suction applied, advance to the carina, suction for 30 seconds",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-051-O3",
+      "letter": "C",
+      "text": "Suction the patient every 30 minutes on a scheduled basis",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-051-O4",
+      "letter": "D",
+      "text": "Use the same suction catheter for three consecutive passes",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR1-EXAM-3-MCQ-051-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Correct technique: <span class='keyword-emphasis'>insert without suction, withdraw with suction</span>, and limit to 10-15 seconds to prevent hypoxia.",
+    "incorrectRationale": "Suctioning on a schedule causes trauma (C). Passing the catheter multiple times increases infection risk (D).",
+    "trap": "Never suction for more than 15 seconds.",
+    "takeaway": "Trach Suction: Withdraw only, max 10-15 seconds.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "51"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MCQ-052",
+    "type": "MCQ",
+    "topic": "Oxygen_Trach",
+    "stem": "A patient with a tracheostomy develops a fever of 101.8°F with thick, green secretions. Which intervention is the priority?",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MCQ-052-O1",
+      "letter": "A",
+      "text": "Notify physician immediately, obtain a sputum culture, and prepare for antibiotic therapy",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-052-O2",
+      "letter": "B",
+      "text": "Increase the frequency of suctioning to every 15 minutes",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-052-O3",
+      "letter": "C",
+      "text": "Administer the next scheduled antipyretic",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-052-O4",
+      "letter": "D",
+      "text": "Obtain a sputum culture and administer prescribed antibiotics",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR1-EXAM-3-MCQ-052-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Fever with purulent secretions suggests <span class='keyword-emphasis'>infection (VAP/Tracheitis)</span>; notify provider and culture before starting antibiotics.",
+    "incorrectRationale": "Suctioning more won't cure infection (B). Masking the fever with Tylenol delays care (C).",
+    "trap": "Always obtain cultures BEFORE administering antibiotics.",
+    "takeaway": "Green sputum + Fever = Infection. Culture first, then antibiotics.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "52"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MCQ-053",
+    "type": "MCQ",
+    "topic": "Trauma",
+    "stem": "A patient presents to the emergency department with an anterior nosebleed. Which intervention does the nurse implement first?",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MCQ-053-O1",
+      "letter": "A",
+      "text": "Have the patient lean forward and apply firm pinching pressure to the soft part of the nose",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-053-O2",
+      "letter": "B",
+      "text": "Tilt the patient's head back to prevent blood from running down the throat",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-053-O3",
+      "letter": "C",
+      "text": "Pack the nasal cavity with posterior nasal packing",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-053-O4",
+      "letter": "D",
+      "text": "Immediately prepare the patient for surgical cauterization",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR1-EXAM-3-MCQ-053-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Leaning forward prevents <span class='keyword-emphasis'>blood aspiration</span>, and direct pressure promotes coagulation for anterior bleeds.",
+    "incorrectRationale": "Tilting back causes swallowing of blood and nausea (B). Posterior packing is for posterior bleeds (C).",
+    "trap": "Never tilt the head back for a nosebleed.",
+    "takeaway": "Epistaxis: Lean forward, pinch soft tissue 10-15 mins.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "53"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MCQ-054",
+    "type": "MCQ",
+    "topic": "Trauma",
+    "stem": "A patient presents with a posterior nosebleed. Which assessment finding alerts the nurse to the primary complication of this type of bleeding?",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MCQ-054-O1",
+      "letter": "A",
+      "text": "The patient constantly swallows and blood is visible at the back of the throat",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-054-O2",
+      "letter": "B",
+      "text": "Dried blood visible at the anterior nares",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-054-O3",
+      "letter": "C",
+      "text": "Bruising around both orbits",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-054-O4",
+      "letter": "D",
+      "text": "Clear fluid draining from the nose",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR1-EXAM-3-MCQ-054-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Posterior epistaxis causes <span class='keyword-emphasis'>blood to drain posteriorly</span>. Constant swallowing poses an aspiration and severe hidden blood loss risk.",
+    "incorrectRationale": "Bruising around orbits is a basilar skull fracture sign (C). Clear fluid is CSF (D).",
+    "trap": "Excessive swallowing in a patient with nasal packing is a huge red flag for continued bleeding.",
+    "takeaway": "Constant swallowing = Posterior airway bleeding.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "54"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MCQ-055",
+    "type": "MCQ",
+    "topic": "Trauma",
+    "stem": "A nurse hears audible stridor in a postoperative patient. Which action does the nurse take first?",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MCQ-055-O1",
+      "letter": "A",
+      "text": "Assess the patient's airway, position upright, and prepare for emergency airway intervention",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-055-O2",
+      "letter": "B",
+      "text": "Administer nebulized racemic epinephrine",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-055-O3",
+      "letter": "C",
+      "text": "Call the physician and document the finding",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-055-O4",
+      "letter": "D",
+      "text": "Increase supplemental oxygen to 10 liters per minute",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR1-EXAM-3-MCQ-055-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "<span class='keyword-emphasis'>Stridor</span> is a hallmark symptom of life-threatening upper airway obstruction requiring immediate airway protection.",
+    "incorrectRationale": "Documenting wastes time (C). Oxygen will not pass through an obstructed airway (D).",
+    "trap": "Stridor is a code-level emergency. Prepare for intubation/cricothyroidotomy.",
+    "takeaway": "Stridor = Airway Obstruction = Emergency.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "55"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MCQ-056",
+    "type": "MCQ",
+    "topic": "Respiratory_Infection",
+    "stem": "A nurse is providing influenza vaccination education. Which statement is most accurate?",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MCQ-056-O1",
+      "letter": "A",
+      "text": "Annual influenza vaccination is recommended for all persons 6 months of age and older",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-056-O2",
+      "letter": "B",
+      "text": "The influenza vaccine is only recommended for adults over 65",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-056-O3",
+      "letter": "C",
+      "text": "Once vaccinated, a person develops permanent immunity",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-056-O4",
+      "letter": "D",
+      "text": "The influenza vaccine contains live virus and is contraindicated for all healthcare workers",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR1-EXAM-3-MCQ-056-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "<span class='keyword-emphasis'>Annual influenza vaccination</span> is the primary preventive measure for everyone over 6 months old.",
+    "incorrectRationale": "Strains mutate annually, requiring yearly vaccination (C). The IM shot is a killed virus, safe for healthcare workers (D).",
+    "trap": "The live-attenuated nasal spray is contraindicated for pregnant/immunocompromised, but the standard IM shot is safe.",
+    "takeaway": "Flu shot: Annually for everyone > 6 months.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "56"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MCQ-057",
+    "type": "MCQ",
+    "topic": "Respiratory_Infection",
+    "stem": "A nurse is implementing the ventilator bundle. Which intervention is included in this bundle?",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MCQ-057-O1",
+      "letter": "A",
+      "text": "Elevate head of bed 30 to 45 degrees and perform oral care with chlorhexidine",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-057-O2",
+      "letter": "B",
+      "text": "Keep the patient sedated continuously",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-057-O3",
+      "letter": "C",
+      "text": "Administer prophylactic antibiotics every 24 hours",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-057-O4",
+      "letter": "D",
+      "text": "Change all tubing every 12 hours",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR1-EXAM-3-MCQ-057-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "The <span class='keyword-emphasis'>VAP bundle</span> includes HOB elevation to prevent aspiration and chlorhexidine oral care to kill bacteria.",
+    "incorrectRationale": "Sedation should be paused daily (Sedation Vacation) (B). Routine antibiotics breed resistance (C). Changing tubing routinely increases infection risk (D).",
+    "trap": "Only change ventilator circuits if visibly soiled or malfunctioning.",
+    "takeaway": "VAP Bundle: HOB 30-45°, oral care, sedation vacations.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "57"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MCQ-058",
+    "type": "MCQ",
+    "topic": "Respiratory_Infection",
+    "stem": "A nurse is caring for a patient with pneumonia. Which clinical manifestations does the nurse expect to find?",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MCQ-058-O1",
+      "letter": "A",
+      "text": "Fever, productive cough with purulent sputum, crackles on auscultation, and elevated WBC",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-058-O2",
+      "letter": "B",
+      "text": "Clear breath sounds bilaterally, low-grade fever, and a dry cough",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-058-O3",
+      "letter": "C",
+      "text": "Normal chest X-ray findings, SpO2 of 99%, and mild pharyngitis",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-058-O4",
+      "letter": "D",
+      "text": "Wheezing throughout all lung fields, severe dyspnea, and clear frothy sputum",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR1-EXAM-3-MCQ-058-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "These are the <span class='keyword-emphasis'>hallmark symptoms</span> of lobar pneumonia with alveolar consolidation and infection.",
+    "incorrectRationale": "Clear sounds indicate no pneumonia (B). Frothy sputum indicates heart failure/pulmonary edema (D).",
+    "trap": "Crackles in pneumonia do not clear with coughing. Rhonchi clears with coughing.",
+    "takeaway": "Pneumonia Triad: Fever, Purulent Sputum, Crackles.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "58"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MCQ-059",
+    "type": "MCQ",
+    "topic": "TB",
+    "stem": "A patient with rifampin-based tuberculosis therapy calls the clinic and states that their urine has turned orange. Which response by the nurse is correct?",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MCQ-059-O1",
+      "letter": "A",
+      "text": "Reassure the patient that orange discoloration of body fluids is an expected side effect",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-059-O2",
+      "letter": "B",
+      "text": "Advise the patient to stop rifampin immediately",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-059-O3",
+      "letter": "C",
+      "text": "Tell the patient this is a sign of hepatotoxicity",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-059-O4",
+      "letter": "D",
+      "text": "Instruct the patient to increase fluid intake to flush the kidneys",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR1-EXAM-3-MCQ-059-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "<span class='keyword-emphasis'>Rifampin</span> causes orange discoloration of body fluids (tears, sweat, urine); this is a benign, expected effect.",
+    "incorrectRationale": "Stopping the drug causes TB resistance (B). Jaundice (yellow) indicates liver issues, not orange urine (C).",
+    "trap": "Advise patients not to wear soft contact lenses, as the orange tears will permanently stain them.",
+    "takeaway": "Rifampin = Red/Orange body fluids.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "59"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MCQ-060",
+    "type": "MCQ",
+    "topic": "TB",
+    "stem": "A nurse is teaching a patient about pyrazinamide. Which side effect requires the patient to notify the healthcare provider?",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MCQ-060-O1",
+      "letter": "A",
+      "text": "Joint pain, swelling, or signs of gout related to elevated uric acid levels",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-060-O2",
+      "letter": "B",
+      "text": "Orange discoloration of urine and body secretions",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-060-O3",
+      "letter": "C",
+      "text": "Vision changes and difficulty distinguishing red from green",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-MCQ-060-O4",
+      "letter": "D",
+      "text": "Peripheral tingling in the hands and feet",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR1-EXAM-3-MCQ-060-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "<span class='keyword-emphasis'>Pyrazinamide</span> reduces renal excretion of uric acid, leading to hyperuricemia and severe <span class='keyword-emphasis'>gout</span> flare-ups.",
+    "incorrectRationale": "Orange fluids is Rifampin (B). Vision changes is Ethambutol (C). Neuropathy is Isoniazid (D).",
+    "trap": "Always match the specific TB drug to its specific toxicity.",
+    "takeaway": "Pyrazinamide (PZA) = Hyperuricemia (Gout).",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "60"
+    }
+   }
+  ],
+  "sata": [
+   {
+    "id": "HR1-EXAM-3-SATA-001",
+    "type": "SATA",
+    "topic": "Oncology",
+    "stem": "A nurse is teaching a patient about behaviors that reduce the risk of cancer. Which behaviors should the nurse include? Select all that apply.",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-SATA-001-O1",
+      "letter": "A",
+      "text": "Abstaining from tobacco use in all forms",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-001-O2",
+      "letter": "B",
+      "text": "Maintaining a healthy body weight and engaging in regular moderate physical activity",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-001-O3",
+      "letter": "C",
+      "text": "Using broad-spectrum sunscreen and protective clothing",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-001-O4",
+      "letter": "D",
+      "text": "Consuming alcohol in unrestricted amounts",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-001-O5",
+      "letter": "E",
+      "text": "Eating a diet rich in fruits, vegetables, and fiber",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-001-O6",
+      "letter": "F",
+      "text": "Scheduling recommended cancer screenings",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "HR1-EXAM-3-SATA-001-O1",
+     "HR1-EXAM-3-SATA-001-O2",
+     "HR1-EXAM-3-SATA-001-O3",
+     "HR1-EXAM-3-SATA-001-O5",
+     "HR1-EXAM-3-SATA-001-O6"
+    ],
+    "rationale": "Effective <span class='keyword-emphasis'>cancer prevention</span> involves modifying lifestyle risks: avoiding carcinogens (tobacco, UV), promoting cellular health (diet, exercise), and early detection (screenings).",
+    "incorrectRationale": "Unrestricted alcohol (D) is a known risk factor for multiple cancers and should be limited.",
+    "trap": "Alcohol is a major risk factor for breast, liver, and esophageal cancer.",
+    "takeaway": "Primary prevention modifies lifestyle. Secondary prevention screens for disease.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "61"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-SATA-002",
+    "type": "SATA",
+    "topic": "Oncology",
+    "stem": "Which elements of personal protective equipment are required when handling chemotherapy agents? Select all that apply.",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-SATA-002-O1",
+      "letter": "A",
+      "text": "Chemo-rated double gloves",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-002-O2",
+      "letter": "B",
+      "text": "A chemo-rated fluid-resistant gown",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-002-O3",
+      "letter": "C",
+      "text": "Eye and face protection (goggles/shield)",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-002-O4",
+      "letter": "D",
+      "text": "Closed-system drug transfer devices",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-002-O5",
+      "letter": "E",
+      "text": "A standard surgical mask without additional respiratory protection",
+      "correct": false
+     }
+    ],
+    "correctOptionIds": [
+     "HR1-EXAM-3-SATA-002-O1",
+     "HR1-EXAM-3-SATA-002-O2",
+     "HR1-EXAM-3-SATA-002-O3",
+     "HR1-EXAM-3-SATA-002-O4"
+    ],
+    "rationale": "<span class='keyword-emphasis'>Chemo PPE</span> must protect against absorption and aerosolization. Double gloves, specific gowns, and eye protection are mandatory.",
+    "incorrectRationale": "Standard surgical masks (E) do not filter hazardous drug vapors/aerosols.",
+    "trap": "Regular isolation gowns and standard gloves are permeable to chemotherapy.",
+    "takeaway": "Chemotherapy requires specialized 'chemo-rated' PPE.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "62"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-SATA-003",
+    "type": "SATA",
+    "topic": "Oncology",
+    "stem": "A patient is receiving radiation therapy. Which skin care instructions does the nurse provide? Select all that apply.",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-SATA-003-O1",
+      "letter": "A",
+      "text": "Do not wash off the radiation field ink markings",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-003-O2",
+      "letter": "B",
+      "text": "Avoid tight or restrictive clothing over the irradiated area",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-003-O3",
+      "letter": "C",
+      "text": "Apply any over-the-counter lotion to keep skin moisturized",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-003-O4",
+      "letter": "D",
+      "text": "Protect the irradiated area from direct sun exposure",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-003-O5",
+      "letter": "E",
+      "text": "Notify the radiation team before using any topical product",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "HR1-EXAM-3-SATA-003-O1",
+     "HR1-EXAM-3-SATA-003-O2",
+     "HR1-EXAM-3-SATA-003-O4",
+     "HR1-EXAM-3-SATA-003-O5"
+    ],
+    "rationale": "<span class='keyword-emphasis'>Radiation skin care</span> focuses on preventing trauma. Preserve markings, wear loose clothing, block UV rays, and clear all topicals with the doctor.",
+    "incorrectRationale": "Unapproved lotions (C) can cause severe burns when the radiation beam hits them.",
+    "trap": "Never scrub the skin or apply heating pads/ice packs to irradiated areas.",
+    "takeaway": "Irradiated skin is fragile. No rubbing, no unapproved lotions, no sun.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "63"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-SATA-004",
+    "type": "SATA",
+    "topic": "Oncology",
+    "stem": "A patient with cancer is experiencing chemotherapy-induced mucositis. Which interventions are appropriate? Select all that apply.",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-SATA-004-O1",
+      "letter": "A",
+      "text": "Encourage frequent oral hygiene using normal saline rinses",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-004-O2",
+      "letter": "B",
+      "text": "Instruct the patient to use commercial alcohol-based mouthwash",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-004-O3",
+      "letter": "C",
+      "text": "Recommend a soft, bland diet",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-004-O4",
+      "letter": "D",
+      "text": "Assess the oral cavity during each interaction",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-004-O5",
+      "letter": "E",
+      "text": "Avoid spicy, acidic, or rough-textured foods",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "HR1-EXAM-3-SATA-004-O1",
+     "HR1-EXAM-3-SATA-004-O3",
+     "HR1-EXAM-3-SATA-004-O4",
+     "HR1-EXAM-3-SATA-004-O5"
+    ],
+    "rationale": "<span class='keyword-emphasis'>Mucositis care</span> requires gentle cleansing (saline), non-irritating foods (soft/bland), and vigilant assessment for secondary infections like thrush.",
+    "incorrectRationale": "Alcohol-based mouthwashes (B) will severely burn and dry out the compromised mucosa.",
+    "trap": "Lemon-glycerin swabs and alcohol mouthwashes are strictly contraindicated in mucositis.",
+    "takeaway": "Mucositis: Saline rinses only, soft diet, avoid irritants.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "64"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-SATA-005",
+    "type": "SATA",
+    "topic": "Pancytopenia",
+    "stem": "A nurse is caring for a patient with thrombocytopenia related to chemotherapy. Which interventions are appropriate? Select all that apply.",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-SATA-005-O1",
+      "letter": "A",
+      "text": "Implement fall precautions",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-005-O2",
+      "letter": "B",
+      "text": "Use an electric razor rather than a disposable blade",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-005-O3",
+      "letter": "C",
+      "text": "Avoid administering intramuscular injections",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-005-O4",
+      "letter": "D",
+      "text": "Administer aspirin for mild joint discomfort",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-005-O5",
+      "letter": "E",
+      "text": "Apply prolonged pressure to all venipuncture sites",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "HR1-EXAM-3-SATA-005-O1",
+     "HR1-EXAM-3-SATA-005-O2",
+     "HR1-EXAM-3-SATA-005-O3",
+     "HR1-EXAM-3-SATA-005-O5"
+    ],
+    "rationale": "With low platelets, <span class='keyword-emphasis'>bleeding precautions</span> are essential to prevent fatal hemorrhage from minor trauma (falls, shaving, injections).",
+    "incorrectRationale": "Aspirin (D) irreversibly inhibits platelet function and is strictly contraindicated.",
+    "trap": "Watch out for NSAIDs (Ibuprofen, Naproxen, Aspirin) in thrombocytopenia questions. Only Tylenol is safe.",
+    "takeaway": "Thrombocytopenia = Bleeding Precautions (Electric razor, no IMs, fall risk).",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "65"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-SATA-006",
+    "type": "SATA",
+    "topic": "Oncology",
+    "stem": "A nurse is assessing a patient with superior vena cava syndrome. Which clinical manifestations does the nurse expect? Select all that apply.",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-SATA-006-O1",
+      "letter": "A",
+      "text": "Facial edema and periorbital swelling that worsens when lying flat",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-006-O2",
+      "letter": "B",
+      "text": "Distended neck veins visible at rest",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-006-O3",
+      "letter": "C",
+      "text": "Severe unrelenting back pain with lower extremity weakness",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-006-O4",
+      "letter": "D",
+      "text": "Dyspnea and a sensation of pressure in the chest",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-006-O5",
+      "letter": "E",
+      "text": "Headache and visual disturbances related to venous congestion",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "HR1-EXAM-3-SATA-006-O1",
+     "HR1-EXAM-3-SATA-006-O2",
+     "HR1-EXAM-3-SATA-006-O4",
+     "HR1-EXAM-3-SATA-006-O5"
+    ],
+    "rationale": "<span class='keyword-emphasis'>SVC syndrome</span> blocks venous return from the head, causing facial swelling, JVD, dyspnea, and cerebral congestion (headaches).",
+    "incorrectRationale": "Back pain and leg weakness (C) are signs of Spinal Cord Compression, not SVC syndrome.",
+    "trap": "SVC Syndrome symptoms are worse when the patient lies flat (gravity increases blood pooling in the head).",
+    "takeaway": "SVC Syndrome = Venous congestion of the head, neck, and upper chest.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "66"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-SATA-007",
+    "type": "SATA",
+    "topic": "End_of_Life",
+    "stem": "Which interventions reflect appropriate spiritual care near the end of life? Select all that apply.",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-SATA-007-O1",
+      "letter": "A",
+      "text": "Respect and support all faith traditions including non-religious patients",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-007-O2",
+      "letter": "B",
+      "text": "Provide private space and uninterrupted time for prayer or rituals",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-007-O3",
+      "letter": "C",
+      "text": "Share personal religious beliefs to comfort the patient",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-007-O4",
+      "letter": "D",
+      "text": "Contact the hospital chaplain at the patient's request",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-007-O5",
+      "letter": "E",
+      "text": "Avoid initiating conversations about spiritual needs",
+      "correct": false
+     }
+    ],
+    "correctOptionIds": [
+     "HR1-EXAM-3-SATA-007-O1",
+     "HR1-EXAM-3-SATA-007-O2",
+     "HR1-EXAM-3-SATA-007-O4"
+    ],
+    "rationale": "<span class='keyword-emphasis'>Spiritual care</span> is patient-centered. It requires providing space, respecting beliefs, and utilizing resources like chaplains.",
+    "incorrectRationale": "Imposing personal beliefs (C) is unprofessional. Avoiding the topic (E) neglects holistic assessment.",
+    "trap": "Do not assume a patient's spiritual needs based on their charted religion. Always ask them directly.",
+    "takeaway": "Spiritual care facilitates the patient's beliefs, not the nurse's.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "67"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-SATA-008",
+    "type": "SATA",
+    "topic": "End_of_Life",
+    "stem": "Which actions are included in best-practice postmortem care? Select all that apply.",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-SATA-008-O1",
+      "letter": "A",
+      "text": "Close the eyes and mouth and position the patient supinely with dignity",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-008-O2",
+      "letter": "B",
+      "text": "Bathe and prepare the body while maintaining privacy",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-008-O3",
+      "letter": "C",
+      "text": "Remove all tubes and lines unless an autopsy or organ donation is planned",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-008-O4",
+      "letter": "D",
+      "text": "Place identifying tags on the body",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-008-O5",
+      "letter": "E",
+      "text": "Immediately prepare the body for transport to the morgue before family arrives",
+      "correct": false
+     }
+    ],
+    "correctOptionIds": [
+     "HR1-EXAM-3-SATA-008-O1",
+     "HR1-EXAM-3-SATA-008-O2",
+     "HR1-EXAM-3-SATA-008-O3",
+     "HR1-EXAM-3-SATA-008-O4"
+    ],
+    "rationale": "<span class='keyword-emphasis'>Postmortem care</span> ensures dignity, identifies the body, and prepares it for family viewing while preserving legal evidence (tubes) if autopsy is needed.",
+    "incorrectRationale": "Rushing transport (E) denies the family their right to grieve and view the body.",
+    "trap": "If a death is a coroner's case (e.g., suspicious, within 24 hours of admission), NO tubes or IVs can be removed.",
+    "takeaway": "Postmortem Care: Dignity, identification, allow family viewing.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "68"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-SATA-009",
+    "type": "SATA",
+    "topic": "Chest_Tube",
+    "stem": "A nurse is monitoring a chest tube drainage system. Which findings require immediate nursing action? Select all that apply.",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-SATA-009-O1",
+      "letter": "A",
+      "text": "Continuous bubbling in the water seal chamber",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-009-O2",
+      "letter": "B",
+      "text": "Water level rising with inspiration and falling with expiration",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-009-O3",
+      "letter": "C",
+      "text": "Drainage of bright red blood exceeding 200 mL per hour",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-009-O4",
+      "letter": "D",
+      "text": "Absent tidaling in the water seal chamber suggesting obstruction",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-009-O5",
+      "letter": "E",
+      "text": "Sudden cessation of drainage after 400 mL was produced",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "HR1-EXAM-3-SATA-009-O1",
+     "HR1-EXAM-3-SATA-009-O3",
+     "HR1-EXAM-3-SATA-009-O4",
+     "HR1-EXAM-3-SATA-009-O5"
+    ],
+    "rationale": "<span class='keyword-emphasis'>Chest tube emergencies</span> include air leaks (continuous bubbling), hemorrhage (>100mL/hr), and blockages (absent tidaling or sudden drainage stop).",
+    "incorrectRationale": "Tidaling (B) is a normal finding that indicates the tube is patent.",
+    "trap": "Continuous bubbling in the suction control chamber is normal. Continuous bubbling in the water seal chamber is a leak.",
+    "takeaway": "Report chest tube bleeding > 100mL/hr immediately.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "69"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-SATA-010",
+    "type": "SATA",
+    "topic": "TB",
+    "stem": "A nurse is implementing infection control precautions for active pulmonary tuberculosis. Which interventions are included? Select all that apply.",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-SATA-010-O1",
+      "letter": "A",
+      "text": "Place the patient in a negative pressure airborne isolation room",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-010-O2",
+      "letter": "B",
+      "text": "Require all personnel entering the room to wear an N95 respirator",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-010-O3",
+      "letter": "C",
+      "text": "Apply a surgical mask on the patient when transporting outside the room",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-010-O4",
+      "letter": "D",
+      "text": "Maintain isolation until three consecutive sputum cultures are negative",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-010-O5",
+      "letter": "E",
+      "text": "Use standard droplet precautions with a surgical mask",
+      "correct": false
+     }
+    ],
+    "correctOptionIds": [
+     "HR1-EXAM-3-SATA-010-O1",
+     "HR1-EXAM-3-SATA-010-O2",
+     "HR1-EXAM-3-SATA-010-O3",
+     "HR1-EXAM-3-SATA-010-O4"
+    ],
+    "rationale": "<span class='keyword-emphasis'>TB isolation</span> requires negative pressure, N95 respirators for staff, surgical masks for patients during transport, and 3 negative morning sputum cultures to clear.",
+    "incorrectRationale": "TB is Airborne, not Droplet (E). A surgical mask on staff is insufficient.",
+    "trap": "The patient wears a regular surgical mask during transport, NOT an N95.",
+    "takeaway": "TB = Airborne Precautions (N95 + Negative Pressure).",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "70"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-SATA-011",
+    "type": "SATA",
+    "topic": "Asthma_COPD",
+    "stem": "A nurse is teaching a patient about asthma trigger reduction. Which teaching points are appropriate? Select all that apply.",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-SATA-011-O1",
+      "letter": "A",
+      "text": "Use dust-mite-proof mattress covers and wash bedding in hot water",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-011-O2",
+      "letter": "B",
+      "text": "Remove or avoid indoor pets if allergic",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-011-O3",
+      "letter": "C",
+      "text": "Increase household humidity above 70% to prevent dry air",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-011-O4",
+      "letter": "D",
+      "text": "Avoid exposure to cigarette smoke, strong perfumes, and chemical fumes",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-011-O5",
+      "letter": "E",
+      "text": "Carry the rescue inhaler at all times",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "HR1-EXAM-3-SATA-011-O1",
+     "HR1-EXAM-3-SATA-011-O2",
+     "HR1-EXAM-3-SATA-011-O4",
+     "HR1-EXAM-3-SATA-011-O5"
+    ],
+    "rationale": "<span class='keyword-emphasis'>Asthma trigger reduction</span> focuses on allergen control (dust mites, dander), avoiding irritants (smoke, chemicals), and emergency preparedness (rescue inhaler).",
+    "incorrectRationale": "High humidity (>50%) breeds dust mites and mold, worsening asthma (C).",
+    "trap": "Humidifiers can be dangerous for asthmatics if not cleaned, as they spew mold spores.",
+    "takeaway": "Asthma management requires strict environmental allergen control.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "71"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-SATA-012",
+    "type": "SATA",
+    "topic": "Asthma_COPD",
+    "stem": "A nurse is caring for a patient in status asthmaticus. Which findings indicate this life-threatening condition? Select all that apply.",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-SATA-012-O1",
+      "letter": "A",
+      "text": "Complete absence of breath sounds bilaterally",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-012-O2",
+      "letter": "B",
+      "text": "Severe respiratory distress unresponsive to rescue inhalers",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-012-O3",
+      "letter": "C",
+      "text": "Mild expiratory wheezing that resolves after a single albuterol treatment",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-012-O4",
+      "letter": "D",
+      "text": "Accessory muscle use, diaphoresis, and worsening hypoxia",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-012-O5",
+      "letter": "E",
+      "text": "Rising arterial CO2 levels indicating respiratory muscle fatigue",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "HR1-EXAM-3-SATA-012-O1",
+     "HR1-EXAM-3-SATA-012-O2",
+     "HR1-EXAM-3-SATA-012-O4",
+     "HR1-EXAM-3-SATA-012-O5"
+    ],
+    "rationale": "<span class='keyword-emphasis'>Status asthmaticus</span> is an extreme, refractory attack. Features include a silent chest (no air moving), unresponsiveness to meds, and rising CO2 from muscle fatigue.",
+    "incorrectRationale": "Wheezing that resolves quickly (C) is a standard asthma attack, not status asthmaticus.",
+    "trap": "If wheezing suddenly stops but the patient looks worse, they have completely closed their airways. This is a code blue.",
+    "takeaway": "Status Asthmaticus = Silent Chest + Rising CO2 = Prepare to Intubate.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "72"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-SATA-013",
+    "type": "SATA",
+    "topic": "Asthma_COPD",
+    "stem": "A nurse is planning care for a patient with COPD. Which interventions should be included? Select all that apply.",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-SATA-013-O1",
+      "letter": "A",
+      "text": "Encourage smoking cessation as the most important intervention",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-013-O2",
+      "letter": "B",
+      "text": "Administer scheduled bronchodilators (LABAs and LAMAs)",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-013-O3",
+      "letter": "C",
+      "text": "Provide oxygen at high flow rates to maintain SpO2 above 98%",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-013-O4",
+      "letter": "D",
+      "text": "Promote annual influenza and pneumococcal vaccination",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-013-O5",
+      "letter": "E",
+      "text": "Teach pursed-lip breathing to reduce air trapping",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "HR1-EXAM-3-SATA-013-O1",
+     "HR1-EXAM-3-SATA-013-O2",
+     "HR1-EXAM-3-SATA-013-O4",
+     "HR1-EXAM-3-SATA-013-O5"
+    ],
+    "rationale": "<span class='keyword-emphasis'>COPD care</span> relies on smoking cessation, long-acting bronchodilators, infection prevention (vaccines), and pursed-lip breathing to keep airways open during exhalation.",
+    "incorrectRationale": "High flow oxygen (C) suppresses the hypoxic drive in COPD patients, leading to apnea.",
+    "trap": "Never target an SpO2 of 98-100% in severe COPD. Target 88-92%.",
+    "takeaway": "COPD Interventions: Pursed-lip breathing, vaccines, smoking cessation.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "73"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-SATA-014",
+    "type": "SATA",
+    "topic": "Asthma_COPD",
+    "stem": "Which risk factors are associated with the development of COPD? Select all that apply.",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-SATA-014-O1",
+      "letter": "A",
+      "text": "Long-term cigarette smoking",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-014-O2",
+      "letter": "B",
+      "text": "Occupational exposure to dusts, chemicals, and industrial fumes",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-014-O3",
+      "letter": "C",
+      "text": "Alpha-1 antitrypsin deficiency",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-014-O4",
+      "letter": "D",
+      "text": "Being female and over the age of 18 with no smoking history",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-014-O5",
+      "letter": "E",
+      "text": "Chronic exposure to indoor air pollutants such as burning biomass fuel",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "HR1-EXAM-3-SATA-014-O1",
+     "HR1-EXAM-3-SATA-014-O2",
+     "HR1-EXAM-3-SATA-014-O3",
+     "HR1-EXAM-3-SATA-014-O5"
+    ],
+    "rationale": "Smoking is the primary cause. However, <span class='keyword-emphasis'>Alpha-1 antitrypsin deficiency</span> (genetic) and severe environmental exposures (dust, biomass smoke) also cause COPD.",
+    "incorrectRationale": "Being a young female with no exposures (D) is not a risk factor.",
+    "trap": "If a 30-year-old non-smoker develops emphysema, suspect Alpha-1 antitrypsin deficiency.",
+    "takeaway": "COPD causes: Smoking, Environmental toxins, Alpha-1 Antitrypsin deficiency.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "74"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-SATA-015",
+    "type": "SATA",
+    "topic": "Sleep_CF",
+    "stem": "A nurse is teaching a patient with obstructive sleep apnea. Which nonsurgical interventions should be discussed? Select all that apply.",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-SATA-015-O1",
+      "letter": "A",
+      "text": "Consistent use of CPAP therapy during all sleep periods",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-015-O2",
+      "letter": "B",
+      "text": "Losing weight if overweight or obese",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-015-O3",
+      "letter": "C",
+      "text": "Sleeping in the supine position to improve airway patency",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-015-O4",
+      "letter": "D",
+      "text": "Avoiding alcohol, sedatives, and muscle relaxants at bedtime",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-015-O5",
+      "letter": "E",
+      "text": "Using positional therapy devices to promote lateral sleep positioning",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "HR1-EXAM-3-SATA-015-O1",
+     "HR1-EXAM-3-SATA-015-O2",
+     "HR1-EXAM-3-SATA-015-O4",
+     "HR1-EXAM-3-SATA-015-O5"
+    ],
+    "rationale": "<span class='keyword-emphasis'>OSA management</span> requires CPAP compliance, weight loss to reduce neck tissue, and avoiding CNS depressants (alcohol/sedatives) that relax throat muscles.",
+    "incorrectRationale": "Sleeping supine (on the back) (C) allows the tongue to fall back and obstruct the airway. Lateral sleep is preferred.",
+    "trap": "Alcohol before bed makes sleep apnea significantly worse by relaxing the pharyngeal muscles.",
+    "takeaway": "OSA Interventions: CPAP, weight loss, lateral sleep, no alcohol.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "75"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-SATA-016",
+    "type": "SATA",
+    "topic": "Oxygen_Trach",
+    "stem": "A nurse is reviewing oxygen delivery devices. Which statements are accurate? Select all that apply.",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-SATA-016-O1",
+      "letter": "A",
+      "text": "A nasal cannula delivers 1 to 6 L/min (approximate FiO2 24-44%)",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-016-O2",
+      "letter": "B",
+      "text": "A simple face mask must be set to at least 5 L/min to prevent CO2 rebreathing",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-016-O3",
+      "letter": "C",
+      "text": "A non-rebreather mask delivers the highest available non-invasive oxygen concentration",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-016-O4",
+      "letter": "D",
+      "text": "A Venturi mask delivers the least precise oxygen concentration",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-016-O5",
+      "letter": "E",
+      "text": "A high-flow nasal cannula can deliver up to 60 L/min with up to 100% FiO2",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "HR1-EXAM-3-SATA-016-O1",
+     "HR1-EXAM-3-SATA-016-O2",
+     "HR1-EXAM-3-SATA-016-O3",
+     "HR1-EXAM-3-SATA-016-O5"
+    ],
+    "rationale": "Nasal cannula is low-flow. Simple mask requires >5L to flush CO2. Non-rebreather gives ~100% O2. HFNC provides high flow and high FiO2 with PEEP.",
+    "incorrectRationale": "The <span class='keyword-emphasis'>Venturi mask</span> delivers the MOST precise FiO2, not the least (D).",
+    "trap": "If a COPD patient needs a specific oxygen percentage, choose the Venturi mask.",
+    "takeaway": "Venturi Mask = Precise FiO2. Simple Mask = Minimum 5L/min.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "76"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-SATA-017",
+    "type": "SATA",
+    "topic": "Oxygen_Trach",
+    "stem": "A nurse is assessing a patient for hypoxemia. Which clinical manifestations are consistent with this finding? Select all that apply.",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-SATA-017-O1",
+      "letter": "A",
+      "text": "Cyanosis of the lips, nail beds, or mucous membranes",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-017-O2",
+      "letter": "B",
+      "text": "Tachycardia and restlessness in a previously calm patient",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-017-O3",
+      "letter": "C",
+      "text": "Lethargy, flushed skin, and a bounding pulse suggesting CO2 retention",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-017-O4",
+      "letter": "D",
+      "text": "SpO2 reading below 94% on continuous pulse oximetry",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-017-O5",
+      "letter": "E",
+      "text": "Increased respiratory rate and use of accessory muscles",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "HR1-EXAM-3-SATA-017-O1",
+     "HR1-EXAM-3-SATA-017-O2",
+     "HR1-EXAM-3-SATA-017-O4",
+     "HR1-EXAM-3-SATA-017-O5"
+    ],
+    "rationale": "Early <span class='keyword-emphasis'>hypoxemia</span> causes tachycardia and restlessness. Late signs include cyanosis, tachypnea, accessory muscle use, and low SpO2.",
+    "incorrectRationale": "Lethargy and flushed skin (C) are signs of Hypercarbia (high CO2), not isolated hypoxia.",
+    "trap": "Restlessness or a sudden change in mental status is often the very first sign of hypoxia.",
+    "takeaway": "Hypoxia signs: Restlessness (early), Cyanosis (late), Tachycardia.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "77"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-SATA-018",
+    "type": "SATA",
+    "topic": "Oxygen_Trach",
+    "stem": "Which instructions should be included for a patient with a tracheostomy going home? Select all that apply.",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-SATA-018-O1",
+      "letter": "A",
+      "text": "Keep emergency equipment including suction, oxygen, and an obturator at the bedside",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-018-O2",
+      "letter": "B",
+      "text": "Inspect the skin around the stoma daily for redness or infection",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-018-O3",
+      "letter": "C",
+      "text": "Suction the tracheostomy on a strict scheduled basis every two hours",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-018-O4",
+      "letter": "D",
+      "text": "Keep the inner cannula clean by removing and cleaning it per schedule",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-018-O5",
+      "letter": "E",
+      "text": "Report any changes in secretion color, consistency, or amount",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "HR1-EXAM-3-SATA-018-O1",
+     "HR1-EXAM-3-SATA-018-O2",
+     "HR1-EXAM-3-SATA-018-O4",
+     "HR1-EXAM-3-SATA-018-O5"
+    ],
+    "rationale": "<span class='keyword-emphasis'>Tracheostomy care</span> involves airway safety (obturator at bedside), stoma care, inner cannula maintenance, and infection monitoring.",
+    "incorrectRationale": "Suctioning must ALWAYS be performed PRN (as needed) based on assessment, never on a strict schedule (C) due to mucosal trauma.",
+    "trap": "Routine suctioning damages the trachea and causes hypoxia. Only suction when clinically indicated.",
+    "takeaway": "Trach Safety: Obturator at bedside, PRN suctioning only.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "78"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-SATA-019",
+    "type": "SATA",
+    "topic": "TB",
+    "stem": "A nurse is reviewing anti-tuberculosis medications with a patient. Which side effects require notification of the healthcare provider? Select all that apply.",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-SATA-019-O1",
+      "letter": "A",
+      "text": "Yellow discoloration of the skin or whites of the eyes (hepatotoxicity)",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-019-O2",
+      "letter": "B",
+      "text": "Orange-colored urine and body secretions",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-019-O3",
+      "letter": "C",
+      "text": "Vision changes including difficulty distinguishing red from green colors",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-019-O4",
+      "letter": "D",
+      "text": "Joint pain, swelling, and signs consistent with gout",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-019-O5",
+      "letter": "E",
+      "text": "Tingling or numbness in the hands and feet (peripheral neuropathy)",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "HR1-EXAM-3-SATA-019-O1",
+     "HR1-EXAM-3-SATA-019-O3",
+     "HR1-EXAM-3-SATA-019-O4",
+     "HR1-EXAM-3-SATA-019-O5"
+    ],
+    "rationale": "Jaundice (liver failure from INH/Rifampin), vision changes (Ethambutol), gout (Pyrazinamide), and neuropathy (INH) are severe adverse effects requiring intervention.",
+    "incorrectRationale": "Orange urine (B) is a harmless, expected side effect of Rifampin.",
+    "trap": "Patients will panic over orange urine. Educate them beforehand that it is normal.",
+    "takeaway": "TB drug toxicities require immediate provider notification to prevent permanent damage.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "79"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-SATA-020",
+    "type": "SATA",
+    "topic": "End_of_Life",
+    "stem": "Which findings should the nurse include when educating a family about signs of approaching death? Select all that apply.",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-SATA-020-O1",
+      "letter": "A",
+      "text": "Mottling and cyanosis of the extremities",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-020-O2",
+      "letter": "B",
+      "text": "Cheyne-Stokes respirations",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-020-O3",
+      "letter": "C",
+      "text": "Increased urine output and improved skin turgor",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-020-O4",
+      "letter": "D",
+      "text": "Gurgling or rattling respirations (death rattle)",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-020-O5",
+      "letter": "E",
+      "text": "Cooling of the skin progressing centrally",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "HR1-EXAM-3-SATA-020-O1",
+     "HR1-EXAM-3-SATA-020-O2",
+     "HR1-EXAM-3-SATA-020-O4",
+     "HR1-EXAM-3-SATA-020-O5"
+    ],
+    "rationale": "<span class='keyword-emphasis'>Signs of imminent death</span> involve systemic shut down: poor circulation (mottling/cooling), respiratory changes (Cheyne-Stokes), and loss of swallow reflex (death rattle).",
+    "incorrectRationale": "Urine output decreases and eventually stops as the kidneys fail (C).",
+    "trap": "Do not aggressively suction the death rattle; use anticholinergics and repositioning.",
+    "takeaway": "Imminent Death: Mottling, Cheyne-Stokes, cooling skin.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "80"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-SATA-021",
+    "type": "SATA",
+    "topic": "Respiratory_Infection",
+    "stem": "A nurse is implementing the ventilator bundle to prevent ventilator-associated pneumonia. Which interventions are included? Select all that apply.",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-SATA-021-O1",
+      "letter": "A",
+      "text": "Maintain head of bed elevation at 30 to 45 degrees",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-021-O2",
+      "letter": "B",
+      "text": "Perform daily sedation vacations to assess readiness for extubation",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-021-O3",
+      "letter": "C",
+      "text": "Provide oral care using chlorhexidine solution",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-021-O4",
+      "letter": "D",
+      "text": "Provide prophylaxis for peptic ulcer disease and deep vein thrombosis",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-021-O5",
+      "letter": "E",
+      "text": "Change ventilator circuit tubing every 24 hours",
+      "correct": false
+     }
+    ],
+    "correctOptionIds": [
+     "HR1-EXAM-3-SATA-021-O1",
+     "HR1-EXAM-3-SATA-021-O2",
+     "HR1-EXAM-3-SATA-021-O3",
+     "HR1-EXAM-3-SATA-021-O4"
+    ],
+    "rationale": "The <span class='keyword-emphasis'>VAP bundle</span> minimizes aspiration (HOB elevation, oral care) and immobility complications (DVT/PUD prophylaxis, sedation vacations).",
+    "incorrectRationale": "Ventilator circuits are only changed when visibly soiled or malfunctioning (E). Breaking the circuit daily introduces bacteria.",
+    "trap": "Routine circuit changes actually INCREASE the risk of VAP.",
+    "takeaway": "VAP Bundle: HOB 30-45°, Chlorhexidine oral care, Sedation Vacation.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "81"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-SATA-022",
+    "type": "SATA",
+    "topic": "Pancytopenia",
+    "stem": "Which nursing interventions are appropriate for a patient with pancytopenia? Select all that apply.",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-SATA-022-O1",
+      "letter": "A",
+      "text": "Prioritize infection prevention because neutropenia is life-threatening",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-022-O2",
+      "letter": "B",
+      "text": "Implement bleeding precautions due to thrombocytopenia",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-022-O3",
+      "letter": "C",
+      "text": "Schedule activities to allow for planned rest periods",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-022-O4",
+      "letter": "D",
+      "text": "Encourage vigorous physical activity to prevent deconditioning",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-022-O5",
+      "letter": "E",
+      "text": "Monitor all three cell lines through CBC results",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "HR1-EXAM-3-SATA-022-O1",
+     "HR1-EXAM-3-SATA-022-O2",
+     "HR1-EXAM-3-SATA-022-O3",
+     "HR1-EXAM-3-SATA-022-O5"
+    ],
+    "rationale": "<span class='keyword-emphasis'>Pancytopenia</span> means all blood cells are low. Protect from infection (WBC), protect from bleeding (Platelets), and conserve energy (RBC).",
+    "incorrectRationale": "Vigorous activity (D) increases the risk of bleeding from trauma and exacerbates anemia-induced hypoxia.",
+    "trap": "Pancytopenia = Pan (All) + Penia (Deficiency). Treat all three deficits simultaneously.",
+    "takeaway": "Pancytopenia Care: Infection control, bleeding precautions, energy conservation.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "82"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-SATA-023",
+    "type": "SATA",
+    "topic": "Chest_Tube",
+    "stem": "A nurse is caring for a patient who requires a thoracentesis. Which nursing responsibilities are included? Select all that apply.",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-SATA-023-O1",
+      "letter": "A",
+      "text": "Position the patient upright and leaning forward over a bedside table",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-023-O2",
+      "letter": "B",
+      "text": "Obtain baseline vital signs and respiratory assessment",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-023-O3",
+      "letter": "C",
+      "text": "Obtain a follow-up chest X-ray after the procedure",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-023-O4",
+      "letter": "D",
+      "text": "Monitor for absent breath sounds or increasing respiratory distress",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-023-O5",
+      "letter": "E",
+      "text": "Encourage the patient to cough vigorously during needle insertion",
+      "correct": false
+     }
+    ],
+    "correctOptionIds": [
+     "HR1-EXAM-3-SATA-023-O1",
+     "HR1-EXAM-3-SATA-023-O2",
+     "HR1-EXAM-3-SATA-023-O3",
+     "HR1-EXAM-3-SATA-023-O4"
+    ],
+    "rationale": "<span class='keyword-emphasis'>Thoracentesis</span> requires proper positioning, baseline data, and post-op monitoring for the major complication: pneumothorax (verified by CXR and lung sounds).",
+    "incorrectRationale": "Coughing during needle insertion (E) can cause the needle to puncture the lung, creating a pneumothorax.",
+    "trap": "Instruct the patient to remain perfectly still and avoid coughing or deep breathing during the needle insertion.",
+    "takeaway": "Thoracentesis Risk: Lung puncture (Pneumothorax). Monitor breath sounds.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "83"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-SATA-024",
+    "type": "SATA",
+    "topic": "Respiratory_Infection",
+    "stem": "A nurse is teaching patients about respiratory infection prevention. Which strategies does the nurse include? Select all that apply.",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-SATA-024-O1",
+      "letter": "A",
+      "text": "Perform frequent and proper hand hygiene",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-024-O2",
+      "letter": "B",
+      "text": "Encourage smoking cessation or avoidance of all tobacco",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-024-O3",
+      "letter": "C",
+      "text": "Recommend annual influenza vaccination for all individuals 6 months and older",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-024-O4",
+      "letter": "D",
+      "text": "Recommend pneumococcal vaccine for high-risk groups",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-024-O5",
+      "letter": "E",
+      "text": "Encourage contact with sick individuals to build natural herd immunity",
+      "correct": false
+     }
+    ],
+    "correctOptionIds": [
+     "HR1-EXAM-3-SATA-024-O1",
+     "HR1-EXAM-3-SATA-024-O2",
+     "HR1-EXAM-3-SATA-024-O3",
+     "HR1-EXAM-3-SATA-024-O4"
+    ],
+    "rationale": "Prevention relies on <span class='keyword-emphasis'>hygiene, smoking cessation, and vaccinations</span> (Flu and Pneumonia) to protect vulnerable respiratory tracts.",
+    "incorrectRationale": "Deliberate exposure to illness (E) is unsafe and medically contraindicated.",
+    "trap": "The pneumococcal vaccine is not annual. It is given to high-risk groups and older adults on a specific multi-year schedule.",
+    "takeaway": "Respiratory Prevention: Hand washing, Vaccines, No smoking.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "84"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-SATA-025",
+    "type": "SATA",
+    "topic": "Oncology",
+    "stem": "A nurse is assessing a patient receiving chemotherapy for organ toxicity. Which laboratory findings indicate the need for immediate action? Select all that apply.",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-SATA-025-O1",
+      "letter": "A",
+      "text": "Creatinine of 3.2 mg/dL indicating nephrotoxicity",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-025-O2",
+      "letter": "B",
+      "text": "AST and ALT levels three times the upper limit of normal indicating hepatotoxicity",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-025-O3",
+      "letter": "C",
+      "text": "Platelet count of 15,000/mm^3 indicating severe thrombocytopenia",
+      "correct": true
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-025-O4",
+      "letter": "D",
+      "text": "Sodium level of 138 mEq/L",
+      "correct": false
+     },
+     {
+      "id": "HR1-EXAM-3-SATA-025-O5",
+      "letter": "E",
+      "text": "WBC of 0.8 x10^9/L indicating severe neutropenia",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "HR1-EXAM-3-SATA-025-O1",
+     "HR1-EXAM-3-SATA-025-O2",
+     "HR1-EXAM-3-SATA-025-O3",
+     "HR1-EXAM-3-SATA-025-O5"
+    ],
+    "rationale": "Chemotherapy can destroy organs. High Creatinine (kidneys), high LFTs (liver), platelets < 50k (bleeding), and WBC < 1.0 (infection) require immediate intervention and holding chemo.",
+    "incorrectRationale": "A sodium level of 138 (D) is perfectly normal (range 135-145).",
+    "trap": "Always verify baseline labs before administering chemotherapy to ensure organs can clear the toxic drugs.",
+    "takeaway": "Hold chemo for severe AKI, Liver failure, or critical myelosuppression.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "85"
+    }
+   }
+  ],
+  "bowtie": [],
+  "match": [
+   {
+    "id": "HR1-EXAM-3-MATCH-001",
+    "type": "MATCH",
+    "topic": "Oncology",
+    "stem": "Match each oncologic emergency to its primary clinical manifestation.",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MATCH-001-O1",
+      "text": "Beck's triad: hypotension, JVD, muffled heart sounds"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-001-O2",
+      "text": "Hyperkalemia, hyperphosphatemia, hyperuricemia, hypocalcemia"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-001-O3",
+      "text": "Severe confusion, constipation, polyuria, nausea"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-001-O4",
+      "text": "Facial swelling, distended neck veins, dyspnea"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-001-O5",
+      "text": "Intense back pain, leg weakness, sudden incontinence"
+     }
+    ],
+    "premises": [
+     {
+      "id": "HR1-EXAM-3-MATCH-001-R1",
+      "text": "Superior vena cava syndrome",
+      "correctOptionId": "HR1-EXAM-3-MATCH-001-O4"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-001-R2",
+      "text": "Spinal cord compression",
+      "correctOptionId": "HR1-EXAM-3-MATCH-001-O5"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-001-R3",
+      "text": "Tumor lysis syndrome",
+      "correctOptionId": "HR1-EXAM-3-MATCH-001-O2"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-001-R4",
+      "text": "Hypercalcemia of malignancy",
+      "correctOptionId": "HR1-EXAM-3-MATCH-001-O3"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-001-R5",
+      "text": "Cardiac tamponade",
+      "correctOptionId": "HR1-EXAM-3-MATCH-001-O1"
+     }
+    ],
+    "rationale": "<span class='keyword-emphasis'>SVC Syndrome</span> causes facial edema. <span class='keyword-emphasis'>Spinal compression</span> causes neurologic deficits. <span class='keyword-emphasis'>Tumor lysis</span> shifts intracellular electrolytes into the blood. <span class='keyword-emphasis'>Tamponade</span> crushes the heart.",
+    "incorrectRationale": "Each emergency has a distinct pathophysiologic presentation. Mixing up TLS (low calcium) with Hypercalcemia is common.",
+    "trap": "In Tumor Lysis Syndrome, Calcium is the ONLY electrolyte that drops.",
+    "takeaway": "Oncologic emergencies require immediate systemic intervention to prevent death or paralysis.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "86"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MATCH-002",
+    "type": "MATCH",
+    "topic": "TB",
+    "stem": "Match each tuberculosis medication to its primary side effect.",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MATCH-002-O1",
+      "text": "Orange discoloration of urine, sweat, tears"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-002-O2",
+      "text": "Vision changes and difficulty distinguishing red/green"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-002-O3",
+      "text": "Hepatotoxicity and elevated uric acid (gout)"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-002-O4",
+      "text": "Given concurrently with INH to prevent neuropathy"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-002-O5",
+      "text": "Hepatotoxicity; avoid alcohol, monitor for jaundice"
+     }
+    ],
+    "premises": [
+     {
+      "id": "HR1-EXAM-3-MATCH-002-R1",
+      "text": "Isoniazid (INH)",
+      "correctOptionId": "HR1-EXAM-3-MATCH-002-O5"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-002-R2",
+      "text": "Rifampin",
+      "correctOptionId": "HR1-EXAM-3-MATCH-002-O1"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-002-R3",
+      "text": "Pyrazinamide",
+      "correctOptionId": "HR1-EXAM-3-MATCH-002-O3"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-002-R4",
+      "text": "Ethambutol",
+      "correctOptionId": "HR1-EXAM-3-MATCH-002-O2"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-002-R5",
+      "text": "Vitamin B6 (Pyridoxine)",
+      "correctOptionId": "HR1-EXAM-3-MATCH-002-O4"
+     }
+    ],
+    "rationale": "<span class='keyword-emphasis'>INH</span> targets the liver and nerves. <span class='keyword-emphasis'>Rifampin</span> turns fluids orange. <span class='keyword-emphasis'>Pyrazinamide</span> spikes uric acid. <span class='keyword-emphasis'>Ethambutol</span> targets the optic nerve. <span class='keyword-emphasis'>B6</span> prevents INH neuropathy.",
+    "incorrectRationale": "Matching Ethambutol to liver issues reflects a failure to grasp specific drug toxicities.",
+    "trap": "Patients on Rifampin often panic over orange urine. Educate them beforehand.",
+    "takeaway": "INH = Liver/Nerves. RIF = Orange fluids. ETH = Eyes. PZA = Gout.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "87"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MATCH-003",
+    "type": "MATCH",
+    "topic": "Asthma_COPD",
+    "stem": "Match each COPD characteristic to the correct phenotype.",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MATCH-003-O1",
+      "text": "Pink Puffer (Emphysema)"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-003-O2",
+      "text": "Blue Bloater (Chronic Bronchitis)"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-003-O3",
+      "text": "Pink Puffer (Emphysema) pathophysiology"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-003-O4",
+      "text": "Blue Bloater (Chronic Bronchitis) complication"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-003-O5",
+      "text": "Both phenotypes of COPD"
+     }
+    ],
+    "premises": [
+     {
+      "id": "HR1-EXAM-3-MATCH-003-R1",
+      "text": "Barrel chest, severe air trapping, pursed-lip breathing",
+      "correctOptionId": "HR1-EXAM-3-MATCH-003-O1"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-003-R2",
+      "text": "Chronic productive cough with cyanosis and edema",
+      "correctOptionId": "HR1-EXAM-3-MATCH-003-O2"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-003-R3",
+      "text": "Alveolar destruction and loss of elasticity",
+      "correctOptionId": "HR1-EXAM-3-MATCH-003-O3"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-003-R4",
+      "text": "Hypoxemia leading to polycythemia and cor pulmonale",
+      "correctOptionId": "HR1-EXAM-3-MATCH-003-O4"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-003-R5",
+      "text": "Primary treatment approach: smoking cessation",
+      "correctOptionId": "HR1-EXAM-3-MATCH-003-O5"
+     }
+    ],
+    "rationale": "Emphysema (<span class='keyword-emphasis'>Pink Puffers</span>) involves alveolar destruction and air trapping. Bronchitis (<span class='keyword-emphasis'>Blue Bloaters</span>) involves chronic sputum, hypoxia, and secondary right-sided heart failure (Cor Pulmonale).",
+    "incorrectRationale": "Cor pulmonale is specific to the chronic severe hypoxia seen in bronchitis.",
+    "trap": "Blue = Cyanosis (Bronchitis). Pink = Pursed lip breathing to stay pink (Emphysema).",
+    "takeaway": "Emphysema = Alveolar problem. Bronchitis = Airway/Sputum problem.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "88"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MATCH-004",
+    "type": "MATCH",
+    "topic": "Oxygen_Trach",
+    "stem": "Match each oxygen delivery device to its correct FiO2 range or use.",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MATCH-004-O1",
+      "text": "Most precise oxygen delivery; preferred for COPD"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-004-O2",
+      "text": "Highest non-invasive oxygen delivery; reservoir must stay inflated"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-004-O3",
+      "text": "Delivers 24 to 44% FiO2; imprecise but comfortable"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-004-O4",
+      "text": "Delivers up to 100% FiO2 at flows up to 60 L/min"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-004-O5",
+      "text": "Delivers 35 to 50% FiO2; minimum 5 L/min required"
+     }
+    ],
+    "premises": [
+     {
+      "id": "HR1-EXAM-3-MATCH-004-R1",
+      "text": "Nasal cannula at 1 to 6 L/min",
+      "correctOptionId": "HR1-EXAM-3-MATCH-004-O3"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-004-R2",
+      "text": "Simple face mask at 5 to 10 L/min",
+      "correctOptionId": "HR1-EXAM-3-MATCH-004-O5"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-004-R3",
+      "text": "Non-rebreather mask at 10 to 15 L/min",
+      "correctOptionId": "HR1-EXAM-3-MATCH-004-O2"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-004-R4",
+      "text": "Venturi mask",
+      "correctOptionId": "HR1-EXAM-3-MATCH-004-O1"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-004-R5",
+      "text": "High-flow nasal cannula",
+      "correctOptionId": "HR1-EXAM-3-MATCH-004-O4"
+     }
+    ],
+    "rationale": "<span class='keyword-emphasis'>Venturi masks</span> give precise oxygen. <span class='keyword-emphasis'>Non-rebreathers</span> provide the highest non-invasive concentration. <span class='keyword-emphasis'>Simple masks</span> require at least 5L to flush CO2.",
+    "incorrectRationale": "Using a simple mask below 5L/min causes CO2 rebreathing and suffocation.",
+    "trap": "The Venturi mask is the ONLY device that guarantees exact FiO2 percentages.",
+    "takeaway": "Venturi = Precise. Non-rebreather = Maximum non-invasive O2.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "89"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MATCH-005",
+    "type": "MATCH",
+    "topic": "End_of_Life",
+    "stem": "Match each end-of-life care concept to its correct definition or action.",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MATCH-005-O1",
+      "text": "Administer anticholinergics, reposition, avoid deep suctioning"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-005-O2",
+      "text": "A written document specifying treatment preferences in advance"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-005-O3",
+      "text": "Bathing, closing eyes, placing ID tags"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-005-O4",
+      "text": "Alternating cycles of deep breathing and apnea"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-005-O5",
+      "text": "A designated person authorized to make healthcare decisions"
+     }
+    ],
+    "premises": [
+     {
+      "id": "HR1-EXAM-3-MATCH-005-R1",
+      "text": "Living will",
+      "correctOptionId": "HR1-EXAM-3-MATCH-005-O2"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-005-R2",
+      "text": "Durable power of attorney for healthcare",
+      "correctOptionId": "HR1-EXAM-3-MATCH-005-O5"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-005-R3",
+      "text": "Cheyne-Stokes respirations",
+      "correctOptionId": "HR1-EXAM-3-MATCH-005-O4"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-005-R4",
+      "text": "Death rattle management",
+      "correctOptionId": "HR1-EXAM-3-MATCH-005-O1"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-005-R5",
+      "text": "Postmortem care",
+      "correctOptionId": "HR1-EXAM-3-MATCH-005-O3"
+     }
+    ],
+    "rationale": "<span class='keyword-emphasis'>Living will</span> specifies preferences. <span class='keyword-emphasis'>DPOA</span> assigns a proxy. <span class='keyword-emphasis'>Cheyne-Stokes</span> is a terminal breathing pattern. <span class='keyword-emphasis'>Anticholinergics</span> dry up the death rattle.",
+    "incorrectRationale": "Deep suctioning for a death rattle causes severe distress; use meds/positioning instead.",
+    "trap": "A Living Will does not appoint a person, it only lists medical wishes.",
+    "takeaway": "End of life care focuses entirely on comfort and dignity.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "90"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MATCH-006",
+    "type": "MATCH",
+    "topic": "End_of_Life",
+    "stem": "Match each Kubler-Ross stage of grief to its behavioral manifestation.",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MATCH-006-O1",
+      "text": "Makes deals with a higher power to extend life"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-006-O2",
+      "text": "States 'I know I am dying and I want my family around me'"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-006-O3",
+      "text": "Refuses to believe the diagnosis"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-006-O4",
+      "text": "Is withdrawn, tearful, and states 'I have nothing left'"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-006-O5",
+      "text": "Directs frustration and hostility toward nursing staff"
+     }
+    ],
+    "premises": [
+     {
+      "id": "HR1-EXAM-3-MATCH-006-R1",
+      "text": "Denial",
+      "correctOptionId": "HR1-EXAM-3-MATCH-006-O3"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-006-R2",
+      "text": "Anger",
+      "correctOptionId": "HR1-EXAM-3-MATCH-006-O5"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-006-R3",
+      "text": "Bargaining",
+      "correctOptionId": "HR1-EXAM-3-MATCH-006-O1"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-006-R4",
+      "text": "Depression",
+      "correctOptionId": "HR1-EXAM-3-MATCH-006-O4"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-006-R5",
+      "text": "Acceptance",
+      "correctOptionId": "HR1-EXAM-3-MATCH-006-O2"
+     }
+    ],
+    "rationale": "The <span class='keyword-emphasis'>Kubler-Ross stages</span> describe psychological defense mechanisms. Denial rejects facts. Anger projects outward. Bargaining negotiates. Depression turns inward. Acceptance finds peace.",
+    "incorrectRationale": "Stages are not linear; patients bounce between them.",
+    "trap": "Do not take a dying patient's anger personally. It is a projection of their loss of control.",
+    "takeaway": "Grief is individualized and non-linear.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "91"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MATCH-007",
+    "type": "MATCH",
+    "topic": "Chest_Tube",
+    "stem": "Match each chest tube assessment finding to its correct interpretation.",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MATCH-007-O1",
+      "text": "May indicate tube kinking, clotting, or full lung re-expansion"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-007-O2",
+      "text": "Normal finding indicating tube patency"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-007-O3",
+      "text": "Suggests hemorrhage requiring immediate notification"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-007-O4",
+      "text": "May indicate successful treatment nearing completion"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-007-O5",
+      "text": "Abnormal; indicates an air leak"
+     }
+    ],
+    "premises": [
+     {
+      "id": "HR1-EXAM-3-MATCH-007-R1",
+      "text": "Tidaling in the water seal chamber",
+      "correctOptionId": "HR1-EXAM-3-MATCH-007-O2"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-007-R2",
+      "text": "Continuous bubbling in the water seal chamber",
+      "correctOptionId": "HR1-EXAM-3-MATCH-007-O5"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-007-R3",
+      "text": "Absent tidaling with intact connections",
+      "correctOptionId": "HR1-EXAM-3-MATCH-007-O1"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-007-R4",
+      "text": "Bright red drainage exceeding 200 mL per hour",
+      "correctOptionId": "HR1-EXAM-3-MATCH-007-O3"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-007-R5",
+      "text": "Gradual slowing and cessation of drainage",
+      "correctOptionId": "HR1-EXAM-3-MATCH-007-O4"
+     }
+    ],
+    "rationale": "<span class='keyword-emphasis'>Tidaling</span> is normal. <span class='keyword-emphasis'>Continuous bubbling</span> means air leak. <span class='keyword-emphasis'>>200mL/hr</span> means active bleeding. <span class='keyword-emphasis'>Absent tidaling</span> means blockage or healing.",
+    "incorrectRationale": "Continuous bubbling in the suction control chamber is normal; in the water seal it is a leak.",
+    "trap": "Sudden cessation of drainage in a fresh post-op patient is a clot, leading to tension pneumothorax.",
+    "takeaway": "Water Seal: Tidaling = Good. Continuous Bubbling = Bad.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "92"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MATCH-008",
+    "type": "MATCH",
+    "topic": "Asthma_COPD",
+    "stem": "Match each asthma medication category to its description.",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MATCH-008-O1",
+      "text": "Used as rescue medication during an acute asthma episode"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-008-O2",
+      "text": "Controls daily inflammation; never used as a rescue"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-008-O3",
+      "text": "Taken orally during severe exacerbations rapidly"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-008-O4",
+      "text": "Taken daily to reduce inflammation and bronchoconstriction"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-008-O5",
+      "text": "Daily add-on controller by mouth to block mediators"
+     }
+    ],
+    "premises": [
+     {
+      "id": "HR1-EXAM-3-MATCH-008-R1",
+      "text": "Inhaled corticosteroids (ICS)",
+      "correctOptionId": "HR1-EXAM-3-MATCH-008-O2"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-008-R2",
+      "text": "Short-acting beta-agonist (SABA)",
+      "correctOptionId": "HR1-EXAM-3-MATCH-008-O1"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-008-R3",
+      "text": "Long-acting beta-agonist (LABA)",
+      "correctOptionId": "HR1-EXAM-3-MATCH-008-O4"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-008-R4",
+      "text": "Leukotriene receptor antagonist",
+      "correctOptionId": "HR1-EXAM-3-MATCH-008-O5"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-008-R5",
+      "text": "Systemic corticosteroids",
+      "correctOptionId": "HR1-EXAM-3-MATCH-008-O3"
+     }
+    ],
+    "rationale": "<span class='keyword-emphasis'>SABA (Albuterol)</span> is a rescue inhaler. <span class='keyword-emphasis'>ICS (Fluticasone)</span> is a daily anti-inflammatory controller. Systemic steroids (Prednisone) are for severe exacerbations.",
+    "incorrectRationale": "Using a LABA or ICS during an acute attack will result in death due to slow onset.",
+    "trap": "Always use the bronchodilator (SABA) first to open the airways before using the steroid (ICS).",
+    "takeaway": "SABA = Rescue. ICS = Controller.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "93"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MATCH-009",
+    "type": "MATCH",
+    "topic": "Pancytopenia",
+    "stem": "Match each pancytopenia complication to its highest-priority intervention.",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MATCH-009-O1",
+      "text": "Teach to change positions slowly and rest"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-009-O2",
+      "text": "Treat as medical emergency; broad-spectrum antibiotics"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-009-O3",
+      "text": "Implement fall precautions, avoid IM injections"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-009-O4",
+      "text": "Place in private room, restrict fresh produce"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-009-O5",
+      "text": "Administer oxygen and blood transfusion as ordered"
+     }
+    ],
+    "premises": [
+     {
+      "id": "HR1-EXAM-3-MATCH-009-R1",
+      "text": "Neutropenia with WBC 0.8",
+      "correctOptionId": "HR1-EXAM-3-MATCH-009-O4"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-009-R2",
+      "text": "Thrombocytopenia with platelets 18,000",
+      "correctOptionId": "HR1-EXAM-3-MATCH-009-O3"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-009-R3",
+      "text": "Anemia with hemoglobin 6.8",
+      "correctOptionId": "HR1-EXAM-3-MATCH-009-O5"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-009-R4",
+      "text": "Fever of 101.4°F in neutropenic patient",
+      "correctOptionId": "HR1-EXAM-3-MATCH-009-O2"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-009-R5",
+      "text": "Orthostatic hypotension in anemic patient",
+      "correctOptionId": "HR1-EXAM-3-MATCH-009-O1"
+     }
+    ],
+    "rationale": "Low platelets equal <span class='keyword-emphasis'>bleeding risk</span>. Low WBC equals <span class='keyword-emphasis'>infection risk</span>. Low RBC equals <span class='keyword-emphasis'>oxygenation deficits</span>. Febrile neutropenia is a sepsis emergency.",
+    "incorrectRationale": "Giving Tylenol for a neutropenic fever masks the symptom while sepsis kills the patient.",
+    "trap": "A temperature of 100.4F (38C) in an oncology patient is a critical finding requiring immediate IV antibiotics.",
+    "takeaway": "Pancytopenia: Prevent infection, prevent bleeding, conserve energy.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "94"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MATCH-010",
+    "type": "MATCH",
+    "topic": "Respiratory_Infection",
+    "stem": "Match each respiratory precaution category to its requirements.",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MATCH-010-O1",
+      "text": "Negative pressure room and N95 respirator"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-010-O2",
+      "text": "Chlorhexidine oral rinse performed every 2-4 hours"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-010-O3",
+      "text": "Private room; gloves and gown required"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-010-O4",
+      "text": "Patient wears surgical mask during transport; 3 negative cultures"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-010-O5",
+      "text": "Private room and surgical mask required; e.g. influenza"
+     }
+    ],
+    "premises": [
+     {
+      "id": "HR1-EXAM-3-MATCH-010-R1",
+      "text": "Airborne precautions",
+      "correctOptionId": "HR1-EXAM-3-MATCH-010-O1"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-010-R2",
+      "text": "Droplet precautions",
+      "correctOptionId": "HR1-EXAM-3-MATCH-010-O5"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-010-R3",
+      "text": "Contact precautions",
+      "correctOptionId": "HR1-EXAM-3-MATCH-010-O3"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-010-R4",
+      "text": "Tuberculosis isolation specifics",
+      "correctOptionId": "HR1-EXAM-3-MATCH-010-O4"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-010-R5",
+      "text": "Ventilator bundle oral care",
+      "correctOptionId": "HR1-EXAM-3-MATCH-010-O2"
+     }
+    ],
+    "rationale": "<span class='keyword-emphasis'>Airborne precautions</span> require an N95 and negative pressure. <span class='keyword-emphasis'>Droplet precautions</span> require a standard surgical mask.",
+    "incorrectRationale": "A surgical mask on staff is insufficient for Airborne pathogens like TB or Measles.",
+    "trap": "The patient wears a regular surgical mask during transport for both Droplet and Airborne precautions.",
+    "takeaway": "Airborne = N95 + Negative Pressure. Droplet = Surgical Mask.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "95"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MATCH-011",
+    "type": "MATCH",
+    "topic": "Oxygen_Trach",
+    "stem": "Match each tracheostomy care situation to the correct action.",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MATCH-011-O1",
+      "text": "Pre-oxygenate with 100% O2 and limit suction pass to 10-15s"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-011-O2",
+      "text": "Deflate cuff fully and assess swallowing before applying valve"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-011-O3",
+      "text": "Use a manometer to maintain cuff between 20-30 cmH2O"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-011-O4",
+      "text": "Use obturator to reinsert; keep backup tubes at bedside"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-011-O5",
+      "text": "Obtain sputum culture and notify physician for antibiotics"
+     }
+    ],
+    "premises": [
+     {
+      "id": "HR1-EXAM-3-MATCH-011-R1",
+      "text": "Tracheostomy accidentally decannulated",
+      "correctOptionId": "HR1-EXAM-3-MATCH-011-O4"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-011-R2",
+      "text": "Thick, purulent secretions",
+      "correctOptionId": "HR1-EXAM-3-MATCH-011-O5"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-011-R3",
+      "text": "Patient desires to speak with a valve",
+      "correctOptionId": "HR1-EXAM-3-MATCH-011-O2"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-011-R4",
+      "text": "Hypoxia developing during suctioning",
+      "correctOptionId": "HR1-EXAM-3-MATCH-011-O1"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-011-R5",
+      "text": "Cuff overinflation concern",
+      "correctOptionId": "HR1-EXAM-3-MATCH-011-O3"
+     }
+    ],
+    "rationale": "Always keep a <span class='keyword-emphasis'>backup tracheostomy tube</span> and obturator at the bedside. Cuff pressure must be 20-30 cmH2O to prevent tracheal necrosis.",
+    "incorrectRationale": "Placing a speaking valve on an inflated cuff will suffocate the patient.",
+    "trap": "Suctioning causes hypoxia; always pre-oxygenate and limit suction time to 15 seconds max.",
+    "takeaway": "Trach Safety: Obturator at bedside, monitor cuff pressure, deflate cuff for speaking valves.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "96"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MATCH-012",
+    "type": "MATCH",
+    "topic": "Oncology",
+    "stem": "Match each cancer screening test to the cancer it detects.",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MATCH-012-O1",
+      "text": "Prostate cancer in men beginning at age 50"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-012-O2",
+      "text": "Breast cancer; annually/biennially starting at 40-50"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-012-O3",
+      "text": "Lung cancer in high-risk patients with smoking history"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-012-O4",
+      "text": "Cervical cancer; beginning at age 21"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-012-O5",
+      "text": "Colorectal cancer; beginning at age 45"
+     }
+    ],
+    "premises": [
+     {
+      "id": "HR1-EXAM-3-MATCH-012-R1",
+      "text": "Mammography",
+      "correctOptionId": "HR1-EXAM-3-MATCH-012-O2"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-012-R2",
+      "text": "Colonoscopy",
+      "correctOptionId": "HR1-EXAM-3-MATCH-012-O5"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-012-R3",
+      "text": "Low-dose CT scan of the chest",
+      "correctOptionId": "HR1-EXAM-3-MATCH-012-O3"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-012-R4",
+      "text": "PSA test with digital rectal exam",
+      "correctOptionId": "HR1-EXAM-3-MATCH-012-O1"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-012-R5",
+      "text": "Pap smear and HPV co-testing",
+      "correctOptionId": "HR1-EXAM-3-MATCH-012-O4"
+     }
+    ],
+    "rationale": "Screening detects asymptomatic disease early. <span class='keyword-emphasis'>Colonoscopy</span> begins at 45. <span class='keyword-emphasis'>Mammography</span> at 40-50. <span class='keyword-emphasis'>Pap smears</span> at 21.",
+    "incorrectRationale": "Waiting until 50 for a colonoscopy is outdated; the guideline is now 45.",
+    "trap": "Secondary prevention (screening) does not stop cancer from forming; it catches it early.",
+    "takeaway": "Know the screening ages: Colon (45), Breast (40-50), Cervical (21).",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "97"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MATCH-013",
+    "type": "MATCH",
+    "topic": "Oxygen_Trach",
+    "stem": "Match each clinical situation to the appropriate oxygen device.",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MATCH-013-O1",
+      "text": "Non-rebreather mask with reservoir bag inflated"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-013-O2",
+      "text": "Nasal cannula at 3 liters per minute"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-013-O3",
+      "text": "High-flow nasal cannula delivering heated humidified oxygen"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-013-O4",
+      "text": "Simple face mask at 6 to 8 liters per minute"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-013-O5",
+      "text": "Venturi mask with 28% color-coded adapter"
+     }
+    ],
+    "premises": [
+     {
+      "id": "HR1-EXAM-3-MATCH-013-R1",
+      "text": "Stable patient requiring minimal oxygen (FiO2 36%)",
+      "correctOptionId": "HR1-EXAM-3-MATCH-013-O2"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-013-R2",
+      "text": "COPD patient requiring exact 28% FiO2",
+      "correctOptionId": "HR1-EXAM-3-MATCH-013-O5"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-013-R3",
+      "text": "Critically ill patient needing highest non-invasive FiO2",
+      "correctOptionId": "HR1-EXAM-3-MATCH-013-O1"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-013-R4",
+      "text": "Patient with severe respiratory failure failing standard therapy",
+      "correctOptionId": "HR1-EXAM-3-MATCH-013-O3"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-013-R5",
+      "text": "Patient requiring moderate oxygen with a simple interface",
+      "correctOptionId": "HR1-EXAM-3-MATCH-013-O4"
+     }
+    ],
+    "rationale": "<span class='keyword-emphasis'>Venturi</span> for precise FiO2 (COPD). <span class='keyword-emphasis'>Non-rebreather</span> for emergencies. <span class='keyword-emphasis'>High-flow</span> for acute respiratory failure.",
+    "incorrectRationale": "Using a non-rebreather with a deflated bag causes CO2 poisoning.",
+    "trap": "A simple face mask MUST be run at 5L/min or higher to flush out exhaled CO2.",
+    "takeaway": "Venturi = Precise. Non-rebreather = Maximum non-invasive O2.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "98"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MATCH-014",
+    "type": "MATCH",
+    "topic": "Sleep_CF",
+    "stem": "Match each sleep apnea concept to its description.",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MATCH-014-O1",
+      "text": "Delivers two pressures making exhalation easier"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-014-O2",
+      "text": "Repeated apneic episodes cause nocturnal hypoxemia stressing the heart"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-014-O3",
+      "text": "Snoring loudly, BMI >35, male sex, large neck"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-014-O4",
+      "text": "Upper airway muscles relax causing airway collapse"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-014-O5",
+      "text": "Delivers continuous positive pressure to splint airway"
+     }
+    ],
+    "premises": [
+     {
+      "id": "HR1-EXAM-3-MATCH-014-R1",
+      "text": "Obstructive sleep apnea pathophysiology",
+      "correctOptionId": "HR1-EXAM-3-MATCH-014-O4"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-014-R2",
+      "text": "CPAP therapy mechanism",
+      "correctOptionId": "HR1-EXAM-3-MATCH-014-O5"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-014-R3",
+      "text": "BiPAP therapy advantage",
+      "correctOptionId": "HR1-EXAM-3-MATCH-014-O1"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-014-R4",
+      "text": "STOP-BANG high-risk indicator",
+      "correctOptionId": "HR1-EXAM-3-MATCH-014-O3"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-014-R5",
+      "text": "Primary cardiovascular risk of untreated OSA",
+      "correctOptionId": "HR1-EXAM-3-MATCH-014-O2"
+     }
+    ],
+    "rationale": "OSA causes recurrent hypoxia which triggers pulmonary hypertension and right-sided <span class='keyword-emphasis'>heart failure</span>. CPAP splints the airway open.",
+    "incorrectRationale": "CPAP is one pressure; BiPAP is two pressures.",
+    "trap": "Alcohol and sedatives before bed relax the airway muscles, making OSA significantly worse.",
+    "takeaway": "OSA = Airway collapse. CPAP = Pneumatic splint.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "99"
+    }
+   },
+   {
+    "id": "HR1-EXAM-3-MATCH-015",
+    "type": "MATCH",
+    "topic": "Trauma",
+    "stem": "Match each airway emergency to the priority intervention.",
+    "options": [
+     {
+      "id": "HR1-EXAM-3-MATCH-015-O1",
+      "text": "Administer epinephrine immediately"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-015-O2",
+      "text": "Treat as medical emergency; prepare for immediate airway intervention"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-015-O3",
+      "text": "Lean forward and apply firm pinching pressure"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-015-O4",
+      "text": "Immediately notify physician; high risk for airway compromise"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-015-O5",
+      "text": "Assess airway, position upright, prepare for urgent intervention"
+     }
+    ],
+    "premises": [
+     {
+      "id": "HR1-EXAM-3-MATCH-015-R1",
+      "text": "Anterior nosebleed",
+      "correctOptionId": "HR1-EXAM-3-MATCH-015-O3"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-015-R2",
+      "text": "Posterior nosebleed with visible throat bleeding",
+      "correctOptionId": "HR1-EXAM-3-MATCH-015-O4"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-015-R3",
+      "text": "Stridor in a postoperative patient",
+      "correctOptionId": "HR1-EXAM-3-MATCH-015-O5"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-015-R4",
+      "text": "Complete upper airway obstruction with silent chest",
+      "correctOptionId": "HR1-EXAM-3-MATCH-015-O2"
+     },
+     {
+      "id": "HR1-EXAM-3-MATCH-015-R5",
+      "text": "Upper airway obstruction from anaphylaxis",
+      "correctOptionId": "HR1-EXAM-3-MATCH-015-O1"
+     }
+    ],
+    "rationale": "Anterior epistaxis requires <span class='keyword-emphasis'>direct pressure</span>. Posterior bleeds risk aspiration. Stridor is a sign of impending airway closure. Anaphylaxis requires immediate <span class='keyword-emphasis'>IM epinephrine</span>.",
+    "incorrectRationale": "Tilting the head back for a nosebleed causes swallowing of blood and nausea.",
+    "trap": "Stridor is a code-level emergency. Do not delay by just charting it; prepare for intubation.",
+    "takeaway": "Stridor = Airway Obstruction = Emergency.",
+    "origin": {
+     "source": "pens/Health Restoration 1/HR1 exam 3- practice",
+     "sourceId": "100"
+    }
+   }
+  ],
+  "fill": [],
+  "numeric": []
+ },
+ "matching": {
+  "pairs": []
+ }
+}

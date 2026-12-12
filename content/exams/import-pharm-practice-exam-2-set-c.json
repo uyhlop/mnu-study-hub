@@ -1,0 +1,1620 @@
+{
+  "examId": "import-pharm-practice-exam-2-set-c",
+  "examName": "Exam 2 — Infectious & Hematologic (Set C)",
+  "targetQuestions": 100,
+  "year": 1,
+  "semester": "fall",
+  "course": "pharmacology",
+  "courseLabel": "Pharmacology",
+  "subject": "Pharmacology",
+  "sourceUrl": "https://codepen.io/Ray-Kosgei/pen/GgqxjVM",
+  "questions": [
+    {
+      "id": "pharm-practice-exam-2-set-c-q1",
+      "type": "mcq",
+      "category": "Infect",
+      "difficulty": "medium",
+      "stem": "Which characteristic is unique to Gram-Negative bacteria?",
+      "options": [
+        "Outer membrane (Lipopolysaccharide)",
+        "Produces spores",
+        "Stains purple",
+        "Thick peptidoglycan wall"
+      ],
+      "rationale": "==Gram-negatives have a thin wall but a protective outer membrane, making them harder to kill.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q2",
+      "type": "mcq",
+      "category": "Infect",
+      "difficulty": "medium",
+      "stem": "Gram-Positive bacteria stain which color?",
+      "options": [
+        "Red",
+        "Green",
+        "Purple",
+        "Pink"
+      ],
+      "rationale": "==Gram-positive bacteria hold the crystal violet stain.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q3",
+      "type": "mcq",
+      "category": "Infect",
+      "difficulty": "medium",
+      "stem": "E. Coli is an example of:",
+      "options": [
+        "Gram-Negative Rod",
+        "Acid-Fast Bacilli",
+        "Gram-Positive Cocci",
+        "Fungus"
+      ],
+      "rationale": "E. ==Coli is a classic Gram-Negative rod found in the gut.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q4",
+      "type": "mcq",
+      "category": "Infect",
+      "difficulty": "medium",
+      "stem": "Staphylococcus Aureus is classified as:",
+      "options": [
+        "Viral",
+        "Gram-Negative",
+        "Gram-Positive",
+        "Fungal"
+      ],
+      "rationale": "==Staph and Strep are the primary Gram-Positives.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q5",
+      "type": "mcq",
+      "category": "Infect",
+      "difficulty": "medium",
+      "stem": "Which antibiotic generation is best for Gram-Negative bacteria?",
+      "options": [
+        "Penicillin G",
+        "Vancomycin",
+        "1st Gen Cephalosporin",
+        "3rd/4th Gen Cephalosporin"
+      ],
+      "rationale": "==Later generation cephalosporins have better gram-negative coverage.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q6",
+      "type": "mcq",
+      "category": "Infect",
+      "difficulty": "medium",
+      "stem": "Pseudomonas is a difficult-to-treat:",
+      "options": [
+        "Virus",
+        "Yeast",
+        "Gram-Positive",
+        "Gram-Negative"
+      ],
+      "rationale": "==Pseudomonas is a hardy Gram-Negative often requiring Ciprofloxacin or Aminoglycosides.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q7",
+      "type": "mcq",
+      "category": "Infect",
+      "difficulty": "medium",
+      "stem": "Gram-Negative bacteria are generally harder to treat because:",
+      "options": [
+        "They grow slower",
+        "They are smaller",
+        "They have no cell wall",
+        "They have an outer membrane shield"
+      ],
+      "rationale": "==The outer membrane blocks many antibiotics from entering.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q8",
+      "type": "mcq",
+      "category": "Infect",
+      "difficulty": "medium",
+      "stem": "Which test identifies the organism causing an infection?",
+      "options": [
+        "Sed Rate",
+        "CBC",
+        "Culture and Sensitivity",
+        "CMP"
+      ],
+      "rationale": "==Culture identifies the bug==; Sensitivity identifies the drug.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q9",
+      "type": "mcq",
+      "category": "Infect",
+      "difficulty": "medium",
+      "stem": "A 'Broad Spectrum' antibiotic kills:",
+      "options": [
+        "Only Viruses",
+        "Only Gram-Negative",
+        "Only Gram-Positive",
+        "Both Gram-Positive and Negative"
+      ],
+      "rationale": "==Broad spectrum covers a wide variety of organisms.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q10",
+      "type": "mcq",
+      "category": "Infect",
+      "difficulty": "medium",
+      "stem": "Superinfections occur because antibiotics:",
+      "options": [
+        "Kill normal host flora",
+        "Increase immunity",
+        "Cause mutations",
+        "Are toxic"
+      ],
+      "rationale": "==Killing normal flora allows opportunists like Yeast or C.== Diff to overgrow.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q11",
+      "type": "mcq",
+      "category": "Infect",
+      "difficulty": "medium",
+      "stem": "Which is an example of a Superinfection?",
+      "options": [
+        "Strep Throat",
+        "Influenza",
+        "Appendicitis",
+        "Vaginal Candidiasis (Yeast)"
+      ],
+      "rationale": "==Yeast infections are common after antibiotics kill normal protective bacteria.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q12",
+      "type": "mcq",
+      "category": "Infect",
+      "difficulty": "medium",
+      "stem": "Prophylactic antibiotic therapy is used:",
+      "options": [
+        "To treat active infection",
+        "Before surgery to prevent infection",
+        "When the organism is unknown",
+        "For viral infections"
+      ],
+      "rationale": "==Prophylaxis = Prevention.==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q13",
+      "type": "mcq",
+      "category": "Infect",
+      "difficulty": "medium",
+      "stem": "Empiric therapy means:",
+      "options": [
+        "Treating based on lab results",
+        "Treating based on best guess before labs return",
+        "Treating to prevent",
+        "Treating viruses"
+      ],
+      "rationale": "==Empiric = Best guess based on symptoms.==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q14",
+      "type": "mcq",
+      "category": "Infect",
+      "difficulty": "medium",
+      "stem": "Definitive therapy means:",
+      "options": [
+        "Guessing",
+        "Prevention",
+        "Palliation",
+        "Treating based on culture results"
+      ],
+      "rationale": "==Definitive = You know exactly what the bug is.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q15",
+      "type": "mcq",
+      "category": "Infect",
+      "difficulty": "medium",
+      "stem": "Which requires oxygen to survive?",
+      "options": [
+        "Viruses",
+        "Aerobic bacteria",
+        "Anaerobic bacteria",
+        "Prions"
+      ],
+      "rationale": "==Aerobic = Needs oxygen.==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q16",
+      "type": "mcq",
+      "category": "Infect",
+      "difficulty": "medium",
+      "stem": "Tetracyclines are contraindicated in children under 8 because:",
+      "options": [
+        "They discolor developing teeth",
+        "They cause seizures",
+        "They cause deafness",
+        "They stunt growth"
+      ],
+      "rationale": "==Tetracyclines bind calcium in teeth, causing permanent gray/brown stains.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q17",
+      "type": "mcq",
+      "category": "Infect",
+      "difficulty": "medium",
+      "stem": "Which food interferes with Tetracycline absorption?",
+      "options": [
+        "Meat",
+        "Fruit",
+        "Bread",
+        "Dairy/Milk"
+      ],
+      "rationale": "==Calcium in dairy binds to Tetracycline, preventing absorption.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q18",
+      "type": "mcq",
+      "category": "Infect",
+      "difficulty": "medium",
+      "stem": "A patient on Ciprofloxacin reports heel pain. The nurse suspects:",
+      "options": [
+        "Arthritis",
+        "Tendonitis/Rupture",
+        "DVT",
+        "Gout"
+      ],
+      "rationale": "Black Box Warning: ==Fluoroquinolones cause tendon rupture.==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q19",
+      "type": "sata",
+      "category": "Infect",
+      "difficulty": "medium",
+      "stem": "Aminoglycosides (Gentamicin) cause which toxicities? (Select All)",
+      "options": [
+        "Nephrotoxicity (Kidneys)",
+        "Cardiotoxicity",
+        "Hepatotoxicity",
+        "Ototoxicity (Ears)"
+      ],
+      "rationale": "==Major risks: Hearing loss and Kidney damage.==",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        3
+      ]
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q20",
+      "type": "mcq",
+      "category": "Infect",
+      "difficulty": "medium",
+      "stem": "To monitor for Nephrotoxicity, the nurse checks:",
+      "options": [
+        "Amylase",
+        "ALT/AST",
+        "Hemoglobin",
+        "BUN and Creatinine"
+      ],
+      "rationale": "==BUN/Creatinine indicate kidney function.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q21",
+      "type": "mcq",
+      "category": "Infect",
+      "difficulty": "medium",
+      "stem": "Red Man Syndrome is a side effect of:",
+      "options": [
+        "Vancomycin",
+        "Gentamicin",
+        "Penicillin",
+        "Cipro"
+      ],
+      "rationale": "==Caused by rapid infusion of Vancomycin.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q22",
+      "type": "mcq",
+      "category": "Infect",
+      "difficulty": "medium",
+      "stem": "How can Red Man Syndrome be prevented?",
+      "options": [
+        "Give with food",
+        "Slow the infusion rate (>60 mins)",
+        "Give Vitamin K",
+        "Stop the drug forever"
+      ],
+      "rationale": "==Slowing the infusion prevents the histamine release.==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q23",
+      "type": "mcq",
+      "category": "Infect",
+      "difficulty": "medium",
+      "stem": "Patients on Sulfonamides (Bactrim) must:",
+      "options": [
+        "Avoid sunlight",
+        "Take with milk",
+        "Limit fluid intake",
+        "Drink 2-3L of water daily"
+      ],
+      "rationale": "==Hydration prevents Crystalluria (kidney stones).==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q24",
+      "type": "mcq",
+      "category": "Infect",
+      "difficulty": "medium",
+      "stem": "A major adverse effect of Macrolides (Azithromycin) is:",
+      "options": [
+        "QT Prolongation",
+        "Red man syndrome",
+        "Tendon rupture",
+        "Nephrotoxicity"
+      ],
+      "rationale": "==Can cause fatal heart dysrhythmias.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q25",
+      "type": "mcq",
+      "category": "Infect",
+      "difficulty": "medium",
+      "stem": "Which antibiotic class has a cross-sensitivity with Penicillins?",
+      "options": [
+        "Cephalosporins",
+        "Aminoglycosides",
+        "Macrolides",
+        "Tetracyclines"
+      ],
+      "rationale": "==If allergic to Penicillin, there's a risk with Cephalosporins (Beta-lactams).==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q26",
+      "type": "mcq",
+      "category": "Infect",
+      "difficulty": "medium",
+      "stem": "Metronidazole (Flagyl) interaction with alcohol causes:",
+      "options": [
+        "Sleepiness",
+        "Severe vomiting (Disulfiram reaction)",
+        "Euphoria",
+        "Rash"
+      ],
+      "rationale": "==Violent illness occurs if alcohol is consumed.==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q27",
+      "type": "mcq",
+      "category": "Infect",
+      "difficulty": "medium",
+      "stem": "Peak and Trough levels are monitored for:",
+      "options": [
+        "Amoxicillin",
+        "Gentamicin & Vancomycin",
+        "Azithromycin",
+        "Cipro"
+      ],
+      "rationale": "==Drugs with narrow therapeutic windows need level monitoring.==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q28",
+      "type": "mcq",
+      "category": "Infect",
+      "difficulty": "medium",
+      "stem": "Vancomycin is the drug of choice for:",
+      "options": [
+        "MRSA",
+        "Yeast",
+        "Strep throat",
+        "Flu"
+      ],
+      "rationale": "==MRSA is resistant to many drugs==; Vanco is the standard.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q29",
+      "type": "mcq",
+      "category": "Infect",
+      "difficulty": "medium",
+      "stem": "Oral Vancomycin is used specifically for:",
+      "options": [
+        "C. Difficile",
+        "MRSA bacteremia",
+        "UTI",
+        "Pneumonia"
+      ],
+      "rationale": "==Oral Vanco stays in the gut to kill C.== Diff.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q30",
+      "type": "sata",
+      "category": "Infect",
+      "difficulty": "medium",
+      "stem": "Photosensitivity is a side effect of: (Select All)",
+      "options": [
+        "Fluoroquinolones",
+        "Penicillins",
+        "Sulfonamides",
+        "Tetracyclines"
+      ],
+      "rationale": "==Doxy, Cipro, and Bactrim all cause sun sensitivity.==",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q31",
+      "type": "mcq",
+      "category": "Infect",
+      "difficulty": "medium",
+      "stem": "Which antibiotic is safe for pregnancy?",
+      "options": [
+        "Penicillin/Amoxicillin",
+        "Ciprofloxacin",
+        "Tetracycline",
+        "Gentamicin"
+      ],
+      "rationale": "==Penicillins are generally Category B (Safe).==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q32",
+      "type": "mcq",
+      "category": "Infect",
+      "difficulty": "medium",
+      "stem": "Penicillin allergy commonly presents as:",
+      "options": [
+        "Tendon pain",
+        "Urticaria (Hives)/Rash",
+        "Hearing loss",
+        "Kidney failure"
+      ],
+      "rationale": "==Hypersensitivity rash/anaphylaxis is the main risk.==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q33",
+      "type": "mcq",
+      "category": "Infect",
+      "difficulty": "medium",
+      "stem": "Clindamycin is associated with high risk of:",
+      "options": [
+        "Ototoxicity",
+        "C. Difficile infection",
+        "Red man syndrome",
+        "Tendon rupture"
+      ],
+      "rationale": "==Clindamycin is a strong inducer of C.== Diff.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q34",
+      "type": "mcq",
+      "category": "Infect",
+      "difficulty": "medium",
+      "stem": "Linezolid is used for:",
+      "options": [
+        "Viral infections",
+        "VRE and MRSA",
+        "Fungal infections",
+        "Mild UTI"
+      ],
+      "rationale": "==Reserve antibiotic for resistant bugs like VRE.==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q35",
+      "type": "mcq",
+      "category": "Infect",
+      "difficulty": "medium",
+      "stem": "Which drug causes discoloration of urine/sweat?",
+      "options": [
+        "INH",
+        "Rifampin",
+        "Pyrazinamide",
+        "Ethambutol"
+      ],
+      "rationale": "==Rifampin turns fluids orange/red.==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q36",
+      "type": "mcq",
+      "category": "Infect",
+      "difficulty": "medium",
+      "stem": "Ethambutol (TB drug) adverse effect:",
+      "options": [
+        "Ototoxicity",
+        "Optic Neuritis (Vision changes)",
+        "Neuropathy",
+        "Orange urine"
+      ],
+      "rationale": "==E for Eye.== Monitor visual acuity.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q37",
+      "type": "mcq",
+      "category": "Infect",
+      "difficulty": "medium",
+      "stem": "Isoniazid (INH) causes neuropathy due to depletion of:",
+      "options": [
+        "Vitamin C",
+        "Vitamin B12",
+        "Iron",
+        "Vitamin B6 (Pyridoxine)"
+      ],
+      "rationale": "==B6 supplements are required with INH.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q38",
+      "type": "mcq",
+      "category": "Infect",
+      "difficulty": "medium",
+      "stem": "Rifampin is hepatotoxic. The nurse monitors:",
+      "options": [
+        "ALT/AST & Jaundice",
+        "CPK",
+        "BUN/Cr",
+        "Uric Acid"
+      ],
+      "rationale": "==Liver enzymes must be watched.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q39",
+      "type": "mcq",
+      "category": "Infect",
+      "difficulty": "medium",
+      "stem": "TB treatment requires:",
+      "options": [
+        "Antivirals",
+        "1 antibiotic for 10 days",
+        "Multi-drug therapy for 6-12 months",
+        "Surgery"
+      ],
+      "rationale": "==Long term multi-drug therapy prevents resistance.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q40",
+      "type": "mcq",
+      "category": "Infect",
+      "difficulty": "medium",
+      "stem": "Acyclovir is used for:",
+      "options": [
+        "Flu",
+        "Herpes Simplex/Zoster",
+        "Hepatitis",
+        "HIV"
+      ],
+      "rationale": "==Standard antiviral for HSV/VZV.==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q41",
+      "type": "mcq",
+      "category": "Hema",
+      "difficulty": "medium",
+      "stem": "Heparin works by:",
+      "options": [
+        "Activating Antithrombin III",
+        "Breaking down fibrin",
+        "Inhibiting Vitamin K",
+        "Blocking ADP"
+      ],
+      "rationale": "==It indirectly inhibits thrombin via Antithrombin III.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q42",
+      "type": "mcq",
+      "category": "Hema",
+      "difficulty": "medium",
+      "stem": "Warfarin works by:",
+      "options": [
+        "Inhibiting platelets",
+        "Dissolving clots",
+        "Inhibiting Vitamin K synthesis",
+        "activating Antithrombin"
+      ],
+      "rationale": "==It blocks Vit K dependent factors (II, VII, IX, X).==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q43",
+      "type": "mcq",
+      "category": "Hema",
+      "difficulty": "medium",
+      "stem": "Therapeutic aPTT for Heparin:",
+      "options": [
+        "60-80s (1.5-2x normal)",
+        "20-30s",
+        "10-12s",
+        "100-120s"
+      ],
+      "rationale": "==Normal is 30-40s.== Therapeutic is 1.5-2x that.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q44",
+      "type": "mcq",
+      "category": "Hema",
+      "difficulty": "medium",
+      "stem": "Therapeutic INR for Warfarin (DVT/Afib):",
+      "options": [
+        "3.5-4.5",
+        "2.0-3.0",
+        "0.8-1.2",
+        "5.0+"
+      ],
+      "rationale": "==Standard therapeutic range is 2-3.==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q45",
+      "type": "mcq",
+      "category": "Hema",
+      "difficulty": "medium",
+      "stem": "Antidote for Heparin:",
+      "options": [
+        "Flumazenil",
+        "Vitamin K",
+        "Protamine Sulfate",
+        "Aminocaproic Acid"
+      ],
+      "rationale": "==Protamine binds and neutralizes Heparin.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q46",
+      "type": "mcq",
+      "category": "Hema",
+      "difficulty": "medium",
+      "stem": "Antidote for Warfarin:",
+      "options": [
+        "Vitamin K (Phytonadione)",
+        "FFP",
+        "Protamine Sulfate",
+        "Calcium"
+      ],
+      "rationale": "==Vit K reverses Warfarin.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q47",
+      "type": "mcq",
+      "category": "Hema",
+      "difficulty": "medium",
+      "stem": "Enoxaparin (Lovenox) is given via:",
+      "options": [
+        "Subcutaneous",
+        "Oral",
+        "IM",
+        "IV"
+      ],
+      "rationale": "==Deep SQ in the 'love handles'.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q48",
+      "type": "mcq",
+      "category": "Hema",
+      "difficulty": "medium",
+      "stem": "Do not expel the air bubble in Lovenox because:",
+      "options": [
+        "It prevents pain",
+        "It adds volume",
+        "It is oxygen",
+        "It seals the medication in"
+      ],
+      "rationale": "==The air lock prevents medication from leaking out.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q49",
+      "type": "mcq",
+      "category": "Hema",
+      "difficulty": "medium",
+      "stem": "HIT (Heparin Induced Thrombocytopenia) is suspected if:",
+      "options": [
+        "Platelets drop <50%",
+        "Hgb drops",
+        "BP drops",
+        "INR increases"
+      ],
+      "rationale": "==A 50% drop in platelets indicates HIT.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q50",
+      "type": "mcq",
+      "category": "Hema",
+      "difficulty": "medium",
+      "stem": "Alteplase (tPA) is a:",
+      "options": [
+        "Antifibrinolytic",
+        "Anticoagulant",
+        "Antiplatelet",
+        "Thrombolytic"
+      ],
+      "rationale": "==It lyses (breaks) the clot.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q51",
+      "type": "mcq",
+      "category": "Hema",
+      "difficulty": "medium",
+      "stem": "Contraindication for tPA:",
+      "options": [
+        "Ischemic stroke",
+        "Active Hemorrhage/Recent Surgery",
+        "High Cholesterol",
+        "Diabetes"
+      ],
+      "rationale": "==Bleeding risk is too high.==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q52",
+      "type": "mcq",
+      "category": "Hema",
+      "difficulty": "medium",
+      "stem": "Aminocaproic Acid (Amicar) is used to:",
+      "options": [
+        "Dissolve clots",
+        "Lower BP",
+        "Thin blood",
+        "Stop bleeding (promote clotting)"
+      ],
+      "rationale": "==It inhibits fibrinolysis (stops clot breakdown).==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q53",
+      "type": "mcq",
+      "category": "Hema",
+      "difficulty": "medium",
+      "stem": "Clopidogrel (Plavix) is an:",
+      "options": [
+        "Antibiotic",
+        "Antiplatelet (ADP Inhibitor)",
+        "Thrombolytic",
+        "Anticoagulant"
+      ],
+      "rationale": "==Prevents platelet aggregation.==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q54",
+      "type": "mcq",
+      "category": "Hema",
+      "difficulty": "medium",
+      "stem": "Aspirin prevents clots by:",
+      "options": [
+        "Inhibiting Vitamin K",
+        "Dissolving fibrin",
+        "Inhibiting Thromboxane A2",
+        "Inhibiting Factor Xa"
+      ],
+      "rationale": "==Makes platelets less sticky.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q55",
+      "type": "mcq",
+      "category": "Hema",
+      "difficulty": "medium",
+      "stem": "Rivaroxaban (Xarelto) inhibits:",
+      "options": [
+        "Vitamin K",
+        "Thrombin",
+        "Platelets",
+        "Factor Xa"
+      ],
+      "rationale": "==Direct Factor Xa inhibitor.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q56",
+      "type": "mcq",
+      "category": "Hema",
+      "difficulty": "medium",
+      "stem": "Dabigatran (Pradaxa) inhibits:",
+      "options": [
+        "Thrombin (Directly)",
+        "Platelets",
+        "Factor Xa",
+        "Vitamin K"
+      ],
+      "rationale": "==Direct Thrombin Inhibitor.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q57",
+      "type": "mcq",
+      "category": "Hema",
+      "difficulty": "medium",
+      "stem": "Does Rivaroxaban require INR monitoring?",
+      "options": [
+        "Yes",
+        "No",
+        "Only weekly",
+        "Only monthly"
+      ],
+      "rationale": "==No monitoring needed (unlike Warfarin).==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q58",
+      "type": "mcq",
+      "category": "Hema",
+      "difficulty": "medium",
+      "stem": "Bridge therapy refers to:",
+      "options": [
+        "Using Aspirin with Plavix",
+        "Stopping meds",
+        "Using Heparin until Warfarin takes effect",
+        "Surgery"
+      ],
+      "rationale": "==Heparin covers the gap because Warfarin takes days to work.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q59",
+      "type": "mcq",
+      "category": "Hema",
+      "difficulty": "medium",
+      "stem": "Warfarin is Pregnancy Category:",
+      "options": [
+        "X",
+        "C",
+        "B",
+        "A"
+      ],
+      "rationale": "==Teratogenic.== Contraindicated.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q60",
+      "type": "mcq",
+      "category": "Hema",
+      "difficulty": "medium",
+      "stem": "Which herbal supplement increases bleeding with Warfarin?",
+      "options": [
+        "Zinc",
+        "Iron",
+        "Vitamin C",
+        "Garlic/Gingko/Ginger"
+      ],
+      "rationale": "==The 3 G's increase bleeding risk.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q61",
+      "type": "mcq",
+      "category": "Hema",
+      "difficulty": "medium",
+      "stem": "Black tarry stool indicates:",
+      "options": [
+        "Neither",
+        "Both A and B",
+        "GI Bleed",
+        "Iron supplements"
+      ],
+      "rationale": "==Iron causes black stool, but melena (bleed) looks similar.== Context matters.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q62",
+      "type": "mcq",
+      "category": "Hema",
+      "difficulty": "medium",
+      "stem": "Thrombus formation in a vein is called:",
+      "options": [
+        "MI",
+        "DVT",
+        "Stroke",
+        "PE"
+      ],
+      "rationale": "==Deep Vein Thrombosis.==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q63",
+      "type": "mcq",
+      "category": "Hema",
+      "difficulty": "medium",
+      "stem": "If a DVT breaks off and travels to the lung, it is a:",
+      "options": [
+        "PE (Pulmonary Embolism)",
+        "Aneurysm",
+        "MI",
+        "Stroke"
+      ],
+      "rationale": "==Embolus in lung.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q64",
+      "type": "mcq",
+      "category": "Hema",
+      "difficulty": "medium",
+      "stem": "Normal Platelet count:",
+      "options": [
+        "5-10k",
+        "1 million",
+        "50-100k",
+        "150-400k"
+      ],
+      "rationale": "==150,000 - 400,000.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q65",
+      "type": "mcq",
+      "category": "Hema",
+      "difficulty": "medium",
+      "stem": "Sign of internal bleeding:",
+      "options": [
+        "Tachycardia & Hypotension",
+        "Flushing",
+        "Hypertension",
+        "Bradycardia"
+      ],
+      "rationale": "==Low BP and high HR indicate volume loss.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q66",
+      "type": "mcq",
+      "category": "Lipid",
+      "difficulty": "medium",
+      "stem": "Primary adverse effect of Statins (Atorvastatin):",
+      "options": [
+        "Hypertension",
+        "Cough",
+        "Rhabdomyolysis (Muscle pain)",
+        "Sedation"
+      ],
+      "rationale": "==Muscle breakdown is the big risk.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q67",
+      "type": "mcq",
+      "category": "Lipid",
+      "difficulty": "medium",
+      "stem": "Statins also require monitoring of:",
+      "options": [
+        "Kidney function",
+        "Hearing",
+        "Vision",
+        "Liver Enzymes (LFTs)"
+      ],
+      "rationale": "==Hepatotoxic.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q68",
+      "type": "mcq",
+      "category": "Lipid",
+      "difficulty": "medium",
+      "stem": "When should Statins be taken?",
+      "options": [
+        "Morning",
+        "Evening/Bedtime",
+        "With Lunch",
+        "Anytime"
+      ],
+      "rationale": "==Cholesterol synthesis peaks at night.==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q69",
+      "type": "mcq",
+      "category": "Lipid",
+      "difficulty": "medium",
+      "stem": "Fibrates (Gemfibrozil) are best for lowering:",
+      "options": [
+        "Triglycerides",
+        "LDL",
+        "HDL",
+        "Blood sugar"
+      ],
+      "rationale": "==Triglyceride specialists.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q70",
+      "type": "mcq",
+      "category": "Lipid",
+      "difficulty": "medium",
+      "stem": "Adverse effect of Fibrates:",
+      "options": [
+        "Gallstones",
+        "Cough",
+        "Gout",
+        "Anemia"
+      ],
+      "rationale": "==Increases biliary cholesterol excretion.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q71",
+      "type": "mcq",
+      "category": "Lipid",
+      "difficulty": "medium",
+      "stem": "Interaction warning: Fibrates + Statins = ?",
+      "options": [
+        "Stroke",
+        "Severe Rhabdomyolysis",
+        "Bleeding",
+        "Liver failure"
+      ],
+      "rationale": "==Doubles the muscle toxicity risk.==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q72",
+      "type": "mcq",
+      "category": "Lipid",
+      "difficulty": "medium",
+      "stem": "Bile Acid Sequestrants (Cholestyramine) side effect:",
+      "options": [
+        "Constipation/GI Bloating",
+        "Rash",
+        "Diarrhea",
+        "Headache"
+      ],
+      "rationale": "==Works in the gut, causes GI backing up.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q73",
+      "type": "mcq",
+      "category": "Lipid",
+      "difficulty": "medium",
+      "stem": "Nursing instruction for Bile Acid Sequestrants:",
+      "options": [
+        "Take with all other meds",
+        "Do not mix with water",
+        "Take 1hr before or 4hr after other meds",
+        "Take on empty stomach"
+      ],
+      "rationale": "==They bind other drugs.== Space them out.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q74",
+      "type": "mcq",
+      "category": "Lipid",
+      "difficulty": "medium",
+      "stem": "Niacin causes:",
+      "options": [
+        "Chills",
+        "Constipation",
+        "Flushing/Hot flashes",
+        "Drowsiness"
+      ],
+      "rationale": "==Cutaneous flushing is common.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q75",
+      "type": "mcq",
+      "category": "Lipid",
+      "difficulty": "medium",
+      "stem": "How to reduce Niacin flushing?",
+      "options": [
+        "Take with water",
+        "Take Aspirin 30 min before",
+        "Take on empty stomach",
+        "Exercise"
+      ],
+      "rationale": "==Aspirin blocks the prostaglandin release.==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q76",
+      "type": "mcq",
+      "category": "Lipid",
+      "difficulty": "medium",
+      "stem": "Ezetimibe works by:",
+      "options": [
+        "Binding bile",
+        "Breaking down fat",
+        "Blocking cholesterol absorption in small intestine",
+        "Blocking liver synthesis"
+      ],
+      "rationale": "==Inhibits absorption.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q77",
+      "type": "mcq",
+      "category": "Misc",
+      "difficulty": "medium",
+      "stem": "Oral Iron is best absorbed with:",
+      "options": [
+        "Vitamin C (Orange Juice)",
+        "Antacids",
+        "Tea",
+        "Milk"
+      ],
+      "rationale": "==Acidic environment helps.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q78",
+      "type": "mcq",
+      "category": "Misc",
+      "difficulty": "medium",
+      "stem": "Liquid Iron instruction:",
+      "options": [
+        "Gargle",
+        "Mix with milk",
+        "Use a straw",
+        "Take with antacid"
+      ],
+      "rationale": "==Stains teeth.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q79",
+      "type": "mcq",
+      "category": "Misc",
+      "difficulty": "medium",
+      "stem": "Side effect of Iron:",
+      "options": [
+        "Black/Green Stool",
+        "White stool",
+        "Diarrhea",
+        "Red urine"
+      ],
+      "rationale": "==Harmless discoloration.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q80",
+      "type": "mcq",
+      "category": "Misc",
+      "difficulty": "medium",
+      "stem": "Epoetin Alfa treats:",
+      "options": [
+        "Infection",
+        "Thrombocytopenia",
+        "Anemia (Chronic Kidney Disease)",
+        "Leukemia"
+      ],
+      "rationale": "==Stimulates RBCs.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q81",
+      "type": "mcq",
+      "category": "Misc",
+      "difficulty": "medium",
+      "stem": "Monitor what before giving Epogen?",
+      "options": [
+        "Blood Pressure",
+        "Urine output",
+        "Weight",
+        "Temperature"
+      ],
+      "rationale": "==Can cause severe Hypertension.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q82",
+      "type": "mcq",
+      "category": "Misc",
+      "difficulty": "medium",
+      "stem": "Epogen carries a risk of:",
+      "options": [
+        "Bleeding",
+        "Liver failure",
+        "Thromboembolic events (Clots)",
+        "Infection"
+      ],
+      "rationale": "==Thickens blood (high Hgb) -> Clot risk.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q83",
+      "type": "mcq",
+      "category": "Misc",
+      "difficulty": "medium",
+      "stem": "Iron toxicity in children is:",
+      "options": [
+        "Mild",
+        "Impossible",
+        "Fatal",
+        "Rare"
+      ],
+      "rationale": "==Leading cause of poisoning death.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q84",
+      "type": "mcq",
+      "category": "Misc",
+      "difficulty": "medium",
+      "stem": "Good source of dietary iron:",
+      "options": [
+        "Apples",
+        "Cheese",
+        "Milk",
+        "Red meat"
+      ],
+      "rationale": "==Heme iron.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q85",
+      "type": "mcq",
+      "category": "Misc",
+      "difficulty": "medium",
+      "stem": "Pernicious anemia requires:",
+      "options": [
+        "Vitamin B12",
+        "Iron",
+        "Vitamin C",
+        "Folic Acid"
+      ],
+      "rationale": "==Lack of intrinsic factor = Needs B12.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q86",
+      "type": "mcq",
+      "category": "Misc",
+      "difficulty": "medium",
+      "stem": "Amphotericin B is for:",
+      "options": [
+        "Viral infections",
+        "Bacteria",
+        "Severe Systemic Fungal Infections",
+        "Mild thrush"
+      ],
+      "rationale": "==Heavy hitter for systemic fungus.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q87",
+      "type": "mcq",
+      "category": "Misc",
+      "difficulty": "medium",
+      "stem": "Pre-medicate Amphotericin B with:",
+      "options": [
+        "Nothing",
+        "Antibiotics",
+        "Acetaminophen, Diphenhydramine, Corticosteroids",
+        "Aspirin"
+      ],
+      "rationale": "==To prevent 'Shake and Bake' reaction.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q88",
+      "type": "mcq",
+      "category": "Misc",
+      "difficulty": "medium",
+      "stem": "Amphotericin B is toxic to:",
+      "options": [
+        "Kidneys (Nephrotoxic)",
+        "Lungs",
+        "Liver",
+        "Heart"
+      ],
+      "rationale": "==Almost all patients get some renal damage.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q89",
+      "type": "mcq",
+      "category": "Misc",
+      "difficulty": "medium",
+      "stem": "Nystatin for oral thrush:",
+      "options": [
+        "Inject",
+        "Swallow immediately",
+        "Swish and Swallow",
+        "Apply to arm"
+      ],
+      "rationale": "==Topical contact is needed.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q90",
+      "type": "mcq",
+      "category": "Misc",
+      "difficulty": "medium",
+      "stem": "Fluconazole (Diflucan) is commonly used for:",
+      "options": [
+        "Vaginal Yeast Infections",
+        "TB",
+        "Flu",
+        "MRSA"
+      ],
+      "rationale": "==Oral antifungal.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q91",
+      "type": "mcq",
+      "category": "Misc",
+      "difficulty": "medium",
+      "stem": "Acyclovir side effect (IV):",
+      "options": [
+        "Bone marrow suppression",
+        "Heart failure",
+        "Crystalluria/Nephrotoxicity",
+        "Liver failure"
+      ],
+      "rationale": "==Hydrate to prevent kidney crystals.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q92",
+      "type": "mcq",
+      "category": "Misc",
+      "difficulty": "medium",
+      "stem": "Oseltamivir (Tamiflu) works best if started:",
+      "options": [
+        "Before symptoms",
+        "Anytime",
+        "After 1 week",
+        "Within 48 hours of symptoms"
+      ],
+      "rationale": "==Viral replication window.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q93",
+      "type": "mcq",
+      "category": "Misc",
+      "difficulty": "medium",
+      "stem": "HAART therapy for HIV involves:",
+      "options": [
+        "Radiation",
+        "One drug",
+        "Multiple drugs to prevent resistance",
+        "Antibiotics"
+      ],
+      "rationale": "==Cocktail approach.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q94",
+      "type": "mcq",
+      "category": "Misc",
+      "difficulty": "medium",
+      "stem": "Goal of HIV therapy:",
+      "options": [
+        "Cure",
+        "Kill CD4 cells",
+        "Prevent sleep",
+        "Undetectable viral load"
+      ],
+      "rationale": "==Suppression.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q95",
+      "type": "mcq",
+      "category": "Misc",
+      "difficulty": "medium",
+      "stem": "Isoniazid (INH) + Alcohol = ?",
+      "options": [
+        "Stroke",
+        "Liver Damage",
+        "Kidney Damage",
+        "Heart attack"
+      ],
+      "rationale": "==Both are hepatotoxic.==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q96",
+      "type": "mcq",
+      "category": "Misc",
+      "difficulty": "medium",
+      "stem": "Patient on Rifampin asks about contact lenses:",
+      "options": [
+        "Wear them freely",
+        "Clean with bleach",
+        "Only wear at night",
+        "Do not wear them (will stain orange)"
+      ],
+      "rationale": "==Stains soft lenses permanently.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q97",
+      "type": "mcq",
+      "category": "Misc",
+      "difficulty": "medium",
+      "stem": "TB drug therapy duration:",
+      "options": [
+        "10 days",
+        "Life",
+        "2 weeks",
+        "6-12 Months"
+      ],
+      "rationale": "==Long course required.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q98",
+      "type": "mcq",
+      "category": "Misc",
+      "difficulty": "medium",
+      "stem": "Which is a 'First Line' TB drug?",
+      "options": [
+        "Gentamicin",
+        "Isoniazid",
+        "Cipro",
+        "Vancomycin"
+      ],
+      "rationale": "==INH, Rifampin, Pyrazinamide, Ethambutol.==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q99",
+      "type": "mcq",
+      "category": "Misc",
+      "difficulty": "medium",
+      "stem": "Varicella Zoster Virus causes:",
+      "options": [
+        "Chickenpox/Shingles",
+        "Warts",
+        "Cold sores",
+        "Flu"
+      ],
+      "rationale": "==VZV.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-exam-2-set-c-q100",
+      "type": "mcq",
+      "category": "Misc",
+      "difficulty": "medium",
+      "stem": "Herpes Simplex Virus 1 (HSV-1) usually causes:",
+      "options": [
+        "Shingles",
+        "Chickenpox",
+        "Oral cold sores",
+        "Genital sores"
+      ],
+      "rationale": "==HSV-1 = Oral, HSV-2 = Genital (mostly).==",
+      "source": "author-original",
+      "correctIndex": 2
+    }
+  ]
+}

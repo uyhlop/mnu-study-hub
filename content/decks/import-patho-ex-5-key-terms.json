@@ -1,0 +1,1586 @@
+{
+  "year": 1,
+  "semester": "fall",
+  "course": "pathophysiology",
+  "courseLabel": "Pathophysiology",
+  "subject": "Pathophysiology",
+  "title": "Exam 5 — Key Terms (Diabetes, Ventilation, Perfusion)",
+  "sourceUrl": "https://codepen.io/Ray-Kosgei/pen/MYyYGBj",
+  "cards": [
+    {
+      "term": "Insulin",
+      "definition": "A hormone produced by pancreatic beta cells that lowers blood glucose by facilitating cellular glucose uptake and storage.",
+      "category": "diabetes_basics",
+      "tip": "**Clinical Tie-in:** This hormone is deficient in **Type 1 DM** and ineffective in **Type 2 DM**. **Differentiate from:** **Glucagon**, which *raises* blood sugar.",
+      "source": "author-original"
+    },
+    {
+      "term": "Glucagon",
+      "definition": "A hormone produced by pancreatic alpha cells that raises blood glucose by promoting glycogen breakdown and glucose production in the liver.",
+      "category": "diabetes_basics",
+      "tip": "**Clinical Tie-in:** This hormone's action is opposite to insulin. Unopposed action contributes to **DKA**. **Differentiate from:** **Insulin**, which *lowers* blood sugar.",
+      "source": "author-original"
+    },
+    {
+      "term": "Alpha Cells",
+      "definition": "Pancreatic cells located in the islets of Langerhans that produce and secrete glucagon to raise blood glucose levels.",
+      "category": "diabetes_basics",
+      "tip": "**Clinical Tie-in:** These cells work opposite to **Beta Cells**. They release glucagon when glucose is low. **Differentiate from: Beta Cells** which secrete insulin.",
+      "source": "author-original"
+    },
+    {
+      "term": "Beta Cells",
+      "definition": "Pancreatic cells in the islets of Langerhans that produce and secrete insulin to lower blood glucose levels.",
+      "category": "diabetes_basics",
+      "tip": "**Clinical Tie-in:** These are destroyed in **Type 1 DM** and dysfunctional in **Type 2 DM**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Delta Cells",
+      "definition": "Pancreatic cells in the islets of Langerhans that produce somatostatin, which inhibits both insulin and glucagon secretion.",
+      "category": "diabetes_basics",
+      "tip": "**Clinical Tie-in:** These cells help regulate the balance between alpha and beta cells. They essentially act as the 'off switch' for both primary hormones.",
+      "source": "author-original"
+    },
+    {
+      "term": "Endocrine Pancreas",
+      "definition": "The portion of the pancreas containing the islets of Langerhans that secretes hormones directly into the bloodstream.",
+      "category": "diabetes_basics",
+      "tip": "**Med Term:** `Endo-` (within) + `-crine` (to secrete). **Clinical Tie-in:** Dysfunction here causes **Diabetes Mellitus**. **Differentiate from:** **Exocrine Pancreas**, which secretes digestive enzymes into ducts.",
+      "source": "author-original"
+    },
+    {
+      "term": "Exocrine Pancreas",
+      "definition": "The portion of the pancreas that produces digestive enzymes and bicarbonate, secreted through ducts into the small intestine.",
+      "category": "diabetes_basics",
+      "tip": "**Med Term:** `Exo-` (outside) + `-crine` (to secrete). **Differentiate from:** **Endocrine Pancreas**, which secretes hormones for blood sugar.",
+      "source": "author-original"
+    },
+    {
+      "term": "Type 1 Diabetes Mellitus (T1DM)",
+      "definition": "A chronic metabolic disorder characterized by absolute insulin deficiency.",
+      "category": "diabetes_basics",
+      "tip": "**Clinical Tie-in:** Requires exogenous **Insulin**. Most prone to **Diabetic Ketoacidosis (DKA)**. **Differentiate from:** **Type 2 DM**, which is about *insulin resistance* (a relative deficiency).",
+      "source": "author-original"
+    },
+    {
+      "term": "Type 2 Diabetes Mellitus (T2DM)",
+      "definition": "A chronic metabolic disorder characterized by insulin resistance and relative insulin deficiency, often associated with obesity.",
+      "category": "diabetes_basics",
+      "tip": "**Clinical Tie-in:** Most prone to **Hyperglycemic Hyperosmolar Nonketotic Syndrome (HHNK)**. **Differentiate from:** **Type 1 DM**, which is about *beta cell destruction* (an absolute deficiency).",
+      "source": "author-original"
+    },
+    {
+      "term": "Gestational Diabetes Mellitus (GDM)",
+      "definition": "Glucose intolerance that develops or is first recognized during pregnancy, typically in the second or third trimester.",
+      "category": "diabetes_basics",
+      "tip": "**Clinical Tie-in:** Caused by placental hormones that induce **Insulin Resistance**. **Differentiate from: Type 1/2 DM** by the onset (during pregnancy) and potential resolution after birth.",
+      "source": "author-original"
+    },
+    {
+      "term": "Insulin Resistance",
+      "definition": "A condition in which cells fail to respond normally to insulin, requiring higher insulin levels to achieve glucose uptake.",
+      "category": "diabetes_basics",
+      "tip": "**Clinical Tie-in:** This is the primary defect in **Type 2 DM** and **Metabolic Syndrome**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Hyperinsulinemia",
+      "definition": "Abnormally high levels of insulin in the blood.",
+      "category": "diabetes_basics",
+      "tip": "**Med Term:** `Hyper-` (high) + `insulin` + `-emia` (in the blood). **Clinical Tie-in:** This is the compensatory phase in early **Type 2 DM** as the **Beta Cells** try to overcome **Insulin Resistance**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Metabolic Syndrome",
+      "definition": "A cluster of conditions including insulin resistance, hypertension, dyslipidemia, and central obesity that increase cardiovascular disease risk.",
+      "category": "diabetes_basics",
+      "tip": "**Clinical Tie-in:** This precursor syndrome often leads to **Type 2 DM**. Its components accelerate **Macrovascular Diseases**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Polydipsia",
+      "definition": "Excessive thirst and fluid intake.",
+      "category": "diabetes_basics",
+      "tip": "**Med Term:** `Poly-` (many) + `-dipsia` (thirst). **Clinical Tie-in:** One of the classic '3 Ps' symptoms of **Hyperglycemia**; it results from dehydration caused by **Polyuria**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Polyphagia",
+      "definition": "Excessive hunger and food intake despite adequate caloric consumption.",
+      "category": "diabetes_basics",
+      "tip": "**Med Term:** `Poly-` (many) + `-phagia` (to eat). **Clinical Tie-in:** One of the classic '3 Ps' symptoms of **Hyperglycemia**; it results from cellular starvation because glucose cannot enter the cells.",
+      "source": "author-original"
+    },
+    {
+      "term": "Polyuria",
+      "definition": "Excessive production and passage of urine.",
+      "category": "diabetes_basics",
+      "tip": "**Med Term:** `Poly-` (many) + `-uria` (urine). **Clinical Tie-in:** One of the classic '3 Ps' symptoms of **Hyperglycemia**; it is directly caused by **Osmotic Diuresis**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Glycosylated Hemoglobin (HbA1c)",
+      "definition": "A form of hemoglobin bound to glucose, reflecting average blood glucose levels over the previous 2-3 months.",
+      "category": "diabetes_basics",
+      "tip": "**Clinical Tie-in:** This is the gold standard diagnostic test. **Differentiate from:** A fasting glucose, which is only a snapshot of glucose *right now*.",
+      "source": "author-original"
+    },
+    {
+      "term": "Glucose",
+      "definition": "A simple sugar that serves as the primary energy source for cells.",
+      "category": "diabetes_basics",
+      "tip": "**Clinical Tie-in:** This substance is pathologically high in **Hyperglycemia** and pathologically low in **Hypoglycemia**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Glycemic Agents",
+      "definition": "Medications used to lower blood glucose levels in the management of diabetes mellitus.",
+      "category": "diabetes_basics",
+      "tip": "**Clinical Tie-in:** These are the non-insulin pharmaceutical treatments often used for **Type 2 DM**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Insulin Pump",
+      "definition": "A device worn externally that continuously delivers rapid-acting insulin through a catheter inserted under the skin.",
+      "category": "diabetes_basics",
+      "tip": "**Clinical Tie-in:** A treatment device for intensive insulin management, often used for **Type 1 DM**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Islets of Langerhans",
+      "definition": "Clusters of endocrine cells in the pancreas containing alpha, beta, delta, and PP cells that regulate blood glucose.",
+      "category": "diabetes_basics",
+      "tip": "**Clinical Tie-in:** This is the 'command center' for glucose regulation and the site of pathology in **Diabetes Mellitus**. Also called **Pancreatic Islets**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Pancreatic Islets",
+      "definition": "Clusters of endocrine cells in the pancreas containing alpha, beta, delta, and PP cells that regulate blood glucose.",
+      "category": "diabetes_basics",
+      "tip": "**Clinical Tie-in:** This is the 'command center' for glucose regulation and the site of pathology in **Diabetes Mellitus**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Pancreatic Polypeptide Cells (PP Cells)",
+      "definition": "Cells in the pancreatic islets that secrete pancreatic polypeptide, which regulates digestive enzyme secretion.",
+      "category": "diabetes_basics",
+      "tip": "**Clinical Tie-in:** This is the fourth cell type in the **Islets of Langerhans**; related to the **Exocrine Pancreas** function.",
+      "source": "author-original"
+    },
+    {
+      "term": "Gastrin",
+      "definition": "A hormone secreted by G cells in the stomach that stimulates gastric acid secretion.",
+      "category": "diabetes_basics",
+      "tip": "**Clinical Tie-in:** Not directly related to core DM pathophysiology; primarily aids in digestion.",
+      "source": "author-original"
+    },
+    {
+      "term": "Acidosis",
+      "definition": "A pathological condition in which body fluids contain too much acid, resulting in a blood pH below 7.35.",
+      "category": "diabetes_complications",
+      "tip": "**Med Term:** `Acid-` (acid) + `-osis` (condition). **Clinical Tie-in:** This is the life-threatening result of **Diabetic Ketoacidosis (DKA)**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Adrenergic Symptoms",
+      "definition": "Symptoms caused by the release of epinephrine and norepinephrine, including sweating, trembling, anxiety, and palpitations.",
+      "category": "diabetes_complications",
+      "tip": "**Med Term:** `Adren-` (adrenal gland) + `-ergic` (activated by). **Clinical Tie-in:** These are the *early warning signs* of **Hypoglycemia**. **Differentiate from:** **Neuroglycopenia**, which is the *brain failure* that follows.",
+      "source": "author-original"
+    },
+    {
+      "term": "Aldose Reductase",
+      "definition": "An enzyme that converts excess intracellular glucose to **Sorbitol** in cells, contributing to cellular damage.",
+      "category": "diabetes_complications",
+      "tip": "**Clinical Tie-in:** Key player in **Microvascular Complications**. It creates **Sorbitol**, which causes osmotic damage to nerves (**Neuropathy**) and eyes (**Retinopathy**).",
+      "source": "author-original"
+    },
+    {
+      "term": "Diabetic Ketoacidosis (DKA)",
+      "definition": "A life-threatening acute complication characterized by severe hyperglycemia, ketone production, and metabolic acidosis.",
+      "category": "diabetes_complications",
+      "tip": "**Clinical Tie-in:** Medical emergency more common in **Type 1 DM**. Triad: Hyperglycemia, Ketones, and Acidosis. **Differentiate from:** **HHNK**, which has *no ketones or acidosis*.",
+      "source": "author-original"
+    },
+    {
+      "term": "Free Radicals",
+      "definition": "Unstable molecules with unpaired electrons that can damage cells, proteins, and DNA through oxidative stress.",
+      "category": "diabetes_complications",
+      "tip": "**Clinical Tie-in:** Chronic **Hyperglycemia** increases these, accelerating both **Microvascular** and **Macrovascular Diseases**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Glycosylation",
+      "definition": "The process by which glucose molecules attach to proteins or lipids without enzymatic control, damaging tissues when excessive.",
+      "category": "diabetes_complications",
+      "tip": "**Clinical Tie-in:** This abnormal process (glucose sticking to proteins) causes many long-term diabetic complications, including stiffening of vessel walls and tissue damage.",
+      "source": "author-original"
+    },
+    {
+      "term": "Hyperglycemia",
+      "definition": "Abnormally high blood glucose levels.",
+      "category": "diabetes_complications",
+      "tip": "**Clinical Tie-in:** The hallmark finding in all types of **Diabetes Mellitus**. **Differentiate from: Hypoglycemia** (abnormally low).",
+      "source": "author-original"
+    },
+    {
+      "term": "Hyperglycemic Hyperosmolar Nonketotic Syndrome (HHNK)",
+      "definition": "A life-threatening condition characterized by severe hyperglycemia, hyperosmolarity, and dehydration without significant ketoacidosis.",
+      "category": "diabetes_complications",
+      "tip": "**Clinical Tie-in:** Medical emergency more common in **Type 2 DM**. **Differentiate from:** **DKA**, which has *ketones and acidosis*.",
+      "source": "author-original"
+    },
+    {
+      "term": "Hyperketonemia",
+      "definition": "Elevated levels of ketone bodies in the blood, resulting from excessive fat breakdown for energy.",
+      "category": "diabetes_complications",
+      "tip": "**Med Term:** `Hyper-` (high) + `ketone` + `-emia` (in the blood). **Clinical Tie-in:** This is what *causes* the metabolic **Acidosis** in **DKA**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Hypoglycemia",
+      "definition": "Abnormally low blood glucose levels, typically below 70 mg/dL, causing symptoms like shakiness, confusion, and sweating.",
+      "category": "diabetes_complications",
+      "tip": "**Clinical Tie-in:** Common, life-threatening complication of diabetes *treatment*. Symptoms progress from **Adrenergic** to **Neuroglycopenia**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Intermittent Claudication",
+      "definition": "Leg pain or cramping that occurs during exercise and is relieved by rest, caused by inadequate blood flow.",
+      "category": "diabetes_complications",
+      "tip": "**Clinical Tie-in:** This is a key symptom of **Macrovascular Disease** (Peripheral Arterial Disease) in diabetic patients. **Differentiate from:** **Neuropathy**, which is chronic nerve pain, not related to exercise.",
+      "source": "author-original"
+    },
+    {
+      "term": "Ketoacidosis",
+      "definition": "A metabolic state characterized by high levels of ketone bodies in the blood, leading to acidosis.",
+      "category": "diabetes_complications",
+      "tip": "**Clinical Tie-in:** This is the process central to **Diabetic Ketoacidosis (DKA)**, caused by severe insulin deficiency leading to unrestrained fat breakdown.",
+      "source": "author-original"
+    },
+    {
+      "term": "Kussmaul Respirations",
+      "definition": "Deep, rapid breathing pattern that occurs as the body attempts to eliminate excess acid through carbon dioxide expiration.",
+      "category": "diabetes_complications",
+      "tip": "**Clinical Tie-in:** This is the **compensatory mechanism** for metabolic **Acidosis** in **DKA**. The body is trying to 'blow off' acid (CO2) to raise the pH.",
+      "source": "author-original"
+    },
+    {
+      "term": "Macrovascular Diseases",
+      "definition": "Diseases affecting large blood vessels, including coronary artery disease, stroke, and peripheral vascular disease.",
+      "category": "diabetes_complications",
+      "tip": "**Med Term:** `Macro-` (large) + `vascular` (vessel). **Clinical Tie-in:** Accelerated by **Hyperglycemia** and **Metabolic Syndrome**. **Differentiate from:** **Microvascular Complications**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Microvascular Complications",
+      "definition": "Damage to small blood vessels leading to retinopathy (eyes), nephropathy (kidneys), and neuropathy (nerves).",
+      "category": "diabetes_complications",
+      "tip": "**Med Term:** `Micro-` (small) + `vascular` (vessel). **Clinical Tie-in:** Caused by chronic **Hyperglycemia** activating **Aldose Reductase** and **Glycosylation**. **Differentiate from:** **Macrovascular Diseases**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Nephropathy",
+      "definition": "Kidney damage or disease, often manifesting as proteinuria and declining kidney function.",
+      "category": "diabetes_complications",
+      "tip": "**Med Term:** `Nephro-` (kidney) + `-pathy` (disease). **Clinical Tie-in:** This is the kidney-specific **Microvascular Complication**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Neuroglycopenia",
+      "definition": "Brain dysfunction resulting from inadequate glucose delivery to the brain, causing confusion, seizures, or loss of consciousness.",
+      "category": "diabetes_complications",
+      "tip": "**Med Term:** `Neuro-` (brain) + `glyco-` (sugar) + `-penia` (lacking). **Clinical Tie-in:** This is the *severe* stage of **Hypoglycemia**. **Differentiate from:** **Adrenergic Symptoms**, which are the *early* warning signs.",
+      "source": "author-original"
+    },
+    {
+      "term": "Neuropathy",
+      "definition": "Nerve damage causing pain, numbness, tingling, or loss of sensation, commonly in the extremities.",
+      "category": "diabetes_complications",
+      "tip": "**Med Term:** `Neuro-` (nerve) + `-pathy` (disease). **Clinical Tie-in:** This is the nerve-specific **Microvascular Complication**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Nocturia",
+      "definition": "Excessive urination during the night, disrupting sleep.",
+      "category": "diabetes_complications",
+      "tip": "**Med Term:** `Noct-` (night) + `-uria` (urine). **Clinical Tie-in:** A classic symptom of uncontrolled **Hyperglycemia** caused by **Osmotic Diuresis**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Osmotic Diuresis",
+      "definition": "Increased urine production caused by excess glucose in the kidney tubules drawing water into the urine.",
+      "category": "diabetes_complications",
+      "tip": "**Clinical Tie-in:** This is the underlying *mechanism* that causes **Polyuria** and **Nocturia** in uncontrolled **Diabetes Mellitus**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Retinopathy",
+      "definition": "Damage to the blood vessels of the retina that can lead to vision loss and blindness.",
+      "category": "diabetes_complications",
+      "tip": "**Med Term:** `Retino-` (retina) + `-pathy` (disease). **Clinical Tie-in:** This is the eye-specific **Microvascular Complication**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Somatostatin",
+      "definition": "A hormone produced by **Delta Cells** that inhibits the release of both insulin and glucagon.",
+      "category": "diabetes_complications",
+      "tip": "**Clinical Tie-in:** This is the 'regulator' hormone. It helps fine-tune the balance of **Insulin** and **Glucagon**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Somogyi Effect",
+      "definition": "Morning **Hyperglycemia** resulting from a rebound response to unrecognized nocturnal **Hypoglycemia**.",
+      "category": "diabetes_complications",
+      "tip": "**Clinical Tie-in:** A complication of insulin therapy. **Differentiate from:** **Dawn Phenomenon** (natural hormone rise). Somogyi is rebound from being *too low* at night.",
+      "source": "author-original"
+    },
+    {
+      "term": "Sorbitol",
+      "definition": "A sugar alcohol produced when **Aldose Reductase** converts glucose, accumulating in cells and causing osmotic damage.",
+      "category": "diabetes_complications",
+      "tip": "**Clinical Tie-in:** This is the *toxic product* that causes damage in **Neuropathy** and **Retinopathy**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Dawn Phenomenon",
+      "definition": "Early morning rise in blood glucose levels due to nighttime release of growth hormone and cortisol.",
+      "category": "diabetes_complications",
+      "tip": "**Clinical Tie-in:** A natural hormonal surge. **Differentiate from:** **Somogyi Effect**. Dawn is a result of a natural hormone surge, not a rebound from low sugar.",
+      "source": "author-original"
+    },
+    {
+      "term": "Ventilation",
+      "definition": "The mechanical process of moving air in and out of the lungs.",
+      "category": "ventilation_diffusion_basics",
+      "tip": "**Clinical Tie-in:** Impaired in **COPD** (obstruction) and **Fibrosis** (restriction). **Differentiate from:** **Diffusion**, which is the *gas exchange*, not the movement.",
+      "source": "author-original"
+    },
+    {
+      "term": "Diffusion (Respiratory)",
+      "definition": "The passive movement of gases across the alveolar-capillary membrane down concentration gradients.",
+      "category": "ventilation_diffusion_basics",
+      "tip": "**Clinical Tie-in:** Impaired in **Emphysema** (lost surface area) and **ARDS** (thickened membrane). **Differentiate from:** **Ventilation**, which is the *mechanical movement* of air.",
+      "source": "author-original"
+    },
+    {
+      "term": "Adventitious Breath Sounds",
+      "definition": "Abnormal lung sounds heard during auscultation, including crackles, wheezes, and rhonchi.",
+      "category": "ventilation_diffusion_basics",
+      "tip": "**Clinical Tie-in:** **Crackles** suggest fluid (**Pneumonia**). **Wheezes** suggest narrowed airways (**Asthma**).",
+      "source": "author-original"
+    },
+    {
+      "term": "Air Trapping",
+      "definition": "Retention of air in the lungs during expiration due to airway obstruction or loss of elastic recoil.",
+      "category": "ventilation_diffusion_basics",
+      "tip": "**Clinical Tie-in:** Hallmark finding in **Emphysema** (due to lost recoil) and **Asthma**. Leads to **Barrel Chest**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Anoxia",
+      "definition": "Complete absence of oxygen in body tissues, more severe than hypoxia.",
+      "category": "ventilation_diffusion_basics",
+      "tip": "**Med Term:** `An-` (without) + `oxia` (oxygen). **Clinical Tie-in:** The extreme, fatal endpoint of **Hypoxia**, causing rapid cellular death.",
+      "source": "author-original"
+    },
+    {
+      "term": "Auscultation",
+      "definition": "Listening to internal body sounds using a stethoscope, particularly lung and heart sounds.",
+      "category": "ventilation_diffusion_basics",
+      "tip": "**Clinical Tie-in:** The assessment technique used to hear **Adventitious Breath Sounds**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Capillary Refill",
+      "definition": "Time for color to return to tissue after blanching pressure is applied; assesses peripheral perfusion.",
+      "category": "ventilation_diffusion_basics",
+      "tip": "**Clinical Tie-in:** Delayed refill (>2 sec) suggests poor perfusion as seen in **Shock**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Chemoreceptors",
+      "definition": "Sensory receptors that detect changes in blood pH, oxygen, and carbon dioxide levels to regulate breathing.",
+      "category": "ventilation_diffusion_basics",
+      "tip": "**Clinical Tie-in:** These are what trigger increased ventilation when **Hypercapnia** (high CO2) or **Hypoxemia** (low O2) is detected.",
+      "source": "author-original"
+    },
+    {
+      "term": "Clubbing",
+      "definition": "Bulbous enlargement of the fingertips and loss of the nail angle, indicating chronic hypoxemia.",
+      "category": "ventilation_diffusion_basics",
+      "tip": "**Clinical Tie-in:** A *chronic* physical sign seen in long-term respiratory diseases like **COPD** or **Cystic Fibrosis**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Compliance (Lung)",
+      "definition": "The ability of the lungs and thorax to expand in response to changes in pressure; reflects lung distensibility.",
+      "category": "ventilation_diffusion_basics",
+      "tip": "**Clinical Tie-in:** Decreased (stiff lungs) in **Fibrosis** and **ARDS**. Increased (floppy lungs) in **Emphysema**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Cyanosis",
+      "definition": "Bluish discoloration of skin and mucous membranes due to increased deoxygenated hemoglobin in blood.",
+      "category": "ventilation_diffusion_basics",
+      "tip": "**Clinical Tie-in:** A *late* sign of **Hypoxemia**. **Central Cyanosis** (lips/tongue) is a medical emergency. Differentiate from: Peripheral Cyanosis** (extremities only).",
+      "source": "author-original"
+    },
+    {
+      "term": "Diffusing Capacity",
+      "definition": "The ability of gases to cross the alveolar-capillary membrane, measured by carbon monoxide transfer.",
+      "category": "ventilation_diffusion_basics",
+      "tip": "**Clinical Tie-in:** This test is *decreased* in **Emphysema** (less surface area) and **Fibrosis** (thicker membrane).",
+      "source": "author-original"
+    },
+    {
+      "term": "Dyspnea",
+      "definition": "Subjective feeling of difficult or labored breathing, often described as shortness of breath.",
+      "category": "ventilation_diffusion_basics",
+      "tip": "**Med Term:** `Dys-` (difficult) + `-pnea` (breathing). **Clinical Tie-in:** The primary symptom in **Heart Failure** and all respiratory disorders. **Orthopnea** is a specific type.",
+      "source": "author-original"
+    },
+    {
+      "term": "Expectorate",
+      "definition": "To cough up and spit out material from the respiratory tract.",
+      "category": "ventilation_diffusion_basics",
+      "tip": "**Clinical Tie-in:** The action of bringing up **Sputum**. A key action in **Chronic Bronchitis** and **Pneumonia**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Expiration",
+      "definition": "The process of breathing out air from the lungs, normally passive but can be active.",
+      "category": "ventilation_diffusion_basics",
+      "tip": "**Clinical Tie-in:** This phase becomes *active and prolonged* in obstructive diseases like **COPD** due to **Air Trapping**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Forced Expiratory Volume in 1 Second (FEV1)",
+      "definition": "The volume of air forcefully exhaled in the first second of expiration.",
+      "category": "ventilation_diffusion_basics",
+      "tip": "**Clinical Tie-in:** This value is *significantly decreased* in **COPD** and **Asthma** (obstructive diseases).",
+      "source": "author-original"
+    },
+    {
+      "term": "Forced Vital Capacity (FVC)",
+      "definition": "The total volume of air that can be forcefully exhaled after maximal inspiration.",
+      "category": "ventilation_diffusion_basics",
+      "tip": "**Clinical Tie-in:** The FEV1/**FVC** ratio distinguishes obstructive (**COPD**) vs. restrictive (**Fibrosis**) disease patterns.",
+      "source": "author-original"
+    },
+    {
+      "term": "Hemoptysis",
+      "definition": "Coughing up blood or blood-tinged sputum from the respiratory tract.",
+      "category": "ventilation_diffusion_basics",
+      "tip": "**Med Term:** `Hemo-` (blood) + `-ptysis` (spitting). **Clinical Tie-in:** An alarming symptom seen in **Bronchiectasis**, TB, and **Pulmonary Embolus**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Hypercapnia",
+      "definition": "Abnormally elevated levels of carbon dioxide in arterial blood (PaCO2 >45 mmHg).",
+      "category": "ventilation_diffusion_basics",
+      "tip": "**Med Term:** `Hyper-` (high) + `-capnia` (carbon dioxide). **Clinical Tie-in:** This defines **Type II Respiratory Failure**. It's a sign of severe *ventilation failure*, common in late-stage **COPD**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Hypoxemia",
+      "definition": "Abnormally low oxygen levels in arterial blood (PaO2 <80 mmHg or SaO2 <95%).",
+      "category": "ventilation_diffusion_basics",
+      "tip": "**Med Term:** `Hypo-` (low) + `ox-` (oxygen) + `-emia` (in the blood). **Clinical Tie-in:** This defines **Type I Respiratory Failure**. It's the primary problem in **Pneumonia**, **ARDS**, and **Pulmonary Embolus**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Hypoxia",
+      "definition": "Inadequate oxygen delivery to tissues, regardless of blood oxygen levels.",
+      "category": "ventilation_diffusion_basics",
+      "tip": "**Med Term:** `Hypo-` (low) + `ox-` (oxygen). **Clinical Tie-in:** The *cellular consequence* of **Hypoxemia** or **Shock**. **Differentiate from: Hypoxemia** (low O2 in blood), which is a *cause* of hypoxia.",
+      "source": "author-original"
+    },
+    {
+      "term": "Inspiration",
+      "definition": "The active process of drawing air into the lungs through contraction of respiratory muscles.",
+      "category": "ventilation_diffusion_basics",
+      "tip": "**Clinical Tie-in:** This phase requires increased work in restrictive diseases (**Fibrosis**) due to low **Compliance**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Mechanical Ventilation",
+      "definition": "Use of a machine to assist or replace spontaneous breathing in patients with respiratory failure.",
+      "category": "ventilation_diffusion_basics",
+      "tip": "**Clinical Tie-in:** A life-support treatment required for **ARDS** and severe **Status Asthmaticus**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Orthopnea",
+      "definition": "Difficulty breathing when lying flat, relieved by sitting or standing upright.",
+      "category": "ventilation_diffusion_basics",
+      "tip": "**Med Term:** `Ortho-` (upright) + `-pnea` (breathing). **Clinical Tie-in:** Classic sign of fluid in the lungs, seen in **Left Heart Failure** and severe **COPD**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Oxygen Saturation (SaO2)",
+      "definition": "Percentage of hemoglobin binding sites occupied by oxygen; normal is 95-100%.",
+      "category": "ventilation_diffusion_basics",
+      "tip": "**Clinical Tie-in:** Measured by pulse oximetry. An estimate of **PaO2** used to quickly assess **Hypoxemia**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Oxyhemoglobin (HbO2)",
+      "definition": "Hemoglobin molecule bound to oxygen, the primary form of oxygen transport in blood.",
+      "category": "ventilation_diffusion_basics",
+      "tip": "**Clinical Tie-in:** The oxygen carrier. **Anemia** (low hemoglobin) reduces the delivery capacity of this molecule.",
+      "source": "author-original"
+    },
+    {
+      "term": "PaO2",
+      "definition": "Partial pressure of oxygen dissolved in arterial blood; normal is 80-100 mmHg.",
+      "category": "ventilation_diffusion_basics",
+      "tip": "**Clinical Tie-in:** The most accurate measure of oxygenation, obtained from an ABG. A value <80 mmHg defines **Hypoxemia**.",
+      "source": "author-original"
+    },
+    {
+      "term": "PaCO2",
+      "definition": "Partial pressure of carbon dioxide in arterial blood; normal is 35-45 mmHg.",
+      "category": "ventilation_diffusion_basics",
+      "tip": "**Clinical Tie-in:** The most accurate measure of **Ventilation**. A value >45 mmHg defines **Hypercapnia** (seen in **COPD**).",
+      "source": "author-original"
+    },
+    {
+      "term": "Partial Pressure",
+      "definition": "The pressure exerted by a single gas in a mixture of gases, driving diffusion.",
+      "category": "ventilation_diffusion_basics",
+      "tip": "**Clinical Tie-in:** Gases move from high to low pressure. This principle governs **Diffusion** across the alveolar membrane.",
+      "source": "author-original"
+    },
+    {
+      "term": "Perfusion",
+      "definition": "Blood flow delivery to tissues and organs, particularly through capillaries for gas and nutrient exchange.",
+      "category": "ventilation_diffusion_basics",
+      "tip": "**Clinical Tie-in:** This is the 'Q' in the **V/Q Ratio**. Impaired in **Pulmonary Embolus** (high V/Q) and **Shock**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Phlegm",
+      "definition": "Thick mucus secreted by the respiratory tract, especially during infection or inflammation.",
+      "category": "ventilation_diffusion_basics",
+      "tip": "**Clinical Tie-in:** Common term for **Sputum**. Productive cough with phlegm is the definition of **Chronic Bronchitis**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Pleural Effusion",
+      "definition": "Abnormal accumulation of fluid in the pleural space between the lung and chest wall.",
+      "category": "ventilation_diffusion_basics",
+      "tip": "**Clinical Tie-in:** This fluid compresses the lung, causing **Atelectasis** and is seen in **Heart Failure** or **Pneumonia**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Pleural Friction Rub",
+      "definition": "Grating or creaking sound heard on auscultation, caused by inflamed pleural surfaces rubbing together.",
+      "category": "ventilation_diffusion_basics",
+      "tip": "**Clinical Tie-in:** Indicates pleurisy. Can be a manifestation of **Pneumonia**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Pneumothorax",
+      "definition": "Presence of air in the pleural space causing partial or complete lung collapse.",
+      "category": "ventilation_diffusion_basics",
+      "tip": "**Clinical Tie-in:** A medical emergency that impairs **Ventilation** and can cause **Obstructive Shock**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Pulmonary Edema",
+      "definition": "Accumulation of fluid in the alveoli and interstitial spaces of the lungs, impairing gas exchange.",
+      "category": "ventilation_diffusion_basics",
+      "tip": "**Clinical Tie-in:** Causes severe **Dyspnea** and **Crackles**. Differentiate from: Cardiogenic** (due to **Left Heart Failure**) vs. **Non-cardiogenic** (due to **ARDS**).",
+      "source": "author-original"
+    },
+    {
+      "term": "Pulmonary Embolus (PE)",
+      "definition": "Blockage of a pulmonary artery by a blood clot, fat, air, or other material.",
+      "category": "ventilation_diffusion_basics",
+      "tip": "**Clinical Tie-in:** A life-threatening **Perfusion** problem. It causes a *high V/Q mismatch* (ventilation without perfusion).",
+      "source": "author-original"
+    },
+    {
+      "term": "Pulsus Paradoxus",
+      "definition": "Abnormal decrease in systolic blood pressure (>10 mmHg) during inspiration.",
+      "category": "ventilation_diffusion_basics",
+      "tip": "**Clinical Tie-in:** A key sign of severe airway obstruction, often seen in **Status Asthmaticus**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Pursed Lip Breathing",
+      "definition": "Breathing technique where exhalation occurs through partially closed lips to maintain positive airway pressure.",
+      "category": "ventilation_diffusion_basics",
+      "tip": "**Clinical Tie-in:** Used by **COPD** patients to prevent airway collapse and **Air Trapping**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Residual Volume (RV)",
+      "definition": "Volume of air remaining in the lungs after maximal expiration.",
+      "category": "ventilation_diffusion_basics",
+      "tip": "**Clinical Tie-in:** This volume is *abnormally increased* in obstructive diseases (**COPD**) due to **Air Trapping**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Resistance (Airway)",
+      "definition": "Opposition to airflow in the respiratory tract, determined by airway diameter.",
+      "category": "ventilation_diffusion_basics",
+      "tip": "**Clinical Tie-in:** This is *significantly increased* in **Asthma** (bronchoconstriction) and **Chronic Bronchitis** (mucus).",
+      "source": "author-original"
+    },
+    {
+      "term": "Respiration",
+      "definition": "The entire process of gas exchange, including ventilation, diffusion, and cellular metabolism.",
+      "category": "ventilation_diffusion_basics",
+      "tip": "**Clinical Tie-in:** The broad term encompassing all oxygen/CO2 exchange processes (Ch. 15).",
+      "source": "author-original"
+    },
+    {
+      "term": "Respiratory Failure",
+      "definition": "Inability of the respiratory system to maintain adequate gas exchange, resulting in **Hypoxemia** and/or **Hypercapnia**.",
+      "category": "ventilation_diffusion_basics",
+      "tip": "**Differentiate Types:** **Type I (Hypoxemic)** = O2 is low (**ARDS**). **Type II (Hypercapnic)** = CO2 is high (**COPD**).",
+      "source": "author-original"
+    },
+    {
+      "term": "Retractions",
+      "definition": "Visible pulling in of chest wall tissues during labored breathing, indicating increased respiratory effort.",
+      "category": "ventilation_diffusion_basics",
+      "tip": "**Clinical Tie-in:** A sign of severe **Dyspnea** and **Respiratory Distress** (e.g., severe **Asthma** attack).",
+      "source": "author-original"
+    },
+    {
+      "term": "Sepsis",
+      "definition": "Life-threatening systemic inflammatory response to infection causing widespread tissue damage and organ dysfunction.",
+      "category": "ventilation_diffusion_basics",
+      "tip": "**Clinical Tie-in:** Severe **Pneumonia** can progress to sepsis. Sepsis is the most common cause of **ARDS** and **Septic Shock**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Sputum",
+      "definition": "Mucus and other material coughed up from the respiratory tract.",
+      "category": "ventilation_diffusion_basics",
+      "tip": "**Clinical Tie-in:** Purulent sputum is seen in **Pneumonia**. Copious, chronic sputum defines **Chronic Bronchitis**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Surfactant",
+      "definition": "Phospholipid substance produced by **Type II Alveolar Cells** that reduces surface tension and prevents alveolar collapse.",
+      "category": "ventilation_diffusion_basics",
+      "tip": "**Clinical Tie-in:** This substance is damaged in **ARDS**, leading to widespread **Atelectasis**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Systemic Inflammatory Response Syndrome (SIRS)",
+      "definition": "Widespread inflammatory response characterized by fever, tachycardia, tachypnea, and abnormal WBC count.",
+      "category": "ventilation_diffusion_basics",
+      "tip": "**Clinical Tie-in:** When caused by infection (**Pneumonia**), it is called **Sepsis**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Tidal Volume (TV)",
+      "definition": "Volume of air moved in and out of the lungs during normal, quiet breathing; approximately 500 mL.",
+      "category": "ventilation_diffusion_basics",
+      "tip": "**Clinical Tie-in:** Basic measure of **Ventilation**. Low tidal volume is used in **Mechanical Ventilation** for **ARDS** to prevent further injury.",
+      "source": "author-original"
+    },
+    {
+      "term": "Total Lung Capacity (TLC)",
+      "definition": "Maximum volume of air the lungs can hold after maximal inspiration.",
+      "category": "ventilation_diffusion_basics",
+      "tip": "**Clinical Tie-in:** *Increased* in **Emphysema** (due to **Air Trapping**). *Decreased* in restrictive diseases like **Fibrosis**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Type I Alveolar Cells",
+      "definition": "Flat cells covering most of the alveolar surface, facilitating gas exchange.",
+      "category": "ventilation_diffusion_basics",
+      "tip": "**Clinical Tie-in:** These are the thin, delicate cells where **Diffusion** occurs. They are damaged in **Emphysema** and **ARDS**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Type II Alveolar Cells",
+      "definition": "Cuboidal cells that produce **Surfactant** and can differentiate into type I cells.",
+      "category": "ventilation_diffusion_basics",
+      "tip": "**Clinical Tie-in:** These are the surfactant-producing cells. Damage impairs the production of **Surfactant** in **ARDS**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Ventilation-Perfusion (V/Q) Mismatching",
+      "definition": "Imbalance between alveolar **Ventilation** (V) and capillary **Perfusion** (Q), causing impaired gas exchange.",
+      "category": "ventilation_diffusion_basics",
+      "tip": "**Clinical Tie-in:** The *main cause* of **Hypoxemia**. **Low V/Q** = **Pneumonia** (shunt). **High V/Q** = **Pulmonary Embolus** (dead space).",
+      "source": "author-original"
+    },
+    {
+      "term": "Vital Capacity (VC)",
+      "definition": "Maximum volume of air that can be exhaled after maximal inspiration.",
+      "category": "ventilation_diffusion_basics",
+      "tip": "**Clinical Tie-in:** Reduced in both obstructive (**COPD**) and restrictive (**Fibrosis**) diseases.",
+      "source": "author-original"
+    },
+    {
+      "term": "Acute Respiratory Distress Syndrome (ARDS)",
+      "definition": "A severe inflammatory lung condition causing diffuse alveolar damage, pulmonary edema, and hypoxemia refractory to oxygen therapy.",
+      "category": "ventilation_clinical_models",
+      "tip": "**Clinical Tie-in:** **Type I Respiratory Failure**. Often follows **Sepsis**. Causes non-cardiogenic **Pulmonary Edema** due to capillary leak.",
+      "source": "author-original"
+    },
+    {
+      "term": "Aspiration Pneumonia",
+      "definition": "Lung infection resulting from inhalation of oropharyngeal or gastric contents into the lower airways.",
+      "category": "ventilation_clinical_models",
+      "tip": "**Clinical Tie-in:** A type of **Pneumonia** common in **Stroke** patients. Can lead to **ARDS**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Asthma",
+      "definition": "A chronic inflammatory airway disease characterized by **reversible** airflow obstruction, bronchial hyperresponsiveness, and **Airway Remodeling**.",
+      "category": "ventilation_clinical_models",
+      "tip": "**Clinical Tie-in:** Obstructive disease. Key features are *reversible* obstruction and **Wheezing**. Status Asthmaticus** is the severe form.",
+      "source": "author-original"
+    },
+    {
+      "term": "Atypical Pneumonia",
+      "definition": "Pneumonia caused by organisms like Mycoplasma or viruses, with gradual onset and less consolidation.",
+      "category": "ventilation_clinical_models",
+      "tip": "**Clinical Tie-in:** Often called 'walking pneumonia.' **Differentiate from:** **Typical Pneumonia**, which has a sudden onset and high **Consolidation**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Bronchiectasis",
+      "definition": "Permanent, abnormal dilation and destruction of bronchial walls caused by chronic infection and inflammation.",
+      "category": "ventilation_clinical_models",
+      "tip": "**Clinical Tie-in:** Often a severe complication of **Cystic Fibrosis** or recurrent **Pneumonia**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Centrilobular Emphysema",
+      "definition": "Type of **Emphysema** affecting respiratory bronchioles in the central portion of lung lobules, strongly associated with smoking.",
+      "category": "ventilation_clinical_models",
+      "tip": "**Clinical Tie-in:** The *most common type* of **Emphysema** seen in **COPD**. **Differentiate from:** **Panacinar Emphysema** (genetic, AAT deficiency).",
+      "source": "author-original"
+    },
+    {
+      "term": "Chronic Bronchitis",
+      "definition": "Persistent inflammation of the bronchi causing productive cough for at least 3 months in 2 consecutive years.",
+      "category": "ventilation_clinical_models",
+      "tip": "**Clinical Tie-in:** The 'Blue Bloater' component of **COPD**. Defined by **Sputum** production (**Phlegm**). **Differentiate from:** **Emphysema** (alveolar destruction).",
+      "source": "author-original"
+    },
+    {
+      "term": "Chronic Obstructive Pulmonary Disease (COPD)",
+      "definition": "A progressive, irreversible disease characterized by airflow limitation, including **Chronic Bronchitis** and **Emphysema**.",
+      "category": "ventilation_clinical_models",
+      "tip": "**Clinical Tie-in:** Major obstructive lung disease. Causes **Air Trapping**, **Barrel Chest**, and chronic **Hypercapnia**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Cor Pulmonale",
+      "definition": "Right-sided heart failure resulting from chronic lung disease and pulmonary hypertension.",
+      "category": "ventilation_clinical_models",
+      "tip": "**Clinical Tie-in:** Cardiac complication of chronic **COPD** or **Cystic Fibrosis** (**Right Heart Failure** caused by **Perfusion** problems in the lungs).",
+      "source": "author-original"
+    },
+    {
+      "term": "Cystic Fibrosis (CF)",
+      "definition": "An inherited disorder affecting chloride channels, causing thick, sticky **Mucus Plugs** in lungs and other organs.",
+      "category": "ventilation_clinical_models",
+      "tip": "**Clinical Tie-in:** Genetic disease causing obstructive lung disease and **Bronchiectasis**. Also affects the **Exocrine Pancreas**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Emphysema",
+      "definition": "Permanent destruction of alveolar walls and enlargement of air spaces, reducing gas exchange surface area.",
+      "category": "ventilation_clinical_models",
+      "tip": "**Clinical Tie-in:** The 'Pink Puffer' component of **COPD**. A disease of **Diffusion** (lost surface area) and **Ventilation** (lost recoil).",
+      "source": "author-original"
+    },
+    {
+      "term": "Empyema",
+      "definition": "Collection of pus in the pleural cavity, often complicating **Pneumonia**.",
+      "category": "ventilation_clinical_models",
+      "tip": "**Clinical Tie-in:** A serious complication of bacterial **Pneumonia**. The infected **Pleural Effusion** must be drained.",
+      "source": "author-original"
+    },
+    {
+      "term": "Exercise-Induced Asthma (EIA)",
+      "definition": "Bronchospasm triggered by physical exertion, causing **Dyspnea** and **Wheezing** during or after exercise.",
+      "category": "ventilation_clinical_models",
+      "tip": "**Clinical Tie-in:** A specific trigger for the **Asthma** clinical model.",
+      "source": "author-original"
+    },
+    {
+      "term": "Fibrosis (Pulmonary)",
+      "definition": "Formation of excess fibrous connective tissue, leading to scarring and stiffening of lungs.",
+      "category": "ventilation_clinical_models",
+      "tip": "**Clinical Tie-in:** Causes restrictive lung disease. The lungs become stiff, *decreasing* **Compliance** and **Total Lung Capacity**. **ARDS** can lead to this.",
+      "source": "author-original"
+    },
+    {
+      "term": "Hepatization",
+      "definition": "Stage of **Pneumonia** where the lung tissue becomes firm and liver-like due to **Consolidation**.",
+      "category": "ventilation_clinical_models",
+      "tip": "**Clinical Tie-in:** Pathological finding describing solidified lung in **Typical Pneumonia**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Hyaline Membrane",
+      "definition": "Protein-rich membrane lining alveoli in respiratory distress syndrome, impairing **Diffusion**.",
+      "category": "ventilation_clinical_models",
+      "tip": "**Clinical Tie-in:** Key pathological finding in **ARDS**. It coats the alveoli, worsening gas exchange.",
+      "source": "author-original"
+    },
+    {
+      "term": "Nosocomial Pneumonia",
+      "definition": "Hospital-acquired; refers to infections contracted in healthcare settings.",
+      "category": "ventilation_clinical_models",
+      "tip": "**Clinical Tie-in:** A type of **Pneumonia** acquired *after* 48 hours of hospital admission. Often caused by more resistant bacteria.",
+      "source": "author-original"
+    },
+    {
+      "term": "Panacinar Emphysema",
+      "definition": "Type of **Emphysema** uniformly affecting the entire acinus, associated with **Alpha-1 Antitrypsin (AAT) deficiency**.",
+      "category": "ventilation_clinical_models",
+      "tip": "**Clinical Tie-in:** The rare, genetic form of **Emphysema**. **Differentiate from:** **Centrilobular Emphysema** (smoking-related).",
+      "source": "author-original"
+    },
+    {
+      "term": "Pneumonia",
+      "definition": "Infection and inflammation of the lung parenchyma, causing **Consolidation** and impaired **Diffusion**.",
+      "category": "ventilation_clinical_models",
+      "tip": "**Clinical Tie-in:** Causes low **V/Q Mismatch** (shunt). Can be **Typical**, **Atypical**, or **Aspiration**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Status Asthmaticus",
+      "definition": "Severe, prolonged **Asthma** attack unresponsive to standard treatment; medical emergency.",
+      "category": "ventilation_clinical_models",
+      "tip": "**Clinical Tie-in:** Life-threatening exacerbation that can lead to **Respiratory Failure** Type 2 (**Hypercapnia**) as the patient fatigues.",
+      "source": "author-original"
+    },
+    {
+      "term": "Typical Pneumonia",
+      "definition": "Bacterial **Pneumonia** with acute onset, high fever, productive cough, and **Consolidation**.",
+      "category": "ventilation_clinical_models",
+      "tip": "**Clinical Tie-in:** The 'classic' **Pneumonia** presentation. **Differentiate from:** **Atypical Pneumonia** ('walking pneumonia'), which is milder.",
+      "source": "author-original"
+    },
+    {
+      "term": "Alpha-1 Antitrypsin (AAT)",
+      "definition": "A protease inhibitor that protects lung tissue from damage by neutrophil elastase; deficiency leads to early-onset **Emphysema**.",
+      "category": "ventilation_clinical_models",
+      "tip": "**Clinical Tie-in:** Genetic cause of **Panacinar Emphysema**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Aldosterone",
+      "definition": "A mineralocorticoid hormone that increases sodium and water retention and potassium excretion in the kidneys.",
+      "category": "perfusion_basics",
+      "tip": "**Clinical Tie-in:** End product of the **RAAS** system. Contributes to **Hypertension** and fluid overload in **Heart Failure**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Angiotensin I",
+      "definition": "Inactive precursor converted to **Angiotensin II** by ACE (angiotensin-converting enzyme).",
+      "category": "perfusion_basics",
+      "tip": "**Clinical Tie-in:** Intermediate step in the **RAAS** pathway. ACE Inhibitors block its conversion to Angiotensin II.",
+      "source": "author-original"
+    },
+    {
+      "term": "Angiotensin II",
+      "definition": "Potent vasoconstrictor that increases blood pressure, stimulates **Aldosterone** release, and promotes sodium retention.",
+      "category": "perfusion_basics",
+      "tip": "**Clinical Tie-in:** Key effector of the **RAAS** system. Causes vasoconstriction and increases afterload in **Heart Failure**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Atherosclerosis",
+      "definition": "Progressive plaque buildup in arterial walls, narrowing vessels and restricting blood flow.",
+      "category": "perfusion_basics",
+      "tip": "**Med Term:** `Athero-` (plaque) + `sclerosis` (hardening). **Clinical Tie-in:** The underlying disease process for **MI**, **Stroke**, and **Intermittent Claudication**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Atrial Fibrillation",
+      "definition": "Irregular, rapid atrial rhythm causing ineffective atrial contraction and risk of thrombus formation.",
+      "category": "perfusion_basics",
+      "tip": "**Clinical Tie-in:** This **Cardiac Dysrhythmia** is the **number one cause** of **Embolic Stroke**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Atrioventricular (AV) Node",
+      "definition": "Specialized cardiac tissue that delays electrical impulses between atria and ventricles.",
+      "category": "perfusion_basics",
+      "tip": "**Clinical Tie-in:** A problem here causes **Heart Block** (a **Conduction Defect**). **Differentiate from:** **SA Node** (the pacemaker).",
+      "source": "author-original"
+    },
+    {
+      "term": "Baroreceptors",
+      "definition": "Pressure-sensitive receptors in blood vessel walls that detect blood pressure changes and regulate cardiovascular function.",
+      "category": "perfusion_basics",
+      "tip": "**Clinical Tie-in:** Located in carotid sinus and aortic arch. In **Shock**, they trigger compensatory tachycardia and vasoconstriction.",
+      "source": "author-original"
+    },
+    {
+      "term": "Blood Pressure (BP)",
+      "definition": "Force exerted by blood against vessel walls, expressed as systolic over diastolic pressure.",
+      "category": "perfusion_basics",
+      "tip": "**Clinical Tie-in:** Too high in **Hypertension**. Too low in **Shock**. BP = **Cardiac Output** x Systemic Vascular Resistance.",
+      "source": "author-original"
+    },
+    {
+      "term": "C-Reactive Protein (CRP)",
+      "definition": "Inflammatory marker elevated in cardiovascular disease, indicating increased risk.",
+      "category": "perfusion_basics",
+      "tip": "**Clinical Tie-in:** High CRP suggests **Atherosclerosis** plaques are inflamed and at high risk of rupturing (**MI** or **Stroke**).",
+      "source": "author-original"
+    },
+    {
+      "term": "Cardiac Cycle",
+      "definition": "Complete sequence of events during one heartbeat, including **Systole** and **Diastole**.",
+      "category": "perfusion_basics",
+      "tip": "**Clinical Tie-in:** One complete contraction and relaxation of the heart.",
+      "source": "author-original"
+    },
+    {
+      "term": "Cardiac Dysrhythmias",
+      "definition": "Abnormal heart rhythms that can compromise **Cardiac Output** and **Perfusion**.",
+      "category": "perfusion_basics",
+      "tip": "**Clinical Tie-in:** Examples: **Atrial Fibrillation** (risk for **Stroke**) and **Ventricular Fibrillation** (causes cardiac arrest).",
+      "source": "author-original"
+    },
+    {
+      "term": "Cardiac Output (CO)",
+      "definition": "Volume of blood pumped by the heart per minute.",
+      "category": "perfusion_basics",
+      "tip": "**Clinical Tie-in:** *Decreased* in **Heart Failure** and **Shock**. The best measure of overall **Perfusion** efficiency. CO = **Stroke Volume** x **Heart Rate**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Chordae Tendineae",
+      "definition": "Fibrous cords connecting heart valve leaflets to papillary muscles, preventing valve prolapse.",
+      "category": "perfusion_basics",
+      "tip": "**Clinical Tie-in:** Rupture (e.g., post-**MI**) causes acute severe **Regurgitation** and **Cardiogenic Shock**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Circulation",
+      "definition": "Continuous movement of blood through the cardiovascular system, delivering oxygen and nutrients.",
+      "category": "perfusion_basics",
+      "tip": "**Differentiate from:** **Perfusion**, which is the successful delivery at the capillary level. Circulation is the whole process.",
+      "source": "author-original"
+    },
+    {
+      "term": "Collateral Circulation",
+      "definition": "Alternative blood flow pathways that develop to bypass blocked vessels.",
+      "category": "perfusion_basics",
+      "tip": "**Clinical Tie-in:** A natural compensation for **Coronary Heart Disease**. Can help prevent **Infarct** despite severe **Stenosis**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Conduction Defects",
+      "definition": "Abnormalities in the electrical conduction system of the heart causing rhythm disturbances.",
+      "category": "perfusion_basics",
+      "tip": "**Clinical Tie-in:** Includes **Heart Block** and bundle branch blocks. A common complication post-**MI**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Coronary Circulation",
+      "definition": "Blood flow through coronary arteries supplying oxygen and nutrients to the **Myocardium**.",
+      "category": "perfusion_basics",
+      "tip": "**Clinical Tie-in:** Blockage here causes **Coronary Heart Disease**, **Angina**, and **MI**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Depolarization",
+      "definition": "Change in electrical charge across cardiac cell membrane, triggering **Contraction**.",
+      "category": "perfusion_basics",
+      "tip": "**Clinical Tie-in:** This is the 'firing' of the cell. On an **ECG**, the **P Wave** and **QRS Complex** represent depolarization.",
+      "source": "author-original"
+    },
+    {
+      "term": "Diastole",
+      "definition": "Relaxation phase of the cardiac cycle when heart chambers fill with blood.",
+      "category": "perfusion_basics",
+      "tip": "**Differentiate from:** **Systole** (contraction). **Clinical Tie-in:** Impaired relaxation causes **Diastolic Failure**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Diastolic Blood Pressure",
+      "definition": "Pressure in arteries during ventricular relaxation; the lower number in BP reading.",
+      "category": "perfusion_basics",
+      "tip": "**Clinical Tie-in:** Reflects systemic vascular **Resistance**. Used to diagnose **Isolated Diastolic Hypertension**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Ecchymoses",
+      "definition": "Large bruises or areas of skin discoloration caused by **Hemorrhage** into tissues.",
+      "category": "perfusion_basics",
+      "tip": "**Clinical Tie-in:** A sign of bleeding disorder or over-anticoagulation. **Differentiate from:** **Petechiae** (pinpoint dots).",
+      "source": "author-original"
+    },
+    {
+      "term": "Electrocardiogram (ECG, EKG)",
+      "definition": "Recording of the heart's electrical activity used to diagnose cardiac conditions.",
+      "category": "perfusion_basics",
+      "tip": "**Clinical Tie-in:** Primary tool to diagnose **MI** (ST changes) and **Cardiac Dysrhythmias** (**Atrial Fibrillation**).",
+      "source": "author-original"
+    },
+    {
+      "term": "Embolus",
+      "definition": "A detached mass (clot, fat, air, or debris) that travels through the bloodstream and can lodge in vessels.",
+      "category": "perfusion_basics",
+      "tip": "**Clinical Tie-in:** A clot from **Atrial Fibrillation** causes an **Embolic Stroke**. **Differentiate from:** **Thrombus** (clot that stays put).",
+      "source": "author-original"
+    },
+    {
+      "term": "Endocardium",
+      "definition": "Smooth inner lining of the heart chambers and valves.",
+      "category": "perfusion_basics",
+      "tip": "**Med Term:** `Endo-` (within) + `cardium` (heart). **Clinical Tie-in:** The innermost layer; site of infection (endocarditis).",
+      "source": "author-original"
+    },
+    {
+      "term": "Fibrinolysis",
+      "definition": "Breakdown of fibrin clots; the body's natural mechanism for dissolving clots.",
+      "category": "perfusion_basics",
+      "tip": "**Clinical Tie-in:** Basis for 'clot-buster' drugs (tPA) used to treat **Ischemic Stroke** and **MI**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Foam Cells",
+      "definition": "Lipid-laden macrophages found in atherosclerotic plaques.",
+      "category": "perfusion_basics",
+      "tip": "**Clinical Tie-in:** Key component of fatty streaks, the *earliest stage* of **Atherosclerosis**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Heart Block",
+      "definition": "Impaired conduction of electrical impulses through the **AV Node** or bundle branches.",
+      "category": "perfusion_basics",
+      "tip": "**Clinical Tie-in:** A **Conduction Defect** that can cause bradycardia and severely reduce **Cardiac Output**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Heart Rate (HR)",
+      "definition": "Number of heartbeats per minute.",
+      "category": "perfusion_basics",
+      "tip": "**Clinical Tie-in:** One component of **Cardiac Output** (CO = HR x SV). High HR (**Tachycardia**) can worsen **Myocardial Ischemia**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Hematoma",
+      "definition": "Localized collection of blood outside blood vessels, usually in solid form.",
+      "category": "perfusion_basics",
+      "tip": "**Clinical Tie-in:** An intracerebral hematoma is the mass of clotted blood that causes a **Hemorrhagic Stroke**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Hemorrhage",
+      "definition": "Excessive bleeding from blood vessels.",
+      "category": "perfusion_basics",
+      "tip": "**Clinical Tie-in:** This is the cause of **Hemorrhagic Stroke** and **Hypovolemic Shock**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Homocysteine",
+      "definition": "Amino acid that, when elevated, increases risk of **Atherosclerosis** and cardiovascular disease.",
+      "category": "perfusion_basics",
+      "tip": "**Clinical Tie-in:** An emerging, modifiable risk factor for **Coronary Heart Disease** and **Stroke**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Hypercholesterolemia",
+      "definition": "Abnormally high cholesterol levels in the blood, major risk factor for **Atherosclerosis**.",
+      "category": "perfusion_basics",
+      "tip": "**Med Term:** `Hyper-` (high) + `cholesterol` + `-emia` (in the blood). **Clinical Tie-in:** High LDL accelerates plaque formation in **CHD**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Hypotension",
+      "definition": "Abnormally low blood pressure, potentially compromising tissue **Perfusion**.",
+      "category": "perfusion_basics",
+      "tip": "**Clinical Tie-in:** The *defining characteristic* of all **Shock** states.",
+      "source": "author-original"
+    },
+    {
+      "term": "Infarct",
+      "definition": "Area of tissue death resulting from inadequate blood supply.",
+      "category": "perfusion_basics",
+      "tip": "**Clinical Tie-in:** The dead tissue itself. **Myocardial Infarct** (heart) or Cerebral Infarct (**Stroke**). **Differentiate from:** **Ischemia** (injury, not death).",
+      "source": "author-original"
+    },
+    {
+      "term": "Infarction",
+      "definition": "Process of tissue death due to interrupted blood supply.",
+      "category": "perfusion_basics",
+      "tip": "**Clinical Tie-in:** The *process* that occurs in **MI** and **Stroke**. **Differentiate from:** **Ischemia** (reversible injury).",
+      "source": "author-original"
+    },
+    {
+      "term": "Intima",
+      "definition": "Innermost layer of blood vessel walls, including endothelium.",
+      "category": "perfusion_basics",
+      "tip": "**Clinical Tie-in:** This is the site where **Atherosclerosis** begins. Endothelial injury to the intima is the first step in plaque formation.",
+      "source": "author-original"
+    },
+    {
+      "term": "Myocardial Ischemia",
+      "definition": "Inadequate oxygen supply to heart muscle, causing chest pain but not yet tissue death.",
+      "category": "perfusion_basics",
+      "tip": "**Clinical Tie-in:** This causes **Angina Pectoris**. If prolonged, it becomes a **Myocardial Infarction**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Myocardium",
+      "definition": "Thick muscular middle layer of the heart wall responsible for contraction.",
+      "category": "perfusion_basics",
+      "tip": "**Clinical Tie-in:** The tissue that dies during a **Myocardial Infarction** and is responsible for **Cardiac Output**.",
+      "source": "author-original"
+    },
+    {
+      "term": "P Wave",
+      "definition": "First deflection on **ECG** representing atrial **Depolarization**.",
+      "category": "perfusion_basics",
+      "tip": "**Clinical Tie-in:** Absent or chaotic in **Atrial Fibrillation**. **Differentiate from:** **QRS Complex** (ventricular firing).",
+      "source": "author-original"
+    },
+    {
+      "term": "P-Q Interval",
+      "definition": "Time from start of atrial to start of ventricular depolarization on **ECG**.",
+      "category": "perfusion_basics",
+      "tip": "**Clinical Tie-in:** Represents the delay at the **AV Node**. Prolonged in a first-degree **Heart Block**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Patent",
+      "definition": "Open and unobstructed, referring to blood vessels or other tubular structures.",
+      "category": "perfusion_basics",
+      "tip": "**Clinical Tie-in:** The goal of **PCI** or **Fibrinolysis** is to make the occluded artery *patent* again.",
+      "source": "author-original"
+    },
+    {
+      "term": "Pericardium",
+      "definition": "Double-layered sac surrounding and protecting the heart.",
+      "category": "perfusion_basics",
+      "tip": "**Clinical Tie-in:** Fluid accumulation here (tamponade) can cause **Obstructive Shock**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Petechiae",
+      "definition": "Small, pinpoint red or purple spots on skin caused by bleeding from capillaries.",
+      "category": "perfusion_basics",
+      "tip": "**Clinical Tie-in:** A sign of low platelets or bleeding disorders. **Differentiate from:** **Ecchymoses** (large bruises).",
+      "source": "author-original"
+    },
+    {
+      "term": "Plateau Phase",
+      "definition": "Period in action potential where cardiac cell membrane remains depolarized.",
+      "category": "perfusion_basics",
+      "tip": "**Clinical Tie-in:** Unique to cardiac muscle, this phase allows for a sustained **Contraction** (**Systole**) and prevents tetany.",
+      "source": "author-original"
+    },
+    {
+      "term": "Pulmonary Circulation",
+      "definition": "Blood flow from **Right Ventricle** through lungs and back to **Left Atrium** for gas exchange.",
+      "category": "perfusion_basics",
+      "tip": "**Clinical Tie-in:** Low-pressure system. **Cor Pulmonale** is caused by high pressure in this circulation.",
+      "source": "author-original"
+    },
+    {
+      "term": "Pulse Pressure",
+      "definition": "Difference between systolic and diastolic blood pressure.",
+      "category": "perfusion_basics",
+      "tip": "**Clinical Tie-in:** A *narrowed* pulse pressure (e.g., 80/60) is a sign of low **Stroke Volume**, seen in **Hypovolemic Shock**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Purpura",
+      "definition": "Purple discoloration of skin caused by bleeding underneath, larger than **Petechiae**.",
+      "category": "perfusion_basics",
+      "tip": "**Clinical Tie-in:** Intermediate size between **Petechiae** and **Ecchymoses**.",
+      "source": "author-original"
+    },
+    {
+      "term": "QRS Complex",
+      "definition": "ECG deflection representing ventricular **Depolarization**.",
+      "category": "perfusion_basics",
+      "tip": "**Clinical Tie-in:** The 'main event' of the **ECG**. It should be narrow (<0.12 sec). Wide QRS suggests **Conduction Defects**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Regurgitation",
+      "definition": "Backward flow of blood through an incompetent heart valve.",
+      "category": "perfusion_basics",
+      "tip": "**Clinical Tie-in:** A type of valve disease that causes volume overload and eventually **Heart Failure**. **Differentiate from:** **Stenosis** (narrowing).",
+      "source": "author-original"
+    },
+    {
+      "term": "Renin",
+      "definition": "Enzyme released by kidneys that converts **Angiotensinogen** to **Angiotensin I**.",
+      "category": "perfusion_basics",
+      "tip": "**Clinical Tie-in:** The *first step* in the **RAAS** pathway. Released in response to low **Perfusion** (e.g., in **Heart Failure** or **Shock**).",
+      "source": "author-original"
+    },
+    {
+      "term": "Repolarization",
+      "definition": "Return of cardiac cell membrane to resting electrical state after **Depolarization**.",
+      "category": "perfusion_basics",
+      "tip": "**Clinical Tie-in:** On an **ECG**, the **T Wave** represents ventricular repolarization.",
+      "source": "author-original"
+    },
+    {
+      "term": "Sinoatrial (SA) Node",
+      "definition": "Heart's natural pacemaker located in right atrium, initiating electrical impulses.",
+      "category": "perfusion_basics",
+      "tip": "**Clinical Tie-in:** The 'boss' of the heart's electrical system. Dysfunction causes slow **Heart Rate** (**Bradycardia**).",
+      "source": "author-original"
+    },
+    {
+      "term": "Stenosis",
+      "definition": "Narrowing or constriction of a blood vessel or valve opening.",
+      "category": "perfusion_basics",
+      "tip": "**Clinical Tie-in:** A type of valve disease that forces the heart to pump harder, leading to hypertrophy and **Heart Failure**. **Differentiate from:** **Regurgitation** (leaky valve).",
+      "source": "author-original"
+    },
+    {
+      "term": "Stroke Volume (SV)",
+      "definition": "Volume of blood ejected by ventricle with each **Contraction**.",
+      "category": "perfusion_basics",
+      "tip": "**Clinical Tie-in:** One component of **Cardiac Output** (CO = HR x SV). Reduced SV is key to **Systolic Failure** and **Cardiogenic Shock**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Systemic Circulation",
+      "definition": "Blood flow from **Left Ventricle** through body and back to **Right Atrium**.",
+      "category": "perfusion_basics",
+      "tip": "**Clinical Tie-in:** The high-pressure circuit. Problems here (**Atherosclerosis**, **Hypertension**) affect all body organs.",
+      "source": "author-original"
+    },
+    {
+      "term": "Systole",
+      "definition": "Contraction phase of cardiac cycle when ventricles eject blood.",
+      "category": "perfusion_basics",
+      "tip": "**Differentiate from:** **Diastole** (relaxation). **Clinical Tie-in:** **Systolic Failure** is a problem with this phase (weak squeeze).",
+      "source": "author-original"
+    },
+    {
+      "term": "Systolic Blood Pressure",
+      "definition": "Maximum arterial pressure during ventricular **Contraction**; the upper number in BP reading.",
+      "category": "perfusion_basics",
+      "tip": "**Clinical Tie-in:** Reflects **Cardiac Output** and arterial stiffness. Used to diagnose **Isolated Systolic Hypertension**.",
+      "source": "author-original"
+    },
+    {
+      "term": "T Wave",
+      "definition": "ECG deflection representing ventricular **Repolarization**.",
+      "category": "perfusion_basics",
+      "tip": "**Clinical Tie-in:** Abnormalities indicate **Myocardial Ischemia** (inverted T waves) or electrolyte imbalances (hyperkalemia).",
+      "source": "author-original"
+    },
+    {
+      "term": "Thrombocythemia",
+      "definition": "Abnormally high platelet count, increasing risk of **Thrombosis**.",
+      "category": "perfusion_basics",
+      "tip": "**Clinical Tie-in:** A **Hypercoagulable** state that is one component of **Virchow Triad**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Thromboembolus",
+      "definition": "Blood clot that breaks free and travels through **Circulation** to lodge elsewhere.",
+      "category": "perfusion_basics",
+      "tip": "**Differentiate from:** **Thrombus** (clot that stays). Common cause of **Embolic Stroke** and **Pulmonary Embolus**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Thrombosis",
+      "definition": "Formation or presence of a blood clot within a blood vessel.",
+      "category": "perfusion_basics",
+      "tip": "**Clinical Tie-in:** The *acute event* that causes **MI** and **Thrombotic Stroke**. Caused by **Virchow Triad**.",
+      "source": "author-original"
+    },
+    {
+      "term": "U Wave",
+      "definition": "Small **ECG** deflection following **T Wave**, possibly representing late ventricular repolarization.",
+      "category": "perfusion_basics",
+      "tip": "**Clinical Tie-in:** Not always present. If prominent, it is a classic sign of hypokalemia (low potassium).",
+      "source": "author-original"
+    },
+    {
+      "term": "Venous Stasis",
+      "definition": "Slowing or pooling of blood in veins, promoting clot formation.",
+      "category": "perfusion_basics",
+      "tip": "**Clinical Tie-in:** One component of **Virchow Triad**. Caused by immobility and leads to DVT/PE.",
+      "source": "author-original"
+    },
+    {
+      "term": "Ventilation-Perfusion Ratio (V/Q Ratio)",
+      "definition": "Relationship between alveolar **Ventilation** (V) and pulmonary capillary blood **Perfusion** (Q).",
+      "category": "perfusion_basics",
+      "tip": "**Clinical Tie-in:** A mismatch is the main cause of **Hypoxemia**. High V/Q = **PE**. Low V/Q = **Pneumonia**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Ventricular Fibrillation (V-Fib)",
+      "definition": "Chaotic, uncoordinated electrical activity in ventricles causing no effective contractions.",
+      "category": "perfusion_basics",
+      "tip": "**Clinical Tie-in:** A lethal **Cardiac Dysrhythmia** (cardiac arrest). Requires immediate defibrillation. A common complication of **MI**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Virchow Triad",
+      "definition": "Three factors promoting **Thrombosis**: vessel injury, **Venous Stasis**, and **Hypercoagulability**.",
+      "category": "perfusion_basics",
+      "tip": "**Clinical Tie-in:** The classic framework for understanding clot risk in the **Perfusion** system.",
+      "source": "author-original"
+    },
+    {
+      "term": "Angina Pectoris",
+      "definition": "Chest pain or discomfort resulting from **Myocardial Ischemia** when oxygen demand exceeds supply.",
+      "category": "perfusion_clinical_models",
+      "tip": "**Clinical Tie-in:** The primary *symptom* of **Coronary Heart Disease**. **Differentiate from: Myocardial Infarction (MI)**. Angina is *temporary ischemia* (pain, no death).",
+      "source": "author-original"
+    },
+    {
+      "term": "Aphasia",
+      "definition": "Impaired ability to produce or comprehend language due to brain damage.",
+      "category": "perfusion_clinical_models",
+      "tip": "**Med Term:** `A-` (without) + `-phasia` (speech). **Clinical Tie-in:** A key neurological deficit seen in **Stroke (CVA)**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Ataxia",
+      "definition": "Loss of coordination and balance due to neurological dysfunction.",
+      "category": "perfusion_clinical_models",
+      "tip": "**Clinical Tie-in:** A neurological deficit seen in **Stroke (CVA)** affecting the cerebellum.",
+      "source": "author-original"
+    },
+    {
+      "term": "Cerebrovascular Accident (CVA)",
+      "definition": "Sudden interruption of blood flow to the brain causing neurological deficit; also called **Stroke**.",
+      "category": "perfusion_clinical_models",
+      "tip": "**Clinical Tie-in:** The clinical model for a **Stroke**. Can be **Ischemic** (clot) or **Hemorrhagic** (bleed).",
+      "source": "author-original"
+    },
+    {
+      "term": "Congestive Heart Failure",
+      "definition": "Chronic condition where the heart cannot pump sufficient blood to meet body's needs, causing fluid backup.",
+      "category": "perfusion_clinical_models",
+      "tip": "**Clinical Tie-in:** The full clinical model of **Heart Failure**. 'Congestive' refers to the fluid backup (e.g., **Pulmonary Edema**).",
+      "source": "author-original"
+    },
+    {
+      "term": "Coronary Heart Disease (CHD)",
+      "definition": "Disease of the coronary arteries, usually due to **Atherosclerosis**, causing reduced myocardial blood flow.",
+      "category": "perfusion_clinical_models",
+      "tip": "**Clinical Tie-in:** The *chronic disease* caused by **Atherosclerosis**. Leads to **Angina** and **Myocardial Infarction (MI)**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Diastolic Failure",
+      "definition": "Heart failure where the ventricle cannot relax and fill properly despite normal contractility.",
+      "category": "perfusion_clinical_models",
+      "tip": "**Differentiate from:** **Systolic Failure** (weak squeeze). **Clinical Tie-in:** Caused by stiff, **Noncompliant** ventricles due to chronic **Hypertension**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Diplopia",
+      "definition": "Double vision resulting from impaired eye muscle coordination.",
+      "category": "perfusion_clinical_models",
+      "tip": "**Clinical Tie-in:** A neurological deficit in a **Stroke (CVA)** that affects the brainstem or cranial nerves.",
+      "source": "author-original"
+    },
+    {
+      "term": "Embolic Stroke",
+      "definition": "Stroke caused by an **Embolus** (usually blood clot) traveling from elsewhere and blocking a cerebral artery.",
+      "category": "perfusion_clinical_models",
+      "tip": "**Clinical Tie-in:** A type of **Ischemic Stroke**. The clot is an **Embolus** (it travels). Most common cause is **Atrial Fibrillation**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Heart Failure",
+      "definition": "Inability of the heart to pump sufficient blood to meet metabolic demands.",
+      "category": "perfusion_clinical_models",
+      "tip": "**Clinical Tie-in:** The clinical model of pump failure. Can be **Left** (lungs) or **Right** (body), and **Systolic** (weak pump) or **Diastolic** (stiff pump).",
+      "source": "author-original"
+    },
+    {
+      "term": "Hemiparesis",
+      "definition": "Weakness on one side of the body.",
+      "category": "perfusion_clinical_models",
+      "tip": "**Med Term:** `Hemi-` (half) + `-paresis` (weakness). **Clinical Tie-in:** A key symptom of **Stroke (CVA)**. **Differentiate from: Hemiplegia** (full paralysis).",
+      "source": "author-original"
+    },
+    {
+      "term": "Hemiplegia",
+      "definition": "Paralysis of one side of the body.",
+      "category": "perfusion_clinical_models",
+      "tip": "**Med Term:** `Hemi-` (half) + `-plegia` (paralysis). **Clinical Tie-in:** A severe sign of **Stroke (CVA)**. **Differentiate from: Hemiparesis** (weakness).",
+      "source": "author-original"
+    },
+    {
+      "term": "Hemorrhagic Stroke",
+      "definition": "Stroke caused by rupture of a blood vessel in the brain causing bleeding.",
+      "category": "perfusion_clinical_models",
+      "tip": "**Clinical Tie-in:** A type of **Stroke (CVA)**. This is a 'bleed'. **Differentiate from: Ischemic Stroke** (a 'block').",
+      "source": "author-original"
+    },
+    {
+      "term": "Hypertension (HTN)",
+      "definition": "Persistently elevated **Blood Pressure** (≥130/80 mmHg).",
+      "category": "perfusion_clinical_models",
+      "tip": "**Clinical Tie-in:** A clinical model itself, and the biggest risk factor for **Stroke**, **MI**, and **Heart Failure**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Hypertensive Crisis",
+      "definition": "Severe elevation in **Blood Pressure** (>180/120 mmHg) requiring immediate medical intervention.",
+      "category": "perfusion_clinical_models",
+      "tip": "**Clinical Tie-in:** An acute, life-threatening form of **Hypertension**. Can directly cause a **Hemorrhagic Stroke** or **MI**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Isolated Diastolic Hypertension",
+      "definition": "Elevated **Diastolic Blood Pressure** (≥80 mmHg) with normal systolic pressure.",
+      "category": "perfusion_clinical_models",
+      "tip": "**Clinical Tie-in:** A specific type of **Hypertension** associated with increased vascular **Resistance**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Isolated Systolic Hypertension",
+      "definition": "Elevated **Systolic Blood Pressure** (≥130 mmHg) with normal diastolic pressure.",
+      "category": "perfusion_clinical_models",
+      "tip": "**Clinical Tie-in:** A specific type of **Hypertension**, common in the elderly, caused by stiff, **Noncompliant** arteries.",
+      "source": "author-original"
+    },
+    {
+      "term": "Left Heart Failure",
+      "definition": "Failure of the **Left Ventricle** to pump effectively, causing **Pulmonary Edema** and congestion.",
+      "category": "perfusion_clinical_models",
+      "tip": "**Clinical Tie-in:** **L**eft = **L**ungs. This causes **Dyspnea** and **Orthopnea**. **Differentiate from:** **Right Heart Failure** (systemic congestion).",
+      "source": "author-original"
+    },
+    {
+      "term": "Mean Arterial Pressure (MAP)",
+      "definition": "Average arterial pressure during one cardiac cycle.",
+      "category": "perfusion_clinical_models",
+      "tip": "**Clinical Tie-in:** Must be ≥60 mmHg for adequate **Perfusion**. Low MAP is seen in **Shock**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Mixed Systolic/Diastolic Hypertension",
+      "definition": "Elevation of both **Systolic** and **Diastolic Blood Pressure**.",
+      "category": "perfusion_clinical_models",
+      "tip": "**Clinical Tie-in:** The most common type of **Hypertension**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Myocardial Infarction (MI)",
+      "definition": "Infarction of heart muscle tissue due to prolonged **Ischemia** from **Coronary Artery** occlusion.",
+      "category": "perfusion_clinical_models",
+      "tip": "**Clinical Tie-in:** The 'heart attack' clinical model. Requires reperfusion (**PCI** or **Fibrinolysis**). Can lead to **Cardiogenic Shock**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Nephrosclerosis",
+      "definition": "Hardening and narrowing of renal arterioles due to chronic **Hypertension**, causing kidney damage.",
+      "category": "perfusion_clinical_models",
+      "tip": "**Clinical Tie-in:** Hypertensive kidney disease. **Differentiate from: Nephropathy** (kidney disease from **Diabetes Mellitus**).",
+      "source": "author-original"
+    },
+    {
+      "term": "Noncompliant",
+      "definition": "Describing vessels or heart chambers that are stiff and resist stretching.",
+      "category": "perfusion_clinical_models",
+      "tip": "**Clinical Tie-in:** Arteries become noncompliant in the elderly, causing **Isolated Systolic Hypertension**. A noncompliant ventricle causes **Diastolic Failure**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Percutaneous Coronary Intervention (PCI)",
+      "definition": "Minimally invasive procedure to open blocked **Coronary Arteries** using catheter-based techniques.",
+      "category": "perfusion_clinical_models",
+      "tip": "**Clinical Tie-in:** The *primary treatment* for acute **Myocardial Infarction (MI)**. Includes **PTCA** and stenting.",
+      "source": "author-original"
+    },
+    {
+      "term": "Percutaneous Transluminal Coronary Angioplasty (PTCA)",
+      "definition": "Procedure using balloon catheter to compress plaque and open narrowed coronary arteries.",
+      "category": "perfusion_clinical_models",
+      "tip": "**Clinical Tie-in:** The 'balloon' part of a **PCI**, which is the treatment for **MI**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Primary Hypertension",
+      "definition": "High **Blood Pressure** with no identifiable cause; accounts for 90-95% of cases.",
+      "category": "perfusion_clinical_models",
+      "tip": "**Clinical Tie-in:** The most common **Hypertension** clinical model. **Differentiate from:** **Secondary Hypertension** (has a clear cause).",
+      "source": "author-original"
+    },
+    {
+      "term": "Right Heart Failure",
+      "definition": "Failure of the **Right Ventricle** to pump effectively, causing systemic venous congestion.",
+      "category": "perfusion_clinical_models",
+      "tip": "**Clinical Tie-in:** **R**ight = **R**est of body. Causes peripheral edema and JVD. Can be caused by **Left Heart Failure** or **Cor Pulmonale**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Secondary Hypertension",
+      "definition": "High **Blood Pressure** with an identifiable underlying cause.",
+      "category": "perfusion_clinical_models",
+      "tip": "**Clinical Tie-in:** Caused by another problem (e.g., renal disease). **Differentiate from: Primary Hypertension** (no known cause).",
+      "source": "author-original"
+    },
+    {
+      "term": "Shock",
+      "definition": "Life-threatening condition of inadequate tissue **Perfusion** and cellular oxygen delivery.",
+      "category": "perfusion_clinical_models",
+      "tip": "**Clinical Tie-in:** The ultimate state of **Altered Perfusion**. All types (**Cardiogenic**, **Hypovolemic**, **Septic**, **Neurogenic**) lead to **Hypotension** and organ failure.",
+      "source": "author-original"
+    },
+    {
+      "term": "Stroke",
+      "definition": "Sudden interruption of blood flow to brain causing neurological damage; same as **CVA**.",
+      "category": "perfusion_clinical_models",
+      "tip": "**Clinical Tie-in:** The clinical model of acute brain **Altered Perfusion**. Can be **Ischemic** (clot) or **Hemorrhagic** (bleed).",
+      "source": "author-original"
+    },
+    {
+      "term": "Systolic Failure",
+      "definition": "Heart failure where ventricle cannot contract forcefully enough to eject adequate blood.",
+      "category": "perfusion_clinical_models",
+      "tip": "**Differentiate from:** **Diastolic Failure** (stiff pump). **Clinical Tie-in:** The **Systole** (squeeze) is weak (HFrEF). The typical failure seen after an **MI**.",
+      "source": "author-original"
+    },
+    {
+      "term": "Thrombotic Strokes",
+      "definition": "Ischemic stroke caused by **Thrombus** forming in cerebral artery, usually at **Atherosclerotic Plaque**.",
+      "category": "perfusion_clinical_models",
+      "tip": "**Clinical Tie-in:** A type of **Ischemic Stroke**. The clot is a **Thrombosis** (it forms locally). **Differentiate from:** **Embolic Stroke** (clot travels).",
+      "source": "author-original"
+    },
+    {
+      "term": "Transient Ischemic Attack (TIA)",
+      "definition": "Temporary episode of neurological dysfunction caused by brief **Ischemia** without permanent damage.",
+      "category": "perfusion_clinical_models",
+      "tip": "**Clinical Tie-in:** A 'warning sign' for a **Thrombotic Stroke**. Symptoms resolve completely within 24 hours.",
+      "source": "author-original"
+    },
+    {
+      "term": "Cor Pulmonale",
+      "definition": "Right ventricular enlargement and failure secondary to pulmonary hypertension from chronic lung disease.",
+      "category": "perfusion_clinical_models",
+      "tip": "**Clinical Tie-in:** The key link between **Ventilation** and **Perfusion**. Chronic lung disease (**COPD**) causes high pressure in the **Pulmonary Circulation**, which makes the right heart fail (**Right Heart Failure**).",
+      "source": "author-original"
+    },
+    {
+      "term": "Shunting (Pulmonary)",
+      "definition": "Blood flow bypassing ventilated alveoli, causing severely inadequate oxygenation.",
+      "category": "perfusion_basics",
+      "tip": "**Clinical Tie-in:** This is a *low V/Q mismatch*. It's the main cause of **Hypoxemia** in **Pneumonia** (**Consolidation**) and **Atelectasis**.",
+      "source": "author-original"
+    }
+  ]
+}

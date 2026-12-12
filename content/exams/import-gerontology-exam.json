@@ -1,0 +1,157 @@
+{
+  "examId": "import-gerontology-exam",
+  "examName": "Practice Quiz",
+  "targetQuestions": 9,
+  "year": 1,
+  "semester": "fall",
+  "course": "gerontology",
+  "courseLabel": "Gerontology",
+  "subject": "Gerontology",
+  "sourceUrl": "https://codepen.io/Ray-Kosgei/pen/vELYLxZ",
+  "questions": [
+    {
+      "id": "gerontology-exam-q1",
+      "type": "mcq",
+      "category": "Nutrition Hydration",
+      "difficulty": "medium",
+      "stem": "An 80-year-old resident in a long-term care facility has a fever, diarrhea, dry mucous membranes, and dark, concentrated urine. The resident seems more confused than usual.\n\nBased on these cues, the nurse should prioritize assessment for which geriatric syndrome?",
+      "options": [
+        "Malnutrition",
+        "Dehydration",
+        "Depression",
+        "Polypharmacy"
+      ],
+      "rationale": "==The combination of fever, diarrhea (fluid loss), dry membranes, dark urine, and acute confusion are classic signs of dehydration in an older adult.==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "gerontology-exam-q2",
+      "type": "mcq",
+      "category": "Medication Use",
+      "difficulty": "medium",
+      "stem": "A nurse is reviewing the medication list for a new 85-year-old patient, which includes seven prescription drugs and three over-the-counter supplements.\n\nThe nurse recognizes that this patient is at significant risk for which medication-related problem?",
+      "options": [
+        "Polypharmacy",
+        "Pharmacokinetics",
+        "Tachyphylaxis",
+        "Underdosing"
+      ],
+      "rationale": "==Polypharmacy is defined as the use of five or more medications and significantly increases the risk of adverse drug reactions, drug-drug interactions, and nonadherence.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "gerontology-exam-q3",
+      "type": "mcq",
+      "category": "Nutrition Hydration",
+      "difficulty": "medium",
+      "stem": "A 78-year-old patient who had a stroke is observed coughing and choking while trying to drink water.\n\nWhat is the nurse's priority action?",
+      "options": [
+        "Offer the patient solid food instead",
+        "Implement aspiration precautions immediately",
+        "Order a pureed diet",
+        "Encourage the patient to drink faster"
+      ],
+      "rationale": "Coughing and choking are signs of dysphagia (difficulty swallowing). ==The priority is to prevent aspiration, which involves making the patient NPO, notifying the provider, and initiating a formal swallowing evaluation.==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "gerontology-exam-q4",
+      "type": "mcq",
+      "category": "Economic Legal",
+      "difficulty": "medium",
+      "stem": "An 82-year-old patient with early-stage Alzheimer's disease is still able to verbalize their wishes. They want to appoint their daughter to make future healthcare decisions if they become unable to do so.\n\nThe nurse should provide the patient and family with information about which legal document?",
+      "options": [
+        "Durable Power of Attorney for Health Care",
+        "Guardianship",
+        "Living Will",
+        "Medicare Part A"
+      ],
+      "rationale": "==A Durable Power of Attorney for Health Care is the appropriate legal document for appointing a specific person (a healthcare proxy) to make medical== decisions on one's behalf when capacity is lost.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "gerontology-exam-q5",
+      "type": "mcq",
+      "category": "Psychosocial Health",
+      "difficulty": "medium",
+      "stem": "An 88-year-old man tells the nurse, 'I've lived a good, long life. I wouldn't change much.' He appears content and at peace.\n\nAccording to Erikson's stages of psychosocial development, this patient is demonstrating which outcome?",
+      "options": [
+        "Gerotranscendence",
+        "Despair",
+        "Ego Integrity",
+        "Generativity"
+      ],
+      "rationale": "==Ego Integrity vs.== Despair is Erikson's final stage. Achieving ego integrity involves feeling a sense of satisfaction and wholeness with one's life, with few regrets.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "gerontology-exam-q6",
+      "type": "mcq",
+      "category": "Continuum of Care",
+      "difficulty": "medium",
+      "stem": "A patient is being discharged from the hospital to a sub-acute care unit for rehabilitation after a hip replacement. The discharging nurse calls the receiving facility with a detailed report.\n\nThis action is a key component of which model of care?",
+      "options": [
+        "PACE program",
+        "Transitional Care Model",
+        "Acute Care Model",
+        "Residential Care Model"
+      ],
+      "rationale": "==The Transitional Care Model focuses on preventing poor outcomes during care transitions (e.g., from hospital to rehab).== Clear communication between providers is a critical element.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "gerontology-exam-q7",
+      "type": "mcq",
+      "category": "Biological Theories",
+      "difficulty": "medium",
+      "stem": "A nurse notes that an older adult patient has significantly reduced kidney function.\n\nHow will this physiological change most likely affect medication administration?",
+      "options": [
+        "Drugs will be absorbed more rapidly from the GI tract",
+        "The drug's half-life will be significantly shorter",
+        "Drug excretion will be slowed, increasing the risk of toxicity",
+        "The liver will metabolize drugs more quickly"
+      ],
+      "rationale": "The kidneys are the primary route of excretion for many drugs. ==Reduced renal function slows down this process, prolonging the drug's half-life and increasing the risk of accumulation and toxicity.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "gerontology-exam-q8",
+      "type": "mcq",
+      "category": "Assessment",
+      "difficulty": "medium",
+      "stem": "A nurse is using the FANC-APES tool to assess a frail older adult. The patient reports feeling short of breath when walking to the bathroom.\n\nWhich component of the FANC-APES framework does this finding relate to?",
+      "options": [
+        "Activity",
+        "Fluids",
+        "Aeration",
+        "Elimination"
+      ],
+      "rationale": "==Aeration refers to the patient's respiratory status, including oxygenation and gas exchange.== Shortness of breath directly relates to this component.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "gerontology-exam-q9",
+      "type": "mcq",
+      "category": "Medication Use",
+      "difficulty": "medium",
+      "stem": "A 75-year-old patient taking an antipsychotic medication for several years begins to exhibit uncontrollable lip-smacking and tongue-protruding movements.\n\nThe nurse should suspect which serious adverse effect?",
+      "options": [
+        "Neuroleptic Malignant Syndrome",
+        "Akathisia",
+        "Tardive Dyskinesia",
+        "Acute Dystonia"
+      ],
+      "rationale": "==Tardive Dyskinesia is a potentially irreversible side effect of long-term antipsychotic use, characterized by involuntary movements of the face and mouth.==",
+      "source": "author-original",
+      "correctIndex": 2
+    }
+  ]
+}

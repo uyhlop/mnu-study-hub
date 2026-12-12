@@ -1,0 +1,1315 @@
+{
+ "schema": "mnu-hub/exam@1",
+ "id": "fundamentals/exam-1",
+ "class": "Fundamentals",
+ "classSlug": "fundamentals",
+ "examTitle": "Exam 1",
+ "examSlug": "exam-1",
+ "title": "Fundamentals Exam 1",
+ "status": "not-updated",
+ "disclaimer": "Built from this course's class materials. These questions have not been updated against current course objectives.",
+ "sources": [
+  "pens/Fundamentals of Nursing/fundamentals revised version",
+  "pens/Fundamentals of Nursing/fundemental test one"
+ ],
+ "exam": {
+  "mcq": [
+   {
+    "id": "FUND-EXAM-1-MCQ-001",
+    "type": "MCQ",
+    "scenario": "A 72-year-old client who is post-operative for a hip replacement has been on bed rest for three days. The nurse assesses the client and notes diminished breath sounds in the lower lobes of the lungs.",
+    "stem": "These findings suggest the client is at an increased risk for which complication of immobility?",
+    "options": [
+     {
+      "id": "FUND-EXAM-1-MCQ-001-O1",
+      "letter": "A",
+      "text": "Thrombus formation",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-001-O2",
+      "letter": "B",
+      "text": "Atelectasis",
+      "correct": true
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-001-O3",
+      "letter": "C",
+      "text": "Pressure injury",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-001-O4",
+      "letter": "D",
+      "text": "Muscle atrophy",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "FUND-EXAM-1-MCQ-001-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Immobility and shallow breathing post-operatively lead to decreased lung expansion and pooling of secretions. This can cause the collapse of alveoli (atelectasis), which manifests as diminished breath sounds. While the other options are also risks of immobility, the respiratory findings point directly to atelectasis as the most immediate concern.",
+    "origin": {
+     "source": "pens/Fundamentals of Nursing/fundamentals revised version",
+     "sourceId": "1",
+     "mergedFrom": [
+      {
+       "source": "pens/Fundamentals of Nursing/fundemental test one",
+       "sourceId": "1"
+      }
+     ]
+    }
+   },
+   {
+    "id": "FUND-EXAM-1-MCQ-002",
+    "type": "MCQ",
+    "scenario": "A nurse is preparing to administer a 'PRN' pain medication to a client who rates their pain as 8/10. The client's last dose was 6 hours ago.",
+    "stem": "Which step of the nursing process is the nurse primarily performing when they check the medication order and the time of the last dose?",
+    "options": [
+     {
+      "id": "FUND-EXAM-1-MCQ-002-O1",
+      "letter": "A",
+      "text": "Assessment",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-002-O2",
+      "letter": "B",
+      "text": "Planning",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-002-O3",
+      "letter": "C",
+      "text": "Implementation",
+      "correct": true
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-002-O4",
+      "letter": "D",
+      "text": "Evaluation",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "FUND-EXAM-1-MCQ-002-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "While assessment (pain rating) and planning have occurred, the act of verifying the medication rights (right drug, right time, right dose) just before giving the medication is a critical safety check within the Implementation phase. This ensures the planned intervention is carried out correctly and safely.",
+    "origin": {
+     "source": "pens/Fundamentals of Nursing/fundamentals revised version",
+     "sourceId": "2",
+     "mergedFrom": [
+      {
+       "source": "pens/Fundamentals of Nursing/fundemental test one",
+       "sourceId": "2"
+      }
+     ]
+    }
+   },
+   {
+    "id": "FUND-EXAM-1-MCQ-003",
+    "type": "MCQ",
+    "scenario": "A nurse is teaching a diabetic client about foot care. The client asks, 'Why can't I just soak my feet in hot water to soften them up?'",
+    "stem": "What is the nurse's best response?",
+    "options": [
+     {
+      "id": "FUND-EXAM-1-MCQ-003-O1",
+      "letter": "A",
+      "text": "'Soaking is fine, but you should use cold water instead.'",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-003-O2",
+      "letter": "B",
+      "text": "'You can, but you must add antibacterial soap to the water.'",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-003-O3",
+      "letter": "C",
+      "text": "'Soaking can cause skin to break down, increasing infection risk, and you may not feel if the water is too hot.'",
+      "correct": true
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-003-O4",
+      "letter": "D",
+      "text": "'Your insurance policy does not cover issues related to soaking your feet.'",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "FUND-EXAM-1-MCQ-003-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Clients with diabetes often have peripheral neuropathy (decreased sensation) and are at higher risk for infection. Soaking the feet can lead to maceration (skin breakdown), and the inability to sense temperature can result in burns. This response provides the correct safety and physiological rationale.",
+    "origin": {
+     "source": "pens/Fundamentals of Nursing/fundamentals revised version",
+     "sourceId": "3",
+     "mergedFrom": [
+      {
+       "source": "pens/Fundamentals of Nursing/fundemental test one",
+       "sourceId": "3"
+      }
+     ]
+    }
+   },
+   {
+    "id": "FUND-EXAM-1-MCQ-004",
+    "type": "MCQ",
+    "scenario": "A nurse needs to communicate a change in a client's condition to a provider. The client's blood pressure has dropped to 90/50, and their heart rate is 110 bpm. The client had abdominal surgery this morning.",
+    "stem": "Using the SBAR format, which statement is the most appropriate 'Situation'?",
+    "options": [
+     {
+      "id": "FUND-EXAM-1-MCQ-004-O1",
+      "letter": "A",
+      "text": "'The client had abdominal surgery this morning and has a history of hypertension.'",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-004-O2",
+      "letter": "B",
+      "text": "'I think the client might be bleeding internally.'",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-004-O3",
+      "letter": "C",
+      "text": "'This is the nurse for Mr. Smith. His blood pressure is 90/50, and his heart rate is 110.'",
+      "correct": true
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-004-O4",
+      "letter": "D",
+      "text": "'What do you recommend we do for Mr. Smith's low blood pressure?'",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "FUND-EXAM-1-MCQ-004-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "The 'Situation' component of SBAR is a concise statement of the immediate problem. Stating the patient's name and the specific vital sign changes clearly and directly communicates what is happening at this moment. The other options represent Background, Assessment, and Recommendation, respectively.",
+    "origin": {
+     "source": "pens/Fundamentals of Nursing/fundamentals revised version",
+     "sourceId": "4",
+     "mergedFrom": [
+      {
+       "source": "pens/Fundamentals of Nursing/fundemental test one",
+       "sourceId": "4"
+      }
+     ]
+    }
+   },
+   {
+    "id": "FUND-EXAM-1-MCQ-005",
+    "type": "MCQ",
+    "scenario": "A client is admitted with a temperature of 102.5°F (39.2°C). The physician orders an antipyretic medication.",
+    "stem": "Which measurement is the most crucial for the nurse to evaluate the effectiveness of this intervention?",
+    "options": [
+     {
+      "id": "FUND-EXAM-1-MCQ-005-O1",
+      "letter": "A",
+      "text": "Blood pressure",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-005-O2",
+      "letter": "B",
+      "text": "Pain level",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-005-O3",
+      "letter": "C",
+      "text": "Temperature",
+      "correct": true
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-005-O4",
+      "letter": "D",
+      "text": "Heart rate",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "FUND-EXAM-1-MCQ-005-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "An antipyretic is a medication given specifically to reduce fever. Therefore, the most direct way to evaluate its effectiveness is by reassessing the client's temperature after the medication has had time to work. While fever can affect heart rate, temperature is the primary indicator.",
+    "origin": {
+     "source": "pens/Fundamentals of Nursing/fundamentals revised version",
+     "sourceId": "5",
+     "mergedFrom": [
+      {
+       "source": "pens/Fundamentals of Nursing/fundemental test one",
+       "sourceId": "5"
+      }
+     ]
+    }
+   },
+   {
+    "id": "FUND-EXAM-1-MCQ-006",
+    "type": "MCQ",
+    "scenario": "A nurse is providing perineal care to an uncircumcised male client.",
+    "stem": "Which action is a critical step in this procedure to prevent complications?",
+    "options": [
+     {
+      "id": "FUND-EXAM-1-MCQ-006-O1",
+      "letter": "A",
+      "text": "Cleansing the area from the anus toward the penis.",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-006-O2",
+      "letter": "B",
+      "text": "Using hot, soapy water for cleansing.",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-006-O3",
+      "letter": "C",
+      "text": "Leaving the foreskin retracted after cleansing to allow it to air dry.",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-006-O4",
+      "letter": "D",
+      "text": "Retracting the foreskin, cleansing the glans, and then returning the foreskin to its natural position.",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "FUND-EXAM-1-MCQ-006-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "It is essential to cleanse beneath the foreskin and then replace it. Leaving the foreskin retracted can cause constriction and swelling (paraphimosis), which is a medical emergency. Cleansing should always be from clean (urethra) to dirty (anus).",
+    "origin": {
+     "source": "pens/Fundamentals of Nursing/fundamentals revised version",
+     "sourceId": "6",
+     "mergedFrom": [
+      {
+       "source": "pens/Fundamentals of Nursing/fundemental test one",
+       "sourceId": "6"
+      }
+     ]
+    }
+   },
+   {
+    "id": "FUND-EXAM-1-MCQ-007",
+    "type": "MCQ",
+    "scenario": "A client is describing their pain as 'a deep, aching feeling in my bones.'",
+    "stem": "The nurse correctly identifies this type of pain as:",
+    "options": [
+     {
+      "id": "FUND-EXAM-1-MCQ-007-O1",
+      "letter": "A",
+      "text": "Neuropathic",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-007-O2",
+      "letter": "B",
+      "text": "Cutaneous",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-007-O3",
+      "letter": "C",
+      "text": "Visceral",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-007-O4",
+      "letter": "D",
+      "text": "Somatic",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "FUND-EXAM-1-MCQ-007-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "Somatic pain arises from damage to tissues such as bones, joints, muscles, and skin. It is often localized and described as aching or throbbing. Visceral pain originates from organs, neuropathic from nerves, and cutaneous from the skin surface.",
+    "origin": {
+     "source": "pens/Fundamentals of Nursing/fundamentals revised version",
+     "sourceId": "7",
+     "mergedFrom": [
+      {
+       "source": "pens/Fundamentals of Nursing/fundemental test one",
+       "sourceId": "7"
+      }
+     ]
+    }
+   },
+   {
+    "id": "FUND-EXAM-1-MCQ-008",
+    "type": "MCQ",
+    "scenario": "A nurse is assessing a client who has been immobile for an extended period. The nurse notes a reddened area over the client's sacrum that does not blanch when pressed.",
+    "stem": "This finding is an indication of what condition?",
+    "options": [
+     {
+      "id": "FUND-EXAM-1-MCQ-008-O1",
+      "letter": "A",
+      "text": "A normal skin variation",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-008-O2",
+      "letter": "B",
+      "text": "The beginning of a pressure injury",
+      "correct": true
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-008-O3",
+      "letter": "C",
+      "text": "A fungal infection",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-008-O4",
+      "letter": "D",
+      "text": "A simple skin rash",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "FUND-EXAM-1-MCQ-008-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Non-blanchable erythema (redness that does not turn white with pressure) over a bony prominence is the classic sign of a Stage 1 pressure injury. It indicates tissue damage has begun due to prolonged pressure cutting off circulation.",
+    "origin": {
+     "source": "pens/Fundamentals of Nursing/fundamentals revised version",
+     "sourceId": "8",
+     "mergedFrom": [
+      {
+       "source": "pens/Fundamentals of Nursing/fundemental test one",
+       "sourceId": "8"
+      }
+     ]
+    }
+   },
+   {
+    "id": "FUND-EXAM-1-MCQ-009",
+    "type": "MCQ",
+    "scenario": "A client who speaks only Spanish is admitted to the hospital. The nurse does not speak Spanish.",
+    "stem": "What is the most appropriate action for the nurse to take to obtain an accurate health history?",
+    "options": [
+     {
+      "id": "FUND-EXAM-1-MCQ-009-O1",
+      "letter": "A",
+      "text": "Ask a family member to translate.",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-009-O2",
+      "letter": "B",
+      "text": "Use hand gestures and simple English words.",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-009-O3",
+      "letter": "C",
+      "text": "Use a hospital-approved medical interpreter.",
+      "correct": true
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-009-O4",
+      "letter": "D",
+      "text": "Wait until a Spanish-speaking nurse is available.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "FUND-EXAM-1-MCQ-009-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Using a professional medical interpreter ensures accurate, confidential, and unbiased communication. Family members may not know medical terminology, may misinterpret information, or may alter the patient's responses. This is the safest and most effective method.",
+    "origin": {
+     "source": "pens/Fundamentals of Nursing/fundamentals revised version",
+     "sourceId": "9",
+     "mergedFrom": [
+      {
+       "source": "pens/Fundamentals of Nursing/fundemental test one",
+       "sourceId": "9"
+      }
+     ]
+    }
+   },
+   {
+    "id": "FUND-EXAM-1-MCQ-010",
+    "type": "MCQ",
+    "scenario": "A nurse is instructing a patient on how to use a walker. The patient is able to bear partial weight on their left leg.",
+    "stem": "Which instruction by the nurse is correct?",
+    "options": [
+     {
+      "id": "FUND-EXAM-1-MCQ-010-O1",
+      "letter": "A",
+      "text": "'Slide the walker forward, then hop to it with both feet.'",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-010-O2",
+      "letter": "B",
+      "text": "'Move the walker forward, then step with your right leg, followed by your left leg.'",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-010-O3",
+      "letter": "C",
+      "text": "'Move the walker forward, then step with your weak (left) leg, followed by your strong (right) leg.'",
+      "correct": true
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-010-O4",
+      "letter": "D",
+      "text": "'Lean heavily on the walker and take large steps to get there faster.'",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "FUND-EXAM-1-MCQ-010-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "The correct sequence is to advance the walker, then move the weaker leg forward (as it is supported by the walker and the arms), and finally bring the stronger leg forward to meet it. This provides a stable base of support throughout the movement.",
+    "origin": {
+     "source": "pens/Fundamentals of Nursing/fundamentals revised version",
+     "sourceId": "10",
+     "mergedFrom": [
+      {
+       "source": "pens/Fundamentals of Nursing/fundemental test one",
+       "sourceId": "10"
+      }
+     ]
+    }
+   },
+   {
+    "id": "FUND-EXAM-1-MCQ-011",
+    "type": "MCQ",
+    "scenario": "A client is admitted with acute shortness of breath and has an SpO2 of 88% on room air.",
+    "stem": "Which oxygen delivery device would be most appropriate to apply first to provide a moderate amount of oxygen quickly?",
+    "options": [
+     {
+      "id": "FUND-EXAM-1-MCQ-011-O1",
+      "letter": "A",
+      "text": "Venturi mask",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-011-O2",
+      "letter": "B",
+      "text": "Nasal cannula",
+      "correct": true
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-011-O3",
+      "letter": "C",
+      "text": "Non-rebreather mask",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-011-O4",
+      "letter": "D",
+      "text": "Simple face mask",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "FUND-EXAM-1-MCQ-011-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "According to the principle 'start low and go slow,' a nasal cannula is the appropriate first-line device for mild to moderate hypoxia. It is less intrusive and can provide adequate oxygen (24-44% FiO2) for an SpO2 of 88%. If the patient does not improve, the nurse would then titrate to a higher-flow device.",
+    "origin": {
+     "source": "pens/Fundamentals of Nursing/fundamentals revised version",
+     "sourceId": "11",
+     "mergedFrom": [
+      {
+       "source": "pens/Fundamentals of Nursing/fundemental test one",
+       "sourceId": "11"
+      }
+     ]
+    }
+   },
+   {
+    "id": "FUND-EXAM-1-MCQ-012",
+    "type": "MCQ",
+    "scenario": "A post-operative patient is immobile. The nurse is applying sequential compression devices (SCDs) to the patient's lower legs.",
+    "stem": "What is the primary purpose of this intervention?",
+    "options": [
+     {
+      "id": "FUND-EXAM-1-MCQ-012-O1",
+      "letter": "A",
+      "text": "To prevent muscle atrophy.",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-012-O2",
+      "letter": "B",
+      "text": "To keep the patient's legs warm.",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-012-O3",
+      "letter": "C",
+      "text": "To promote venous return and prevent DVT.",
+      "correct": true
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-012-O4",
+      "letter": "D",
+      "text": "To reduce pain in the lower extremities.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "FUND-EXAM-1-MCQ-012-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Immobility causes blood to pool in the lower extremities (venous stasis), which is a major risk factor for deep vein thrombosis (DVT). SCDs work by rhythmically inflating and deflating, which mimics the muscle-pumping action of walking and promotes the return of venous blood to the heart.",
+    "origin": {
+     "source": "pens/Fundamentals of Nursing/fundamentals revised version",
+     "sourceId": "12",
+     "mergedFrom": [
+      {
+       "source": "pens/Fundamentals of Nursing/fundemental test one",
+       "sourceId": "12"
+      }
+     ]
+    }
+   },
+   {
+    "id": "FUND-EXAM-1-MCQ-013",
+    "type": "MCQ",
+    "scenario": "A nurse is assessing an elderly client and notes a respiratory pattern of progressively deeper, and sometimes faster, breathing followed by a gradual decrease that results in a temporary stop in breathing (apnea).",
+    "stem": "The nurse should document this breathing pattern as:",
+    "options": [
+     {
+      "id": "FUND-EXAM-1-MCQ-013-O1",
+      "letter": "A",
+      "text": "Kussmaul's respirations",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-013-O2",
+      "letter": "B",
+      "text": "Tachypnea",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-013-O3",
+      "letter": "C",
+      "text": "Bradypnea",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-013-O4",
+      "letter": "D",
+      "text": "Cheyne-Stokes respirations",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "FUND-EXAM-1-MCQ-013-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "The described pattern of a crescendo-decrescendo breathing with periods of apnea is the classic definition of Cheyne-Stokes respirations. This pattern is often seen in patients with heart failure or neurological conditions.",
+    "origin": {
+     "source": "pens/Fundamentals of Nursing/fundamentals revised version",
+     "sourceId": "13",
+     "mergedFrom": [
+      {
+       "source": "pens/Fundamentals of Nursing/fundemental test one",
+       "sourceId": "13"
+      }
+     ]
+    }
+   },
+   {
+    "id": "FUND-EXAM-1-MCQ-014",
+    "type": "MCQ",
+    "scenario": "A client reports feeling anxious and having difficulty sleeping. The nurse states, 'Tell me more about what's been bothering you.'",
+    "stem": "This communication technique is an example of:",
+    "options": [
+     {
+      "id": "FUND-EXAM-1-MCQ-014-O1",
+      "letter": "A",
+      "text": "Giving advice",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-014-O2",
+      "letter": "B",
+      "text": "Using a closed-ended question",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-014-O3",
+      "letter": "C",
+      "text": "Using a broad opening statement",
+      "correct": true
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-014-O4",
+      "letter": "D",
+      "text": "Providing false reassurance",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "FUND-EXAM-1-MCQ-014-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "This is an example of a therapeutic communication technique that uses an open-ended, broad opening statement. It encourages the patient to elaborate on their feelings and lead the conversation, which is more effective than asking a yes/no question or giving advice.",
+    "origin": {
+     "source": "pens/Fundamentals of Nursing/fundamentals revised version",
+     "sourceId": "14",
+     "mergedFrom": [
+      {
+       "source": "pens/Fundamentals of Nursing/fundemental test one",
+       "sourceId": "14"
+      }
+     ]
+    }
+   },
+   {
+    "id": "FUND-EXAM-1-MCQ-015",
+    "type": "MCQ",
+    "scenario": "When taking a client's blood pressure, the nurse is unable to palpate the brachial artery. The client's arm has significant edema.",
+    "stem": "What is the nurse's most appropriate next action?",
+    "options": [
+     {
+      "id": "FUND-EXAM-1-MCQ-015-O1",
+      "letter": "A",
+      "text": "Take the blood pressure in the lower extremity, such as at the popliteal artery.",
+      "correct": true
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-015-O2",
+      "letter": "B",
+      "text": "Document that the blood pressure was unobtainable.",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-015-O3",
+      "letter": "C",
+      "text": "Estimate the blood pressure based on the client's previous readings.",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-015-O4",
+      "letter": "D",
+      "text": "Ask another nurse to try feeling for the artery.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "FUND-EXAM-1-MCQ-015-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "When a brachial blood pressure is contraindicated or impossible to obtain, the popliteal artery (behind the knee) is the next best site. A thigh cuff should be used. This provides an accurate measurement when the arm is not an option.",
+    "origin": {
+     "source": "pens/Fundamentals of Nursing/fundamentals revised version",
+     "sourceId": "15",
+     "mergedFrom": [
+      {
+       "source": "pens/Fundamentals of Nursing/fundemental test one",
+       "sourceId": "15"
+      }
+     ]
+    }
+   },
+   {
+    "id": "FUND-EXAM-1-MCQ-016",
+    "type": "MCQ",
+    "scenario": "An older adult client with dementia is agitated and grimacing but does not verbally report pain.",
+    "stem": "What is the nurse's most appropriate action?",
+    "options": [
+     {
+      "id": "FUND-EXAM-1-MCQ-016-O1",
+      "letter": "A",
+      "text": "Document that the client denies pain.",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-016-O2",
+      "letter": "B",
+      "text": "Ask the client's family if they think the client is in pain.",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-016-O3",
+      "letter": "C",
+      "text": "Administer a PRN dose of an anxiolytic medication.",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-016-O4",
+      "letter": "D",
+      "text": "Assess the client for a potential non-verbal source of pain.",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "FUND-EXAM-1-MCQ-016-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "Non-verbal cues such as grimacing, restlessness, and agitation are key indicators of pain in clients who cannot communicate verbally. The nurse's priority is to perform a thorough assessment to identify and address the potential cause of pain, rather than assuming it's just anxiety or documenting a denial.",
+    "origin": {
+     "source": "pens/Fundamentals of Nursing/fundamentals revised version",
+     "sourceId": "16",
+     "mergedFrom": [
+      {
+       "source": "pens/Fundamentals of Nursing/fundemental test one",
+       "sourceId": "16"
+      }
+     ]
+    }
+   },
+   {
+    "id": "FUND-EXAM-1-MCQ-017",
+    "type": "MCQ",
+    "scenario": "A nurse is caring for a client with left-sided hemiplegia following a stroke. The nurse is preparing to transfer the client from the bed to a chair.",
+    "stem": "Which action by the nurse would ensure client safety during the transfer?",
+    "options": [
+     {
+      "id": "FUND-EXAM-1-MCQ-017-O1",
+      "letter": "A",
+      "text": "Placing the chair at a 90-degree angle to the bed on the client's left side.",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-017-O2",
+      "letter": "B",
+      "text": "Having the client pivot on their weaker (left) foot.",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-017-O3",
+      "letter": "C",
+      "text": "Positioning the chair on the client's stronger (right) side.",
+      "correct": true
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-017-O4",
+      "letter": "D",
+      "text": "Lifting the client under the arms to the chair without assistance.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "FUND-EXAM-1-MCQ-017-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "When transferring a client with one-sided weakness, the chair should be placed on their strong side. This allows the client to use their strong leg to pivot and bear weight, promoting safety and stability. The nurse should also use a gait belt and encourage the client to use their strong arm to push off the bed.",
+    "origin": {
+     "source": "pens/Fundamentals of Nursing/fundamentals revised version",
+     "sourceId": "17",
+     "mergedFrom": [
+      {
+       "source": "pens/Fundamentals of Nursing/fundemental test one",
+       "sourceId": "17"
+      }
+     ]
+    }
+   },
+   {
+    "id": "FUND-EXAM-1-MCQ-018",
+    "type": "MCQ",
+    "scenario": "A nurse is reviewing assessment data for a client: pitting edema in the lower extremities, crackles in the lungs, and a daily weight gain of 2 kg.",
+    "stem": "Based on this data, which nursing diagnosis is the priority?",
+    "options": [
+     {
+      "id": "FUND-EXAM-1-MCQ-018-O1",
+      "letter": "A",
+      "text": "Impaired Skin Integrity",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-018-O2",
+      "letter": "B",
+      "text": "Risk for Falls",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-018-O3",
+      "letter": "C",
+      "text": "Fluid Volume Excess",
+      "correct": true
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-018-O4",
+      "letter": "D",
+      "text": "Activity Intolerance",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "FUND-EXAM-1-MCQ-018-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "The combination of edema (fluid in interstitial space), lung crackles (fluid in alveoli), and rapid weight gain are classic signs of fluid volume excess (hypervolemia). This is the priority diagnosis as it can compromise respiratory and cardiac function.",
+    "origin": {
+     "source": "pens/Fundamentals of Nursing/fundamentals revised version",
+     "sourceId": "18",
+     "mergedFrom": [
+      {
+       "source": "pens/Fundamentals of Nursing/fundemental test one",
+       "sourceId": "18"
+      }
+     ]
+    }
+   },
+   {
+    "id": "FUND-EXAM-1-MCQ-019",
+    "type": "MCQ",
+    "scenario": "A client scheduled for their first major surgery tells the nurse, 'I'm so scared. I'm worried I might not wake up.'",
+    "stem": "Which response by the nurse is the most therapeutic?",
+    "options": [
+     {
+      "id": "FUND-EXAM-1-MCQ-019-O1",
+      "letter": "A",
+      "text": "'Don't worry, you have the best surgeon in the hospital.'",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-019-O2",
+      "letter": "B",
+      "text": "'It's completely normal to feel this way before surgery.'",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-019-O3",
+      "letter": "C",
+      "text": "'It sounds like you're very worried. Can you tell me more about what's on your mind?'",
+      "correct": true
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-019-O4",
+      "letter": "D",
+      "text": "'I'll ask the doctor to prescribe something to help you relax.'",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "FUND-EXAM-1-MCQ-019-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "This response validates the client's feelings ('It sounds like you're very worried') and uses an open-ended question to encourage elaboration. It allows the client to express their fears, which is a key principle of therapeutic communication. The other options are non-therapeutic as they offer false reassurance, cliché responses, or prematurely jump to a solution.",
+    "origin": {
+     "source": "pens/Fundamentals of Nursing/fundamentals revised version",
+     "sourceId": "19",
+     "mergedFrom": [
+      {
+       "source": "pens/Fundamentals of Nursing/fundemental test one",
+       "sourceId": "19"
+      }
+     ]
+    }
+   },
+   {
+    "id": "FUND-EXAM-1-MCQ-020",
+    "type": "MCQ",
+    "scenario": "A nurse is planning care for a group of clients. Which hygiene task can be safely delegated to an Unlicensed Assistive Personnel (UAP)?",
+    "stem": "Which task is appropriate to delegate?",
+    "options": [
+     {
+      "id": "FUND-EXAM-1-MCQ-020-O1",
+      "letter": "A",
+      "text": "Providing oral care for a client who is unconscious.",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-020-O2",
+      "letter": "B",
+      "text": "Performing foot care for a client with type 2 diabetes.",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-020-O3",
+      "letter": "C",
+      "text": "Evaluating the skin integrity of an immobile client.",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-020-O4",
+      "letter": "D",
+      "text": "Assisting a stable, post-operative client with a partial bed bath.",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "FUND-EXAM-1-MCQ-020-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "Delegation to a UAP is appropriate for stable clients with predictable outcomes. Assisting with a bath is a standard task within the UAP's scope of practice. The other tasks require the specialized skills of a nurse: oral care for an unconscious patient involves aspiration risk, diabetic foot care requires assessment for neuropathy and skin breakdown, and evaluating skin integrity is a nursing assessment.",
+    "origin": {
+     "source": "pens/Fundamentals of Nursing/fundamentals revised version",
+     "sourceId": "20",
+     "mergedFrom": [
+      {
+       "source": "pens/Fundamentals of Nursing/fundemental test one",
+       "sourceId": "20"
+      }
+     ]
+    }
+   },
+   {
+    "id": "FUND-EXAM-1-MCQ-021",
+    "type": "MCQ",
+    "scenario": "A client who has been on bedrest for several days is assisted to a standing position and reports feeling 'dizzy and lightheaded.'",
+    "stem": "What is the nurse's immediate priority action?",
+    "options": [
+     {
+      "id": "FUND-EXAM-1-MCQ-021-O1",
+      "letter": "A",
+      "text": "Quickly ambulate the client to a chair to prevent a fall.",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-021-O2",
+      "letter": "B",
+      "text": "Take the client's blood pressure while they are standing.",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-021-O3",
+      "letter": "C",
+      "text": "Obtain a glass of water for the client.",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-021-O4",
+      "letter": "D",
+      "text": "Assist the client to sit back down on the bed immediately.",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "FUND-EXAM-1-MCQ-021-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "The client's symptoms are indicative of orthostatic hypotension. The immediate priority is client safety. Assisting the client back to a sitting or lying position will prevent a fall and help restore blood flow to the brain. Once the client is safe, the nurse can then proceed with taking vital signs.",
+    "origin": {
+     "source": "pens/Fundamentals of Nursing/fundamentals revised version",
+     "sourceId": "21",
+     "mergedFrom": [
+      {
+       "source": "pens/Fundamentals of Nursing/fundemental test one",
+       "sourceId": "21"
+      }
+     ]
+    }
+   },
+   {
+    "id": "FUND-EXAM-1-MCQ-022",
+    "type": "MCQ",
+    "scenario": "A nurse enters a client's room and observes the client's spouse pressing the button on the Patient-Controlled Analgesia (PCA) pump.",
+    "stem": "What is the nurse's priority action?",
+    "options": [
+     {
+      "id": "FUND-EXAM-1-MCQ-022-O1",
+      "letter": "A",
+      "text": "Document the event in the client's chart.",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-022-O2",
+      "letter": "B",
+      "text": "Discontinue the PCA pump immediately.",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-022-O3",
+      "letter": "C",
+      "text": "Reinforce education with the client and spouse that only the client should press the button.",
+      "correct": true
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-022-O4",
+      "letter": "D",
+      "text": "Notify the provider of the pump misuse.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "FUND-EXAM-1-MCQ-022-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "This is a critical safety issue known as 'PCA by proxy.' The priority action is to intervene and provide immediate education to prevent an overdose. The pump is designed so that the patient will become too sedated to press the button, which is a natural safety mechanism. If someone else presses it, this mechanism is bypassed.",
+    "origin": {
+     "source": "pens/Fundamentals of Nursing/fundamentals revised version",
+     "sourceId": "22",
+     "mergedFrom": [
+      {
+       "source": "pens/Fundamentals of Nursing/fundemental test one",
+       "sourceId": "22"
+      }
+     ]
+    }
+   },
+   {
+    "id": "FUND-EXAM-1-MCQ-023",
+    "type": "MCQ",
+    "scenario": "A nurse is performing oral care for an unconscious client.",
+    "stem": "Which action is most important to prevent aspiration?",
+    "options": [
+     {
+      "id": "FUND-EXAM-1-MCQ-023-O1",
+      "letter": "A",
+      "text": "Using a large amount of water to ensure the mouth is clean.",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-023-O2",
+      "letter": "B",
+      "text": "Positioning the client in a supine (on back) position.",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-023-O3",
+      "letter": "C",
+      "text": "Placing the client in a side-lying (Sims') position.",
+      "correct": true
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-023-O4",
+      "letter": "D",
+      "text": "Using a firm toothbrush to remove plaque buildup.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "FUND-EXAM-1-MCQ-023-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Positioning an unconscious client on their side allows secretions and water to drain out of the mouth by gravity, preventing them from pooling in the back of the throat and being aspirated into the lungs. This is the single most important action to ensure safety during this procedure.",
+    "origin": {
+     "source": "pens/Fundamentals of Nursing/fundamentals revised version",
+     "sourceId": "23",
+     "mergedFrom": [
+      {
+       "source": "pens/Fundamentals of Nursing/fundemental test one",
+       "sourceId": "23"
+      }
+     ]
+    }
+   },
+   {
+    "id": "FUND-EXAM-1-MCQ-024",
+    "type": "MCQ",
+    "scenario": "A goal for a client with a new diagnosis of diabetes is to 'demonstrate correct blood glucose monitoring technique.' The client successfully performs the technique with the nurse observing.",
+    "stem": "Which phase of the nursing process is the nurse performing?",
+    "options": [
+     {
+      "id": "FUND-EXAM-1-MCQ-024-O1",
+      "letter": "A",
+      "text": "Assessment",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-024-O2",
+      "letter": "B",
+      "text": "Planning",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-024-O3",
+      "letter": "C",
+      "text": "Implementation",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-024-O4",
+      "letter": "D",
+      "text": "Evaluation",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "FUND-EXAM-1-MCQ-024-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "The nurse is evaluating the client's performance against the established goal. By observing the client's ability to perform the skill, the nurse determines if the goal was met and if the interventions (teaching) were effective. This is the core of the evaluation phase.",
+    "origin": {
+     "source": "pens/Fundamentals of Nursing/fundamentals revised version",
+     "sourceId": "24",
+     "mergedFrom": [
+      {
+       "source": "pens/Fundamentals of Nursing/fundemental test one",
+       "sourceId": "24"
+      }
+     ]
+    }
+   },
+   {
+    "id": "FUND-EXAM-1-MCQ-025",
+    "type": "MCQ",
+    "scenario": "A nurse is calling a provider about a client's uncontrolled postoperative pain. The nurse states, 'The client rates his pain as 9/10 and is requesting more medication. I am concerned the current analgesic is not effective.'",
+    "stem": "This statement represents which part of the SBAR communication tool?",
+    "options": [
+     {
+      "id": "FUND-EXAM-1-MCQ-025-O1",
+      "letter": "A",
+      "text": "Situation",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-025-O2",
+      "letter": "B",
+      "text": "Background",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-025-O3",
+      "letter": "C",
+      "text": "Assessment",
+      "correct": true
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-025-O4",
+      "letter": "D",
+      "text": "Recommendation",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "FUND-EXAM-1-MCQ-025-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "The 'Assessment' component of SBAR is the nurse's professional conclusion about the situation. Stating 'I am concerned the current analgesic is not effective' is an interpretation of the data (pain rating, patient request) and a clinical judgment, which is the essence of the assessment step in this context.",
+    "origin": {
+     "source": "pens/Fundamentals of Nursing/fundamentals revised version",
+     "sourceId": "25",
+     "mergedFrom": [
+      {
+       "source": "pens/Fundamentals of Nursing/fundemental test one",
+       "sourceId": "25"
+      }
+     ]
+    }
+   },
+   {
+    "id": "FUND-EXAM-1-MCQ-026",
+    "type": "MCQ",
+    "scenario": "A nurse is preparing to take a client's blood pressure. The client has a history of a right-sided mastectomy and has an intravenous (IV) line in their left antecubital fossa.",
+    "stem": "What is the nurse's most appropriate action?",
+    "options": [
+     {
+      "id": "FUND-EXAM-1-MCQ-026-O1",
+      "letter": "A",
+      "text": "Place the BP cuff on the client's right arm.",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-026-O2",
+      "letter": "B",
+      "text": "Place the BP cuff on the left arm, above the IV site.",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-026-O3",
+      "letter": "C",
+      "text": "Document that the blood pressure cannot be taken.",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-026-O4",
+      "letter": "D",
+      "text": "Take the blood pressure on one of the client's lower legs (thigh).",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "FUND-EXAM-1-MCQ-026-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "Blood pressure should not be taken on an extremity with a mastectomy due to the risk of lymphedema. It should also not be taken on an arm with an IV, as it can interfere with the infusion and cause inaccurate readings. The correct alternative site is the thigh, using the popliteal artery.",
+    "origin": {
+     "source": "pens/Fundamentals of Nursing/fundamentals revised version",
+     "sourceId": "26",
+     "mergedFrom": [
+      {
+       "source": "pens/Fundamentals of Nursing/fundemental test one",
+       "sourceId": "26"
+      }
+     ]
+    }
+   },
+   {
+    "id": "FUND-EXAM-1-MCQ-027",
+    "type": "MCQ",
+    "scenario": "A nurse is teaching a client how to use crutches. The client needs to go up a flight of stairs.",
+    "stem": "Which instruction from the nurse is correct?",
+    "options": [
+     {
+      "id": "FUND-EXAM-1-MCQ-027-O1",
+      "letter": "A",
+      "text": "'Lead with your crutches, then your injured leg.'",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-027-O2",
+      "letter": "B",
+      "text": "'Go up with your good leg first, then your crutches and injured leg.'",
+      "correct": true
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-027-O3",
+      "letter": "C",
+      "text": "'Go up with your injured leg first, followed by your good leg and crutches.'",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-027-O4",
+      "letter": "D",
+      "text": "'Place both crutches under one arm to use the handrail.'",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "FUND-EXAM-1-MCQ-027-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "A useful mnemonic is 'Up with the good, down with the bad.' When ascending stairs, the client should use their stronger (uninjured) leg to propel themselves up to the next step first. Then, they bring the crutches and the weaker (injured) leg up to meet it. This uses the stronger muscles for the work of lifting the body.",
+    "origin": {
+     "source": "pens/Fundamentals of Nursing/fundamentals revised version",
+     "sourceId": "27",
+     "mergedFrom": [
+      {
+       "source": "pens/Fundamentals of Nursing/fundemental test one",
+       "sourceId": "27"
+      }
+     ]
+    }
+   },
+   {
+    "id": "FUND-EXAM-1-MCQ-028",
+    "type": "MCQ",
+    "scenario": "An elderly client is admitted to the hospital and is assessed as a high risk for falls. The client is alert and oriented.",
+    "stem": "Which intervention is most effective in preventing falls for this client?",
+    "options": [
+     {
+      "id": "FUND-EXAM-1-MCQ-028-O1",
+      "letter": "A",
+      "text": "Keeping all four side rails up on the bed at all times.",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-028-O2",
+      "letter": "B",
+      "text": "Placing the client in a room far from the nurses' station to ensure it is quiet.",
+      "correct": false
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-028-O3",
+      "letter": "C",
+      "text": "Instructing the client to use the call light for assistance before getting up.",
+      "correct": true
+     },
+     {
+      "id": "FUND-EXAM-1-MCQ-028-O4",
+      "letter": "D",
+      "text": "Administering a sedative to keep the client in bed.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "FUND-EXAM-1-MCQ-028-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "For an alert and oriented client, education and promoting a partnership in safety are key. Proactive instructions to use the call light empower the client to be part of their own safety plan. Keeping all four side rails up is considered a restraint, placing the client far from the nurses' station decreases observation, and sedating the client increases fall risk.",
+    "origin": {
+     "source": "pens/Fundamentals of Nursing/fundamentals revised version",
+     "sourceId": "28",
+     "mergedFrom": [
+      {
+       "source": "pens/Fundamentals of Nursing/fundemental test one",
+       "sourceId": "28"
+      }
+     ]
+    }
+   }
+  ],
+  "sata": [],
+  "bowtie": [],
+  "match": [],
+  "fill": [],
+  "numeric": []
+ },
+ "matching": {
+  "pairs": []
+ }
+}

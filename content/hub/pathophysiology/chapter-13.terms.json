@@ -1,0 +1,854 @@
+{
+ "schema": "mnu-hub/terms@1",
+ "id": "pathophysiology/chapter-13",
+ "class": "Pathophysiology",
+ "classSlug": "pathophysiology",
+ "examTitle": "Chapter 13",
+ "examSlug": "chapter-13",
+ "title": "Pathophysiology Chapter 13 terms",
+ "status": "not-updated",
+ "disclaimer": "Built from this course's class materials. These questions have not been updated against current course objectives.",
+ "sources": [
+  "pens/Pathophysiology/patho chapter 13 quiz",
+  "pens/Pathophysiology/patho chapter 13 terms"
+ ],
+ "flashcards": [
+  {
+   "id": "PATHO-CHAPTER-13-FC-001",
+   "front": "Ablation",
+   "back": "Removal or destruction of tissue, often referring to removal of an endocrine gland (like the thyroid) through surgery or radiation.",
+   "hint": "<b>Memory tip:</b> ABLATION → “A-blaze-it-on.”<br><br>Think: you destroy/remove the overactive gland to stop hormone production.",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e01"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-002",
+   "front": "Acquired hypothyroidism",
+   "back": "Inadequate thyroid hormone production that develops after birth, usually from autoimmune destruction, iodine deficiency, medications, or gland removal.",
+   "hint": "<b>Memory tip:</b> ACQUIRED → “You pick it up later.”<br><br>Not born with it – something in life (surgery, disease, meds) slows the thyroid.",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e02"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-003",
+   "front": "Addison disease",
+   "back": "Chronic adrenal insufficiency where the adrenal glands don’t produce enough cortisol and aldosterone, causing fatigue, low blood pressure, and darkened skin.",
+   "hint": "<b>Memory tip:</b> ADDISON → “Need to ADD steroids and ADD salt.”<br><br>No cortisol = no stress response, no aldosterone = low BP and salt loss.",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e03"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-004",
+   "front": "Affinity",
+   "back": "The strength of attraction between a hormone and its receptor; higher affinity means the hormone binds more easily and effectively at lower concentrations.",
+   "hint": "<b>Memory tip:</b> Think of hormone + receptor as a couple: strong affinity = strong connection.",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e04"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-005",
+   "front": "Antidiuretic hormone (ADH)",
+   "back": "Hormone released by the posterior pituitary that promotes water reabsorption by the kidneys, increasing blood volume and helping regulate osmolarity.",
+   "hint": "<b>Word breakdown:</b> Anti-diuretic = against peeing.<br><br>More ADH = more water held in the body.",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e05"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-006",
+   "front": "Autocrine pathway",
+   "back": "Signaling where cells respond to hormones they themselves produce, creating a self-regulating loop.",
+   "hint": "<b>Memory tip:</b> “Me-texting-myself.” The cell sends a message and acts on its own message.",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e06"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-007",
+   "front": "Catecholamines",
+   "back": "Hormones derived from the amino acid tyrosine (mainly epinephrine and norepinephrine) released by the adrenal medulla during stress.",
+   "hint": "<b>Memory tip:</b> Catecholamines = “Charge-up chemicals.”<br><br>They drive fight-or-flight: ↑HR, ↑BP, ↑energy.",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e07"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-008",
+   "front": "Congenital hypothyroidism",
+   "back": "Inadequate thyroid hormone production present from birth, often due to thyroid agenesis, dysgenesis, or enzyme defects; screened in newborns to prevent intellectual disability.",
+   "hint": "<b>Memory tip:</b> CONGENITAL → “Came with it.”<br><br>Born with a slow thyroid engine, so early screening is critical.",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e08"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-009",
+   "front": "Control (in endocrinology)",
+   "back": "The mechanisms that regulate hormone secretion and maintain homeostasis, including feedback loops, receptor sensitivity, and metabolic factors.",
+   "hint": "<b>Memory tip:</b> Think of CONTROL as the thermostat for hormones – keeps levels in the “just right” zone.",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e09"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-010",
+   "front": "Cushing syndrome",
+   "back": "Condition of excessive cortisol production from the adrenal glands or pituitary, causing weight gain, purple striae, hypertension, and metabolic dysfunction.",
+   "hint": "<b>Memory tip:</b> CUSHING → “Cushy cushion of cortisol.”<br><br>Too much cortisol → central fat, thin skin, high BP, high sugar.",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e10"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-011",
+   "front": "Diabetes insipidus (DI)",
+   "back": "Disorder involving deficient ADH production (central DI) or kidney resistance to ADH (nephrogenic DI), causing excessive urination and thirst.",
+   "hint": "<b>Memory tip:</b> IN-SIP-IDUS → “You sip constantly.”<br><br>Lots of dilute urine + intense thirst = “dry inside.”",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e11"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-012",
+   "front": "Endocrine pathway",
+   "back": "Hormonal signaling where hormones travel through the bloodstream to affect distant target cells throughout the body.",
+   "hint": "<b>Memory tip:</b> Endocrine → “End up far.”<br><br>Hormones go long distance via blood.",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e12"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-013",
+   "front": "Endocrine system",
+   "back": "Network of glands (pituitary, thyroid, adrenal, pancreas, parathyroid, gonads, etc.) that produce and secrete hormones regulating body functions like metabolism, growth, and reproduction.",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e13"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-014",
+   "front": "Exophthalmos",
+   "back": "Abnormal forward protrusion of the eyeballs, commonly seen in Graves disease due to immune-mediated inflammation of eye tissues.",
+   "hint": "<b>Word breakdown:</b> Exo = out, ophthalmos = eye.<br><b>Memory tip:</b> “Eyes EXO (out) of the head.”",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e14"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-015",
+   "front": "General adaptation syndrome",
+   "back": "Selye’s theory describing the body’s three-stage response to stress: alarm, resistance, exhaustion.",
+   "hint": "<b>Memory tip:</b> A-R-E you stressed?<br><br>Alarm → Resistance → Exhaustion.",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e15"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-016",
+   "front": "Goiter",
+   "back": "Enlargement of the thyroid gland, visible as a swelling in the neck, often from iodine deficiency, autoimmune disease, or excessive TSH stimulation.",
+   "hint": "<b>Memory tip:</b> GOITER → “Go big thyroid.”<br><br>The gland grows trying to make more hormone.",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e16"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-017",
+   "front": "Graves disease",
+   "back": "Autoimmune disorder causing hyperthyroidism through antibodies that stimulate thyroid hormone production and may cause eye inflammation (exophthalmos).",
+   "hint": "<b>Memory tip:</b> GRAVES → “Hyper, hot, and huge eyes.”",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e17"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-018",
+   "front": "Hashimoto thyroiditis",
+   "back": "Autoimmune disorder where antibodies destroy thyroid tissue, leading to hypothyroidism; most common cause of hypothyroidism in iodine-sufficient areas.",
+   "hint": "<b>Memory tip:</b> HASHIMOTO → “Immune system hashes the thyroid” (chops it up) → low hormone.",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e18"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-019",
+   "front": "Hirsutism",
+   "back": "Excessive hair growth in women in typically male-pattern areas (face, chest, abdomen, back), often from androgen excess such as PCOS or Cushing syndrome.",
+   "hint": "<b>Memory tip:</b> HIR-SUIT-ISM → “Her-suit-ism” – she grows a suit of hair.",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e19"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-020",
+   "front": "Hormones",
+   "back": "Chemical messengers produced by endocrine glands that regulate metabolism, growth, and reproduction, stress response, and homeostasis.",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e20"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-021",
+   "front": "Hypercortisolism",
+   "back": "Excessive circulating cortisol levels; another term for Cushing syndrome.",
+   "hint": "<b>Memory tip:</b> “Hyper-cortisol = hyper stress, hyper sugar, hyper fat.”",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e21"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-022",
+   "front": "Hyperpituitarism",
+   "back": "Excessive hormone secretion by the anterior pituitary, often from a pituitary tumor producing one or more hormones (GH, ACTH, prolactin, TSH, etc.).",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e22"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-023",
+   "front": "Hyperthyroidism",
+   "back": "Excessive thyroid hormone production causing increased metabolism, weight loss, tachycardia, heat intolerance, nervousness, and other “sped-up” symptoms.",
+   "hint": "<b>Memory tip:</b> “Hyper thyroid = hyper engine.”",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e23"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-024",
+   "front": "Hyponatremia",
+   "back": "Abnormally low blood sodium concentration, often caused by SIADH or excessive ADH activity, excessive hypotonic fluids, or losses.",
+   "hint": "<b>Word breakdown:</b> Hypo = low, Na = sodium.<br><b>Memory tip:</b> “Not-enough-Na.”",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e24"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-025",
+   "front": "Hypopituitarism",
+   "back": "Deficient hormone production by the anterior pituitary from tumor, surgery, trauma, or infarction, leading to multiple hormone deficiencies.",
+   "hint": "<b>Memory tip:</b> Pituitary power outage → lots of hormones drop.",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e25"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-026",
+   "front": "Hypothalamic–pituitary axis",
+   "back": "Integrated system where the hypothalamus controls the pituitary gland via releasing hormones, and the pituitary then regulates other endocrine glands (thyroid, adrenals, gonads).",
+   "hint": "<b>Memory tip:</b> Think “Boss (hypothalamus) → Manager (pituitary) → Workers (glands).”",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e26"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-027",
+   "front": "Hypothyroidism",
+   "back": "Inadequate thyroid hormone production causing decreased metabolism, fatigue, weight gain, cold intolerance, constipation, and bradycardia.",
+   "hint": "<b>Memory tip:</b> Hypo = “hype-low.”<br><br>Everything slows: body, brain, gut, heart.",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e27"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-028",
+   "front": "Myxedema",
+   "back": "Severe hypothyroidism with accumulation of mucopolysaccharides in tissues, causing puffy, waxy skin and mental/physical slowness; can progress to life-threatening myxedema coma if untreated.",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e28"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-029",
+   "front": "Negative feedback",
+   "back": "Regulatory mechanism where increased hormone levels inhibit further hormone secretion, maintaining homeostasis (e.g., high cortisol suppresses ACTH and CRH).",
+   "hint": "<b>Memory tip:</b> Hormone thermostat: too high → system turns itself down.",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e29"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-030",
+   "front": "Neuroendocrine pathway",
+   "back": "Signaling involving both nervous and endocrine systems, where neurons release hormones (like ADH and oxytocin) into the bloodstream.",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e30"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-031",
+   "front": "Panhypopituitarism",
+   "back": "Complete failure of anterior pituitary hormone production, affecting ACTH, TSH, LH, FSH, GH, and prolactin.",
+   "hint": "<b>Word breakdown:</b> Pan = all, hypo = low, pituitarism = pituitary function.<br><b>Memory tip:</b> “Everything from the pituitary is down.”",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e31"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-032",
+   "front": "Paracrine pathway",
+   "back": "Localized hormonal signaling where hormones diffuse across short distances to affect nearby target cells only.",
+   "hint": "<b>Memory tip:</b> PARA = “pair of neighbors.”<br><br>Signals stay in the local neighborhood.",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e32"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-033",
+   "front": "Polydipsia",
+   "back": "Excessive thirst, often seen in diabetes mellitus and diabetes insipidus.",
+   "hint": "<b>Word breakdown:</b> Poly = many, dipsia = drinking.<br><b>Memory tip:</b> “Many sips.”",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e33"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-034",
+   "front": "Polyuria",
+   "back": "Excessive urination, commonly accompanying polydipsia in conditions like DI and uncontrolled diabetes mellitus.",
+   "hint": "<b>Memory tip:</b> “Poly-pee-a.”",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e34"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-035",
+   "front": "Positive feedback",
+   "back": "Less common regulatory mechanism where increased hormone levels promote more hormone secretion (e.g., rising estrogen triggering the LH surge for ovulation).",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e35"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-036",
+   "front": "Stress",
+   "back": "Physical or psychological demand on the body; triggers the hypothalamic-pituitary-adrenal (HPA) axis and sympathetic nervous system.",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e36"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-037",
+   "front": "Stressors",
+   "back": "Specific agents or situations that trigger a stress response (e.g., heat, cold, infection, trauma, emotional challenges, pain).",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e37"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-038",
+   "front": "Striae",
+   "back": "Stretch marks or streaks; purple striae are characteristic of Cushing syndrome from collagen breakdown due to excess cortisol.",
+   "hint": "<b>Memory tip:</b> “Cortisol cracks the skin” → purple lines.",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e38"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-039",
+   "front": "Synaptic pathway",
+   "back": "Neurotransmitter signaling between neurons across synapses, distinct from endocrine (hormones in blood).",
+   "hint": "<b>Memory tip:</b> Neuron-to-neuron handshake.",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e39"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-040",
+   "front": "Syndrome of inappropriate antidiuretic hormone (SIADH)",
+   "back": "Excessive ADH secretion causing water retention, low serum sodium (dilutional hyponatremia), low serum osmolality, and concentrated urine.",
+   "hint": "<b>Memory tip:</b> SIADH = “Soaked Inside” – full of water, salt looks low.",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e40"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-041",
+   "front": "Thyrocytes",
+   "back": "Functional cells of the thyroid gland that produce thyroid hormones T3 and T4 when stimulated by TSH.",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e41"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-042",
+   "front": "Thyrotoxic crisis (thyroid storm)",
+   "back": "Life-threatening emergency of severe hyperthyroidism with uncontrolled heat production, cardiac arrhythmias, extreme tachycardia, and altered consciousness.",
+   "hint": "<b>Memory tip:</b> “Thyroid in storm mode” – body overheats and heart races.",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e42"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-043",
+   "front": "Thyrotoxicosis",
+   "back": "Clinical syndrome of excess thyroid hormone activity from any cause (hyperthyroidism, thyroiditis, or hormone ingestion), resulting in thyroid hormone toxicity symptoms.",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e43"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-044",
+   "front": "Control mechanisms",
+   "back": "Systems that prevent excessive hormone elevation, with negative feedback loops as the primary method of maintaining appropriate hormone levels.",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e44"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-045",
+   "front": "General manifestations of altered hormone function",
+   "back": "Hypopituitarism: gradual onset of fatigue, weakness, anorexia, sexual dysfunction, growth impairment, dry skin, constipation, and cold intolerance. Hyperpituitarism: a wide range of manifestations depending on which hormone is elevated.",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e45"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-046",
+   "front": "SIADH pathophysiology",
+   "back": "Excess production and release of ADH (often from a tumor secreting ectopic ADH) → ADH promotes water retention inside cells, water accumulates, sodium in the extracellular fluid becomes diluted → hypotonic hyponatremia.",
+   "topic": "diabetes_complications",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e46"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-047",
+   "front": "SIADH clinical manifestations",
+   "back": "Decreased urine output (concentrated), with symptoms depending on how low the sodium is: • Mild: anorexia, nausea, vomiting, headache • Moderate: irritability, disorientation, cramps, weakness • Severe: psychosis, gait disturbances, seizures, coma",
+   "topic": "diabetes_complications",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e47"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-048",
+   "front": "SIADH diagnostic criteria",
+   "back": "• Hyponatremia (serum Na &lt; 135 mEq/L) • Hypotonic plasma (osmolality &lt; 280 mOsm/kg) • Decreased urine volume • Highly concentrated urine with high sodium • No renal, adrenal, or thyroid abnormalities",
+   "topic": "diabetes_complications",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e48"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-049",
+   "front": "SIADH treatment",
+   "back": "Remove the underlying cause, restrict water, give isotonic or hypertonic IV fluids as needed, and use pharmacologic therapy (such as ADH antagonists) when appropriate.",
+   "topic": "diabetes_complications",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e49"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-050",
+   "front": "Diabetes insipidus (DI) pathophysiology",
+   "back": "Insufficient ADH production/secretion (central DI) or inadequate kidney response to ADH (nephrogenic DI) → inability to concentrate or retain water. Water intoxication is also listed as a cause in the notes.",
+   "topic": "diabetes_complications",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e50"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-051",
+   "front": "DI clinical manifestations",
+   "back": "Polyuria, excessive thirst (polydipsia), dehydration, shock, and death if untreated.",
+   "topic": "diabetes_complications",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e51"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-052",
+   "front": "DI diagnostic criteria",
+   "back": "History and physical plus labs: serum solute concentration, ADH levels, urine specific gravity, and urine osmolality.",
+   "topic": "diabetes_complications",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e52"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-053",
+   "front": "DI treatment",
+   "back": "Treat the underlying cause, maintain hydration, and use pharmacologic therapy such as desmopressin, a synthetic vasopressin analog that acts as an antidiuretic (especially in central DI).",
+   "topic": "diabetes_complications",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e53"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-054",
+   "front": "Hyperthyroidism pathophysiology",
+   "back": "Condition of excess thyroid hormone due to: • Excess stimulation of the thyroid • Thyroid gland disease • Excess TSH production. Most common form in the U.S. is Graves disease, an autoimmune disorder where IgG binds TSH receptors on thyrocytes.",
+   "topic": "diabetes_complications",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e54"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-055",
+   "front": "Graves disease clinical manifestations",
+   "back": "Goiter, weight loss, agitation, restlessness, sweating, heat intolerance, diarrhea, tachycardia, palpitations, tremors, fine hair, oily skin, irregular menstrual cycles, weakness, and exophthalmos.",
+   "topic": "diabetes_complications",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e55"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-056",
+   "front": "Graves disease diagnostic criteria",
+   "back": "History and physical plus labs: serum TSH, T3, T4, free thyroxine, and increased radioactive iodine uptake by the thyroid to confirm the diagnosis.",
+   "topic": "diabetes_complications",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e56"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-057",
+   "front": "Graves disease treatment",
+   "back": "Pharmacologic therapy with medications that block thyroid hormone production, plus other options such as radioactive iodine to destroy part/all of the gland or surgical removal (thyroidectomy). Some notes also include beta-blockers for symptom control and thyroid hormone replacement after definitive therapy.",
+   "topic": "diabetes_complications",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e57"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-058",
+   "front": "Hypothyroidism pathophysiology",
+   "back": "Congenital or acquired thyroid hormone (TH) deficiency due to: • Lack of thyroid gland development • Deficient TH synthesis • Thyroid gland destruction • Impaired TSH or TRH secretion. Causes include autoimmunity, genetic defects, injury, or iodine deficiency.",
+   "topic": "diabetes_complications",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e58"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-059",
+   "front": "Hypothyroidism clinical manifestations",
+   "back": "Fatigue, weakness, lethargy, weight gain, cold intolerance, constipation, dry skin, coarse hair, impaired reproduction, impaired memory, and often goiter or myxedema.",
+   "topic": "diabetes_complications",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e59"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-060",
+   "front": "Hypothyroidism diagnostic criteria",
+   "back": "History and physical plus labs: TSH, free T4, total T3 and T4 uptake, thyroid autoantibodies, and antithyroglobulin.",
+   "topic": "diabetes_complications",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e60"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-061",
+   "front": "Hypothyroidism treatment",
+   "back": "Lifelong thyroid hormone replacement therapy (typically levothyroxine).",
+   "topic": "diabetes_complications",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e61"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-062",
+   "front": "Cushing syndrome pathophysiology",
+   "back": "Excess glucocorticoids (cortisol) secreted from the adrenal cortex, affecting metabolic function, stress response, and inflammatory/immune responses. Causes include long-term exogenous glucocorticoid use and tumors of the pituitary, adrenals, or ectopic sites.",
+   "topic": "diabetes_complications",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e62"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-063",
+   "front": "Cushing syndrome clinical manifestations",
+   "back": "Metabolic alterations, obesity of the trunk, face, and upper back (central obesity, moon face, buffalo hump), glucose intolerance, suppression of inflammation/immunity, behavioral changes, and impaired stress response.",
+   "topic": "diabetes_complications",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e63"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-064",
+   "front": "Cushing syndrome diagnostic criteria",
+   "back": "Elevated cortisol levels in 24-hour urine and imaging studies to detect tumors (pituitary, adrenal, or ectopic).",
+   "topic": "diabetes_complications",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e64"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-065",
+   "front": "Cushing syndrome treatment",
+   "back": "Remove the cause of cortisol excess: taper exogenous glucocorticoids gradually, and surgically remove tumors; chemotherapy and radiation may also be used.",
+   "topic": "diabetes_complications",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e65"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-066",
+   "front": "Addison disease pathophysiology",
+   "back": "Autoimmune destruction of the adrenal cortex → adrenal gland cannot produce glucocorticoids, mineralocorticoids, or androgens; ACTH levels rise in an attempt to stimulate the destroyed glands.",
+   "topic": "diabetes_complications",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e66"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-067",
+   "front": "Addison disease clinical manifestations",
+   "back": "Darker skin pigmentation (especially sun-exposed areas, creases, and mucosa) from high ACTH; plus glucocorticoid deficiency (hypoglycemia, weakness, poor stress response, fatigue, anorexia, nausea, vomiting, weight loss, personality changes) and mineralocorticoid deficiency (dehydration, hyponatremia, hyperkalemia, hypotension, weakness, fatigue, shock).",
+   "topic": "diabetes_complications",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e67"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-068",
+   "front": "Addison disease diagnostic criteria",
+   "back": "History and physical with labs showing hyponatremia, hyperkalemia, and serum corticosteroid levels that remain depressed even after ACTH administration (confirming primary adrenal failure).",
+   "topic": "diabetes_complications",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e68"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-069",
+   "front": "Addison disease treatment",
+   "back": "Fluid replacement plus pharmacologic treatment with hydrocortisone and oral glucocorticoid and mineralocorticoid replacement, along with increased sodium intake due to excess sodium losses.",
+   "topic": "diabetes_complications",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e69"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-070",
+   "front": "Hypothalamic–pituitary axis function",
+   "back": "The hypothalamus synthesizes releasing hormones (e.g., TRH, CRH, GnRH) and sends them via the hypophyseal portal system to the anterior pituitary, which releases tropic hormones (TSH, ACTH, LH, FSH, GH) that act on target glands (thyroid, adrenals, gonads). Posterior pituitary stores and releases ADH and oxytocin made in the hypothalamus.",
+   "topic": "diabetes_complications",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e70"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-071",
+   "front": "Stress response – neurologic component",
+   "back": "Involves the autonomic nervous system, cerebral cortex, limbic system, thalamus, hypothalamus, and reticular activating system, which together activate the fight-or-flight response.",
+   "topic": "diabetes_complications",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e71"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-072",
+   "front": "Stress response – hormonal component",
+   "back": "Corticotropin-releasing hormone (CRH) from hypothalamus → ACTH from anterior pituitary → cortisol from adrenal cortex, along with catecholamine release (epinephrine, norepinephrine, dopamine) from adrenal medulla.",
+   "topic": "diabetes_complications",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e72"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-073",
+   "front": "General adaptation syndrome – three stages",
+   "back": "Alarm stage (initial fight-or-flight), resistance stage (adaptation and coping with sustained cortisol/catecholamines), and exhaustion stage (resources depleted, high disease risk).",
+   "topic": "diabetes_complications",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e73"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-074",
+   "front": "Altered endocrine function – mechanisms",
+   "back": "Can result from impairment of endocrine glands, lack or excess hormone synthesis, impaired receptor binding, disrupted feedback mechanisms, or impaired cell response to hormones.",
+   "topic": "diabetes_complications",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e74"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-075",
+   "front": "Diagnosing altered hormone function",
+   "back": "Based on history and physical plus lab tests (serum/urine hormone levels, suppression/stimulation tests, electrolytes, glucose, calcium), imaging, and sometimes genetic testing.",
+   "topic": "diabetes_complications",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e75"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-076",
+   "front": "Treating altered hormone function",
+   "back": "Depends on the cause: for hormone excess, remove tumors or glands or give meds that block hormone effects; for hormone deficits, give meds that stimulate release or replace the missing hormone.",
+   "topic": "diabetes_complications",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "e76"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-077",
+   "front": "Placeholder: Perfusion Fund.",
+   "back": "This is a placeholder for the Perfusion Fundamentals category.",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "p1"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-078",
+   "front": "Placeholder: V/Q Diffusion",
+   "back": "This is a placeholder for the V/Q Diffusion Basics category.",
+   "topic": "ventilation_diffusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "v1"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-079",
+   "front": "Placeholder: V/Q Clinical",
+   "back": "This is a placeholder for the V/Q Clinical Models category.",
+   "topic": "ventilation_clinical_models",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "vc1"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTER-13-FC-080",
+   "front": "Placeholder: Perfusion Clinical",
+   "back": "This is a placeholder for the Perfusion Clinical Models category.",
+   "topic": "perfusion_clinical_models",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 13 terms",
+    "sourceId": "pc1"
+   }
+  }
+ ],
+ "quiz": {
+  "mcq": [],
+  "sata": []
+ }
+}

@@ -1,0 +1,3161 @@
+{
+ "schema": "mnu-hub/exam@1",
+ "id": "pathophysiology/exam-3",
+ "class": "Pathophysiology",
+ "classSlug": "pathophysiology",
+ "examTitle": "Exam 3",
+ "examSlug": "exam-3",
+ "title": "Pathophysiology Exam 3",
+ "status": "not-updated",
+ "disclaimer": "Built from this course's class materials. These questions have not been updated against current course objectives.",
+ "sources": [
+  "pens/Pathophysiology/P EX-3 Clinical questions",
+  "pens/Pathophysiology/Patho exam 3 general terms"
+ ],
+ "exam": {
+  "mcq": [
+   {
+    "id": "PATHO-EXAM-3-MCQ-001",
+    "type": "MCQ",
+    "scenario": "A 28-year-old woman presents with irregular periods, facial hair growth, and darkened skin patches in her neck folds.",
+    "stem": "Which laboratory findings would the nurse expect?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-MCQ-001-O1",
+      "letter": "A",
+      "text": "Elevated FSH and decreased LH",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-001-O2",
+      "letter": "B",
+      "text": "Elevated androgens and insulin resistance",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-001-O3",
+      "letter": "C",
+      "text": "Decreased prolactin and elevated estrogen",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-001-O4",
+      "letter": "D",
+      "text": "Elevated hCG and decreased progesterone",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-3-MCQ-001-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "PCOS is characterized by hyperandrogenism (causing hirsutism) and often insulin resistance (causing acanthosis nigricans).",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex1"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-MCQ-002",
+    "type": "MCQ",
+    "scenario": "A patient with polycystic ovary syndrome (PCOS) asks why she was prescribed metformin when she doesn't have diabetes.",
+    "stem": "What is the nurse's best response?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-MCQ-002-O1",
+      "letter": "A",
+      "text": "'It helps regulate your menstrual cycle by improving insulin sensitivity.'",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-002-O2",
+      "letter": "B",
+      "text": "'It directly stimulates your ovaries to release eggs.'",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-002-O3",
+      "letter": "C",
+      "text": "'It blocks androgen receptors to reduce facial hair.'",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-002-O4",
+      "letter": "D",
+      "text": "'It prevents the formation of ovarian cysts.'",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-3-MCQ-002-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Metformin improves insulin sensitivity, which can help lower insulin and androgen levels, thereby restoring normal ovulation and menses.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex2"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-MCQ-003",
+    "type": "MCQ",
+    "scenario": "A 32-year-old woman is diagnosed with pelvic inflammatory disease (PID).",
+    "stem": "Which statement by the patient indicates understanding of potential complications?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-MCQ-003-O1",
+      "letter": "A",
+      "text": "'I won't be able to have children because my ovaries are damaged.'",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-003-O2",
+      "letter": "B",
+      "text": "'The infection could cause scarring in my fallopian tubes and affect fertility.'",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-003-O3",
+      "letter": "C",
+      "text": "'This infection will cause permanent damage to my uterine lining.'",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-003-O4",
+      "letter": "D",
+      "text": "'I'll need a hysterectomy to prevent the infection from spreading.'",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-3-MCQ-003-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "PID causes scarring (adhesions) in the fallopian tubes, which can block the egg's path, leading to infertility or ectopic pregnancy.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex4"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-MCQ-004",
+    "type": "MCQ",
+    "scenario": "A patient with suspected PID has cervical motion tenderness on examination.",
+    "stem": "Which diagnostic finding would most support this diagnosis?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-MCQ-004-O1",
+      "letter": "A",
+      "text": "Negative STI screening",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-004-O2",
+      "letter": "B",
+      "text": "Elevated ESR and CRP",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-004-O3",
+      "letter": "C",
+      "text": "Decreased white blood cell count",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-004-O4",
+      "letter": "D",
+      "text": "Normal body temperature",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-3-MCQ-004-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Elevated inflammatory markers like Erythrocyte Sedimentation Rate (ESR) and C-Reactive Protein (CRP) support the diagnosis of an acute infection/inflammation like PID.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex5"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-MCQ-005",
+    "type": "MCQ",
+    "scenario": "A 55-year-old woman reports bloating, pelvic pressure, and urinary urgency for the past 3 months.",
+    "stem": "What should be the nurse's priority action?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-MCQ-005-O1",
+      "letter": "A",
+      "text": "Recommend over-the-counter antacids",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-005-O2",
+      "letter": "B",
+      "text": "Suggest increasing dietary fiber",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-005-O3",
+      "letter": "C",
+      "text": "Advocate for prompt medical evaluation for ovarian cancer",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-005-O4",
+      "letter": "D",
+      "text": "Reassure her these are normal menopausal symptoms",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-3-MCQ-005-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "These vague, persistent GI/GU symptoms (bloating, pressure, urgency) are classic signs of ovarian cancer and must be investigated promptly.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex7"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-MCQ-006",
+    "type": "MCQ",
+    "scenario": "A patient undergoing surgery for ovarian cancer has all visible tumor removed with no residual nodules greater than 1 cm.",
+    "stem": "How should the nurse document this finding?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-MCQ-006-O1",
+      "letter": "A",
+      "text": "Complete tumor resection",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-006-O2",
+      "letter": "B",
+      "text": "Optimal debulking achieved",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-006-O3",
+      "letter": "C",
+      "text": "Suboptimal debulking",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-006-O4",
+      "letter": "D",
+      "text": "Radical oophorectomy performed",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-3-MCQ-006-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Optimal debulking is defined as removing tumor mass to less than 1 cm, which is associated with a better prognosis.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex8"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-MCQ-007",
+    "type": "MCQ",
+    "stem": "Which patient has the highest risk for developing ovarian cancer?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-MCQ-007-O1",
+      "letter": "A",
+      "text": "30-year-old with history of 3 pregnancies",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-007-O2",
+      "letter": "B",
+      "text": "45-year-old who used oral contraceptives for 10 years",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-007-O3",
+      "letter": "C",
+      "text": "52-year-old with BRCA1 mutation and no children",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-007-O4",
+      "letter": "D",
+      "text": "38-year-old who breastfed all three children",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-3-MCQ-007-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "BRCA1 mutation is a very strong genetic risk factor. Nulliparity (no children) also increases risk, as does uninterrupted ovulation.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex9"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-MCQ-008",
+    "type": "MCQ",
+    "stem": "A postmenopausal woman on hormone replacement therapy should be monitored for which potential complications?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-MCQ-008-O1",
+      "letter": "A",
+      "text": "Osteoporosis and bone fractures",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-008-O2",
+      "letter": "B",
+      "text": "Cardiovascular events and breast cancer",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-008-O3",
+      "letter": "C",
+      "text": "Hypoglycemia and weight loss",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-008-O4",
+      "letter": "D",
+      "text": "Hypothyroidism and cold intolerance",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-3-MCQ-008-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Combined HRT is associated with an increased risk of DVT, stroke, MI, and breast cancer. It is protective against osteoporosis.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex11"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-MCQ-009",
+    "type": "MCQ",
+    "scenario": "A patient reports cessation of menses for 14 months along with vaginal dryness and night sweats. Laboratory results show elevated FSH and decreased estradiol.",
+    "stem": "What is the most likely diagnosis?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-MCQ-009-O1",
+      "letter": "A",
+      "text": "Primary amenorrhea",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-009-O2",
+      "letter": "B",
+      "text": "Polycystic ovary syndrome",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-009-O3",
+      "letter": "C",
+      "text": "Menopause",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-009-O4",
+      "letter": "D",
+      "text": "Hyperprolactinemia",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-3-MCQ-009-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Menopause is defined as 12 consecutive months of amenorrhea. The symptoms (dryness, night sweats) and lab findings (high FSH, low estradiol) confirm ovarian failure.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex12"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-MCQ-010",
+    "type": "MCQ",
+    "scenario": "A 62-year-old man with erectile dysfunction is prescribed sildenafil.",
+    "stem": "Which patient statement requires immediate follow-up?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-MCQ-010-O1",
+      "letter": "A",
+      "text": "'I take this medication about an hour before sexual activity.'",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-010-O2",
+      "letter": "B",
+      "text": "'I also take nitroglycerin for my chest pain.'",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-010-O3",
+      "letter": "C",
+      "text": "'I avoid drinking grapefruit juice with this medication.'",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-010-O4",
+      "letter": "D",
+      "text": "'I know this won't increase my sexual desire.'",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-3-MCQ-010-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Sildenafil (a PDE-5 inhibitor) and nitrates (like nitroglycerin) are an absolute contraindication. Both cause vasodilation, and taken together, they can cause life-threatening hypotension.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex13"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-MCQ-011",
+    "type": "MCQ",
+    "scenario": "A 68-year-old man with benign prostatic hyperplasia (BPH) reports difficulty starting urination and a weak stream.",
+    "stem": "Which finding would the nurse expect on assessment?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-MCQ-011-O1",
+      "letter": "A",
+      "text": "Firm, irregular, nodular prostate on digital rectal exam",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-011-O2",
+      "letter": "B",
+      "text": "Tender, boggy prostate with fever",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-011-O3",
+      "letter": "C",
+      "text": "Symmetrically enlarged, smooth prostate",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-011-O4",
+      "letter": "D",
+      "text": "Small, atrophied prostate gland",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-3-MCQ-011-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "BPH typically presents as a smooth, firm, symmetrical enlargement. A nodular, irregular prostate suggests cancer. A tender, boggy prostate suggests prostatitis.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex15"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-MCQ-012",
+    "type": "MCQ",
+    "scenario": "A patient with BPH is prescribed tamsulosin.",
+    "stem": "What should the nurse teach about this medication?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-MCQ-012-O1",
+      "letter": "A",
+      "text": "'Take this on an empty stomach for best absorption.'",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-012-O2",
+      "letter": "B",
+      "text": "'You may experience dizziness when standing up quickly.'",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-012-O3",
+      "letter": "C",
+      "text": "'This will shrink your prostate within 2-3 days.'",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-012-O4",
+      "letter": "D",
+      "text": "'Avoid drinking any fluids in the evening.'",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-3-MCQ-012-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Tamsulosin is an alpha-blocker that relaxes smooth muscle in the prostate and bladder neck. It also causes vasodilation, leading to orthostatic hypotension (dizziness on standing).",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex16"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-MCQ-013",
+    "type": "MCQ",
+    "stem": "Which diagnostic test is most important to differentiate BPH from prostate cancer?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-MCQ-013-O1",
+      "letter": "A",
+      "text": "Urodynamic testing",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-013-O2",
+      "letter": "B",
+      "text": "Prostate-specific antigen (PSA) level",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-013-O3",
+      "letter": "C",
+      "text": "Post-void residual volume",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-013-O4",
+      "letter": "D",
+      "text": "AUA symptom index score",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-3-MCQ-013-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "While PSA can be elevated in BPH, a significantly high or rapidly rising level is a key indicator for prostate cancer, prompting a biopsy.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex17"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-MCQ-014",
+    "type": "MCQ",
+    "scenario": "A 58-year-old Black man has a PSA of 8.5 ng/mL and hard, irregular nodules on digital rectal exam.",
+    "stem": "What is the priority action?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-MCQ-014-O1",
+      "letter": "A",
+      "text": "Repeat PSA in 6 months",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-014-O2",
+      "letter": "B",
+      "text": "Refer for prostate biopsy",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-014-O3",
+      "letter": "C",
+      "text": "Begin watchful waiting protocol",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-014-O4",
+      "letter": "D",
+      "text": "Start 5-alpha-reductase inhibitor",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-3-MCQ-014-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "The combination of high-risk ethnicity, elevated PSA, and abnormal DRE (hard nodules) is highly suspicious for prostate cancer and requires a biopsy for diagnosis.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex19"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-MCQ-015",
+    "type": "MCQ",
+    "scenario": "A patient with newly diagnosed prostate cancer has a Gleason score of 9.",
+    "stem": "What does this indicate?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-MCQ-015-O1",
+      "letter": "A",
+      "text": "Slow-growing, well-differentiated tumor",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-015-O2",
+      "letter": "B",
+      "text": "Moderately aggressive tumor",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-015-O3",
+      "letter": "C",
+      "text": "Highly aggressive, poorly differentiated tumor",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-015-O4",
+      "letter": "D",
+      "text": "Benign prostatic tissue",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-3-MCQ-015-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "The Gleason score (2-10) grades tumor aggressiveness. 8-10 is high-grade (highly aggressive), 7 is intermediate, and 6 or less is low-grade.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex20"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-MCQ-016",
+    "type": "MCQ",
+    "scenario": "A 72-year-old man with low-risk prostate cancer chooses watchful waiting.",
+    "stem": "Which statement indicates he understands this approach?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-MCQ-016-O1",
+      "letter": "A",
+      "text": "'I'll never need treatment for this cancer.'",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-016-O2",
+      "letter": "B",
+      "text": "'I'll have regular PSA tests and exams to monitor the cancer.'",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-016-O3",
+      "letter": "C",
+      "text": "'This means the cancer has spread and can't be treated.'",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-016-O4",
+      "letter": "D",
+      "text": "'I should avoid all physical activity to prevent spread.'",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-3-MCQ-016-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Watchful waiting (or active surveillance) involves closely monitoring the cancer with regular PSAs and DREs, initiating treatment only if it progresses.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex21"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-MCQ-017",
+    "type": "MCQ",
+    "stem": "A patient receiving androgen-deprivation therapy for prostate cancer is at increased risk for which complication?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-MCQ-017-O1",
+      "letter": "A",
+      "text": "Hypoglycemia",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-017-O2",
+      "letter": "B",
+      "text": "Hypertension",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-017-O3",
+      "letter": "C",
+      "text": "Osteoporosis",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-017-O4",
+      "letter": "D",
+      "text": "Hyperthyroidism",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-3-MCQ-017-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Androgen (testosterone) deprivation leads to bone density loss, similar to estrogen loss in menopause, increasing the risk for osteoporosis and fractures.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex22"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-MCQ-018",
+    "type": "MCQ",
+    "scenario": "A 28-year-old man discovers a small, painless lump in his left testicle.",
+    "stem": "What should the nurse advise?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-MCQ-018-O1",
+      "letter": "A",
+      "text": "'This is likely a harmless cyst; monitor it for changes.'",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-018-O2",
+      "letter": "B",
+      "text": "'Apply warm compresses and it should resolve in a week.'",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-018-O3",
+      "letter": "C",
+      "text": "'You need immediate medical evaluation for possible cancer.'",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-018-O4",
+      "letter": "D",
+      "text": "'Take ibuprofen and schedule a routine follow-up in 6 months.'",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-3-MCQ-018-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "A painless testicular mass in a young man is the classic presentation for testicular cancer and must be evaluated immediately.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex23"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-MCQ-019",
+    "type": "MCQ",
+    "scenario": "A patient with testicular cancer will undergo radical orchiectomy.",
+    "stem": "What should the nurse explain about this procedure?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-MCQ-019-O1",
+      "letter": "A",
+      "text": "Only the tumor is removed, preserving the testis",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-019-O2",
+      "letter": "B",
+      "text": "The testis and spermatic cord are removed through an inguinal incision",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-019-O3",
+      "letter": "C",
+      "text": "Both testicles are removed to prevent recurrence",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-019-O4",
+      "letter": "D",
+      "text": "The scrotum is entered directly to remove the affected testis",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-3-MCQ-019-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "A radical orchiectomy removes the entire testis and cord via an inguinal (groin) incision to prevent tumor seeding in the scrotum.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex25"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-MCQ-020",
+    "type": "MCQ",
+    "scenario": "A patient with iron-deficiency anemia has microcytic, hypochromic red blood cells.",
+    "stem": "What does this indicate?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-MCQ-020-O1",
+      "letter": "A",
+      "text": "Red blood cells are larger and pale",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-020-O2",
+      "letter": "B",
+      "text": "Red blood cells are smaller and pale",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-020-O3",
+      "letter": "C",
+      "text": "Red blood cells are normal size but dark",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-020-O4",
+      "letter": "D",
+      "text": "Red blood cells are larger and dark",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-3-MCQ-020-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Microcytic means 'small cell' (low MCV) and hypochromic means 'pale color' (low MCH/MCHC), which are characteristic of iron-deficiency anemia.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex26"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-MCQ-021",
+    "type": "MCQ",
+    "scenario": "A pregnant woman is diagnosed with iron-deficiency anemia.",
+    "stem": "What is the priority nursing diagnosis?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-MCQ-021-O1",
+      "letter": "A",
+      "text": "Risk for infection related to decreased immunity",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-021-O2",
+      "letter": "B",
+      "text": "Impaired gas exchange related to decreased oxygen-carrying capacity",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-021-O3",
+      "letter": "C",
+      "text": "Risk for bleeding related to decreased platelets",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-021-O4",
+      "letter": "D",
+      "text": "Fluid volume deficit related to decreased blood volume",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-3-MCQ-021-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Anemia is a deficiency of hemoglobin, which carries oxygen. The priority problem is the reduced oxygen supply to both mother and fetus.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex28"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-MCQ-022",
+    "type": "MCQ",
+    "scenario": "A patient taking oral iron supplements reports black stools and constipation.",
+    "stem": "What is the nurse's best response?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-MCQ-022-O1",
+      "letter": "A",
+      "text": "'Stop taking the iron immediately; these are serious side effects.'",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-022-O2",
+      "letter": "B",
+      "text": "'Black stools are expected with iron; increase fiber and fluids for constipation.'",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-022-O3",
+      "letter": "C",
+      "text": "'You may have gastrointestinal bleeding; come to the ER.'",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-022-O4",
+      "letter": "D",
+      "text": "'Take the iron with milk to reduce these side effects.'",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-3-MCQ-022-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Tarry, black stools are a harmless and expected side effect. Constipation is a common side effect that can be managed with fiber, fluids, and stool softeners. Milk interferes with absorption.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex29"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-MCQ-023",
+    "type": "MCQ",
+    "stem": "Which patient statement indicates understanding of dietary management for iron-deficiency anemia?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-MCQ-023-O1",
+      "letter": "A",
+      "text": "'I'll drink milk with my iron-rich meals for better absorption.'",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-023-O2",
+      "letter": "B",
+      "text": "'I should eat red meat, dark leafy greens, and fortified cereals.'",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-023-O3",
+      "letter": "C",
+      "text": "'Coffee with breakfast will help me absorb more iron.'",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-023-O4",
+      "letter": "D",
+      "text": "'I'll take calcium supplements with my iron pills.'",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-3-MCQ-023-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Heme iron (red meat) is best absorbed. Non-heme iron (leafy greens, cereals) is also good. Calcium (milk) and tannins (coffee/tea) inhibit iron absorption.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex30"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-MCQ-024",
+    "type": "MCQ",
+    "scenario": "A 16-year-old female with BMI of 15.8 has amenorrhea, lanugo, and bradycardia.",
+    "stem": "What is the priority concern?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-MCQ-024-O1",
+      "letter": "A",
+      "text": "Risk for infection due to malnutrition",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-024-O2",
+      "letter": "B",
+      "text": "Altered body image related to weight loss",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-024-O3",
+      "letter": "C",
+      "text": "Life-threatening cardiac arrhythmias",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-024-O4",
+      "letter": "D",
+      "text": "Social isolation due to eating behaviors",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-3-MCQ-024-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Severe malnutrition in anorexia nervosa causes electrolyte imbalances (especially hypokalemia) and cardiac muscle wasting, leading to bradycardia and a high risk of fatal arrhythmias. This is the top physiological priority.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex31"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-MCQ-025",
+    "type": "MCQ",
+    "scenario": "A patient with anorexia nervosa is being refed.",
+    "stem": "What is the goal weight gain per week?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-MCQ-025-O1",
+      "letter": "A",
+      "text": "5-7 pounds",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-025-O2",
+      "letter": "B",
+      "text": "3-4 pounds",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-025-O3",
+      "letter": "C",
+      "text": "1-2 pounds",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-025-O4",
+      "letter": "D",
+      "text": "0.5-1 pound",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-3-MCQ-025-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "A slow, steady weight gain of 1-2 lbs/week (inpatient may be 2-3) is recommended to prevent refeeding syndrome, a dangerous metabolic complication.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex33"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-MCQ-026",
+    "type": "MCQ",
+    "stem": "What is the priority intervention for a hospitalized patient with severe anorexia nervosa?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-MCQ-026-O1",
+      "letter": "A",
+      "text": "Encourage the patient to express feelings about body image",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-026-O2",
+      "letter": "B",
+      "text": "Monitor vital signs and cardiac rhythm",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-026-O3",
+      "letter": "C",
+      "text": "Provide high-calorie meals three times daily",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-026-O4",
+      "letter": "D",
+      "text": "Allow the patient to choose meal times",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-3-MCQ-026-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Physiological stability is the priority. Monitoring for bradycardia, hypotension, and arrhythmias (via ECG) is critical due to the high risk of sudden death.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex34"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-MCQ-027",
+    "type": "MCQ",
+    "scenario": "A patient with celiac disease reports adhering to a gluten-free diet but continues to have diarrhea and weight loss.",
+    "stem": "What should the nurse assess?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-MCQ-027-O1",
+      "letter": "A",
+      "text": "Whether the patient is consuming hidden sources of gluten",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-027-O2",
+      "letter": "B",
+      "text": "If the patient has lactose intolerance",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-027-O3",
+      "letter": "C",
+      "text": "Medication compliance",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-027-O4",
+      "letter": "D",
+      "text": "Stress levels affecting digestion",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-3-MCQ-027-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "The most common reason for continued symptoms is inadvertent gluten cross-contamination or ingestion from hidden sources (sauces, dressings, etc.).",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex35"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-MCQ-028",
+    "type": "MCQ",
+    "scenario": "A patient with celiac disease has steatorrhea.",
+    "stem": "What does this indicate?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-MCQ-028-O1",
+      "letter": "A",
+      "text": "Presence of blood in the stool",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-028-O2",
+      "letter": "B",
+      "text": "Excess fat in the stool due to malabsorption",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-028-O3",
+      "letter": "C",
+      "text": "Constipation with hard, dry stools",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-028-O4",
+      "letter": "D",
+      "text": "Black, tarry stools from upper GI bleeding",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-3-MCQ-028-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Damage to the intestinal villi in celiac disease impairs fat absorption, leading to excess fat in the stool, which is pale, bulky, and foul-smelling (steatorrhea).",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex37"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-MCQ-029",
+    "type": "MCQ",
+    "stem": "Which laboratory finding confirms the diagnosis of celiac disease?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-MCQ-029-O1",
+      "letter": "A",
+      "text": "Elevated liver enzymes",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-029-O2",
+      "letter": "B",
+      "text": "Positive anti-tissue transglutaminase (anti-tTG) antibodies",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-029-O3",
+      "letter": "C",
+      "text": "Low serum albumin",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-029-O4",
+      "letter": "D",
+      "text": "Elevated white blood cell count",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-3-MCQ-029-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Serologic testing for anti-tTG IgA is the most sensitive and specific screening test for celiac disease, which is then typically confirmed by biopsy.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex38"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-MCQ-030",
+    "type": "MCQ",
+    "scenario": "A newborn screens positive for phenylketonuria (PKU).",
+    "stem": "What is the priority intervention?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-MCQ-030-O1",
+      "letter": "A",
+      "text": "Begin high-protein diet immediately",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-030-O2",
+      "letter": "B",
+      "text": "Restrict phenylalanine intake and supplement tyrosine",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-030-O3",
+      "letter": "C",
+      "text": "Administer IV glucose for hypoglycemia",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-030-O4",
+      "letter": "D",
+      "text": "Monitor for seizure activity only",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-3-MCQ-030-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "PKU is the inability to metabolize the amino acid phenylalanine. Treatment is a lifelong diet low in phenylalanine (found in protein) and supplementation with tyrosine (which becomes essential).",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex39"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-MCQ-031",
+    "type": "MCQ",
+    "scenario": "A child with PKU is found eating regular chicken nuggets at a birthday party.",
+    "stem": "What is the nurse's priority concern?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-MCQ-031-O1",
+      "letter": "A",
+      "text": "Immediate hypoglycemia",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-031-O2",
+      "letter": "B",
+      "text": "Acute allergic reaction",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-031-O3",
+      "letter": "C",
+      "text": "Potential neurotoxicity from phenylalanine accumulation",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-031-O4",
+      "letter": "D",
+      "text": "Risk for aspiration",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-3-MCQ-031-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "High levels of phenylalanine are toxic to the developing brain, causing irreversible intellectual disability. Strict dietary adherence is critical.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex40"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-MCQ-032",
+    "type": "MCQ",
+    "scenario": "A patient with obesity has a BMI of 42 and type 2 diabetes.",
+    "stem": "Which intervention would be most effective for long-term weight management?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-MCQ-032-O1",
+      "letter": "A",
+      "text": "Very low-calorie liquid diet",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-032-O2",
+      "letter": "B",
+      "text": "Bariatric surgery combined with lifestyle modification",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-032-O3",
+      "letter": "C",
+      "text": "Exercise alone without dietary changes",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-032-O4",
+      "letter": "D",
+      "text": "Short-term appetite suppressant medication",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-3-MCQ-032-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "For severe obesity (BMI > 40, or > 35 with comorbidities), bariatric surgery is the most effective long-term treatment for significant weight loss and comorbidity resolution.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex42"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-MCQ-033",
+    "type": "MCQ",
+    "scenario": "A patient with hypertrophic obesity asks how it differs from hypercellular obesity.",
+    "stem": "What is the nurse's best explanation?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-MCQ-033-O1",
+      "letter": "A",
+      "text": "'Your fat cells are larger in size rather than increased in number.'",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-033-O2",
+      "letter": "B",
+      "text": "'You have more fat cells that developed during childhood.'",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-033-O3",
+      "letter": "C",
+      "text": "'Your fat is distributed more in the abdominal area.'",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-033-O4",
+      "letter": "D",
+      "text": "'Your obesity is entirely genetic and cannot be changed.'",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-3-MCQ-033-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Hypertrophic obesity (adult-onset) is characterized by an increase in the size (hypertrophy) of existing adipocytes. Hypercellular obesity (childhood-onset) involves an increase in the number of fat cells.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex43"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-MCQ-034",
+    "type": "MCQ",
+    "scenario": "A patient with kwashiorkor has edema despite malnutrition.",
+    "stem": "What causes this?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-MCQ-034-O1",
+      "letter": "A",
+      "text": "Excess fluid intake",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-034-O2",
+      "letter": "B",
+      "text": "Heart failure from starvation",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-034-O3",
+      "letter": "C",
+      "text": "Low serum protein leading to decreased oncotic pressure",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-034-O4",
+      "letter": "D",
+      "text": "High sodium diet",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-3-MCQ-034-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Kwashiorkor is a state of severe protein deficiency. This leads to low serum albumin, which reduces plasma oncotic pressure, causing fluid to leak from capillaries into the interstitial space (edema).",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex45"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-MCQ-035",
+    "type": "MCQ",
+    "scenario": "A patient reports sudden, severe flank pain radiating to the groin with nausea and restlessness. Urinalysis shows hematuria.",
+    "stem": "What is the most likely diagnosis?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-MCQ-035-O1",
+      "letter": "A",
+      "text": "Acute pyelonephritis",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-035-O2",
+      "letter": "B",
+      "text": "Urolithiasis (kidney stones)",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-035-O3",
+      "letter": "C",
+      "text": "Polycystic kidney disease",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-035-O4",
+      "letter": "D",
+      "text": "Bladder infection",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-3-MCQ-035-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "This is the classic presentation of renal colic: severe, colicky flank pain (from ureteral spasm) radiating to the groin, with hematuria and associated N/V.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex46"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-MCQ-036",
+    "type": "MCQ",
+    "scenario": "A patient passes a kidney stone that is sent for analysis and identified as struvite.",
+    "stem": "What should the nurse teach?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-MCQ-036-O1",
+      "letter": "A",
+      "text": "'This type is associated with high calcium intake.'",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-036-O2",
+      "letter": "B",
+      "text": "'These stones form when you eat too much red meat.'",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-036-O3",
+      "letter": "C",
+      "text": "'This type is linked to urinary tract infections.'",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-036-O4",
+      "letter": "D",
+      "text": "'These stones are caused by excessive vitamin C.'",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-3-MCQ-036-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Struvite (magnesium ammonium phosphate) stones are 'infection stones' caused by urea-splitting bacteria (like Proteus) that make the urine alkaline.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex48"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-MCQ-037",
+    "type": "MCQ",
+    "scenario": "A patient scheduled for extracorporeal shockwave lithotripsy (ESWL) asks how it works.",
+    "stem": "What is the nurse's best response?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-MCQ-037-O1",
+      "letter": "A",
+      "text": "'A scope is inserted through your urethra to remove the stone.'",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-037-O2",
+      "letter": "B",
+      "text": "'Shock waves break the stone into smaller pieces you can pass.'",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-037-O3",
+      "letter": "C",
+      "text": "'An incision is made in your back to directly remove the stone.'",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-037-O4",
+      "letter": "D",
+      "text": "'Medications dissolve the stone over several weeks.'",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-3-MCQ-037-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "ESWL is a non-invasive procedure that uses focused sound waves from outside the body to shatter the kidney stone.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex49"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-MCQ-038",
+    "type": "MCQ",
+    "scenario": "A 45-year-old woman reports urine leakage when she coughs, sneezes, or exercises.",
+    "stem": "What type of incontinence is this?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-MCQ-038-O1",
+      "letter": "A",
+      "text": "Urge incontinence",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-038-O2",
+      "letter": "B",
+      "text": "Overflow incontinence",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-038-O3",
+      "letter": "C",
+      "text": "Stress incontinence",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-038-O4",
+      "letter": "D",
+      "text": "Functional incontinence",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-3-MCQ-038-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "This is the classic definition of stress incontinence: involuntary leakage due to increased intra-abdominal pressure (stress) on a weak pelvic floor.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex50"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-MCQ-039",
+    "type": "MCQ",
+    "scenario": "A patient reports sudden, strong urges to urinate with inability to reach the bathroom in time.",
+    "stem": "What type of incontinence is this?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-MCQ-039-O1",
+      "letter": "A",
+      "text": "Stress incontinence",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-039-O2",
+      "letter": "B",
+      "text": "Urge incontinence",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-039-O3",
+      "letter": "C",
+      "text": "Overflow incontinence",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-039-O4",
+      "letter": "D",
+      "text": "Functional incontinence",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-3-MCQ-039-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "This is the classic definition of urge incontinence: involuntary leakage preceded by a sudden, strong urge (urgency) due to detrusor muscle overactivity.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex52"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-MCQ-040",
+    "type": "MCQ",
+    "scenario": "A patient with urge incontinence is prescribed oxybutynin.",
+    "stem": "What should the nurse teach?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-MCQ-040-O1",
+      "letter": "A",
+      "text": "'This medication works immediately to stop urgency.'",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-040-O2",
+      "letter": "B",
+      "text": "'You may experience dry mouth and constipation.'",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-040-O3",
+      "letter": "C",
+      "text": "'Take this medication only when you feel urgency.'",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-040-O4",
+      "letter": "D",
+      "text": "'This will cure your overactive bladder permanently.'",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-3-MCQ-040-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Oxybutynin is an anticholinergic medication that relaxes the detrusor muscle. Its side effects are anticholinergic: dry mouth, constipation, blurred vision, confusion.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex53"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-MCQ-041",
+    "type": "MCQ",
+    "scenario": "An elderly patient with dementia consistently wets himself because he cannot find the bathroom.",
+    "stem": "What type of incontinence is this?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-MCQ-041-O1",
+      "letter": "A",
+      "text": "Stress incontinence",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-041-O2",
+      "letter": "B",
+      "text": "Urge incontinence",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-041-O3",
+      "letter": "C",
+      "text": "Overflow incontinence",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-041-O4",
+      "letter": "D",
+      "text": "Functional incontinence",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-3-MCQ-041-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "Functional incontinence is urine loss due to factors outside the urinary tract, such as cognitive impairment (dementia) or mobility issues that prevent timely toileting.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex54"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-MCQ-042",
+    "type": "MCQ",
+    "scenario": "A patient with overflow incontinence has a post-void residual of 300 mL.",
+    "stem": "What is the priority intervention?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-MCQ-042-O1",
+      "letter": "A",
+      "text": "Restrict fluid intake",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-042-O2",
+      "letter": "B",
+      "text": "Teach intermittent self-catheterization",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-042-O3",
+      "letter": "C",
+      "text": "Administer anticholinergic medication",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-042-O4",
+      "letter": "D",
+      "text": "Encourage Kegel exercises",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-3-MCQ-042-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Overflow incontinence is caused by urinary retention (high PVR). The priority is to empty the bladder to prevent hydronephrosis and UTIs. Intermittent catheterization is the standard treatment.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex55"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-MCQ-043",
+    "type": "MCQ",
+    "scenario": "A patient with polycystic kidney disease (PKD) reports bilateral flank pain and hypertension.",
+    "stem": "Which assessment finding is expected?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-MCQ-043-O1",
+      "letter": "A",
+      "text": "Small, atrophied kidneys on palpation",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-043-O2",
+      "letter": "B",
+      "text": "Bilaterally enlarged kidneys",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-043-O3",
+      "letter": "C",
+      "text": "Unilateral kidney enlargement",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-043-O4",
+      "letter": "D",
+      "text": "Normal-sized, non-palpable kidneys",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-3-MCQ-043-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "In autosomal dominant PKD, the cysts grow and progressively enlarge the kidneys, often making them palpable on physical exam.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex56"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-MCQ-044",
+    "type": "MCQ",
+    "scenario": "A patient with PKD asks if his children will develop the disease.",
+    "stem": "What should the nurse explain about autosomal dominant PKD?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-MCQ-044-O1",
+      "letter": "A",
+      "text": "'Each child has a 25% chance of inheriting the disease.'",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-044-O2",
+      "letter": "B",
+      "text": "'Only male children can inherit this condition.'",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-044-O3",
+      "letter": "C",
+      "text": "'Each child has a 50% chance of inheriting the disease.'",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-044-O4",
+      "letter": "D",
+      "text": "'Your children will definitely develop PKD.'",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-3-MCQ-044-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "In autosomal dominant inheritance, an affected parent has a 50% (1 in 2) chance of passing the gene to each child, regardless of gender.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex58"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-MCQ-045",
+    "type": "MCQ",
+    "scenario": "A patient with end-stage PKD is on hemodialysis.",
+    "stem": "What is the definitive treatment?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-MCQ-045-O1",
+      "letter": "A",
+      "text": "Continued hemodialysis for life",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-045-O2",
+      "letter": "B",
+      "text": "Peritoneal dialysis",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-045-O3",
+      "letter": "C",
+      "text": "Kidney transplant",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-045-O4",
+      "letter": "D",
+      "text": "Surgical cyst drainage",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-3-MCQ-045-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Dialysis is a life-sustaining treatment for renal failure, but kidney transplantation is the definitive, curative treatment.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex59"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-MCQ-046",
+    "type": "MCQ",
+    "scenario": "A patient reports left lower quadrant pain, fever, and constipation. CT scan shows inflamed diverticula.",
+    "stem": "What is the diagnosis?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-MCQ-046-O1",
+      "letter": "A",
+      "text": "Diverticulosis",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-046-O2",
+      "letter": "B",
+      "text": "Diverticulitis",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-046-O3",
+      "letter": "C",
+      "text": "Irritable bowel syndrome",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-046-O4",
+      "letter": "D",
+      "text": "Colorectal cancer",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-3-MCQ-046-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Diverticulosis is the presence of pouches. Diverticulitis is the inflammation/infection of those pouches, causing LLQ pain, fever, and leukocytosis.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex60"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-MCQ-047",
+    "type": "MCQ",
+    "scenario": "A patient recovering from diverticulitis asks how to prevent future episodes.",
+    "stem": "What should the nurse teach?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-MCQ-047-O1",
+      "letter": "A",
+      "text": "'Avoid all fiber to prevent irritation.'",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-047-O2",
+      "letter": "B",
+      "text": "'Eat a high-fiber diet and drink plenty of water.'",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-047-O3",
+      "letter": "C",
+      "text": "'Take antibiotics daily as prevention.'",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-047-O4",
+      "letter": "D",
+      "text": "'Limit physical activity to reduce pressure.'",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-3-MCQ-047-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "A high-fiber diet (after the acute inflammation resolves) promotes regular, soft stools, which reduces intracolonic pressure and prevents diverticulitis.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex62"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-MCQ-048",
+    "type": "MCQ",
+    "stem": "A patient with diverticulosis should avoid which foods according to traditional teaching?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-MCQ-048-O1",
+      "letter": "A",
+      "text": "Whole grain bread",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-048-O2",
+      "letter": "B",
+      "text": "Fresh fruits and vegetables",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-048-O3",
+      "letter": "C",
+      "text": "Nuts and seeds",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-048-O4",
+      "letter": "D",
+      "text": "Lean proteins",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-3-MCQ-048-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "It was traditionally taught that nuts, seeds, and popcorn could get trapped in diverticula and cause infection. While evidence for this is weak, it is still common advice.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex63"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-MCQ-049",
+    "type": "MCQ",
+    "scenario": "A 6-year-old child has functional retentive fecal incontinence with a large fecal mass palpable on exam.",
+    "stem": "What is the underlying cause?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-MCQ-049-O1",
+      "letter": "A",
+      "text": "Behavioral toilet refusal",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-049-O2",
+      "letter": "B",
+      "text": "Chronic constipation with overflow soiling",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-049-O3",
+      "letter": "C",
+      "text": "Gastrointestinal infection",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-049-O4",
+      "letter": "D",
+      "text": "Anatomical abnormality",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-3-MCQ-049-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Retentive incontinence is caused by chronic constipation. The child withholds stool, the rectum stretches, and liquid stool (overflow) leaks around the hard mass.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex64"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-MCQ-050",
+    "type": "MCQ",
+    "scenario": "A child with functional nonretentive fecal incontinence has normal bowel anatomy.",
+    "stem": "What is the likely cause?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-MCQ-050-O1",
+      "letter": "A",
+      "text": "Severe constipation",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-050-O2",
+      "letter": "B",
+      "text": "Behavioral or psychological factors",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-050-O3",
+      "letter": "C",
+      "text": "Hirschsprung disease",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-050-O4",
+      "letter": "D",
+      "text": "Intestinal obstruction",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-3-MCQ-050-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Nonretentive incontinence is not associated with constipation; it is typically behavioral, such as toilet refusal or response to stress.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex66"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-MCQ-051",
+    "type": "MCQ",
+    "scenario": "A patient with pyelonephritis has fever, flank pain, and costovertebral angle tenderness.",
+    "stem": "Which diagnostic finding supports this diagnosis?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-MCQ-051-O1",
+      "letter": "A",
+      "text": "Clear urine with normal pH",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-051-O2",
+      "letter": "B",
+      "text": "Urinalysis showing WBCs, bacteria, and casts",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-051-O3",
+      "letter": "C",
+      "text": "Negative urine culture",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-051-O4",
+      "letter": "D",
+      "text": "Low serum creatinine",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-3-MCQ-051-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Pyelonephritis is an upper UTI (kidney infection). The presence of WBC casts (clumps of white cells from the kidney tubules) is a hallmark finding.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex67"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-MCQ-052",
+    "type": "MCQ",
+    "scenario": "A patient with acute tubular necrosis has oliguria and elevated BUN and creatinine.",
+    "stem": "What is the priority nursing intervention?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-MCQ-052-O1",
+      "letter": "A",
+      "text": "Encourage increased oral fluid intake",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-052-O2",
+      "letter": "B",
+      "text": "Monitor strict intake and output",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-052-O3",
+      "letter": "C",
+      "text": "Administer potassium supplements",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-052-O4",
+      "letter": "D",
+      "text": "Provide high-protein diet",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-3-MCQ-052-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "In the oliguric phase of acute kidney injury, the patient cannot excrete fluid. Monitoring I&O and fluid restricting is critical to prevent fluid volume overload. Potassium would be restricted, not supplemented.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex69"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-MCQ-053",
+    "type": "MCQ",
+    "scenario": "A patient is scheduled for a hysterosalpingography.",
+    "stem": "What should the nurse explain about this procedure?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-MCQ-053-O1",
+      "letter": "A",
+      "text": "'A scope is inserted to visualize your uterus.'",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-053-O2",
+      "letter": "B",
+      "text": "'Contrast dye is injected to check if your tubes are open.'",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-053-O3",
+      "letter": "C",
+      "text": "'Tissue samples will be taken from your uterus.'",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-053-O4",
+      "letter": "D",
+      "text": "'Your ovaries will be examined with ultrasound.'",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-3-MCQ-053-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "A hysterosalpingography (HSG) is an X-ray procedure that uses contrast dye to evaluate the patency (openness) of the fallopian tubes.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex70"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-MCQ-054",
+    "type": "MCQ",
+    "scenario": "A patient with endometriosis reports severe dysmenorrhea and dyspareunia.",
+    "stem": "What is the underlying pathophysiology?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-MCQ-054-O1",
+      "letter": "A",
+      "text": "Overgrowth of normal endometrial tissue",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-054-O2",
+      "letter": "B",
+      "text": "Endometrial tissue growing outside the uterus causing inflammation",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-054-O3",
+      "letter": "C",
+      "text": "Infection of the uterine lining",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-054-O4",
+      "letter": "D",
+      "text": "Cancerous changes in endometrial cells",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-3-MCQ-054-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Endometriosis is the growth of ectopic endometrial tissue. This tissue responds to hormones, bleeding and causing inflammation, pain, and scarring.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex71"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-MCQ-055",
+    "type": "MCQ",
+    "scenario": "A patient post-TURP reports passing blood clots and has bladder spasms.",
+    "stem": "What is the priority nursing action?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-MCQ-055-O1",
+      "letter": "A",
+      "text": "Encourage vigorous ambulation",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-055-O2",
+      "letter": "B",
+      "text": "Ensure continuous bladder irrigation is patent",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-055-O3",
+      "letter": "C",
+      "text": "Administer anticoagulants",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-055-O4",
+      "letter": "D",
+      "text": "Remove the urinary catheter immediately",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-3-MCQ-055-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Blood clots after a TURP are expected, but they can obstruct the catheter, causing retention and bladder spasms. The priority is to ensure the continuous irrigation is flowing freely to prevent clot retention.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex73"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-MCQ-056",
+    "type": "MCQ",
+    "scenario": "A patient with leiomyomas (uterine fibroids) reports heavy menstrual bleeding and pelvic pressure.",
+    "stem": "Which statement by the patient indicates understanding?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-MCQ-056-O1",
+      "letter": "A",
+      "text": "'These are cancerous tumors that require immediate removal.'",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-056-O2",
+      "letter": "B",
+      "text": "'These are benign muscle tumors that can cause symptoms.'",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-056-O3",
+      "letter": "C",
+      "text": "'These will resolve on their own without treatment.'",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-056-O4",
+      "letter": "D",
+      "text": "'These are caused by infection and need antibiotics.'",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-3-MCQ-056-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Leiomyomas are benign (non-cancerous) smooth muscle tumors of the uterus that are very common and cause symptoms based on their size and location.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex74"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-MCQ-057",
+    "type": "MCQ",
+    "scenario": "A patient asks what happens during a radical prostatectomy.",
+    "stem": "What is the nurse's best response?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-MCQ-057-O1",
+      "letter": "A",
+      "text": "'Only the tumor is removed, leaving the prostate intact.'",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-057-O2",
+      "letter": "B",
+      "text": "'The entire prostate, seminal vesicles, and possibly lymph nodes are removed.'",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-057-O3",
+      "letter": "C",
+      "text": "'Tissue is removed through the urethra without external incision.'",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-MCQ-057-O4",
+      "letter": "D",
+      "text": "'The prostate is treated with radiation seeds implanted inside.'",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-3-MCQ-057-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "A radical prostatectomy is the complete surgical removal of the prostate gland, seminal vesicles, and part of the vas deferens, often including pelvic lymph nodes.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex75"
+    }
+   }
+  ],
+  "sata": [
+   {
+    "id": "PATHO-EXAM-3-SATA-001",
+    "type": "SATA",
+    "stem": "Which clinical manifestations would the nurse expect in a patient with untreated PCOS? (Select all that apply)",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-SATA-001-O1",
+      "letter": "A",
+      "text": "Amenorrhea or oligomenorrhea",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-001-O2",
+      "letter": "B",
+      "text": "Hirsutism and acne",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-001-O3",
+      "letter": "C",
+      "text": "Vaginal dryness and hot flashes",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-001-O4",
+      "letter": "D",
+      "text": "Acanthosis nigricans",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-001-O5",
+      "letter": "E",
+      "text": "Weight loss and increased metabolism",
+      "correct": false
+     }
+    ],
+    "correctOptionIds": [
+     "PATHO-EXAM-3-SATA-001-O1",
+     "PATHO-EXAM-3-SATA-001-O2",
+     "PATHO-EXAM-3-SATA-001-O4"
+    ],
+    "rationale": "Irregular menses, signs of hyperandrogenism (hirsutism, acne), and acanthosis nigricans (from insulin resistance) are classic signs. Vaginal dryness and hot flashes are menopausal. Weight gain is common, not weight loss.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex3"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-SATA-002",
+    "type": "SATA",
+    "stem": "Which interventions are appropriate for a hospitalized patient with severe PID? (Select all that apply)",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-SATA-002-O1",
+      "letter": "A",
+      "text": "Administer broad-spectrum IV antibiotics",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-002-O2",
+      "letter": "B",
+      "text": "Encourage ambulation to prevent complications",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-002-O3",
+      "letter": "C",
+      "text": "Place patient in semi-Fowler's position",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-002-O4",
+      "letter": "D",
+      "text": "Apply heat to lower abdomen for comfort",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-002-O5",
+      "letter": "E",
+      "text": "Ensure sexual partner receives treatment",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "PATHO-EXAM-3-SATA-002-O1",
+     "PATHO-EXAM-3-SATA-002-O3",
+     "PATHO-EXAM-3-SATA-002-O4",
+     "PATHO-EXAM-3-SATA-002-O5"
+    ],
+    "rationale": "IV antibiotics are key. Semi-Fowler's position promotes pelvic drainage. Heat helps with pain. Treating partners prevents reinfection. Ambulation is usually limited during the acute phase to promote rest.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex6"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-SATA-003",
+    "type": "SATA",
+    "scenario": "A 48-year-old woman experiencing perimenopause asks about managing her hot flashes.",
+    "stem": "SELECT ALL that the nurse should recommend:",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-SATA-003-O1",
+      "letter": "A",
+      "text": "Avoid spicy foods and caffeine",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-003-O2",
+      "letter": "B",
+      "text": "Practice relaxation techniques",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-003-O3",
+      "letter": "C",
+      "text": "Increase intake of soy products",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-003-O4",
+      "letter": "D",
+      "text": "Use hormone replacement therapy immediately",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-003-O5",
+      "letter": "E",
+      "text": "Dress in layers",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "PATHO-EXAM-3-SATA-003-O1",
+     "PATHO-EXAM-3-SATA-003-O2",
+     "PATHO-EXAM-3-SATA-003-O3",
+     "PATHO-EXAM-3-SATA-003-O5"
+    ],
+    "rationale": "Lifestyle modifications are first-line. Avoiding triggers (spicy food, caffeine), managing stress, dressing in layers, and phytoestrogens (soy) can help. HRT is not an immediate first step.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex10"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-SATA-004",
+    "type": "SATA",
+    "stem": "Which conditions can contribute to erectile dysfunction? (Select all that apply)",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-SATA-004-O1",
+      "letter": "A",
+      "text": "Atherosclerosis and hypertension",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-004-O2",
+      "letter": "B",
+      "text": "Spinal cord injury",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-004-O3",
+      "letter": "C",
+      "text": "Hypothyroidism",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-004-O4",
+      "letter": "D",
+      "text": "Depression and anxiety",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-004-O5",
+      "letter": "E",
+      "text": "Elevated testosterone levels",
+      "correct": false
+     }
+    ],
+    "correctOptionIds": [
+     "PATHO-EXAM-3-SATA-004-O1",
+     "PATHO-EXAM-3-SATA-004-O2",
+     "PATHO-EXAM-3-SATA-004-O3",
+     "PATHO-EXAM-3-SATA-004-O4"
+    ],
+    "rationale": "ED has vascular (atherosclerosis), neurologic (SCI), hormonal (hypothyroidism, low testosterone), and psychological (depression) causes.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex14"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-SATA-005",
+    "type": "SATA",
+    "stem": "Which symptoms would indicate a patient's BPH is worsening? (Select all that apply)",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-SATA-005-O1",
+      "letter": "A",
+      "text": "Urinary frequency and nocturia",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-005-O2",
+      "letter": "B",
+      "text": "Overflow incontinence",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-005-O3",
+      "letter": "C",
+      "text": "Recurrent urinary tract infections",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-005-O4",
+      "letter": "D",
+      "text": "Hematuria",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-005-O5",
+      "letter": "E",
+      "text": "Complete urinary retention",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "PATHO-EXAM-3-SATA-005-O1",
+     "PATHO-EXAM-3-SATA-005-O2",
+     "PATHO-EXAM-3-SATA-005-O3",
+     "PATHO-EXAM-3-SATA-005-O4",
+     "PATHO-EXAM-3-SATA-005-O5"
+    ],
+    "rationale": "All of these are signs of worsening obstruction and bladder dysfunction due to BPH. Complete retention is a medical emergency.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex18"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-SATA-006",
+    "type": "SATA",
+    "stem": "Which risk factors are associated with testicular cancer? (Select all that apply)",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-SATA-006-O1",
+      "letter": "A",
+      "text": "Cryptorchidism",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-006-O2",
+      "letter": "B",
+      "text": "Family history of testicular cancer",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-006-O3",
+      "letter": "C",
+      "text": "Age over 60 years",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-006-O4",
+      "letter": "D",
+      "text": "Previous testicular cancer in opposite testicle",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-006-O5",
+      "letter": "E",
+      "text": "Chronic prostatitis",
+      "correct": false
+     }
+    ],
+    "correctOptionIds": [
+     "PATHO-EXAM-3-SATA-006-O1",
+     "PATHO-EXAM-3-SATA-006-O2",
+     "PATHO-EXAM-3-SATA-006-O4"
+    ],
+    "rationale": "Cryptorchidism (undescended testicle) is the biggest risk factor. Family history and personal history are also risks. Testicular cancer is a disease of young men (15-35).",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex24"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-SATA-007",
+    "type": "SATA",
+    "stem": "Which manifestations would the nurse expect in a patient with iron-deficiency anemia? (Select all that apply)",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-SATA-007-O1",
+      "letter": "A",
+      "text": "Pallor of conjunctiva and mucous membranes",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-007-O2",
+      "letter": "B",
+      "text": "Brittle nails and hair loss",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-007-O3",
+      "letter": "C",
+      "text": "Glossitis and angular cheilitis",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-007-O4",
+      "letter": "D",
+      "text": "Pagophagia (compulsive ice eating)",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-007-O5",
+      "letter": "E",
+      "text": "Jaundice and dark urine",
+      "correct": false
+     }
+    ],
+    "correctOptionIds": [
+     "PATHO-EXAM-3-SATA-007-O1",
+     "PATHO-EXAM-3-SATA-007-O2",
+     "PATHO-EXAM-3-SATA-007-O3",
+     "PATHO-EXAM-3-SATA-007-O4"
+    ],
+    "rationale": "Pallor, fatigue, brittle nails, glossitis (sore tongue), angular cheilitis (cracks at mouth corners), and pica (like pagophagia) are all signs. Jaundice is related to hemolysis, not iron deficiency.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex27"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-SATA-008",
+    "type": "SATA",
+    "stem": "Which findings are consistent with anorexia nervosa? (Select all that apply)",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-SATA-008-O1",
+      "letter": "A",
+      "text": "Intense fear of weight gain despite being underweight",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-008-O2",
+      "letter": "B",
+      "text": "Binge eating followed by purging",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-008-O3",
+      "letter": "C",
+      "text": "Distorted body image",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-008-O4",
+      "letter": "D",
+      "text": "Lanugo and dry skin",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-008-O5",
+      "letter": "E",
+      "text": "Normal menstrual cycles",
+      "correct": false
+     }
+    ],
+    "correctOptionIds": [
+     "PATHO-EXAM-3-SATA-008-O1",
+     "PATHO-EXAM-3-SATA-008-O3",
+     "PATHO-EXAM-3-SATA-008-O4"
+    ],
+    "rationale": "These are the core diagnostic features and physical signs. Binge/purge behavior is characteristic of bulimia nervosa (though can occur in AN, binge-eating/purging type). Amenorrhea (loss of menses) is typical, not normal cycles.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex32"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-SATA-009",
+    "type": "SATA",
+    "stem": "Which foods should a patient with celiac disease avoid? (Select all that apply)",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-SATA-009-O1",
+      "letter": "A",
+      "text": "Wheat bread and pasta",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-009-O2",
+      "letter": "B",
+      "text": "Barley and rye",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-009-O3",
+      "letter": "C",
+      "text": "Rice and quinoa",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-009-O4",
+      "letter": "D",
+      "text": "Regular oats (unless certified gluten-free)",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-009-O5",
+      "letter": "E",
+      "text": "Fresh fruits and vegetables",
+      "correct": false
+     }
+    ],
+    "correctOptionIds": [
+     "PATHO-EXAM-3-SATA-009-O1",
+     "PATHO-EXAM-3-SATA-009-O2",
+     "PATHO-EXAM-3-SATA-009-O4"
+    ],
+    "rationale": "Gluten is found in Wheat, Rye, and Barley. Oats are often cross-contaminated unless certified gluten-free. Rice, quinoa, fruits, and vegetables are naturally gluten-free.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex36"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-SATA-010",
+    "type": "SATA",
+    "stem": "Which manifestations indicate untreated or poorly controlled PKU? (Select all that apply)",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-SATA-010-O1",
+      "letter": "A",
+      "text": "Intellectual disability",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-010-O2",
+      "letter": "B",
+      "text": "Seizures",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-010-O3",
+      "letter": "C",
+      "text": "Musty body odor",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-010-O4",
+      "letter": "D",
+      "text": "Eczema",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-010-O5",
+      "letter": "E",
+      "text": "Dark skin pigmentation",
+      "correct": false
+     }
+    ],
+    "correctOptionIds": [
+     "PATHO-EXAM-3-SATA-010-O1",
+     "PATHO-EXAM-3-SATA-010-O2",
+     "PATHO-EXAM-3-SATA-010-O3",
+     "PATHO-EXAM-3-SATA-010-O4"
+    ],
+    "rationale": "Phenylalanine accumulation causes neurotoxicity (disability, seizures) and byproducts cause a musty odor. Fair skin/light pigmentation is common due to impaired melanin synthesis.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex41"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-SATA-011",
+    "type": "SATA",
+    "stem": "Which complications are associated with obesity? (Select all that apply)",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-SATA-011-O1",
+      "letter": "A",
+      "text": "Type 2 diabetes mellitus",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-011-O2",
+      "letter": "B",
+      "text": "Obstructive sleep apnea",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-011-O3",
+      "letter": "C",
+      "text": "Osteoarthritis",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-011-O4",
+      "letter": "D",
+      "text": "Coronary artery disease",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-011-O5",
+      "letter": "E",
+      "text": "Hypothyroidism",
+      "correct": false
+     }
+    ],
+    "correctOptionIds": [
+     "PATHO-EXAM-3-SATA-011-O1",
+     "PATHO-EXAM-3-SATA-011-O2",
+     "PATHO-EXAM-3-SATA-011-O3",
+     "PATHO-EXAM-3-SATA-011-O4"
+    ],
+    "rationale": "Obesity is a major risk factor for T2DM, OSA (due to excess pharyngeal fat), osteoarthritis (due to joint stress), and CAD (via hypertension, dyslipidemia).",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex44"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-SATA-012",
+    "type": "SATA",
+    "stem": "Which interventions are appropriate for a patient with renal calculi? (Select all that apply)",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-SATA-012-O1",
+      "letter": "A",
+      "text": "Encourage fluid intake of 2-3 liters per day",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-012-O2",
+      "letter": "B",
+      "text": "Administer opioid analgesics for pain",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-012-O3",
+      "letter": "C",
+      "text": "Strain all urine to collect stone fragments",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-012-O4",
+      "letter": "D",
+      "text": "Restrict all calcium from the diet",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-012-O5",
+      "letter": "E",
+      "text": "Provide antispasmodics for ureteral spasm",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "PATHO-EXAM-3-SATA-012-O1",
+     "PATHO-EXAM-3-SATA-012-O2",
+     "PATHO-EXAM-3-SATA-012-O3",
+     "PATHO-EXAM-3-SATA-012-O5"
+    ],
+    "rationale": "Priorities are pain control (opioids, antispasmodics), high fluid intake to flush the stone, and straining urine to capture the stone for analysis. Calcium restriction is only for specific stone types.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex47"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-SATA-013",
+    "type": "SATA",
+    "stem": "Which interventions are appropriate for stress incontinence? (Select all that apply)",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-SATA-013-O1",
+      "letter": "A",
+      "text": "Kegel exercises to strengthen pelvic floor",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-013-O2",
+      "letter": "B",
+      "text": "Bladder training with scheduled voiding",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-013-O3",
+      "letter": "C",
+      "text": "Anticholinergic medications",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-013-O4",
+      "letter": "D",
+      "text": "Weight loss if overweight",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-013-O5",
+      "letter": "E",
+      "text": "Surgical sling procedure",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "PATHO-EXAM-3-SATA-013-O1",
+     "PATHO-EXAM-3-SATA-013-O4",
+     "PATHO-EXAM-3-SATA-013-O5"
+    ],
+    "rationale": "Treatment focuses on strengthening the pelvic floor (Kegels), reducing pressure (weight loss), and surgical support (sling). Bladder training and anticholinergics are for urge incontinence.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex51"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-SATA-014",
+    "type": "SATA",
+    "stem": "Which complications are associated with polycystic kidney disease? (Select all that apply)",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-SATA-014-O1",
+      "letter": "A",
+      "text": "Chronic kidney disease and renal failure",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-014-O2",
+      "letter": "B",
+      "text": "Urinary tract infections",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-014-O3",
+      "letter": "C",
+      "text": "Liver cysts",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-014-O4",
+      "letter": "D",
+      "text": "Cerebral aneurysms",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-014-O5",
+      "letter": "E",
+      "text": "Diabetes insipidus",
+      "correct": false
+     }
+    ],
+    "correctOptionIds": [
+     "PATHO-EXAM-3-SATA-014-O1",
+     "PATHO-EXAM-3-SATA-014-O2",
+     "PATHO-EXAM-3-SATA-014-O3",
+     "PATHO-EXAM-3-SATA-014-O4"
+    ],
+    "rationale": "PKD is a systemic disease. It causes progressive renal failure, UTIs (from stasis), and extra-renal cysts (liver). A major risk is intracranial berry aneurysms.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex57"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-SATA-015",
+    "type": "SATA",
+    "stem": "Which interventions are appropriate during acute diverticulitis? (Select all that apply)",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-SATA-015-O1",
+      "letter": "A",
+      "text": "Clear liquid diet or NPO for bowel rest",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-015-O2",
+      "letter": "B",
+      "text": "Broad-spectrum antibiotics",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-015-O3",
+      "letter": "C",
+      "text": "High-fiber diet immediately",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-015-O4",
+      "letter": "D",
+      "text": "IV hydration",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-015-O5",
+      "letter": "E",
+      "text": "Pain management",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "PATHO-EXAM-3-SATA-015-O1",
+     "PATHO-EXAM-3-SATA-015-O2",
+     "PATHO-EXAM-3-SATA-015-O4",
+     "PATHO-EXAM-3-SATA-015-O5"
+    ],
+    "rationale": "Acute management involves resting the bowel (NPO/liquids), treating infection (antibiotics), hydrating (IVF), and managing pain. A high-fiber diet is for prevention, not during an acute attack.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex61"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-SATA-016",
+    "type": "SATA",
+    "stem": "Which interventions are appropriate for a child with functional retentive fecal incontinence? (Select all that apply)",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-SATA-016-O1",
+      "letter": "A",
+      "text": "Manual disimpaction if needed",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-016-O2",
+      "letter": "B",
+      "text": "Stool softeners and laxatives",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-016-O3",
+      "letter": "C",
+      "text": "Scheduled toilet sitting after meals",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-016-O4",
+      "letter": "D",
+      "text": "Punishment for soiling accidents",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-016-O5",
+      "letter": "E",
+      "text": "High-fiber diet and increased fluids",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "PATHO-EXAM-3-SATA-016-O1",
+     "PATHO-EXAM-3-SATA-016-O2",
+     "PATHO-EXAM-3-SATA-016-O3",
+     "PATHO-EXAM-3-SATA-016-O5"
+    ],
+    "rationale": "Treatment involves a cleanout phase (disimpaction, laxatives), maintenance (stool softeners, fiber, fluids), and behavioral retraining (scheduled sitting, positive reinforcement). Punishment is counterproductive.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex65"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-SATA-017",
+    "type": "SATA",
+    "stem": "Which patients are at highest risk for developing urinary tract infections? (Select all that apply)",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-SATA-017-O1",
+      "letter": "A",
+      "text": "Sexually active women",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-017-O2",
+      "letter": "B",
+      "text": "Patients with indwelling catheters",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-017-O3",
+      "letter": "C",
+      "text": "Men over age 50 with BPH",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-017-O4",
+      "letter": "D",
+      "text": "Patients with diabetes mellitus",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-017-O5",
+      "letter": "E",
+      "text": "Children with normal voiding patterns",
+      "correct": false
+     }
+    ],
+    "correctOptionIds": [
+     "PATHO-EXAM-3-SATA-017-O1",
+     "PATHO-EXAM-3-SATA-017-O2",
+     "PATHO-EXAM-3-SATA-017-O3",
+     "PATHO-EXAM-3-SATA-017-O4"
+    ],
+    "rationale": "Female anatomy (short urethra), catheters (foreign body), BPH (retention), and diabetes (glucose in urine) are all major risk factors.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex68"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-3-SATA-018",
+    "type": "SATA",
+    "stem": "Which findings are associated with endometriosis? (Select all that apply)",
+    "options": [
+     {
+      "id": "PATHO-EXAM-3-SATA-018-O1",
+      "letter": "A",
+      "text": "Painful menstruation",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-018-O2",
+      "letter": "B",
+      "text": "Pain during intercourse",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-018-O3",
+      "letter": "C",
+      "text": "Heavy menstrual bleeding",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-018-O4",
+      "letter": "D",
+      "text": "Infertility",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-3-SATA-018-O5",
+      "letter": "E",
+      "text": "Increased risk for endometrial cancer",
+      "correct": false
+     }
+    ],
+    "correctOptionIds": [
+     "PATHO-EXAM-3-SATA-018-O1",
+     "PATHO-EXAM-3-SATA-018-O2",
+     "PATHO-EXAM-3-SATA-018-O3",
+     "PATHO-EXAM-3-SATA-018-O4"
+    ],
+    "rationale": "The classic symptoms are dysmenorrhea (painful periods), dyspareunia (painful intercourse), and infertility (due to scarring). It can also cause heavy or irregular bleeding. It does not increase risk for endometrial cancer.",
+    "origin": {
+     "source": "pens/Pathophysiology/P EX-3 Clinical questions",
+     "sourceId": "nclex72"
+    }
+   }
+  ],
+  "bowtie": [],
+  "match": [],
+  "fill": [],
+  "numeric": []
+ },
+ "matching": {
+  "pairs": []
+ }
+}

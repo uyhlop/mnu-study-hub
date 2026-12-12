@@ -1,0 +1,620 @@
+{
+  "year": 1,
+  "semester": "fall",
+  "course": "pharmacology",
+  "courseLabel": "Pharmacology",
+  "subject": "Pharmacology",
+  "title": "Exam 2 — Terms (Pharmacology)",
+  "sourceUrl": "https://codepen.io/Ray-Kosgei/pen/wBWpabM",
+  "cards": [
+    {
+      "term": "Hemostasis",
+      "definition": "Physiological process involving multiple clotting factors and steps that stops bleeding after injury.",
+      "category": "Coagulation",
+      "source": "author-original",
+      "tip": "Body's plug system."
+    },
+    {
+      "term": "Fibrinolysis",
+      "definition": "Process that breaks down (lyses) clots to balance clotting and restore flow.",
+      "category": "Coagulation",
+      "source": "author-original",
+      "tip": "Cleanup crew."
+    },
+    {
+      "term": "Coagulation Cascade",
+      "definition": "Sequential steps where activated factors activate the next, producing a fibrin clot. Intrinsic + Extrinsic pathways meet at Factor X.",
+      "category": "Coagulation",
+      "source": "author-original",
+      "tip": "Dominoes to Fibrin."
+    },
+    {
+      "term": "Thrombus",
+      "definition": "A stationary blood clot formed within a blood vessel.",
+      "category": "Coagulation",
+      "source": "author-original",
+      "tip": "Stuck in spot."
+    },
+    {
+      "term": "Embolus",
+      "definition": "A clot or substance (air/fat) moving through systemic circulation.",
+      "category": "Coagulation",
+      "source": "author-original",
+      "tip": "Traveling clot."
+    },
+    {
+      "term": "Thromboembolism",
+      "definition": "Thrombus breaks loose -> becomes Embolus -> blocks vessel (PE, Stroke, DVT).",
+      "category": "Coagulation",
+      "source": "author-original",
+      "tip": "Form, Travel, Block."
+    },
+    {
+      "term": "Heparin MOA",
+      "definition": "Indirectly inhibits thrombin production by inactivating clotting factors. **Prevents** new clots; does NOT dissolve existing ones.",
+      "category": "Coagulation",
+      "source": "author-original",
+      "tip": "He-parin = Halts production."
+    },
+    {
+      "term": "Heparin Indications",
+      "definition": "DVT, PE, and conditions requiring rapid anticoagulation.",
+      "category": "Coagulation",
+      "source": "author-original",
+      "tip": "Hurry with Heparin."
+    },
+    {
+      "term": "Heparin Routes",
+      "definition": "IV (Immediate) or Subcutaneous (Prophylaxis). NEVER IM.",
+      "category": "Coagulation",
+      "source": "author-original",
+      "tip": "Needles only."
+    },
+    {
+      "term": "Heparin Adverse Effects",
+      "definition": "Bleeding/Hemorrhage. Heparin-Induced Thrombocytopenia (HIT).",
+      "category": "Coagulation",
+      "source": "author-original",
+      "tip": "Watch Platelets!"
+    },
+    {
+      "term": "Heparin Nursing",
+      "definition": "Monitor **aPTT**. Antidote: **Protamine Sulfate**. Watch for bleeding. Contraindicated with Epidurals.",
+      "category": "Coagulation",
+      "source": "author-original",
+      "tip": "Pro-tamine stops Heparin."
+    },
+    {
+      "term": "Enoxaparin (Lovenox) MOA",
+      "definition": "Low Molecular Weight Heparin (LMWH). Specific to Factor Xa.",
+      "category": "Coagulation",
+      "source": "author-original",
+      "tip": "Low weight, High specificity."
+    },
+    {
+      "term": "Enoxaparin Benefits/Route",
+      "definition": "Subcutaneous only. Longer duration/predictable response. No aPTT monitoring needed.",
+      "category": "Coagulation",
+      "source": "author-original",
+      "tip": "No Labs needed."
+    },
+    {
+      "term": "Enoxaparin Nursing",
+      "definition": "SubQ in abdomen. Do NOT expel air bubble (ensures full dose).",
+      "category": "Coagulation",
+      "source": "author-original",
+      "tip": "Keep the bubble."
+    },
+    {
+      "term": "Warfarin (Coumadin) MOA",
+      "definition": "Inhibits Vitamin K synthesis in liver (Factors II, VII, IX, X).",
+      "category": "Coagulation",
+      "source": "author-original",
+      "tip": "Anti-Vitamin K."
+    },
+    {
+      "term": "Warfarin Indications",
+      "definition": "Long-term prophylaxis: A-Fib, Mechanical Valves, DVT/PE prevention.",
+      "category": "Coagulation",
+      "source": "author-original",
+      "tip": "Long war."
+    },
+    {
+      "term": "Warfarin Adverse Effects",
+      "definition": "Bleeding (Hemorrhage). Teratogenic (Category X).",
+      "category": "Coagulation",
+      "source": "author-original",
+      "tip": "No Baby in War."
+    },
+    {
+      "term": "Warfarin Nursing (Labs)",
+      "definition": "Monitor **PT/INR** (Target 2-3, higher for valves).",
+      "category": "Coagulation",
+      "source": "author-original",
+      "tip": "InterNational Relations."
+    },
+    {
+      "term": "Warfarin Antidote",
+      "definition": "**Vitamin K** (Phytonadione). Takes days to reverse naturally; Vit K speeds it up.",
+      "category": "Coagulation",
+      "source": "author-original",
+      "tip": "Feed the K."
+    },
+    {
+      "term": "Warfarin Diet",
+      "definition": "Consistent Vitamin K intake (green leafy veggies). Don't binge/stop.",
+      "category": "Coagulation",
+      "source": "author-original",
+      "tip": "Same salad schedule."
+    },
+    {
+      "term": "Clopidogrel (Plavix) MOA",
+      "definition": "ADP Receptor Blocker. Inhibits platelet aggregation (makes them slippery).",
+      "category": "Coagulation",
+      "source": "author-original",
+      "tip": "Slippery Platelets."
+    },
+    {
+      "term": "Clopidogrel Indications",
+      "definition": "Prophylaxis of Arterial Thromboembolism (MI, Stroke, Stents).",
+      "category": "Coagulation",
+      "source": "author-original",
+      "tip": "Stents & Strokes."
+    },
+    {
+      "term": "Clopidogrel Adverse",
+      "definition": "Bleeding, Bruising.",
+      "category": "Coagulation",
+      "source": "author-original",
+      "tip": "Bruise easily."
+    },
+    {
+      "term": "Rivaroxaban MOA",
+      "definition": "Direct Factor Xa Inhibitor.",
+      "category": "Coagulation",
+      "source": "author-original",
+      "tip": "Bans Xa."
+    },
+    {
+      "term": "Rivaroxaban Indications",
+      "definition": "Nonvalvular A-Fib, DVT/PE prevention.",
+      "category": "Coagulation",
+      "source": "author-original",
+      "tip": "Xarelto for AFib."
+    },
+    {
+      "term": "Dabigatran MOA",
+      "definition": "Direct Thrombin Inhibitor.",
+      "category": "Coagulation",
+      "source": "author-original",
+      "tip": "Direct Thrombin."
+    },
+    {
+      "term": "Dabigatran Indications",
+      "definition": "Nonvalvular A-Fib, DVT/PE prophylaxis.",
+      "category": "Coagulation",
+      "source": "author-original",
+      "tip": "Pradaxa prevents."
+    },
+    {
+      "term": "Alteplase MOA",
+      "definition": "Thrombolytic. Converts plasminogen to plasmin to **dissolve** clots.",
+      "category": "Coagulation",
+      "source": "author-original",
+      "tip": "Atom bomb."
+    },
+    {
+      "term": "Alteplase Indications",
+      "definition": "Acute MI, Ischemic Stroke, Massive PE.",
+      "category": "Coagulation",
+      "source": "author-original",
+      "tip": "Unclog the brain."
+    },
+    {
+      "term": "Alteplase Contraindications",
+      "definition": "Recent surgery (2-4 wks), Trauma, Hemorrhagic stroke, Severe HTN.",
+      "category": "Coagulation",
+      "source": "author-original",
+      "tip": "No open wounds."
+    },
+    {
+      "term": "Aminocaproic Acid MOA",
+      "definition": "Hemostatic / Antifibrinolytic. Inhibits plasminogen activation (Stabilizes clots).",
+      "category": "Coagulation",
+      "source": "author-original",
+      "tip": "Amicar = Ami (Friend)."
+    },
+    {
+      "term": "Aminocaproic Acid Indications",
+      "definition": "Excessive bleeding (Hemophilia, Post-op).",
+      "category": "Coagulation",
+      "source": "author-original",
+      "tip": "Stop the flow."
+    },
+    {
+      "term": "Aminocaproic Acid Adverse",
+      "definition": "Hypotension and Bradycardia if IV infused too fast.",
+      "category": "Coagulation",
+      "source": "author-original",
+      "tip": "Slow down."
+    },
+    {
+      "term": "Cholesterol Control",
+      "definition": "High LDL leads to plaque/CAD. Goal is to reduce risk. Classes: Statins, Fibrates, Bile Sequestrants, Niacin, Absorption Inhibitors.",
+      "category": "Antilipid",
+      "source": "author-original",
+      "tip": "Lower the Bad."
+    },
+    {
+      "term": "Atorvastatin MOA",
+      "definition": "HMG-CoA Reductase Inhibitor. Inhibits cholesterol synthesis in liver.",
+      "category": "Antilipid",
+      "source": "author-original",
+      "tip": "Status: Stopped."
+    },
+    {
+      "term": "Atorvastatin Adverse",
+      "definition": "**Rhabdomyolysis** (Muscle pain/breakdown), Hepatotoxicity.",
+      "category": "Antilipid",
+      "source": "author-original",
+      "tip": "Muscle aches = Danger."
+    },
+    {
+      "term": "Atorvastatin Nursing",
+      "definition": "Monitor CK (muscle) and LFTs (liver). No Grapefruit juice. Take at night.",
+      "category": "Antilipid",
+      "source": "author-original",
+      "tip": "No Grapefruit."
+    },
+    {
+      "term": "Gemfibrozil MOA",
+      "definition": "Fibrate. Activates lipoprotein lipase to break down Triglycerides.",
+      "category": "Antilipid",
+      "source": "author-original",
+      "tip": "Tri-Fibrate."
+    },
+    {
+      "term": "Gemfibrozil Adverse",
+      "definition": "Gallstones, GI discomfort, Hepatotoxicity.",
+      "category": "Antilipid",
+      "source": "author-original",
+      "tip": "Gallstones."
+    },
+    {
+      "term": "Gemfibrozil Interaction",
+      "definition": "High risk of Rhabdomyolysis if mixed with Statins.",
+      "category": "Antilipid",
+      "source": "author-original",
+      "tip": "Stones & Statins."
+    },
+    {
+      "term": "Epoetin Alfa MOA",
+      "definition": "Biosynthetic Erythropoietin. Stimulates bone marrow to make RBCs.",
+      "category": "Anemia",
+      "source": "author-original",
+      "tip": "Red maker."
+    },
+    {
+      "term": "Epoetin Alfa Indications",
+      "definition": "Anemia from End-Stage Renal Disease (ESRD) or Chemotherapy.",
+      "category": "Anemia",
+      "source": "author-original",
+      "tip": "Kidney help."
+    },
+    {
+      "term": "Epoetin Alfa Adverse",
+      "definition": "Hypertension. Black Box: Thromboembolic events (Stroke/MI) if Hgb > 11.",
+      "category": "Anemia",
+      "source": "author-original",
+      "tip": "Sludge blood."
+    },
+    {
+      "term": "Ferrous Sulfate MOA",
+      "definition": "Replenishes iron stores essential for Hemoglobin.",
+      "category": "Anemia",
+      "source": "author-original",
+      "tip": "Fe = Iron."
+    },
+    {
+      "term": "Ferrous Sulfate Adverse",
+      "definition": "GI Upset, Constipation, Dark/Black stools (harmless).",
+      "category": "Anemia",
+      "source": "author-original",
+      "tip": "Black poop."
+    },
+    {
+      "term": "Ferrous Sulfate Nursing",
+      "definition": "Take with **Vitamin C** (OJ) for absorption. Liquid stains teeth (use straw). No Milk/Antacids.",
+      "category": "Anemia",
+      "source": "author-original",
+      "tip": "OJ yes, Milk no."
+    },
+    {
+      "term": "Bactericidal vs Bacteriostatic",
+      "definition": "Cidal = Kills (PCN, Ceph, Amino). Static = Inhibits growth (Tetra, Sulfa).",
+      "category": "Antibiotics",
+      "source": "author-original",
+      "tip": "Kill vs Stop."
+    },
+    {
+      "term": "Superinfection",
+      "definition": "Secondary infection (Yeast, C.Diff) due to normal flora destruction.",
+      "category": "Antibiotics",
+      "source": "author-original",
+      "tip": "Yeast/C.Diff."
+    },
+    {
+      "term": "General Antibiotic Nursing",
+      "definition": "Assess Allergies. Cultures before starting. Backup Contraception. Finish course.",
+      "category": "Antibiotics",
+      "source": "author-original",
+      "tip": "Culture first."
+    },
+    {
+      "term": "Penicillin MOA",
+      "definition": "Beta-Lactam. Bactericidal. Inhibits cell wall synthesis.",
+      "category": "Antibiotics",
+      "source": "author-original",
+      "tip": "Wall breaker."
+    },
+    {
+      "term": "Penicillin Indications",
+      "definition": "Gram-positive infections (Strep, Ear, Throat).",
+      "category": "Antibiotics",
+      "source": "author-original",
+      "tip": "Positive = PCN."
+    },
+    {
+      "term": "Penicillin Adverse",
+      "definition": "Allergic reaction (Anaphylaxis/Rash), GI upset.",
+      "category": "Antibiotics",
+      "source": "author-original",
+      "tip": "Allergy Alert."
+    },
+    {
+      "term": "Penicillin Nursing",
+      "definition": "Assess allergy. Monitor 30 mins after injection. Decreases Oral Contraceptive efficacy.",
+      "category": "Antibiotics",
+      "source": "author-original",
+      "tip": "Backup plan."
+    },
+    {
+      "term": "Cefazolin MOA",
+      "definition": "Beta-Lactam. Bactericidal. Cell wall synthesis inhibitor.",
+      "category": "Antibiotics",
+      "source": "author-original",
+      "tip": "Wall breaker 2."
+    },
+    {
+      "term": "Cefazolin Nursing",
+      "definition": "Cross-sensitivity with Penicillin (Check allergies!).",
+      "category": "Antibiotics",
+      "source": "author-original",
+      "tip": "PCN's Cousin."
+    },
+    {
+      "term": "Tetracycline Contraindications",
+      "definition": "Pregnancy, Children < 8. Causes tooth discoloration/bone issues.",
+      "category": "Antibiotics",
+      "source": "author-original",
+      "tip": "No Kids."
+    },
+    {
+      "term": "Tetracycline Interactions",
+      "definition": "Calcium/Iron/Antacids reduce absorption. Photosensitivity (Sunburn).",
+      "category": "Antibiotics",
+      "source": "author-original",
+      "tip": "No Milk, No Sun."
+    },
+    {
+      "term": "Tetracycline Side Effects",
+      "definition": "Photosensitivity, Tooth discoloration.",
+      "category": "Antibiotics",
+      "source": "author-original",
+      "tip": "Sunburn."
+    },
+    {
+      "term": "Azithromycin Adverse",
+      "definition": "**QT Prolongation** (Dysrhythmia), Hepatotoxicity, Ototoxicity (high dose).",
+      "category": "Antibiotics",
+      "source": "author-original",
+      "tip": "Macro heart problem."
+    },
+    {
+      "term": "Gentamicin Adverse",
+      "definition": "**Nephrotoxicity** (Kidney) and **Ototoxicity** (Ear).",
+      "category": "Antibiotics",
+      "source": "author-original",
+      "tip": "Ears & Kidneys."
+    },
+    {
+      "term": "Gentamicin Nursing",
+      "definition": "Narrow therapeutic index. Monitor **Peak and Trough** levels.",
+      "category": "Antibiotics",
+      "source": "author-original",
+      "tip": "Goldilocks dosing."
+    },
+    {
+      "term": "Ciprofloxacin Adverse",
+      "definition": "Black Box: **Tendon Rupture** (Achilles). Phototoxicity.",
+      "category": "Antibiotics",
+      "source": "author-original",
+      "tip": "Snap tendon."
+    },
+    {
+      "term": "Sulfonamide MOA",
+      "definition": "Bacteriostatic. Inhibits **Folic Acid** synthesis.",
+      "category": "Antibiotics",
+      "source": "author-original",
+      "tip": "No folate."
+    },
+    {
+      "term": "Sulfonamide Adverse",
+      "definition": "Crystalluria, Stevens-Johnson Syndrome (Rash), Photosensitivity.",
+      "category": "Antibiotics",
+      "source": "author-original",
+      "tip": "Rash & Crystals."
+    },
+    {
+      "term": "Sulfonamide Nursing",
+      "definition": "Push fluids (2-3L/day) to prevent Crystalluria.",
+      "category": "Antibiotics",
+      "source": "author-original",
+      "tip": "Drink water."
+    },
+    {
+      "term": "Vancomycin Indications",
+      "definition": "MRSA, C. Diff (oral). Severe infections.",
+      "category": "Antibiotics",
+      "source": "author-original",
+      "tip": "The Tank."
+    },
+    {
+      "term": "Vancomycin Adverse",
+      "definition": "**Red Man Syndrome** (Flushing/Hypotension), Nephrotoxicity, Ototoxicity.",
+      "category": "Antibiotics",
+      "source": "author-original",
+      "tip": "Slow the Van."
+    },
+    {
+      "term": "Vancomycin Nursing",
+      "definition": "Infuse slowly (60+ mins). Monitor Peak/Trough.",
+      "category": "Antibiotics",
+      "source": "author-original",
+      "tip": "Slow down."
+    },
+    {
+      "term": "TB Therapy Concepts",
+      "definition": "Active vs Latent protocols. DOT (Directly Observed Therapy) for compliance. Multi-drug to prevent resistance. Long duration (6-12 mo).",
+      "category": "Infectious",
+      "source": "author-original",
+      "tip": "DOT = Compliance."
+    },
+    {
+      "term": "General TB Nursing",
+      "definition": "Monitor Liver Function (Hepatotoxicity). Isolation (Negative pressure).",
+      "category": "Infectious",
+      "source": "author-original",
+      "tip": "Liver check."
+    },
+    {
+      "term": "Antiviral MOA",
+      "definition": "Inhibit replication enzymes. Do NOT kill viruses (viruses aren't alive).",
+      "category": "Infectious",
+      "source": "author-original",
+      "tip": "Stop copy."
+    },
+    {
+      "term": "HIV Therapy (HAART)",
+      "definition": "Highly Active Antiretroviral Therapy. Cocktail of classes (Entry Inh, Reverse Transcriptase Inh, Protease Inh, Integrase Inh) to prevent resistance.",
+      "category": "Infectious",
+      "source": "author-original",
+      "tip": "Cocktail."
+    },
+    {
+      "term": "Isoniazid MOA",
+      "definition": "Inhibits mycolic acid synthesis (TB cell wall).",
+      "category": "Infectious",
+      "source": "author-original",
+      "tip": "I-N-H hits wall."
+    },
+    {
+      "term": "Isoniazid Indications",
+      "definition": "Active and Latent TB.",
+      "category": "Infectious",
+      "source": "author-original",
+      "tip": "INH."
+    },
+    {
+      "term": "Isoniazid Adverse",
+      "definition": "**Peripheral Neuropathy** (tingling), Hepatotoxicity.",
+      "category": "Infectious",
+      "source": "author-original",
+      "tip": "I Need Help (nerves)."
+    },
+    {
+      "term": "Isoniazid Nursing",
+      "definition": "Give **Vitamin B6 (Pyridoxine)** to prevent neuropathy. No Alcohol.",
+      "category": "Infectious",
+      "source": "author-original",
+      "tip": "B6 for nerves."
+    },
+    {
+      "term": "Acyclovir MOA",
+      "definition": "Inhibits viral DNA polymerase. Stops replication.",
+      "category": "Infectious",
+      "source": "author-original",
+      "tip": "Stops cycle."
+    },
+    {
+      "term": "Acyclovir Indications",
+      "definition": "Herpes Simplex (HSV), Varicella Zoster (Shingles).",
+      "category": "Infectious",
+      "source": "author-original",
+      "tip": "Herpes helper."
+    },
+    {
+      "term": "Acyclovir Adverse",
+      "definition": "Nephrotoxicity (IV), Neurotoxicity.",
+      "category": "Infectious",
+      "source": "author-original",
+      "tip": "Kidney risk."
+    },
+    {
+      "term": "Acyclovir Nursing",
+      "definition": "Hydrate well (IV) to prevent Nephrotoxicity (Crystals).",
+      "category": "Infectious",
+      "source": "author-original",
+      "tip": "Flush kidneys."
+    },
+    {
+      "term": "Superficial Mycoses",
+      "definition": "Candida (Yeast/Thrush) and Tinea (Ringworm/Athlete's foot).",
+      "category": "Infectious",
+      "source": "author-original",
+      "tip": "Candida = Yeast."
+    },
+    {
+      "term": "Amphotericin B MOA",
+      "definition": "Binds ergosterol in fungal cell membrane. 'Nuclear' option.",
+      "category": "Infectious",
+      "source": "author-original",
+      "tip": "Ampho-Terrible."
+    },
+    {
+      "term": "Amphotericin B Indications",
+      "definition": "Severe, life-threatening systemic fungal infections.",
+      "category": "Infectious",
+      "source": "author-original",
+      "tip": "Nuclear option."
+    },
+    {
+      "term": "Amphotericin B Adverse",
+      "definition": "Infusion Reaction ('Shake & Bake' - Fever/Chills), Nephrotoxicity, Hypokalemia.",
+      "category": "Infectious",
+      "source": "author-original",
+      "tip": "Shake & Bake."
+    },
+    {
+      "term": "Amphotericin B Nursing",
+      "definition": "Pre-medicate with Antipyretics, Antihistamines, Steroids.",
+      "category": "Infectious",
+      "source": "author-original",
+      "tip": "Pre-medicate."
+    },
+    {
+      "term": "Nystatin Indications",
+      "definition": "Superficial Candidiasis (Thrush, skin yeast).",
+      "category": "Infectious",
+      "source": "author-original",
+      "tip": "Nasty yeast."
+    },
+    {
+      "term": "Nystatin Nursing",
+      "definition": "Oral: Swish and Swallow (coat the mouth). Topical: Powder/Cream.",
+      "category": "Infectious",
+      "source": "author-original",
+      "tip": "Swish."
+    }
+  ]
+}

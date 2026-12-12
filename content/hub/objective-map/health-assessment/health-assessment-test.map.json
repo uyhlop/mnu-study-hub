@@ -1,0 +1,600 @@
+{
+ "schema": "mnu-hub-objective-map/1",
+ "classSlug": "health-assessment",
+ "examSlug": "health-assessment-test",
+ "course": "Health Assessment",
+ "exam": "Health assessment test",
+ "status": "not-updated",
+ "method": "none",
+ "methodNote": "No current course objectives (not-updated course). All items are unmapped by design.",
+ "generated": "2026-11-23",
+ "objectives": [],
+ "uncoveredObjectives": [],
+ "files": {
+  "exam": {
+   "items": 12,
+   "mapped": 0,
+   "unmapped": 12,
+   "unmappedIds": [
+    "HA-HEALTH-ASSESSMENT-TEST-MCQ-001",
+    "HA-HEALTH-ASSESSMENT-TEST-MCQ-002",
+    "HA-HEALTH-ASSESSMENT-TEST-MCQ-003",
+    "HA-HEALTH-ASSESSMENT-TEST-MCQ-004",
+    "HA-HEALTH-ASSESSMENT-TEST-MCQ-005",
+    "HA-HEALTH-ASSESSMENT-TEST-MCQ-006",
+    "HA-HEALTH-ASSESSMENT-TEST-MCQ-007",
+    "HA-HEALTH-ASSESSMENT-TEST-MCQ-008",
+    "HA-HEALTH-ASSESSMENT-TEST-MCQ-009",
+    "HA-HEALTH-ASSESSMENT-TEST-MCQ-010",
+    "HA-HEALTH-ASSESSMENT-TEST-MCQ-011",
+    "HA-HEALTH-ASSESSMENT-TEST-MCQ-012"
+   ],
+   "map": [
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-MCQ-001",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-MCQ-002",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-MCQ-003",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-MCQ-004",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-MCQ-005",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-MCQ-006",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-MCQ-007",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-MCQ-008",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-MCQ-009",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-MCQ-010",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-MCQ-011",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-MCQ-012",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    }
+   ]
+  },
+  "terms": {
+   "items": 69,
+   "mapped": 0,
+   "unmapped": 69,
+   "unmappedIds": [
+    "HA-HEALTH-ASSESSMENT-TEST-FC-001",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-002",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-003",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-004",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-005",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-006",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-007",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-008",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-009",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-010",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-011",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-012",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-013",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-014",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-015",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-016",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-017",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-018",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-019",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-020",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-021",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-022",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-023",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-024",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-025",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-026",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-027",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-028",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-029",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-030",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-031",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-032",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-033",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-034",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-035",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-036",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-037",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-038",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-039",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-040",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-041",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-042",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-043",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-044",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-045",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-046",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-047",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-048",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-049",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-050",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-051",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-052",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-053",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-054",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-055",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-056",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-057",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-058",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-059",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-060",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-061",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-062",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-063",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-064",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-065",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-066",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-067",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-068",
+    "HA-HEALTH-ASSESSMENT-TEST-FC-069"
+   ],
+   "map": [
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-001",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-002",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-003",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-004",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-005",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-006",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-007",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-008",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-009",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-010",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-011",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-012",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-013",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-014",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-015",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-016",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-017",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-018",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-019",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-020",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-021",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-022",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-023",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-024",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-025",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-026",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-027",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-028",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-029",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-030",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-031",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-032",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-033",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-034",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-035",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-036",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-037",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-038",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-039",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-040",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-041",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-042",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-043",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-044",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-045",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-046",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-047",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-048",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-049",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-050",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-051",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-052",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-053",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-054",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-055",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-056",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-057",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-058",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-059",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-060",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-061",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-062",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-063",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-064",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-065",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-066",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-067",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-068",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-HEALTH-ASSESSMENT-TEST-FC-069",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    }
+   ]
+  }
+ }
+}

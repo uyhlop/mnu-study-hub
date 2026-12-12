@@ -1,0 +1,5707 @@
+{
+ "schema": "mnu-hub/exam@1",
+ "id": "health-restoration-2/exam-1",
+ "class": "Health Restoration 2",
+ "classSlug": "health-restoration-2",
+ "examTitle": "Exam 1",
+ "examSlug": "exam-1",
+ "title": "Health Restoration 2 Exam 1",
+ "status": "aligned-pending",
+ "disclaimer": null,
+ "sources": [
+  "pens/Health Restoration 2/HR 2 exam 1",
+  "netlify-sites/Health Restoration 2/Exam 1 flashcards",
+  "netlify-sites/Health Restoration 2/Exam 1 practice exam"
+ ],
+ "exam": {
+  "mcq": [
+   {
+    "id": "HR2-EXAM-1-MCQ-001",
+    "type": "MCQ",
+    "topic": "Pituitary & Adrenal",
+    "stem": "Which two hormone deficiencies in panhypopituitarism pose the greatest threat to survival?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-001-O1",
+      "letter": "A",
+      "text": "ACTH and TSH",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-001-O2",
+      "letter": "B",
+      "text": "Growth hormone and prolactin",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-001-O3",
+      "letter": "C",
+      "text": "LH and FSH",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-001-O4",
+      "letter": "D",
+      "text": "Oxytocin and vasopressin",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-001-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "ACTH and TSH deficiencies are the most life threatening because they lead to loss of cortisol and thyroid hormone, both needed for stress response and metabolic stability.",
+    "takeaway": "Remember 'ACTH and TSH stop the heart and metabolism,' the two hormones tied most directly to survival under stress.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "1",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "1"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-002",
+    "type": "MCQ",
+    "topic": "Pituitary & Adrenal",
+    "stem": "Which finding is expected with anterior pituitary hypofunction rather than posterior pituitary hypofunction?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-002-O1",
+      "letter": "A",
+      "text": "Excessive dilute urine output",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-002-O2",
+      "letter": "B",
+      "text": "Decreased libido and infertility from low gonadotropins",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-002-O3",
+      "letter": "C",
+      "text": "Increased thirst with dehydration",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-002-O4",
+      "letter": "D",
+      "text": "Urine specific gravity below 1.005",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-002-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Anterior hypopituitarism affects ACTH, TSH, growth hormone, and gonadotropins (LH, FSH), causing sexual dysfunction and metabolic problems. The other options describe posterior pituitary loss of ADH, which causes diabetes insipidus.",
+    "takeaway": "Anterior equals metabolic and reproductive hormones, posterior equals water balance through ADH.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "2",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "2"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-003",
+    "type": "MCQ",
+    "topic": "Pituitary & Adrenal",
+    "stem": "What is the priority teaching point for a patient starting lifelong hormone replacement for hypopituitarism?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-003-O1",
+      "letter": "A",
+      "text": "Androgen therapy is given only to female patients",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-003-O2",
+      "letter": "B",
+      "text": "Estrogen and progesterone are reserved for men only",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-003-O3",
+      "letter": "C",
+      "text": "Growth hormone dosing may decrease over time but therapy continues indefinitely",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-003-O4",
+      "letter": "D",
+      "text": "Hormone replacement can be stopped once symptoms resolve",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-003-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Growth hormone replacement dose may be lowered but must continue for life since the pituitary cannot resume production.",
+    "takeaway": "Pair each anterior hormone with 'replace forever,' not 'replace until better.'",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "3",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "3"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-004",
+    "type": "MCQ",
+    "topic": "Pituitary & Adrenal",
+    "stem": "What is the most common cause of hyperpituitarism?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-004-O1",
+      "letter": "A",
+      "text": "Autoimmune destruction of the gland",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-004-O2",
+      "letter": "B",
+      "text": "Head trauma",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-004-O3",
+      "letter": "C",
+      "text": "Radiation therapy",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-004-O4",
+      "letter": "D",
+      "text": "Pituitary adenoma",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-004-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "Pituitary adenomas are the most common cause of hormone oversecretion from the anterior pituitary, most often involving GH, prolactin, or ACTH.",
+    "takeaway": "Adenoma is the answer whenever a question asks about the 'most common cause' of hyperpituitarism.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "5",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "5"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-005",
+    "type": "MCQ",
+    "topic": "Pituitary & Adrenal",
+    "stem": "What surgical approach is used to remove a pituitary tumor while leaving normal tissue undisturbed?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-005-O1",
+      "letter": "A",
+      "text": "Craniotomy",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-005-O2",
+      "letter": "B",
+      "text": "Transsphenoidal approach",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-005-O3",
+      "letter": "C",
+      "text": "Adrenalectomy",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-005-O4",
+      "letter": "D",
+      "text": "Parathyroidectomy",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-005-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "The transsphenoidal approach accesses the pituitary gland through the nose and sphenoid sinus, allowing selective removal of the tumor while sparing normal pituitary tissue.",
+    "takeaway": "Think 'through the nose to the pituitary' for transsphenoidal surgery.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "7",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "7"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-006",
+    "type": "MCQ",
+    "topic": "Pituitary & Adrenal",
+    "stem": "A patient who had a hypophysectomy develops sudden onset of dilute urine in large volumes. What should the nurse suspect?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-006-O1",
+      "letter": "A",
+      "text": "SIADH",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-006-O2",
+      "letter": "B",
+      "text": "Thyroid storm",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-006-O3",
+      "letter": "C",
+      "text": "Transient diabetes insipidus",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-006-O4",
+      "letter": "D",
+      "text": "Addisonian crisis",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-006-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Transient diabetes insipidus can occur after pituitary surgery from temporary disruption of vasopressin release and is treated with vasopressin to restore fluid balance.",
+    "takeaway": "Large volumes of dilute urine after pituitary surgery point to DI, the opposite pattern of SIADH.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "9",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "9"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-007",
+    "type": "MCQ",
+    "topic": "Pituitary & Adrenal",
+    "stem": "Why should a patient avoid toothbrushing for about two weeks after transsphenoidal surgery?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-007-O1",
+      "letter": "A",
+      "text": "To prevent nausea and vomiting",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-007-O2",
+      "letter": "B",
+      "text": "To reduce the risk of thyroid storm",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-007-O3",
+      "letter": "C",
+      "text": "To protect the incision along the upper gum line near the surgical site",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-007-O4",
+      "letter": "D",
+      "text": "To avoid triggering a hypoglycemic episode",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-007-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "The surgical incision is made near the upper gum line, so vigorous toothbrushing could disrupt healing and increase infection risk.",
+    "takeaway": "Connect 'no toothbrushing' with the incision location, not with an unrelated body system.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "10",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "10"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-008",
+    "type": "MCQ",
+    "topic": "Pituitary & Adrenal",
+    "stem": "What is the primary pathophysiologic cause of diabetes insipidus?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-008-O1",
+      "letter": "A",
+      "text": "Excess secretion of ADH",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-008-O2",
+      "letter": "B",
+      "text": "Excess secretion of aldosterone",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-008-O3",
+      "letter": "C",
+      "text": "Deficiency of cortisol",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-008-O4",
+      "letter": "D",
+      "text": "Deficiency of ADH or kidney unresponsiveness to ADH",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-008-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "DI results from insufficient ADH production or the kidneys' inability to respond to ADH, leading to failure to reabsorb water.",
+    "takeaway": "DI equals dehydration from too little ADH effect, SIADH equals fluid retention from too much ADH effect.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "11",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "11"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-009",
+    "type": "MCQ",
+    "topic": "Pituitary & Adrenal",
+    "stem": "Which medication is used for lifelong management of central diabetes insipidus?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-009-O1",
+      "letter": "A",
+      "text": "Tolvaptan",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-009-O2",
+      "letter": "B",
+      "text": "Desmopressin acetate",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-009-O3",
+      "letter": "C",
+      "text": "Hydrocortisone",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-009-O4",
+      "letter": "D",
+      "text": "Levothyroxine",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-009-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Desmopressin acetate, a synthetic vasopressin, replaces the missing ADH and is typically required for life in permanent DI.",
+    "takeaway": "DDAVP restores what DI takes away: ADH.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "13",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "13"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-010",
+    "type": "MCQ",
+    "topic": "Pituitary & Adrenal",
+    "stem": "SIADH causes which acid base and electrolyte disturbance?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-010-O1",
+      "letter": "A",
+      "text": "Hyperkalemia and metabolic acidosis",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-010-O2",
+      "letter": "B",
+      "text": "Dilutional hyponatremia",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-010-O3",
+      "letter": "C",
+      "text": "Hypercalcemia",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-010-O4",
+      "letter": "D",
+      "text": "Hypernatremia",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-010-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "In SIADH, excess ADH causes water retention that dilutes serum sodium, producing dilutional hyponatremia.",
+    "takeaway": "SIADH holds onto water, watering down the sodium.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "14",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "14"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-011",
+    "type": "MCQ",
+    "topic": "Pituitary & Adrenal",
+    "stem": "A patient with SIADH is prescribed fluid restriction. What is the typical daily fluid allowance?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-011-O1",
+      "letter": "A",
+      "text": "3000 to 4000 mL per day",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-011-O2",
+      "letter": "B",
+      "text": "500 to 1000 mL per day",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-011-O3",
+      "letter": "C",
+      "text": "2000 to 2500 mL per day",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-011-O4",
+      "letter": "D",
+      "text": "No restriction is needed",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-011-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Fluid restriction of 500 to 1000 mL per day is standard for SIADH to reduce water retention and correct dilutional hyponatremia.",
+    "takeaway": "Picture 'half a liter to a liter' as the SIADH fluid target.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "16",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "16"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-012",
+    "type": "MCQ",
+    "topic": "Pituitary & Adrenal",
+    "stem": "At what serum sodium level should the nurse initiate seizure precautions for a patient with SIADH?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-012-O1",
+      "letter": "A",
+      "text": "Below 135 mEq/L",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-012-O2",
+      "letter": "B",
+      "text": "Below 130 mEq/L",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-012-O3",
+      "letter": "C",
+      "text": "Below 145 mEq/L",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-012-O4",
+      "letter": "D",
+      "text": "Below 120 mEq/L",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-012-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "Sodium levels below 120 mEq/L place the patient at high risk for seizures from severe hyponatremia, so seizure precautions and a safe environment are priorities.",
+    "takeaway": "Remember the number 120 as the SIADH seizure threshold.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "17",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "17"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-013",
+    "type": "MCQ",
+    "topic": "Pituitary & Adrenal",
+    "stem": "What is the primary hormone deficiency in adrenocortical insufficiency (Addison's disease)?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-013-O1",
+      "letter": "A",
+      "text": "Excess cortisol and aldosterone",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-013-O2",
+      "letter": "B",
+      "text": "Decreased cortisol and aldosterone",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-013-O3",
+      "letter": "C",
+      "text": "Excess ACTH only",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-013-O4",
+      "letter": "D",
+      "text": "Decreased insulin",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-013-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Addison's disease results from decreased secretion of cortisol and aldosterone from the adrenal cortex.",
+    "takeaway": "Addison's equals adrenal 'shortage,' Cushing's equals adrenal 'surplus.'",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "18",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "18"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-014",
+    "type": "MCQ",
+    "topic": "Pituitary & Adrenal",
+    "stem": "What commonly precipitates an Addisonian crisis?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-014-O1",
+      "letter": "A",
+      "text": "A high sodium diet",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-014-O2",
+      "letter": "B",
+      "text": "A stressful event such as illness or surgery",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-014-O3",
+      "letter": "C",
+      "text": "Excess glucocorticoid administration",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-014-O4",
+      "letter": "D",
+      "text": "Overhydration",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-014-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Addisonian crisis is a life threatening exacerbation that typically occurs when the body's cortisol and aldosterone needs exceed available supply during a stressful event.",
+    "takeaway": "Stress plus steroid shortage equals crisis, so any acute illness in an Addison's patient is a red flag.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "20",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "20"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-015",
+    "type": "MCQ",
+    "topic": "Pituitary & Adrenal",
+    "stem": "How should oral corticosteroid replacement doses typically be scheduled for a patient with adrenal insufficiency?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-015-O1",
+      "letter": "A",
+      "text": "Entire dose given at bedtime",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-015-O2",
+      "letter": "B",
+      "text": "Equal doses every 6 hours around the clock",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-015-O3",
+      "letter": "C",
+      "text": "Two thirds of the dose in the morning and one third in the evening",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-015-O4",
+      "letter": "D",
+      "text": "One dose per week",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-015-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Dividing the dose with two thirds in the morning and one third in the evening mimics the body's natural cortisol rhythm, which peaks in the morning.",
+    "takeaway": "Match the dosing schedule to the body's own cortisol curve: high in the morning, lower at night.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "22",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "22"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-016",
+    "type": "MCQ",
+    "topic": "Pituitary & Adrenal",
+    "stem": "Which teaching point is most important for a patient taking fludrocortisone?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-016-O1",
+      "letter": "A",
+      "text": "Take the medication on an empty stomach",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-016-O2",
+      "letter": "B",
+      "text": "Discontinue the drug if blood pressure rises",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-016-O3",
+      "letter": "C",
+      "text": "Expect increased urine output as a normal effect",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-016-O4",
+      "letter": "D",
+      "text": "Report weight gain or edema, since sodium intake may need adjustment",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-016-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "Fludrocortisone is a mineralocorticoid that can cause sodium and fluid retention, so weight gain, edema, and hypertension should be reported for possible dose or diet adjustment.",
+    "takeaway": "Fludrocortisone works like aldosterone, so watch for aldosterone-like side effects: fluid retention and high blood pressure.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "23",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "23"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-017",
+    "type": "MCQ",
+    "topic": "Pituitary & Adrenal",
+    "stem": "What distinguishes Cushing's disease from Cushing's syndrome?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-017-O1",
+      "letter": "A",
+      "text": "Cushing's disease originates from excess ACTH secretion by the pituitary gland, while syndrome can result from an outside cause such as glucocorticoid therapy",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-017-O2",
+      "letter": "B",
+      "text": "Cushing's disease is caused by an outside source of glucocorticoids, while syndrome originates in the pituitary",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-017-O3",
+      "letter": "C",
+      "text": "Cushing's disease only occurs in children",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-017-O4",
+      "letter": "D",
+      "text": "There is no clinical difference",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-017-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Cushing's disease specifically refers to excess ACTH from a pituitary source, while Cushing's syndrome is the broader term that includes causes outside the pituitary, such as long term steroid therapy.",
+    "takeaway": "Disease equals pituitary origin, syndrome equals any cause including outside medications.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "24",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "24"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-018",
+    "type": "MCQ",
+    "topic": "Pituitary & Adrenal",
+    "stem": "Which nutrition therapy is appropriate for a patient with Cushing's syndrome?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-018-O1",
+      "letter": "A",
+      "text": "Increase sodium and fluid intake",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-018-O2",
+      "letter": "B",
+      "text": "Restrict fluid and sodium intake",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-018-O3",
+      "letter": "C",
+      "text": "Increase potassium restriction",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-018-O4",
+      "letter": "D",
+      "text": "High fat diet",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-018-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Cortisol excess causes sodium and fluid retention, so restricting fluid and sodium helps prevent fluid overload and hypertension.",
+    "takeaway": "Cushing's retains fluid and sodium, so nutrition therapy pulls in the opposite direction with restriction.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "26",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "26"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-019",
+    "type": "MCQ",
+    "topic": "Pituitary & Adrenal",
+    "stem": "What is the surgical treatment for Cushing's disease caused by a pituitary tumor?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-019-O1",
+      "letter": "A",
+      "text": "Adrenalectomy",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-019-O2",
+      "letter": "B",
+      "text": "Thyroidectomy",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-019-O3",
+      "letter": "C",
+      "text": "Hypophysectomy",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-019-O4",
+      "letter": "D",
+      "text": "Parathyroidectomy",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-019-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "When Cushing's disease originates from a pituitary tumor secreting excess ACTH, a hypophysectomy removes the source of the problem.",
+    "takeaway": "Match the surgery to the gland causing the excess hormone: pituitary tumor calls for hypophysectomy.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "27",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "27"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-020",
+    "type": "MCQ",
+    "topic": "Thyroid & Parathyroid",
+    "stem": "What is the underlying problem in hypothyroidism?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-020-O1",
+      "letter": "A",
+      "text": "Excess production of thyroid hormone",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-020-O2",
+      "letter": "B",
+      "text": "Excess PTH secretion",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-020-O3",
+      "letter": "C",
+      "text": "Autoimmune destruction of beta cells",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-020-O4",
+      "letter": "D",
+      "text": "Decreased metabolism from low thyroid hormone levels",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-020-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "Hypothyroidism results in decreased metabolic rate due to insufficient T3 and T4.",
+    "takeaway": "Low thyroid hormone equals a slowed down body: think low energy, low temperature, low everything.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "28",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "28"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-021",
+    "type": "MCQ",
+    "topic": "Thyroid & Parathyroid",
+    "stem": "What laboratory findings support a diagnosis of primary hypothyroidism?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-021-O1",
+      "letter": "A",
+      "text": "Decreased T3 and T4 with increased TSH",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-021-O2",
+      "letter": "B",
+      "text": "Increased T3 and T4 with decreased TSH",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-021-O3",
+      "letter": "C",
+      "text": "Normal T3 and T4 with decreased TSH",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-021-O4",
+      "letter": "D",
+      "text": "Decreased TSH and decreased T3 and T4",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-021-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "In primary hypothyroidism, the thyroid itself fails, so T3 and T4 are low while the pituitary increases TSH in an attempt to stimulate the gland.",
+    "takeaway": "Primary problem, opposite direction: low hormone, high TSH as the pituitary tries to compensate.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "30",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "30"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-022",
+    "type": "MCQ",
+    "topic": "Thyroid & Parathyroid",
+    "stem": "What is myxedema coma?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-022-O1",
+      "letter": "A",
+      "text": "A mild form of hyperthyroidism",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-022-O2",
+      "letter": "B",
+      "text": "A life threatening hypothyroid crisis with decreased cardiac output and organ failure",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-022-O3",
+      "letter": "C",
+      "text": "An acute complication of hyperparathyroidism",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-022-O4",
+      "letter": "D",
+      "text": "A normal variant of aging",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-022-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Myxedema coma is an extreme, life threatening form of hypothyroidism marked by decreased cardiac output, decreased perfusion, and a high mortality rate.",
+    "takeaway": "Myxedema coma is to hypothyroidism what thyroid storm is to hyperthyroidism: the emergency version.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "31",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "31"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-023",
+    "type": "MCQ",
+    "topic": "Thyroid & Parathyroid",
+    "stem": "What is the primary drug therapy for hypothyroidism?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-023-O1",
+      "letter": "A",
+      "text": "Propylthiouracil",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-023-O2",
+      "letter": "B",
+      "text": "Methimazole",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-023-O3",
+      "letter": "C",
+      "text": "Levothyroxine sodium",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-023-O4",
+      "letter": "D",
+      "text": "Calcitonin",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-023-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Levothyroxine sodium is synthetic thyroid hormone replacement used to treat hypothyroidism.",
+    "takeaway": "Levothyroxine replaces what hypothyroidism lacks: thyroid hormone.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "32",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "32"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-024",
+    "type": "MCQ",
+    "topic": "Thyroid & Parathyroid",
+    "stem": "What is the underlying cause of Graves' disease?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-024-O1",
+      "letter": "A",
+      "text": "Autoimmune destruction of the thyroid gland",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-024-O2",
+      "letter": "B",
+      "text": "Iodine deficiency",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-024-O3",
+      "letter": "C",
+      "text": "Pituitary tumor secreting excess TSH",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-024-O4",
+      "letter": "D",
+      "text": "Autoimmune stimulation causing excess thyroid hormone secretion",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-024-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "Graves' disease is an autoimmune disorder in which antibodies stimulate the thyroid to oversecrete thyroid hormone, causing hyperthyroidism.",
+    "takeaway": "Graves' disease stimulates the thyroid rather than destroying it, which is why hormone levels rise instead of fall.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "33",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "33"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-025",
+    "type": "MCQ",
+    "topic": "Thyroid & Parathyroid",
+    "stem": "What is the earliest and most reliable sign of impending thyroid storm the nurse should recognize?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-025-O1",
+      "letter": "A",
+      "text": "Fever and significant tachycardia",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-025-O2",
+      "letter": "B",
+      "text": "Bradycardia and hypotension",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-025-O3",
+      "letter": "C",
+      "text": "Weight gain",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-025-O4",
+      "letter": "D",
+      "text": "Cold, clammy skin",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-025-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Thyroid storm presents with a marked rise in temperature and heart rate as the hypermetabolic state becomes extreme, and early recognition of fever with tachycardia allows prompt treatment before cardiovascular collapse.",
+    "takeaway": "Thyroid storm looks like hyperthyroidism turned up to its most severe and dangerous level: watch temperature and heart rate trends closely.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "35",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "35"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-026",
+    "type": "MCQ",
+    "topic": "Thyroid & Parathyroid",
+    "stem": "Which laboratory and imaging tests are used to evaluate thyroid function?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-026-O1",
+      "letter": "A",
+      "text": "PTH and urine cyclic AMP",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-026-O2",
+      "letter": "B",
+      "text": "T3, T4, TSH, and thyroid scan",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-026-O3",
+      "letter": "C",
+      "text": "Fasting blood glucose and A1C",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-026-O4",
+      "letter": "D",
+      "text": "Cortisol and ACTH stimulation test",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-026-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "T3, T4, TSH, TSH receptor antibody, thyroid scan, ultrasonography, and ECG are used to evaluate thyroid structure and function.",
+    "takeaway": "Any question about thyroid workup should point to T3, T4, and TSH first.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "37",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "37"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-027",
+    "type": "MCQ",
+    "topic": "Thyroid & Parathyroid",
+    "stem": "Which postoperative complication after a thyroidectomy is most likely to occur in the first 24 hours?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-027-O1",
+      "letter": "A",
+      "text": "Hypocalcemia and tetany",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-027-O2",
+      "letter": "B",
+      "text": "Thyroid storm",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-027-O3",
+      "letter": "C",
+      "text": "Hemorrhage",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-027-O4",
+      "letter": "D",
+      "text": "Laryngeal nerve damage",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-027-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Hemorrhage is most common in the first 24 hours after thyroidectomy, so the nurse monitors the dressing and the back of the neck and observes for swelling and increased drainage.",
+    "takeaway": "Think 'first day, first bleed' as the priority postoperative complication after thyroid surgery.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "38",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "38"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-028",
+    "type": "MCQ",
+    "topic": "Thyroid & Parathyroid",
+    "stem": "A patient reports tingling around the mouth and in the fingers after a thyroidectomy. What complication should the nurse suspect?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-028-O1",
+      "letter": "A",
+      "text": "Laryngeal nerve damage",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-028-O2",
+      "letter": "B",
+      "text": "Thyroid storm",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-028-O3",
+      "letter": "C",
+      "text": "Hemorrhage",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-028-O4",
+      "letter": "D",
+      "text": "Hypocalcemia and tetany from parathyroid gland trauma",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-028-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "Perioral and finger tingling suggests hypocalcemia, which can occur if the parathyroid glands are inadvertently damaged or removed during thyroidectomy, leading to tetany.",
+    "takeaway": "Numbness and tingling around the mouth after neck surgery points straight to calcium: check for a positive Chvostek or Trousseau sign.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "39",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "39"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-029",
+    "type": "MCQ",
+    "topic": "Thyroid & Parathyroid",
+    "stem": "What assessment finding after a thyroidectomy should prompt immediate evaluation for laryngeal nerve damage?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-029-O1",
+      "letter": "A",
+      "text": "New stridor or worsening hoarseness",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-029-O2",
+      "letter": "B",
+      "text": "Mild expected hoarseness",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-029-O3",
+      "letter": "C",
+      "text": "Slight neck swelling",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-029-O4",
+      "letter": "D",
+      "text": "Mild sore throat",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-029-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Some hoarseness is expected and temporary after thyroidectomy, but new or worsening stridor and hoarseness suggest laryngeal nerve injury or airway compromise and require immediate attention.",
+    "takeaway": "Expected hoarseness fades; worsening hoarseness or stridor is an emergency.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "40",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "40"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-030",
+    "type": "MCQ",
+    "topic": "Thyroid & Parathyroid",
+    "stem": "Which type of thyroiditis is most common and is caused by an autoimmune process?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-030-O1",
+      "letter": "A",
+      "text": "Acute thyroiditis",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-030-O2",
+      "letter": "B",
+      "text": "Hashimoto's disease",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-030-O3",
+      "letter": "C",
+      "text": "Subacute granulomatous thyroiditis",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-030-O4",
+      "letter": "D",
+      "text": "Graves' disease",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-030-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Hashimoto's disease, a chronic autoimmune thyroiditis, is the most common type and is triggered by a prior bacterial or viral infection in a genetically susceptible person.",
+    "takeaway": "Chronic and autoimmune together points to Hashimoto's.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "41",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "41"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-031",
+    "type": "MCQ",
+    "topic": "Thyroid & Parathyroid",
+    "stem": "What is the primary cause of hyperparathyroidism?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-031-O1",
+      "letter": "A",
+      "text": "Autoimmune destruction of the parathyroid gland",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-031-O2",
+      "letter": "B",
+      "text": "Iatrogenic removal during surgery",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-031-O3",
+      "letter": "C",
+      "text": "A benign tumor in one parathyroid gland",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-031-O4",
+      "letter": "D",
+      "text": "Hypomagnesemia",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-031-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "A benign adenoma in a single parathyroid gland is the most common cause of hyperparathyroidism, leading to excess PTH secretion.",
+    "takeaway": "One gland, one tumor: is the classic hyperparathyroidism setup.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "42",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "42"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-032",
+    "type": "MCQ",
+    "topic": "Thyroid & Parathyroid",
+    "stem": "What is the most common cause of hypoparathyroidism?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-032-O1",
+      "letter": "A",
+      "text": "Idiopathic autoimmune destruction",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-032-O2",
+      "letter": "B",
+      "text": "Hypomagnesemia",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-032-O3",
+      "letter": "C",
+      "text": "Pituitary adenoma",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-032-O4",
+      "letter": "D",
+      "text": "Iatrogenic removal of the parathyroid gland during surgery",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-032-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "Hypoparathyroidism is rare, and the most common cause is accidental removal or damage to the parathyroid glands during neck surgery such as thyroidectomy.",
+    "takeaway": "Hypoparathyroidism is usually a surgical complication rather than a spontaneous disease.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "44",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "44"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-033",
+    "type": "MCQ",
+    "topic": "Thyroid & Parathyroid",
+    "stem": "What electrolyte imbalance can suppress PTH secretion and worsen hypoparathyroidism?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-033-O1",
+      "letter": "A",
+      "text": "Hyperkalemia",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-033-O2",
+      "letter": "B",
+      "text": "Hypernatremia",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-033-O3",
+      "letter": "C",
+      "text": "Hyperphosphatemia",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-033-O4",
+      "letter": "D",
+      "text": "Hypomagnesemia",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-033-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "Hypomagnesemia suppresses PTH secretion and is seen with malabsorption syndromes, chronic kidney disease, and malnutrition, worsening hypocalcemia.",
+    "takeaway": "Magnesium and calcium travel together: low magnesium drags PTH and calcium down with it.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "45",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "45"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-034",
+    "type": "MCQ",
+    "topic": "Thyroid & Parathyroid",
+    "stem": "What is the priority intervention goal for a patient with hypoparathyroidism?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-034-O1",
+      "letter": "A",
+      "text": "Correcting hypercalcemia",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-034-O2",
+      "letter": "B",
+      "text": "Correcting hypocalcemia, vitamin D deficiency, and hypomagnesemia",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-034-O3",
+      "letter": "C",
+      "text": "Restricting fluids",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-034-O4",
+      "letter": "D",
+      "text": "Administering calcitonin",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-034-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Treatment of hypoparathyroidism focuses on correcting the low calcium, vitamin D deficiency, and any accompanying hypomagnesemia that is driving the hormone deficiency.",
+    "takeaway": "Hypoparathyroidism care is about replacing calcium and its helpers: vitamin D and magnesium.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "46",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "46"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-035",
+    "type": "MCQ",
+    "topic": "Endocrine Assessment",
+    "stem": "Which physical assessment findings should prompt the nurse to suspect an endocrine disorder?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-035-O1",
+      "letter": "A",
+      "text": "Clear lung sounds and normal gait",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-035-O2",
+      "letter": "B",
+      "text": "Normal skin turgor and even pigmentation",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-035-O3",
+      "letter": "C",
+      "text": "Round or puffy face, exophthalmos, and striae",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-035-O4",
+      "letter": "D",
+      "text": "Regular heart rate with no palpitations",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-035-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "A round or puffy face, exophthalmos, striae, hirsutism, and vitiligo are classic physical findings that raise suspicion for endocrine dysfunction.",
+    "takeaway": "Build a mental picture of the 'endocrine face': puffy, bulging eyes, and stretch marks.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "47",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "47"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-036",
+    "type": "MCQ",
+    "topic": "Endocrine Assessment",
+    "stem": "Which category of laboratory testing directly evaluates glandular hormone response to a challenge?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-036-O1",
+      "letter": "A",
+      "text": "Urine tests",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-036-O2",
+      "letter": "B",
+      "text": "Imaging assessment",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-036-O3",
+      "letter": "C",
+      "text": "Assays",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-036-O4",
+      "letter": "D",
+      "text": "Stimulation or suppression tests",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-036-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "Stimulation and suppression tests evaluate how a gland responds when challenged, helping to differentiate primary from secondary endocrine disorders.",
+    "takeaway": "Stimulation and suppression tests answer the question: 'does the gland respond appropriately when pushed.'",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "49",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "49"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-037",
+    "type": "MCQ",
+    "topic": "Endocrine Assessment",
+    "stem": "Which laboratory value would be most useful to evaluate long term blood glucose control?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-037-O1",
+      "letter": "A",
+      "text": "Fasting blood glucose",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-037-O2",
+      "letter": "B",
+      "text": "Random blood glucose",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-037-O3",
+      "letter": "C",
+      "text": "Urine ketones",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-037-O4",
+      "letter": "D",
+      "text": "Glycosylated hemoglobin (A1C)",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-037-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "A1C reflects average blood glucose over the past 2 to 3 months, making it the best marker of long term glucose control, while fasting and random glucose reflect only a single point in time.",
+    "takeaway": "A1C is the 'long view' of blood glucose; fasting and random glucose are only snapshots.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "50",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "50"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-038",
+    "type": "MCQ",
+    "topic": "Endocrine Assessment",
+    "stem": "An A1C of 7% correlates with approximately what mean blood glucose level?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-038-O1",
+      "letter": "A",
+      "text": "126 mg/dL",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-038-O2",
+      "letter": "B",
+      "text": "154 mg/dL",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-038-O3",
+      "letter": "C",
+      "text": "183 mg/dL",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-038-O4",
+      "letter": "D",
+      "text": "212 mg/dL",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-038-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Based on the A1C to mean blood glucose conversion table, an A1C of 7% corresponds to an average blood glucose of about 154 mg/dL.",
+    "takeaway": "Memorize key anchor points: 6% = 126 mg/dL, 7% = 154 mg/dL; each percentage point adds roughly 28 to 30 mg/dL.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "51",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "51"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-039",
+    "type": "MCQ",
+    "topic": "Endocrine Assessment",
+    "stem": "What A1C value is diagnostic of diabetes?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-039-O1",
+      "letter": "A",
+      "text": "Greater than or equal to 5.7%",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-039-O2",
+      "letter": "B",
+      "text": "Greater than or equal to 8%",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-039-O3",
+      "letter": "C",
+      "text": "Greater than or equal to 6.5%",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-039-O4",
+      "letter": "D",
+      "text": "Greater than or equal to 4%",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-039-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "An A1C of 6.5% or higher is diagnostic of diabetes, while 5.7% to 6.4% indicates prediabetes.",
+    "takeaway": "Remember 6.5% as the diagnostic cutoff and 5.7% as the prediabetes warning zone.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "52",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "52"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-040",
+    "type": "MCQ",
+    "topic": "Diabetes Mellitus",
+    "stem": "What is the primary pathologic mechanism in type 2 diabetes?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-040-O1",
+      "letter": "A",
+      "text": "Complete destruction of beta cells",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-040-O2",
+      "letter": "B",
+      "text": "Excess glucagon secretion from alpha cells only",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-040-O3",
+      "letter": "C",
+      "text": "Autoimmune attack on the pancreas",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-040-O4",
+      "letter": "D",
+      "text": "Insulin resistance that progresses to decreased beta cell insulin secretion",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-040-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "Type 2 diabetes develops from progressive insulin resistance in target tissues that eventually leads to declining beta cell function and reduced insulin secretion.",
+    "takeaway": "Type 2 starts with resistance to insulin's effects and later adds a production problem; it is not an all or nothing loss like type 1.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "55",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "55"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-041",
+    "type": "MCQ",
+    "topic": "Diabetes Mellitus",
+    "stem": "Which combination of findings meets the diagnostic criteria for diabetes mellitus?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-041-O1",
+      "letter": "A",
+      "text": "A fasting blood glucose of 126 mg/dL or higher confirmed on two separate occasions",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-041-O2",
+      "letter": "B",
+      "text": "A fasting blood glucose of 110 mg/dL on one occasion",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-041-O3",
+      "letter": "C",
+      "text": "A random blood glucose of 150 mg/dL with no symptoms",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-041-O4",
+      "letter": "D",
+      "text": "A 2 hour postload glucose of 150 mg/dL",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-041-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "A fasting blood glucose of 126 mg/dL or higher confirmed on two separate occasions is one of the accepted diagnostic criteria for diabetes.",
+    "takeaway": "Remember the key numbers: fasting >= 126, 2-hour postload >= 200, and random >= 200 with symptoms.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "56",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "56"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-042",
+    "type": "MCQ",
+    "topic": "Diabetes Mellitus",
+    "stem": "What blood glucose level defines diabetic ketoacidosis?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-042-O1",
+      "letter": "A",
+      "text": "Greater than 600 mg/dL",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-042-O2",
+      "letter": "B",
+      "text": "Greater than 300 mg/dL with metabolic acidosis and ketone production",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-042-O3",
+      "letter": "C",
+      "text": "Less than 70 mg/dL",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-042-O4",
+      "letter": "D",
+      "text": "Between 100 and 126 mg/dL",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-042-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "DKA is characterized by uncontrolled hyperglycemia typically above 300 mg/dL, metabolic acidosis, and increased ketone production from fat breakdown.",
+    "takeaway": "DKA equals high glucose plus acid plus ketones: all three findings together.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "57",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "57"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-043",
+    "type": "MCQ",
+    "topic": "Diabetes Mellitus",
+    "stem": "During DKA treatment, at what blood glucose level should the nurse anticipate changing IV fluids to a dextrose containing solution?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-043-O1",
+      "letter": "A",
+      "text": "100 mg/dL",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-043-O2",
+      "letter": "B",
+      "text": "150 mg/dL",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-043-O3",
+      "letter": "C",
+      "text": "250 mg/dL",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-043-O4",
+      "letter": "D",
+      "text": "400 mg/dL",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-043-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Once blood glucose reaches about 250 mg/dL during DKA treatment, D5 half normal saline is typically started to prevent the glucose from dropping too quickly into hypoglycemia while insulin therapy continues.",
+    "takeaway": "Picture the number 250 as the switch point from plain saline to dextrose containing fluids in DKA treatment.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "59",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "59"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-044",
+    "type": "MCQ",
+    "topic": "Diabetes Mellitus",
+    "stem": "What is the goal rate of blood glucose decline during IV insulin therapy for DKA?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-044-O1",
+      "letter": "A",
+      "text": "10 to 20 mg/dL per hour",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-044-O2",
+      "letter": "B",
+      "text": "100 to 150 mg/dL per hour",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-044-O3",
+      "letter": "C",
+      "text": "As fast as possible",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-044-O4",
+      "letter": "D",
+      "text": "50 to 75 mg/dL per hour",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-044-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "Insulin therapy in DKA is titrated to lower serum glucose by 50 to 75 mg/dL per hour, since a faster drop increases the risk of cerebral edema and severe hypoglycemia.",
+    "takeaway": "Slow and steady wins in DKA glucose correction: aim for 50 to 75 per hour, not a rapid crash.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "60",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "60"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-045",
+    "type": "MCQ",
+    "topic": "Diabetes Mellitus",
+    "stem": "Which feature distinguishes hyperglycemic hyperosmolar state (HHS) from DKA?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-045-O1",
+      "letter": "A",
+      "text": "HHS has a slower onset with little or no ketone production",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-045-O2",
+      "letter": "B",
+      "text": "HHS presents with significant ketosis",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-045-O3",
+      "letter": "C",
+      "text": "HHS occurs primarily in young type 1 patients",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-045-O4",
+      "letter": "D",
+      "text": "HHS causes metabolic acidosis with a low pH",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-045-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "HHS develops more slowly than DKA and produces little to no ketones because enough insulin is present to prevent significant fat breakdown, even though hyperglycemia is often more extreme.",
+    "takeaway": "HHS is the 'slow burn' hyperglycemic emergency, more common in older type 2 patients, with sugar high but ketones low.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "61",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "61"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-046",
+    "type": "MCQ",
+    "topic": "Diabetes Mellitus",
+    "stem": "What blood glucose and osmolarity values are consistent with HHS?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-046-O1",
+      "letter": "A",
+      "text": "Blood glucose above 300 mg/dL and osmolarity above 280 mOsm/L",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-046-O2",
+      "letter": "B",
+      "text": "Blood glucose above 600 mg/dL and osmolarity above 320 mOsm/L",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-046-O3",
+      "letter": "C",
+      "text": "Blood glucose below 70 mg/dL",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-046-O4",
+      "letter": "D",
+      "text": "Blood glucose above 200 mg/dL with normal osmolarity",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-046-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "HHS is defined by blood glucose greater than 600 mg/dL and blood osmolarity greater than 320 mOsm/L, reflecting severe hyperglycemia and dehydration.",
+    "takeaway": "HHS numbers run higher than DKA: glucose over 600 rather than over 300.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "62",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "62"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-047",
+    "type": "MCQ",
+    "topic": "Diabetes Mellitus",
+    "stem": "A patient with diabetes reports shakiness, sweating, and confusion. Blood glucose is 58 mg/dL. What is the priority action?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-047-O1",
+      "letter": "A",
+      "text": "Give the scheduled dose of long acting insulin",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-047-O2",
+      "letter": "B",
+      "text": "Encourage a high protein meal only",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-047-O3",
+      "letter": "C",
+      "text": "Administer 15 grams of a fast acting carbohydrate",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-047-O4",
+      "letter": "D",
+      "text": "Withhold all further glucose monitoring for 4 hours",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-047-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "A blood glucose below 70 mg/dL with symptoms of hypoglycemia requires prompt treatment with 15 grams of a fast acting carbohydrate, followed by rechecking glucose in 15 minutes.",
+    "takeaway": "Hypoglycemia treatment follows the '15 and 15' rule: 15 grams of carbohydrate, recheck in 15 minutes.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "63",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "63"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-048",
+    "type": "MCQ",
+    "topic": "Diabetes Mellitus",
+    "stem": "What target blood pressure does the ADA generally recommend for most adults with diabetes?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-048-O1",
+      "letter": "A",
+      "text": "Below 160/100 mm Hg",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-048-O2",
+      "letter": "B",
+      "text": "Below 200/120 mm Hg",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-048-O3",
+      "letter": "C",
+      "text": "No specific target is recommended",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-048-O4",
+      "letter": "D",
+      "text": "Below 140/90 mm Hg",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-048-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "The ADA recommends a blood pressure below 140/90 mm Hg for most adults with diabetes, with a lower target of 120/80 mm Hg considered for younger adults when achievable.",
+    "takeaway": "Keep 140/90 as the general diabetes blood pressure target in mind, with 120/80 as the tighter goal for younger patients.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "65",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "65"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-049",
+    "type": "MCQ",
+    "topic": "Diabetes Mellitus",
+    "stem": "What is the leading risk factor for diabetic nephropathy progressing to end stage kidney disease?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-049-O1",
+      "letter": "A",
+      "text": "Poor blood glucose control and uncontrolled hypertension over many years",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-049-O2",
+      "letter": "B",
+      "text": "A short duration of diabetes under 2 years",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-049-O3",
+      "letter": "C",
+      "text": "Excess vitamin D intake",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-049-O4",
+      "letter": "D",
+      "text": "Low protein diet",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-049-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "A long history of diabetes, often 10 to 15 years, combined with poor glucose control and uncontrolled hypertension are the strongest risk factors for progression to end stage kidney disease.",
+    "takeaway": "Nephropathy risk builds over years of poor glucose and blood pressure control, not from a single event.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "67",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "67"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-050",
+    "type": "MCQ",
+    "topic": "Diabetes Mellitus",
+    "stem": "Which medication class protects the kidneys in a patient with diabetic nephropathy?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-050-O1",
+      "letter": "A",
+      "text": "Sulfonylureas",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-050-O2",
+      "letter": "B",
+      "text": "ACE inhibitors",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-050-O3",
+      "letter": "C",
+      "text": "Antithyroid drugs",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-050-O4",
+      "letter": "D",
+      "text": "Beta blockers alone",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-050-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "ACE inhibitors help protect kidney function in diabetic nephropathy by reducing intraglomerular pressure and slowing progression of kidney damage.",
+    "takeaway": "Pair 'diabetic kidney protection' with ACE inhibitors in your memory.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "68",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "68"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-051",
+    "type": "MCQ",
+    "topic": "Diabetes Mellitus",
+    "stem": "What is the main factor leading to diabetic foot ulcer development?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-051-O1",
+      "letter": "A",
+      "text": "Excess insulin dosing",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-051-O2",
+      "letter": "B",
+      "text": "Hyperthyroidism",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-051-O3",
+      "letter": "C",
+      "text": "Neuropathy causing loss of protective sensation",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-051-O4",
+      "letter": "D",
+      "text": "High fiber diet",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-051-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Peripheral neuropathy is the main factor leading to foot ulcer development because loss of sensation allows injuries to go unnoticed and untreated.",
+    "takeaway": "No feeling means no warning, so neuropathy is the main driver behind diabetic foot ulcers.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "69",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "69"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-052",
+    "type": "MCQ",
+    "topic": "Diabetes Mellitus",
+    "stem": "Which medication class works primarily by decreasing hepatic glucose production and improving insulin sensitivity?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-052-O1",
+      "letter": "A",
+      "text": "Sulfonylureas",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-052-O2",
+      "letter": "B",
+      "text": "DPP-4 inhibitors",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-052-O3",
+      "letter": "C",
+      "text": "Insulin",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-052-O4",
+      "letter": "D",
+      "text": "Biguanides such as metformin",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-052-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "Metformin, a biguanide, reduces hepatic glucose production and improves peripheral insulin sensitivity, making it a first line oral agent for type 2 diabetes.",
+    "takeaway": "Metformin's biggest job is turning down glucose output from the liver.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "70",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "70"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-053",
+    "type": "MCQ",
+    "topic": "Diabetes Mellitus",
+    "stem": "Which class of diabetes medications mimics the incretin hormone GLP-1 to lower blood glucose?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-053-O1",
+      "letter": "A",
+      "text": "Incretin mimetics such as exenatide, semaglutide, and dulaglutide",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-053-O2",
+      "letter": "B",
+      "text": "Sulfonylureas",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-053-O3",
+      "letter": "C",
+      "text": "Thiazolidinediones",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-053-O4",
+      "letter": "D",
+      "text": "DPP-4 inhibitors",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-053-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Incretin mimetics, also called GLP-1 receptor agonists, like exenatide, semaglutide, and dulaglutide, act like the body's natural incretin hormones to enhance insulin secretion and slow gastric emptying.",
+    "takeaway": "GLP-1 agonists end in 'tide,' a helpful naming pattern to remember this drug class.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "71",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "71"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-054",
+    "type": "MCQ",
+    "topic": "Diabetes Mellitus",
+    "stem": "Which insulin has the fastest onset of action?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-054-O1",
+      "letter": "A",
+      "text": "Regular insulin",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-054-O2",
+      "letter": "B",
+      "text": "Insulin aspart (rapid acting)",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-054-O3",
+      "letter": "C",
+      "text": "NPH insulin",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-054-O4",
+      "letter": "D",
+      "text": "Insulin glargine",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-054-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Rapid acting insulins such as insulin aspart or lispro have the fastest onset, typically 10 to 20 minutes, making them ideal for controlling mealtime glucose spikes.",
+    "takeaway": "Rapid acting insulin is dosed right around mealtime because it starts working almost immediately.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "72",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "72"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-055",
+    "type": "MCQ",
+    "topic": "Diabetes Mellitus",
+    "stem": "Which insulin is considered long acting with no pronounced peak, reducing the risk of nocturnal hypoglycemia?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-055-O1",
+      "letter": "A",
+      "text": "NPH insulin",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-055-O2",
+      "letter": "B",
+      "text": "Regular insulin",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-055-O3",
+      "letter": "C",
+      "text": "Insulin glargine",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-055-O4",
+      "letter": "D",
+      "text": "Insulin aspart",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-055-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Insulin glargine provides a steady, peakless basal effect lasting about 18 to 24 hours, which lowers the risk of nighttime hypoglycemia compared to peaked insulins like NPH.",
+    "takeaway": "Glargine's lack of a peak is its defining feature and the reason it is used for steady basal coverage.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "73",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "73"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-056",
+    "type": "MCQ",
+    "topic": "Diabetes Mellitus",
+    "stem": "What is the dawn phenomenon?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-056-O1",
+      "letter": "A",
+      "text": "A drop in blood glucose overnight followed by rebound hyperglycemia in the morning",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-056-O2",
+      "letter": "B",
+      "text": "Hypoglycemia that occurs only in the evening",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-056-O3",
+      "letter": "C",
+      "text": "A permanent complication requiring insulin pump discontinuation",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-056-O4",
+      "letter": "D",
+      "text": "A natural rise in blood glucose in the early morning hours due to counterregulatory hormones",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-056-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "The dawn phenomenon is a normal early morning increase in blood glucose from growth hormone and cortisol release, which can be managed by adjusting the timing or dose of evening insulin.",
+    "takeaway": "Dawn phenomenon is the body's natural morning hormone surge raising glucose before waking.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "75",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "75"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-057",
+    "type": "MCQ",
+    "topic": "Diabetes Mellitus",
+    "stem": "What distinguishes the Somogyi phenomenon from the dawn phenomenon?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-057-O1",
+      "letter": "A",
+      "text": "Somogyi involves nighttime hypoglycemia followed by rebound morning hyperglycemia",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-057-O2",
+      "letter": "B",
+      "text": "Somogyi occurs only in patients not on insulin",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-057-O3",
+      "letter": "C",
+      "text": "Somogyi causes low blood glucose all day with no rebound",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-057-O4",
+      "letter": "D",
+      "text": "Somogyi and the dawn phenomenon have identical mechanisms",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-057-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "The Somogyi phenomenon involves undetected nocturnal hypoglycemia that triggers a counterregulatory hormone response, causing rebound hyperglycemia by morning, unlike the dawn phenomenon which is not preceded by a low.",
+    "takeaway": "Check a 3 am blood glucose to tell these apart: low overnight points to Somogyi; normal or high overnight points to dawn phenomenon.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "76",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "76"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-058",
+    "type": "MCQ",
+    "topic": "Diabetes Mellitus",
+    "stem": "How long can insulin be safely kept at room temperature before it should be discarded?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-058-O1",
+      "letter": "A",
+      "text": "7 days",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-058-O2",
+      "letter": "B",
+      "text": "28 days",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-058-O3",
+      "letter": "C",
+      "text": "14 days",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-058-O4",
+      "letter": "D",
+      "text": "90 days",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-058-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Insulin may be kept at room temperature for up to 28 days before it should be discarded, since prolonged room temperature storage beyond that reduces potency.",
+    "takeaway": "Remember the number 28 for room temperature insulin storage.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "77",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "77"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-059",
+    "type": "MCQ",
+    "topic": "Diabetes Mellitus",
+    "stem": "What is the purpose of an insulin to carbohydrate ratio in bolus insulin dosing?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-059-O1",
+      "letter": "A",
+      "text": "It determines how much basal insulin is needed overnight",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-059-O2",
+      "letter": "B",
+      "text": "It is used only for correcting high blood glucose",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-059-O3",
+      "letter": "C",
+      "text": "It calculates the amount of insulin needed to cover the carbohydrates eaten at a meal",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-059-O4",
+      "letter": "D",
+      "text": "It replaces the need for blood glucose monitoring",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-059-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "The insulin to carbohydrate ratio calculates the bolus insulin dose needed to cover the carbohydrate content of a meal, separate from the correction factor used to treat high glucose readings.",
+    "takeaway": "Carb ratio covers food, correction factor covers a high reading: two different jobs.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "78",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "78"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-060",
+    "type": "MCQ",
+    "topic": "Diabetes Mellitus",
+    "stem": "On sick days, when should a patient with diabetes be instructed to notify the provider?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-060-O1",
+      "letter": "A",
+      "text": "Blood glucose is 100 mg/dL with mild fatigue",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-060-O2",
+      "letter": "B",
+      "text": "The patient feels slightly less hungry than usual",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-060-O3",
+      "letter": "C",
+      "text": "Ketones are absent from the urine",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-060-O4",
+      "letter": "D",
+      "text": "Blood glucose exceeds 250 mg/dL and does not respond to usual therapy",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-060-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "Patients should notify the provider if blood glucose exceeds 250 mg/dL and does not respond to therapy, if ketonuria lasts more than 24 hours, if they cannot tolerate food or fluids, or if illness lasts more than 1 to 2 days.",
+    "takeaway": "Sick day rules hinge on persistent high glucose, ketones, or inability to eat or drink, not minor symptoms.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "79",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "79"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-061",
+    "type": "MCQ",
+    "topic": "Burns & Emergencies",
+    "stem": "Which skin function is lost first when a major burn injury occurs, leading to fluid and electrolyte imbalance?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-061-O1",
+      "letter": "A",
+      "text": "Protective barrier function",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-061-O2",
+      "letter": "B",
+      "text": "Vitamin D activation",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-061-O3",
+      "letter": "C",
+      "text": "Physical identity",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-061-O4",
+      "letter": "D",
+      "text": "Sensation triggering",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-061-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "The skin's protective barrier function is disrupted by burn injury, leading to fluid loss, electrolyte imbalance, and increased infection risk.",
+    "takeaway": "Think of skin as the body's wrap: once torn open by a burn, fluid and protection are both lost.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "81",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "81"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-062",
+    "type": "MCQ",
+    "topic": "Burns & Emergencies",
+    "stem": "Which finding is characteristic of a superficial partial thickness burn?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-062-O1",
+      "letter": "A",
+      "text": "Hard, dry, leathery eschar with no pain",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-062-O2",
+      "letter": "B",
+      "text": "Pink, moist skin with blisters and increased pain sensation",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-062-O3",
+      "letter": "C",
+      "text": "Waxy white or black wound with absent sensation",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-062-O4",
+      "letter": "D",
+      "text": "Painless charring involving muscle and bone",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-062-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Superficial partial thickness burns involve the upper dermis, leaving good blood supply, and appear pink, moist, and blanchable with blisters and heightened pain.",
+    "takeaway": "More pain generally means a shallower burn, since intact nerve endings still sense stimulation.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "83",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "83"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-063",
+    "type": "MCQ",
+    "topic": "Burns & Emergencies",
+    "stem": "Which finding is characteristic of a full thickness burn?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-063-O1",
+      "letter": "A",
+      "text": "Increased pain sensation",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-063-O2",
+      "letter": "B",
+      "text": "Pink, moist, blanchable skin",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-063-O3",
+      "letter": "C",
+      "text": "Hard, dry, leathery eschar with reduced or absent sensation",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-063-O4",
+      "letter": "D",
+      "text": "Heals in 10 to 21 days with no scarring",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-063-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Full thickness burns destroy the entire epidermis and dermis, producing hard, dry, leathery eschar in colors ranging from waxy white to black, with reduced or absent sensation because nerve endings are destroyed.",
+    "takeaway": "Full thickness burns often hurt less than shallower burns because the nerve endings that sense pain have been destroyed.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "84",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "84"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-064",
+    "type": "MCQ",
+    "topic": "Burns & Emergencies",
+    "stem": "Using the Rule of Nines, what percentage of total body surface area is assigned to each arm in an adult?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-064-O1",
+      "letter": "A",
+      "text": "4.5%",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-064-O2",
+      "letter": "B",
+      "text": "18%",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-064-O3",
+      "letter": "C",
+      "text": "36%",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-064-O4",
+      "letter": "D",
+      "text": "9%",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-064-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "In the adult Rule of Nines, each entire arm accounts for 9% of total body surface area.",
+    "takeaway": "Learn adult Rule of Nines landmarks: head 9%, each arm 9%, each leg 18%, anterior and posterior trunk 18% each, and perineum 1%.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "85",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "85"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-065",
+    "type": "MCQ",
+    "topic": "Burns & Emergencies",
+    "stem": "A 70 kg patient has a 50% TBSA burn. Using the Parkland formula, how much fluid should be given in the first 8 hours?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-065-O1",
+      "letter": "A",
+      "text": "7000 mL",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-065-O2",
+      "letter": "B",
+      "text": "3500 mL",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-065-O3",
+      "letter": "C",
+      "text": "14000 mL",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-065-O4",
+      "letter": "D",
+      "text": "21000 mL",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-065-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "The Parkland formula gives 4 mL times weight in kg times percent TBSA burned for the total 24 hour fluid volume, which here equals 14000 mL, and half of that total, or 7000 mL, is given in the first 8 hours.",
+    "takeaway": "Calculate the full 24 hour Parkland volume first, then give half in the first 8 hours and the remaining half over the next 16 hours.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "86",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "86"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-066",
+    "type": "MCQ",
+    "topic": "Burns & Emergencies",
+    "stem": "Why should the nurse suspect an inhalation injury in a burn patient?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-066-O1",
+      "letter": "A",
+      "text": "Absence of any facial involvement",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-066-O2",
+      "letter": "B",
+      "text": "Singed nasal hairs, facial burns, and hoarseness",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-066-O3",
+      "letter": "C",
+      "text": "Normal oxygen saturation with clear lung sounds",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-066-O4",
+      "letter": "D",
+      "text": "Cool, dry skin",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-066-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Singed nasal hairs, facial burns, soot around the mouth or nose, and hoarseness or stridor suggest airway or inhalation injury, requiring close respiratory monitoring.",
+    "takeaway": "Look at facial and airway clues first: inhalation injury often mirrors what happened externally to the face.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "87",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "87"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-067",
+    "type": "MCQ",
+    "topic": "Burns & Emergencies",
+    "stem": "A 'cherry red' skin color in a burn patient suggests exposure to which toxin?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-067-O1",
+      "letter": "A",
+      "text": "Ammonia",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-067-O2",
+      "letter": "B",
+      "text": "Chlorine gas",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-067-O3",
+      "letter": "C",
+      "text": "Carbon monoxide",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-067-O4",
+      "letter": "D",
+      "text": "Hydrogen sulfide",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-067-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "A cherry red skin color is a classic, though late, sign of carbon monoxide poisoning from smoke inhalation.",
+    "takeaway": "Cherry red skin is the memorable buzzword for carbon monoxide exposure.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "88",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "88"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-068",
+    "type": "MCQ",
+    "topic": "Burns & Emergencies",
+    "stem": "What is the priority nursing action during the resuscitation phase of burn care?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-068-O1",
+      "letter": "A",
+      "text": "Begin rehabilitation exercises",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-068-O2",
+      "letter": "B",
+      "text": "Apply permanent skin grafts",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-068-O3",
+      "letter": "C",
+      "text": "Begin oral intake immediately",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-068-O4",
+      "letter": "D",
+      "text": "Secure the airway and support circulation",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-068-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "The resuscitation phase begins at the time of injury and continues for 24 to 48 hours, with the top priorities being airway management, circulatory support, and organ perfusion.",
+    "takeaway": "Airway, breathing, and circulation come first in burn care just as in any trauma, before wound specific interventions.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "90",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "90"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-069",
+    "type": "MCQ",
+    "topic": "Burns & Emergencies",
+    "stem": "What is the purpose of an escharotomy?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-069-O1",
+      "letter": "A",
+      "text": "To relieve pressure from constricting eschar that compromises circulation",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-069-O2",
+      "letter": "B",
+      "text": "To remove dead skin for cosmetic reasons",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-069-O3",
+      "letter": "C",
+      "text": "To close a full thickness wound permanently",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-069-O4",
+      "letter": "D",
+      "text": "To treat a superficial burn",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-069-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "An escharotomy is an incision through eschar performed to relieve dangerous pressure on underlying tissue and restore circulation in circumferential burns.",
+    "takeaway": "Escharotomy relieves pressure, similar in concept to how a fasciotomy relieves pressure at a deeper level involving fascia.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "91",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "91"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-070",
+    "type": "MCQ",
+    "topic": "Burns & Emergencies",
+    "stem": "Which intervention is part of the nonemergent, nonsurgical management of a burn wound?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-070-O1",
+      "letter": "A",
+      "text": "Escharotomy",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-070-O2",
+      "letter": "B",
+      "text": "Debridement of eschar and cellular debris",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-070-O3",
+      "letter": "C",
+      "text": "Fasciotomy",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-070-O4",
+      "letter": "D",
+      "text": "Emergency intubation",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-070-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Debridement, whether mechanical or enzymatic, removes eschar and dead tissue to prevent infection and promote healing, and is part of routine nonsurgical burn wound care.",
+    "takeaway": "Debridement is ongoing wound care, while escharotomy and fasciotomy are emergency procedures for pressure relief.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "92",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "92"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-071",
+    "type": "MCQ",
+    "topic": "Burns & Emergencies",
+    "stem": "What is the purpose of an autograft in burn treatment?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-071-O1",
+      "letter": "A",
+      "text": "Temporary wound coverage using synthetic material",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-071-O2",
+      "letter": "B",
+      "text": "A biologic dressing from a donor",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-071-O3",
+      "letter": "C",
+      "text": "Permanent skin coverage using the patient's own skin",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-071-O4",
+      "letter": "D",
+      "text": "A method to measure burn depth",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-071-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "An autograft uses the patient's own skin to provide permanent coverage for large full thickness wounds, in contrast to biologic or synthetic dressings that offer only temporary coverage.",
+    "takeaway": "Auto means self, so an autograft always comes from the patient's own body.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "93",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "93"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-072",
+    "type": "MCQ",
+    "topic": "Burns & Emergencies",
+    "stem": "What defines the rehabilitation phase of burn recovery?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-072-O1",
+      "letter": "A",
+      "text": "It begins only after hospital discharge",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-072-O2",
+      "letter": "B",
+      "text": "It lasts only 48 hours",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-072-O3",
+      "letter": "C",
+      "text": "It focuses solely on pain control",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-072-O4",
+      "letter": "D",
+      "text": "It begins with wound closure and continues until the patient reaches the highest level of functioning, which may take years",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-072-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "The rehabilitation phase starts with wound closure, though psychosocial adjustment and planning begin at admission, and continues until the patient achieves maximal functional recovery, a process that can last years or a lifetime.",
+    "takeaway": "Rehabilitation is a long arc that starts the moment the wound closes and can extend well beyond the hospital stay.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "94",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "94"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-073",
+    "type": "MCQ",
+    "topic": "Integumentary & Wounds",
+    "stem": "Which skin lesion is considered a precursor to squamous cell carcinoma?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-073-O1",
+      "letter": "A",
+      "text": "Actinic keratosis",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-073-O2",
+      "letter": "B",
+      "text": "Basal cell carcinoma",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-073-O3",
+      "letter": "C",
+      "text": "Melanoma",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-073-O4",
+      "letter": "D",
+      "text": "Psoriasis plaque",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-073-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Actinic, or solar, keratosis is a precancerous lesion that can progress to squamous cell carcinoma if untreated.",
+    "takeaway": "Actinic keratosis is the warning sign that comes before squamous cell carcinoma develops.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "95",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "95"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-074",
+    "type": "MCQ",
+    "topic": "Integumentary & Wounds",
+    "stem": "Which skin cancer has the highest rate of metastasis and mortality?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-074-O1",
+      "letter": "A",
+      "text": "Basal cell carcinoma",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-074-O2",
+      "letter": "B",
+      "text": "Melanoma",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-074-O3",
+      "letter": "C",
+      "text": "Actinic keratosis",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-074-O4",
+      "letter": "D",
+      "text": "Squamous cell carcinoma",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-074-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Melanoma is the most aggressive skin cancer, with high metastatic potential and the greatest risk of morbidity and mortality among skin cancers.",
+    "takeaway": "Melanoma is the skin cancer nurses worry about most for spreading to other organs.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "96",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "96"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-075",
+    "type": "MCQ",
+    "topic": "Integumentary & Wounds",
+    "stem": "Which skin cancer arises from the basal cell layer and rarely metastasizes?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-075-O1",
+      "letter": "A",
+      "text": "Squamous cell carcinoma",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-075-O2",
+      "letter": "B",
+      "text": "Basal cell carcinoma",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-075-O3",
+      "letter": "C",
+      "text": "Melanoma",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-075-O4",
+      "letter": "D",
+      "text": "Actinic keratosis",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-075-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Basal cell carcinoma arises from the basal layer of the epidermis, typically presents as a pearly papule with rolled borders, and rarely metastasizes.",
+    "takeaway": "Basal cell carcinoma is the slow, local skin cancer that stays put more often than it spreads.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "98",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "98"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-076",
+    "type": "MCQ",
+    "topic": "Integumentary & Wounds",
+    "stem": "Which surgical technique is used to treat skin cancer by removing and examining tissue layer by layer until margins are clear?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-076-O1",
+      "letter": "A",
+      "text": "Escharotomy",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-076-O2",
+      "letter": "B",
+      "text": "Debridement",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-076-O3",
+      "letter": "C",
+      "text": "Fasciotomy",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-076-O4",
+      "letter": "D",
+      "text": "Mohs' surgery",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-076-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "Mohs' surgery removes thin layers of cancerous tissue one at a time, examining each layer under a microscope until clear margins are achieved, maximizing tissue preservation.",
+    "takeaway": "Mohs' surgery is precise, layer by layer removal guided by microscopic examination.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "100",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "100"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-077",
+    "type": "MCQ",
+    "topic": "Integumentary & Wounds",
+    "stem": "Which skin infection begins at the hair follicle and can progress to a furuncle or carbuncle?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-077-O1",
+      "letter": "A",
+      "text": "Folliculitis",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-077-O2",
+      "letter": "B",
+      "text": "Herpes zoster",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-077-O3",
+      "letter": "C",
+      "text": "Tinea corporis",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-077-O4",
+      "letter": "D",
+      "text": "Candidiasis",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-077-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Folliculitis is a bacterial infection that begins at the hair follicle and can progress to a furuncle, or boil, and then to a carbuncle if it worsens.",
+    "takeaway": "Follow the progression: folliculitis starts small at the follicle, then can grow into a furuncle and carbuncle.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "101",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "101"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-078",
+    "type": "MCQ",
+    "topic": "Integumentary & Wounds",
+    "stem": "What organism is most concerning when a bacterial skin infection does not respond to typical antibiotics?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-078-O1",
+      "letter": "A",
+      "text": "Herpes simplex virus",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-078-O2",
+      "letter": "B",
+      "text": "Methicillin resistant Staphylococcus aureus (MRSA)",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-078-O3",
+      "letter": "C",
+      "text": "Candida albicans",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-078-O4",
+      "letter": "D",
+      "text": "Tinea pedis",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-078-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "MRSA is a resistant strain of Staphylococcus aureus that requires targeted antibiotic therapy and strict infection control measures because it does not respond to typical first line antibiotics.",
+    "takeaway": "MRSA is the resistant bacterial infection that demands special antibiotic choices and isolation precautions.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "102",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "102"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-079",
+    "type": "MCQ",
+    "topic": "Integumentary & Wounds",
+    "stem": "A patient reports grouped vesicles on a reddened base with tingling before the lesion appeared. Which viral infection is most likely?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-079-O1",
+      "letter": "A",
+      "text": "Herpes zoster",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-079-O2",
+      "letter": "B",
+      "text": "Herpes simplex virus",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-079-O3",
+      "letter": "C",
+      "text": "Tinea corporis",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-079-O4",
+      "letter": "D",
+      "text": "Candidiasis",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-079-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Herpes simplex virus classically presents with grouped vesicles on a reddened base, and patients often report itching, stinging, or pain even before the lesion becomes visible.",
+    "takeaway": "Grouped vesicles with a warning tingle beforehand is the classic herpes simplex presentation.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "104",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "104"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-080",
+    "type": "MCQ",
+    "topic": "Integumentary & Wounds",
+    "stem": "Which complication is associated with herpes zoster?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-080-O1",
+      "letter": "A",
+      "text": "Tinea pedis",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-080-O2",
+      "letter": "B",
+      "text": "Cellulitis",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-080-O3",
+      "letter": "C",
+      "text": "Actinic keratosis",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-080-O4",
+      "letter": "D",
+      "text": "Postherpetic neuralgia",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-080-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "Postherpetic neuralgia, persistent nerve pain after the rash resolves, is a recognized complication of herpes zoster, along with rare complications such as Bell's palsy and eye infection.",
+    "takeaway": "Zoster can leave behind lingering nerve pain long after the rash clears, known as postherpetic neuralgia.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "105",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "105"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-081",
+    "type": "MCQ",
+    "topic": "Integumentary & Wounds",
+    "stem": "Which fungal infection presents as red, moist, irritated skin commonly found in skin folds, and is treated with topical antifungals?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-081-O1",
+      "letter": "A",
+      "text": "Tinea corporis",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-081-O2",
+      "letter": "B",
+      "text": "Herpes zoster",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-081-O3",
+      "letter": "C",
+      "text": "Candidiasis",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-081-O4",
+      "letter": "D",
+      "text": "Folliculitis",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-081-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Candidiasis is a yeast infection that thrives in warm, moist areas such as the perineum, axillae, and under the breasts, producing red, moist, irritated skin treated with topical antifungal medication.",
+    "takeaway": "Candidiasis loves warm, moist skin folds: think armpits, groin, and under the breasts.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "106",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "106"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-082",
+    "type": "MCQ",
+    "topic": "Integumentary & Wounds",
+    "stem": "What is the underlying nature of psoriasis?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-082-O1",
+      "letter": "A",
+      "text": "A bacterial skin infection",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-082-O2",
+      "letter": "B",
+      "text": "A chronic autoimmune disorder with exacerbations and remissions",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-082-O3",
+      "letter": "C",
+      "text": "A viral skin infection",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-082-O4",
+      "letter": "D",
+      "text": "A benign skin tumor",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-082-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Psoriasis is a chronic autoimmune disorder marked by periods of exacerbation and remission, with underlying dermal inflammation driving scaled lesions.",
+    "takeaway": "Psoriasis behaves like other autoimmune conditions, flaring and calming down over time rather than following a single course.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "107",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "107"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-083",
+    "type": "MCQ",
+    "topic": "Integumentary & Wounds",
+    "stem": "Which treatment is used for psoriasis when topical therapy fails and lesions cover more than 5 to 10% of the body?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-083-O1",
+      "letter": "A",
+      "text": "Topical corticosteroids only",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-083-O2",
+      "letter": "B",
+      "text": "Emollients alone",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-083-O3",
+      "letter": "C",
+      "text": "Systemic therapy such as methotrexate or biologics",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-083-O4",
+      "letter": "D",
+      "text": "Tar preparations alone",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-083-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Systemic therapy, including methotrexate or biologic agents, is reserved for widespread psoriasis covering more than 5 to 10% of the body or when topical treatments are ineffective.",
+    "takeaway": "Move from topical to systemic therapy once psoriasis becomes too extensive for creams and ointments to manage.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "109",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "109"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-084",
+    "type": "MCQ",
+    "topic": "Integumentary & Wounds",
+    "stem": "What teaching should the nurse provide about ultraviolet light therapy for psoriasis?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-084-O1",
+      "letter": "A",
+      "text": "It is used only for mild localized disease and never combined with medication",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-084-O2",
+      "letter": "B",
+      "text": "It cures psoriasis permanently after a single treatment",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-084-O3",
+      "letter": "C",
+      "text": "It should be performed without any protective eyewear",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-084-O4",
+      "letter": "D",
+      "text": "UVB or PUVA therapy can help reduce plaque formation and is monitored for skin damage risk",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-084-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "UVB and PUVA phototherapy help slow the rapid skin cell turnover in psoriasis and are used as part of an ongoing treatment plan, with monitoring for skin damage from cumulative UV exposure.",
+    "takeaway": "Phototherapy manages psoriasis over time rather than curing it, and protective measures still matter during treatment.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "110",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "110"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-085",
+    "type": "MCQ",
+    "topic": "Integumentary & Wounds",
+    "stem": "During which phase of wound healing does vasoconstriction and clot formation occur first?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-085-O1",
+      "letter": "A",
+      "text": "Proliferative phase",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-085-O2",
+      "letter": "B",
+      "text": "Maturation phase",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-085-O3",
+      "letter": "C",
+      "text": "Inflammatory phase",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-085-O4",
+      "letter": "D",
+      "text": "Epithelialization phase",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-085-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "The inflammatory phase begins at the time of injury with immediate vasoconstriction and clot formation, followed by vasodilation and white blood cell migration into the wound.",
+    "takeaway": "Inflammatory phase always comes first and centers on stopping the bleeding and bringing in white blood cells.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "111",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "111"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-086",
+    "type": "MCQ",
+    "topic": "Integumentary & Wounds",
+    "stem": "During which phase of wound healing does granulation tissue form as fibroblasts and new blood vessels build the wound bed?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-086-O1",
+      "letter": "A",
+      "text": "Inflammatory phase",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-086-O2",
+      "letter": "B",
+      "text": "Proliferative phase",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-086-O3",
+      "letter": "C",
+      "text": "Maturation phase",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-086-O4",
+      "letter": "D",
+      "text": "Resuscitation phase",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-086-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "The proliferative phase, beginning around day 4 and lasting 2 to 4 weeks, involves fibroblast migration, collagen secretion, and formation of granulation tissue as new capillaries grow into the wound.",
+    "takeaway": "Proliferative phase is the 'building' phase: granulation tissue and new blood vessels forming the foundation for healing.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "112",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "112"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-087",
+    "type": "MCQ",
+    "topic": "Integumentary & Wounds",
+    "stem": "What characterizes the maturation phase of wound healing?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-087-O1",
+      "letter": "A",
+      "text": "Immediate clot formation",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-087-O2",
+      "letter": "B",
+      "text": "Formation of granulation tissue",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-087-O3",
+      "letter": "C",
+      "text": "Collagen reorganization that increases tensile strength as the scar matures over months to a year",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-087-O4",
+      "letter": "D",
+      "text": "Onset immediately after injury",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-087-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "The maturation phase can begin as early as 3 weeks after injury and continue for a year or longer, during which collagen reorganizes, the scar becomes thinner and paler, and tensile strength increases.",
+    "takeaway": "Maturation phase is the longest phase, gradually strengthening and fading the scar over months to years.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "113",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "113"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-088",
+    "type": "MCQ",
+    "topic": "Integumentary & Wounds",
+    "stem": "How does wound care differ for a full thickness wound compared with a partial thickness wound?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-088-O1",
+      "letter": "A",
+      "text": "Full thickness wounds heal only by resurfacing of the epidermis",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-088-O2",
+      "letter": "B",
+      "text": "Partial thickness wounds always require surgical grafting",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-088-O3",
+      "letter": "C",
+      "text": "There is no difference in healing process between the two",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-088-O4",
+      "letter": "D",
+      "text": "Full thickness wounds require removal of damaged tissue and rely on granulation and wound contraction since epithelial cells at the base are destroyed",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-088-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "Because full thickness wounds destroy the epithelial cells needed to resurface the wound on their own, healing depends on removal of damaged tissue, granulation tissue formation, new blood vessel growth, and wound contraction, a slower process than partial thickness healing.",
+    "takeaway": "Partial thickness wounds can resurface themselves; full thickness wounds need the wound bed rebuilt from the ground up.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "114",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "114"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-089",
+    "type": "MCQ",
+    "topic": "Burns & Emergencies",
+    "stem": "Which approach is most effective for managing pain in a burn patient during dressing changes?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-089-O1",
+      "letter": "A",
+      "text": "Scheduling analgesics before the procedure and using a combination of pharmacologic and nonpharmacologic strategies",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-089-O2",
+      "letter": "B",
+      "text": "Withholding pain medication until after the procedure to assess true baseline pain",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-089-O3",
+      "letter": "C",
+      "text": "Using only nonpharmacologic distraction with no medication",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-089-O4",
+      "letter": "D",
+      "text": "Delaying dressing changes until pain fully resolves on its own",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-089-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Burn pain management works best when analgesics are given ahead of a painful procedure like a dressing change and combined with nonpharmacologic measures such as relaxation or distraction, providing more consistent comfort than either approach alone.",
+    "takeaway": "Premedicate before burn procedures rather than reacting to pain after it starts.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "115",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "115"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-MCQ-090",
+    "type": "MCQ",
+    "topic": "Burns & Emergencies",
+    "stem": "Which gastrointestinal finding should the nurse monitor for after a major burn injury?",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-MCQ-090-O1",
+      "letter": "A",
+      "text": "Increased bowel sounds and hyperactive motility",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-090-O2",
+      "letter": "B",
+      "text": "Paralytic ileus with reduced or absent bowel sounds",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-090-O3",
+      "letter": "C",
+      "text": "Immediate need for a high fiber diet",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-MCQ-090-O4",
+      "letter": "D",
+      "text": "Spontaneous resolution of stress ulcers without treatment",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HR2-EXAM-1-MCQ-090-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Decreased blood flow and sympathetic stimulation after a major burn reduce GI motility, often causing paralytic ileus with reduced or absent bowel sounds, and the nurse should also monitor for occult GI bleeding from stress related ulceration.",
+    "takeaway": "Major burns slow the gut down: expect reduced motility rather than an active, noisy abdomen.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "116",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "116"
+      }
+     ]
+    }
+   }
+  ],
+  "sata": [
+   {
+    "id": "HR2-EXAM-1-SATA-001",
+    "type": "SATA",
+    "topic": "Pituitary & Adrenal",
+    "stem": "Which manifestations are associated with growth hormone hypersecretion? (Select all that apply)",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-SATA-001-O1",
+      "letter": "A",
+      "text": "Gigantism when onset occurs before puberty",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-001-O2",
+      "letter": "B",
+      "text": "Acromegaly when onset occurs after puberty",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-001-O3",
+      "letter": "C",
+      "text": "Sudden weight loss and dehydration",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-001-O4",
+      "letter": "D",
+      "text": "Enlarged hands, feet, and jaw",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-001-O5",
+      "letter": "E",
+      "text": "Excessive thirst with dilute urine",
+      "correct": false
+     }
+    ],
+    "correctOptionIds": [
+     "HR2-EXAM-1-SATA-001-O1",
+     "HR2-EXAM-1-SATA-001-O2",
+     "HR2-EXAM-1-SATA-001-O4"
+    ],
+    "rationale": "Growth hormone excess before epiphyseal closure causes gigantism, and after closure causes acromegaly with bone and soft tissue overgrowth such as enlarged hands, feet, and jaw. Weight loss and dilute urine describe diabetes insipidus, not hyperpituitarism.",
+    "takeaway": "Timing relative to puberty is the key difference between gigantism and acromegaly, both driven by excess GH.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "4",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "4"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-SATA-002",
+    "type": "SATA",
+    "topic": "Pituitary & Adrenal",
+    "stem": "Which drugs are used in the nonsurgical management of hyperpituitarism? (Select all that apply)",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-SATA-002-O1",
+      "letter": "A",
+      "text": "Bromocriptine",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-002-O2",
+      "letter": "B",
+      "text": "Octreotide",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-002-O3",
+      "letter": "C",
+      "text": "Pegvisomant",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-002-O4",
+      "letter": "D",
+      "text": "Desmopressin",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-002-O5",
+      "letter": "E",
+      "text": "Fludrocortisone",
+      "correct": false
+     }
+    ],
+    "correctOptionIds": [
+     "HR2-EXAM-1-SATA-002-O1",
+     "HR2-EXAM-1-SATA-002-O2",
+     "HR2-EXAM-1-SATA-002-O3"
+    ],
+    "rationale": "Bromocriptine, octreotide, and pegvisomant reduce hormone secretion or block hormone effects in hyperpituitarism. Desmopressin treats diabetes insipidus and fludrocortisone treats adrenal insufficiency, not hyperpituitarism.",
+    "takeaway": "Group the three 'hyperpituitarism drugs' together since they are frequently tested as a set.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "6",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "6"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-SATA-003",
+    "type": "SATA",
+    "topic": "Pituitary & Adrenal",
+    "stem": "Which nursing actions are appropriate after a transsphenoidal hypophysectomy? (Select all that apply)",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-SATA-003-O1",
+      "letter": "A",
+      "text": "Elevate the head of the bed",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-003-O2",
+      "letter": "B",
+      "text": "Encourage vigorous coughing to clear secretions",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-003-O3",
+      "letter": "C",
+      "text": "Assess for postnasal drip that could indicate a cerebrospinal fluid leak",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-003-O4",
+      "letter": "D",
+      "text": "Avoid bending and straining at stool",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-003-O5",
+      "letter": "E",
+      "text": "Instruct the patient to brush teeth vigorously to prevent infection",
+      "correct": false
+     }
+    ],
+    "correctOptionIds": [
+     "HR2-EXAM-1-SATA-003-O1",
+     "HR2-EXAM-1-SATA-003-O3",
+     "HR2-EXAM-1-SATA-003-O4"
+    ],
+    "rationale": "Elevating the head of the bed reduces intracranial pressure, monitoring for postnasal drip screens for a cerebrospinal fluid leak, and avoiding bending or straining prevents pressure on the surgical site. Coughing and vigorous toothbrushing should be avoided because they raise pressure and risk disrupting the incision.",
+    "takeaway": "Anything that raises intracranial or sinus pressure (coughing, straining, bending, vigorous brushing) is restricted after this surgery.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "8",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "8"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-SATA-004",
+    "type": "SATA",
+    "topic": "Pituitary & Adrenal",
+    "stem": "Which findings support a diagnosis of diabetes insipidus? (Select all that apply)",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-SATA-004-O1",
+      "letter": "A",
+      "text": "Urine specific gravity less than 1.005",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-004-O2",
+      "letter": "B",
+      "text": "Hypotension and tachycardia",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-004-O3",
+      "letter": "C",
+      "text": "Weight gain and bounding pulses",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-004-O4",
+      "letter": "D",
+      "text": "Poor skin turgor and dry mucous membranes",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-004-O5",
+      "letter": "E",
+      "text": "Urine output of 4 to 30 liters per day",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "HR2-EXAM-1-SATA-004-O1",
+     "HR2-EXAM-1-SATA-004-O2",
+     "HR2-EXAM-1-SATA-004-O4",
+     "HR2-EXAM-1-SATA-004-O5"
+    ],
+    "rationale": "DI causes massive dilute urine loss leading to dehydration, reflected by low specific gravity, high output, hypotension, tachycardia, and poor turgor. Weight gain and bounding pulses reflect fluid overload seen in SIADH instead.",
+    "takeaway": "If the option describes fluid loss, it belongs to DI; if it describes fluid retention, it belongs to SIADH.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "12",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "12"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-SATA-005",
+    "type": "SATA",
+    "topic": "Pituitary & Adrenal",
+    "stem": "Which findings would the nurse expect in a patient with SIADH? (Select all that apply)",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-SATA-005-O1",
+      "letter": "A",
+      "text": "Decreased urine output with increased urine osmolarity",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-005-O2",
+      "letter": "B",
+      "text": "Headache and change in level of consciousness",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-005-O3",
+      "letter": "C",
+      "text": "Increased serum sodium",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-005-O4",
+      "letter": "D",
+      "text": "Nausea, vomiting, and loss of appetite",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-005-O5",
+      "letter": "E",
+      "text": "Bounding pulses",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "HR2-EXAM-1-SATA-005-O1",
+     "HR2-EXAM-1-SATA-005-O2",
+     "HR2-EXAM-1-SATA-005-O4",
+     "HR2-EXAM-1-SATA-005-O5"
+    ],
+    "rationale": "SIADH causes fluid retention with concentrated urine, neurologic changes from cerebral edema and hyponatremia, gastrointestinal symptoms, and bounding pulses from volume excess. Serum sodium decreases rather than increases.",
+    "takeaway": "Everything in SIADH trends toward 'too much fluid, too little sodium.'",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "15",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "15"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-SATA-006",
+    "type": "SATA",
+    "topic": "Pituitary & Adrenal",
+    "stem": "Which findings are expected in a patient with adrenal insufficiency? (Select all that apply)",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-SATA-006-O1",
+      "letter": "A",
+      "text": "Hyperpigmentation",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-006-O2",
+      "letter": "B",
+      "text": "Hyperkalemia",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-006-O3",
+      "letter": "C",
+      "text": "Hypoglycemia",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-006-O4",
+      "letter": "D",
+      "text": "Weight gain and moon face",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-006-O5",
+      "letter": "E",
+      "text": "Salt craving",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "HR2-EXAM-1-SATA-006-O1",
+     "HR2-EXAM-1-SATA-006-O2",
+     "HR2-EXAM-1-SATA-006-O3",
+     "HR2-EXAM-1-SATA-006-O5"
+    ],
+    "rationale": "Adrenal insufficiency produces hyperpigmentation, hyperkalemia, hypoglycemia, and salt craving from aldosterone and cortisol deficiency. Weight gain with moon face is a Cushing's finding from cortisol excess, not deficiency.",
+    "takeaway": "Addison's patients look thin, dark, and salt hungry, the opposite of the round, ruddy Cushing's appearance.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "19",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "19"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-SATA-007",
+    "type": "SATA",
+    "topic": "Pituitary & Adrenal",
+    "stem": "Which are priority nursing interventions during an Addisonian crisis? (Select all that apply)",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-SATA-007-O1",
+      "letter": "A",
+      "text": "Monitor for severe hypotension from volume depletion",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-007-O2",
+      "letter": "B",
+      "text": "Monitor EKG for dysrhythmias related to hyperkalemia",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-007-O3",
+      "letter": "C",
+      "text": "Restrict fluids to 1000 mL per day",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-007-O4",
+      "letter": "D",
+      "text": "Monitor for hypoglycemia",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-007-O5",
+      "letter": "E",
+      "text": "Encourage a high potassium diet",
+      "correct": false
+     }
+    ],
+    "correctOptionIds": [
+     "HR2-EXAM-1-SATA-007-O1",
+     "HR2-EXAM-1-SATA-007-O2",
+     "HR2-EXAM-1-SATA-007-O4"
+    ],
+    "rationale": "Addisonian crisis requires monitoring for hypotension from aldosterone loss, cardiac dysrhythmias from hyperkalemia, and hypoglycemia from cortisol loss. Fluid restriction and a high potassium diet would worsen the hypovolemia and hyperkalemia already present.",
+    "takeaway": "Crisis care is about replacing volume and glucose, not restricting them.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "21",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "21"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-SATA-008",
+    "type": "SATA",
+    "topic": "Pituitary & Adrenal",
+    "stem": "Which clinical findings are associated with hypercortisolism? (Select all that apply)",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-SATA-008-O1",
+      "letter": "A",
+      "text": "Truncal obesity with a moon face",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-008-O2",
+      "letter": "B",
+      "text": "Fragile skin that bruises easily",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-008-O3",
+      "letter": "C",
+      "text": "Hypoglycemia",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-008-O4",
+      "letter": "D",
+      "text": "Hypertension",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-008-O5",
+      "letter": "E",
+      "text": "Hyperglycemia",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "HR2-EXAM-1-SATA-008-O1",
+     "HR2-EXAM-1-SATA-008-O2",
+     "HR2-EXAM-1-SATA-008-O4",
+     "HR2-EXAM-1-SATA-008-O5"
+    ],
+    "rationale": "Excess cortisol causes fat redistribution to the trunk and face, thin fragile skin, hypertension, and hyperglycemia from cortisol's effect on glucose production. Hypoglycemia is not expected since cortisol raises blood glucose.",
+    "takeaway": "Cortisol is a stress hormone that raises blood sugar and blood pressure while breaking down skin and muscle protein.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "25",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "25"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-SATA-009",
+    "type": "SATA",
+    "topic": "Thyroid & Parathyroid",
+    "stem": "Which findings are expected in a patient with hypothyroidism? (Select all that apply)",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-SATA-009-O1",
+      "letter": "A",
+      "text": "Cold intolerance",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-009-O2",
+      "letter": "B",
+      "text": "Weight gain",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-009-O3",
+      "letter": "C",
+      "text": "Heat intolerance",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-009-O4",
+      "letter": "D",
+      "text": "Slowed movement and delayed responses",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-009-O5",
+      "letter": "E",
+      "text": "Tachycardia",
+      "correct": false
+     }
+    ],
+    "correctOptionIds": [
+     "HR2-EXAM-1-SATA-009-O1",
+     "HR2-EXAM-1-SATA-009-O2",
+     "HR2-EXAM-1-SATA-009-O4"
+    ],
+    "rationale": "Hypothyroidism slows metabolism, producing cold intolerance, weight gain, and slowed movement with delayed responses. Heat intolerance and tachycardia are hyperthyroid findings, the opposite pattern.",
+    "takeaway": "Hypothyroidism is the 'slow and cold' disorder, hyperthyroidism is the 'fast and hot' disorder.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "29",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "29"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-SATA-010",
+    "type": "SATA",
+    "topic": "Thyroid & Parathyroid",
+    "stem": "Which findings would the nurse expect in a patient with hyperthyroidism? (Select all that apply)",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-SATA-010-O1",
+      "letter": "A",
+      "text": "Weight loss with increased appetite",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-010-O2",
+      "letter": "B",
+      "text": "Heat intolerance and sweating",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-010-O3",
+      "letter": "C",
+      "text": "Bradycardia",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-010-O4",
+      "letter": "D",
+      "text": "Exophthalmos",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-010-O5",
+      "letter": "E",
+      "text": "Fine, thinning hair",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "HR2-EXAM-1-SATA-010-O1",
+     "HR2-EXAM-1-SATA-010-O2",
+     "HR2-EXAM-1-SATA-010-O4",
+     "HR2-EXAM-1-SATA-010-O5"
+    ],
+    "rationale": "Hyperthyroidism increases metabolic rate, producing weight loss despite increased appetite, heat intolerance, sweating, bulging eyes from Graves' disease, and thinning hair. Tachycardia, not bradycardia, is expected from the hypermetabolic state.",
+    "takeaway": "Hyperthyroidism speeds everything up, so any 'slow' finding like bradycardia does not fit.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "34",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "34"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-SATA-011",
+    "type": "SATA",
+    "topic": "Thyroid & Parathyroid",
+    "stem": "Which drug categories are used in the nonsurgical management of hyperthyroidism? (Select all that apply)",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-SATA-011-O1",
+      "letter": "A",
+      "text": "Antithyroid drugs",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-011-O2",
+      "letter": "B",
+      "text": "Iodine preparations",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-011-O3",
+      "letter": "C",
+      "text": "Beta adrenergic blocking drugs",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-011-O4",
+      "letter": "D",
+      "text": "Levothyroxine",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-011-O5",
+      "letter": "E",
+      "text": "Lithium",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "HR2-EXAM-1-SATA-011-O1",
+     "HR2-EXAM-1-SATA-011-O2",
+     "HR2-EXAM-1-SATA-011-O3",
+     "HR2-EXAM-1-SATA-011-O5"
+    ],
+    "rationale": "Antithyroid drugs, iodine preparations, beta blockers, and lithium are all used to reduce thyroid hormone production or its effects in hyperthyroidism. Levothyroxine would worsen hyperthyroidism since it adds thyroid hormone.",
+    "takeaway": "If a drug adds thyroid hormone, it treats hypothyroidism; if it blocks or reduces thyroid hormone or its effects, it treats hyperthyroidism.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "36",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "36"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-SATA-012",
+    "type": "SATA",
+    "topic": "Thyroid & Parathyroid",
+    "stem": "Which laboratory and clinical findings are expected with hyperparathyroidism? (Select all that apply)",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-SATA-012-O1",
+      "letter": "A",
+      "text": "Hypercalcemia",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-012-O2",
+      "letter": "B",
+      "text": "Hypophosphatemia",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-012-O3",
+      "letter": "C",
+      "text": "Kidney stones",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-012-O4",
+      "letter": "D",
+      "text": "Hypocalcemia",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-012-O5",
+      "letter": "E",
+      "text": "Bone fractures",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "HR2-EXAM-1-SATA-012-O1",
+     "HR2-EXAM-1-SATA-012-O2",
+     "HR2-EXAM-1-SATA-012-O3",
+     "HR2-EXAM-1-SATA-012-O5"
+    ],
+    "rationale": "Excess PTH pulls calcium from bone and increases renal calcium reabsorption, causing hypercalcemia, hypophosphatemia, kidney stones from excess calcium excretion, and fractures from bone demineralization. Hypocalcemia is the opposite finding and belongs to hypoparathyroidism.",
+    "takeaway": "Hyperparathyroidism dissolves bone to raise blood calcium, so bones get weaker while blood calcium climbs.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "43",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "43"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-SATA-013",
+    "type": "SATA",
+    "topic": "Endocrine Assessment",
+    "stem": "Which components should be included in a subjective health history for a patient with a suspected endocrine disorder? (Select all that apply)",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-SATA-013-O1",
+      "letter": "A",
+      "text": "Nutrition history",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-013-O2",
+      "letter": "B",
+      "text": "Family history and genetic risk",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-013-O3",
+      "letter": "C",
+      "text": "Changes in energy level",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-013-O4",
+      "letter": "D",
+      "text": "Changes in sexual and reproductive function",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-013-O5",
+      "letter": "E",
+      "text": "Only the current medication list",
+      "correct": false
+     }
+    ],
+    "correctOptionIds": [
+     "HR2-EXAM-1-SATA-013-O1",
+     "HR2-EXAM-1-SATA-013-O2",
+     "HR2-EXAM-1-SATA-013-O3",
+     "HR2-EXAM-1-SATA-013-O4"
+    ],
+    "rationale": "A thorough endocrine history includes nutrition, family and genetic history, and changes in energy, elimination, sexual and reproductive function, and physical appearance. Limiting the assessment to medications alone would miss most of the relevant subjective data.",
+    "takeaway": "Endocrine history casts a wide net across energy, elimination, appearance, and reproduction, not just medications.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "48",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "48"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-SATA-014",
+    "type": "SATA",
+    "topic": "Diabetes Mellitus",
+    "stem": "Which features are characteristic of type 1 diabetes mellitus? (Select all that apply)",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-SATA-014-O1",
+      "letter": "A",
+      "text": "Usually diagnosed before age 30",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-014-O2",
+      "letter": "B",
+      "text": "Autoimmune destruction of beta cells",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-014-O3",
+      "letter": "C",
+      "text": "Strongly associated with obesity",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-014-O4",
+      "letter": "D",
+      "text": "Abrupt onset with the three Ps and weight loss",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-014-O5",
+      "letter": "E",
+      "text": "Insulin production is typically normal or high",
+      "correct": false
+     }
+    ],
+    "correctOptionIds": [
+     "HR2-EXAM-1-SATA-014-O1",
+     "HR2-EXAM-1-SATA-014-O2",
+     "HR2-EXAM-1-SATA-014-O4"
+    ],
+    "rationale": "Type 1 diabetes is an autoimmune disorder typically diagnosed in patients younger than 30, with abrupt onset of polyuria, polydipsia, polyphagia, and weight loss due to absolute insulin deficiency. Obesity and normal or high insulin production describe type 2 diabetes instead.",
+    "takeaway": "Type 1 is young, sudden, and autoimmune; type 2 is older, gradual, and tied to insulin resistance.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "53",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "53"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-SATA-015",
+    "type": "SATA",
+    "topic": "Diabetes Mellitus",
+    "stem": "Which risk factors are associated with type 2 diabetes mellitus? (Select all that apply)",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-SATA-015-O1",
+      "letter": "A",
+      "text": "Obesity",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-015-O2",
+      "letter": "B",
+      "text": "Physical inactivity",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-015-O3",
+      "letter": "C",
+      "text": "Viral infection",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-015-O4",
+      "letter": "D",
+      "text": "Metabolic syndrome",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-015-O5",
+      "letter": "E",
+      "text": "African American, Hispanic, or American Indian heritage",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "HR2-EXAM-1-SATA-015-O1",
+     "HR2-EXAM-1-SATA-015-O2",
+     "HR2-EXAM-1-SATA-015-O4",
+     "HR2-EXAM-1-SATA-015-O5"
+    ],
+    "rationale": "Type 2 diabetes risk factors include obesity, sedentary lifestyle, metabolic syndrome, heredity, and higher prevalence in certain racial and ethnic groups. Viral infection is a proposed trigger for type 1 diabetes, not type 2.",
+    "takeaway": "Type 2 risk factors circle around lifestyle and metabolic syndrome; type 1 is linked to viral triggers and autoimmunity.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "54",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "54"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-SATA-016",
+    "type": "SATA",
+    "topic": "Diabetes Mellitus",
+    "stem": "Which classic manifestations are seen in diabetic ketoacidosis? (Select all that apply)",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-SATA-016-O1",
+      "letter": "A",
+      "text": "Kussmaul respirations",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-016-O2",
+      "letter": "B",
+      "text": "Fruity breath odor",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-016-O3",
+      "letter": "C",
+      "text": "Bradycardia and hypertension",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-016-O4",
+      "letter": "D",
+      "text": "Abdominal pain and vomiting",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-016-O5",
+      "letter": "E",
+      "text": "Dehydration",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "HR2-EXAM-1-SATA-016-O1",
+     "HR2-EXAM-1-SATA-016-O2",
+     "HR2-EXAM-1-SATA-016-O4",
+     "HR2-EXAM-1-SATA-016-O5"
+    ],
+    "rationale": "DKA presents with Kussmaul respirations as the body tries to blow off carbon dioxide to compensate for acidosis, a fruity breath odor from ketones, gastrointestinal symptoms, and dehydration from osmotic diuresis. Tachycardia and hypotension from volume loss are expected, not bradycardia and hypertension.",
+    "takeaway": "Kussmaul breathing and fruity breath are the signature clues that point straight to DKA.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "58",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "58"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-SATA-017",
+    "type": "SATA",
+    "topic": "Diabetes Mellitus",
+    "stem": "Which conditions are classified as macrovascular complications of diabetes? (Select all that apply)",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-SATA-017-O1",
+      "letter": "A",
+      "text": "Coronary heart disease",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-017-O2",
+      "letter": "B",
+      "text": "Cerebrovascular disease",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-017-O3",
+      "letter": "C",
+      "text": "Peripheral vascular disease",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-017-O4",
+      "letter": "D",
+      "text": "Diabetic retinopathy",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-017-O5",
+      "letter": "E",
+      "text": "Diabetic nephropathy",
+      "correct": false
+     }
+    ],
+    "correctOptionIds": [
+     "HR2-EXAM-1-SATA-017-O1",
+     "HR2-EXAM-1-SATA-017-O2",
+     "HR2-EXAM-1-SATA-017-O3"
+    ],
+    "rationale": "Macrovascular complications affect large blood vessels and include coronary heart disease, cerebrovascular disease, and peripheral vascular disease. Retinopathy and nephropathy are microvascular complications involving small vessels.",
+    "takeaway": "Macro equals the large vessel 'heart, brain, and legs' triad; micro equals small vessel 'eyes, kidneys, nerves.'",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "64",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "64"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-SATA-018",
+    "type": "SATA",
+    "topic": "Diabetes Mellitus",
+    "stem": "Which are recognized microvascular complications of diabetes? (Select all that apply)",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-SATA-018-O1",
+      "letter": "A",
+      "text": "Diabetic retinopathy",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-018-O2",
+      "letter": "B",
+      "text": "Diabetic neuropathy",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-018-O3",
+      "letter": "C",
+      "text": "Diabetic nephropathy",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-018-O4",
+      "letter": "D",
+      "text": "Coronary heart disease",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-018-O5",
+      "letter": "E",
+      "text": "Sexual dysfunction",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "HR2-EXAM-1-SATA-018-O1",
+     "HR2-EXAM-1-SATA-018-O2",
+     "HR2-EXAM-1-SATA-018-O3",
+     "HR2-EXAM-1-SATA-018-O5"
+    ],
+    "rationale": "Microvascular disease from chronic hyperglycemia leads to retinopathy, neuropathy, nephropathy, and sexual dysfunction from nerve and vascular damage. Coronary heart disease is a macrovascular complication.",
+    "takeaway": "Anything involving the eyes, nerves, kidneys, or sexual function in diabetes traces back to small vessel damage.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "66",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "66"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-SATA-019",
+    "type": "SATA",
+    "topic": "Diabetes Mellitus",
+    "stem": "Which factors can contribute to hypoglycemia in a patient using insulin? (Select all that apply)",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-SATA-019-O1",
+      "letter": "A",
+      "text": "Skipping a meal after taking insulin",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-019-O2",
+      "letter": "B",
+      "text": "Increased physical activity without adjusting insulin or food intake",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-019-O3",
+      "letter": "C",
+      "text": "Choosing an injection site with fastest absorption for the situation",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-019-O4",
+      "letter": "D",
+      "text": "Illness with vomiting and inability to eat",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-019-O5",
+      "letter": "E",
+      "text": "Consistently timed insulin doses matched with meals",
+      "correct": false
+     }
+    ],
+    "correctOptionIds": [
+     "HR2-EXAM-1-SATA-019-O1",
+     "HR2-EXAM-1-SATA-019-O2",
+     "HR2-EXAM-1-SATA-019-O4"
+    ],
+    "rationale": "Hypoglycemia can result from skipped meals, unplanned exercise without adjustment, or illness that prevents adequate food intake relative to the insulin dose given. Choosing an appropriate injection site and consistently timing doses with meals actually help prevent hypoglycemia rather than cause it.",
+    "takeaway": "Hypoglycemia usually comes from a mismatch: too much insulin relative to too little food or too much activity.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "74",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "74"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-SATA-020",
+    "type": "SATA",
+    "topic": "Diabetes Mellitus",
+    "stem": "What education should the nurse provide about exercise for a patient with type 1 diabetes? (Select all that apply)",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-SATA-020-O1",
+      "letter": "A",
+      "text": "Avoid exercise when ketones are present in the urine",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-020-O2",
+      "letter": "B",
+      "text": "Increase carbohydrate intake or adjust insulin dose before exercise as needed",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-020-O3",
+      "letter": "C",
+      "text": "Exercise has no effect on insulin requirements",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-020-O4",
+      "letter": "D",
+      "text": "Monitor blood glucose before and after physical activity",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-020-O5",
+      "letter": "E",
+      "text": "Exercise is contraindicated for all patients with type 1 diabetes",
+      "correct": false
+     }
+    ],
+    "correctOptionIds": [
+     "HR2-EXAM-1-SATA-020-O1",
+     "HR2-EXAM-1-SATA-020-O2",
+     "HR2-EXAM-1-SATA-020-O4"
+    ],
+    "rationale": "Patients should avoid exercising when ketones are present since this can worsen ketoacidosis, and they may need to increase carbohydrate intake or reduce insulin dose and monitor glucose before and after activity to prevent hypoglycemia. Exercise is generally encouraged in diabetes management, not contraindicated, and it does affect insulin needs.",
+    "takeaway": "Exercise lowers blood glucose, so teaching focuses on preventing hypoglycemia and avoiding activity during ketosis.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "80",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "80"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-SATA-021",
+    "type": "SATA",
+    "topic": "Burns & Emergencies",
+    "stem": "Which classifications describe burn depth? (Select all that apply)",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-SATA-021-O1",
+      "letter": "A",
+      "text": "Superficial",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-021-O2",
+      "letter": "B",
+      "text": "Superficial partial thickness",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-021-O3",
+      "letter": "C",
+      "text": "Deep partial thickness",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-021-O4",
+      "letter": "D",
+      "text": "Full thickness",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-021-O5",
+      "letter": "E",
+      "text": "Deep full thickness",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "HR2-EXAM-1-SATA-021-O1",
+     "HR2-EXAM-1-SATA-021-O2",
+     "HR2-EXAM-1-SATA-021-O3",
+     "HR2-EXAM-1-SATA-021-O4",
+     "HR2-EXAM-1-SATA-021-O5"
+    ],
+    "rationale": "Burn depth is classified along a continuum from superficial, to superficial partial thickness, deep partial thickness, full thickness, and deep full thickness, with tissue destruction increasing at each level.",
+    "takeaway": "Picture burn depth as a staircase, each step going deeper into the skin and beyond.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "82",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "82"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-SATA-022",
+    "type": "SATA",
+    "topic": "Burns & Emergencies",
+    "stem": "Which cardiovascular changes occur during the emergent phase after a major burn? (Select all that apply)",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-SATA-022-O1",
+      "letter": "A",
+      "text": "Decreased blood volume and blood pressure",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-022-O2",
+      "letter": "B",
+      "text": "Hemoconcentration with increased blood viscosity",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-022-O3",
+      "letter": "C",
+      "text": "Increased cardiac output",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-022-O4",
+      "letter": "D",
+      "text": "Increased heart rate with diminished peripheral pulses",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-022-O5",
+      "letter": "E",
+      "text": "ECG changes",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "HR2-EXAM-1-SATA-022-O1",
+     "HR2-EXAM-1-SATA-022-O2",
+     "HR2-EXAM-1-SATA-022-O4",
+     "HR2-EXAM-1-SATA-022-O5"
+    ],
+    "rationale": "Fluid shifts out of the vasculature after a major burn cause hypovolemia, hemoconcentration, decreased cardiac output, tachycardia with weak peripheral pulses, and ECG changes from electrolyte shifts. Cardiac output decreases rather than increases during this phase.",
+    "takeaway": "The first hours after a major burn look like hypovolemic shock: fluid leaves the vessels and heads into the tissues.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "89",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "89"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-SATA-023",
+    "type": "SATA",
+    "topic": "Integumentary & Wounds",
+    "stem": "Which features of the ABCDE method suggest a suspicious mole? (Select all that apply)",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-SATA-023-O1",
+      "letter": "A",
+      "text": "Asymmetry",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-023-O2",
+      "letter": "B",
+      "text": "Border irregularity",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-023-O3",
+      "letter": "C",
+      "text": "Uniform single color",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-023-O4",
+      "letter": "D",
+      "text": "Diameter greater than 6 millimeters",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-023-O5",
+      "letter": "E",
+      "text": "Evolving size, shape, or color",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "HR2-EXAM-1-SATA-023-O1",
+     "HR2-EXAM-1-SATA-023-O2",
+     "HR2-EXAM-1-SATA-023-O4",
+     "HR2-EXAM-1-SATA-023-O5"
+    ],
+    "rationale": "The ABCDE method screens for asymmetry, irregular borders, color variation rather than a single uniform color, diameter greater than 6 millimeters, and evolving changes over time as warning signs of melanoma.",
+    "takeaway": "A uniform single color is reassuring; color variation within one lesion raises concern.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "97",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "97"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-SATA-024",
+    "type": "SATA",
+    "topic": "Integumentary & Wounds",
+    "stem": "Which teaching points should the nurse include to help prevent skin cancer? (Select all that apply)",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-SATA-024-O1",
+      "letter": "A",
+      "text": "Avoid sun exposure between 11 am and 3 pm",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-024-O2",
+      "letter": "B",
+      "text": "Use sunscreen appropriate for skin type",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-024-O3",
+      "letter": "C",
+      "text": "Use tanning beds instead of natural sun exposure",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-024-O4",
+      "letter": "D",
+      "text": "Examine the body monthly for changes",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-024-O5",
+      "letter": "E",
+      "text": "Wear protective clothing and a hat when in the sun",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "HR2-EXAM-1-SATA-024-O1",
+     "HR2-EXAM-1-SATA-024-O2",
+     "HR2-EXAM-1-SATA-024-O4",
+     "HR2-EXAM-1-SATA-024-O5"
+    ],
+    "rationale": "Skin cancer prevention includes avoiding peak sun hours, using sunscreen, wearing protective clothing, and performing monthly self exams to detect new or changing lesions. Tanning beds increase skin cancer risk and should be avoided entirely.",
+    "takeaway": "Every prevention tip reduces UV exposure or catches changes early; tanning beds do neither.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "99",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "99"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-SATA-025",
+    "type": "SATA",
+    "topic": "Integumentary & Wounds",
+    "stem": "Which measures help prevent the spread of MRSA in the community? (Select all that apply)",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-SATA-025-O1",
+      "letter": "A",
+      "text": "Frequent hand hygiene",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-025-O2",
+      "letter": "B",
+      "text": "Keeping infected areas covered",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-025-O3",
+      "letter": "C",
+      "text": "Sharing towels and razors",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-025-O4",
+      "letter": "D",
+      "text": "Washing linens and clothing regularly",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-025-O5",
+      "letter": "E",
+      "text": "Cleaning surfaces that may be contaminated",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "HR2-EXAM-1-SATA-025-O1",
+     "HR2-EXAM-1-SATA-025-O2",
+     "HR2-EXAM-1-SATA-025-O4",
+     "HR2-EXAM-1-SATA-025-O5"
+    ],
+    "rationale": "Preventing MRSA spread relies on hand hygiene, covering infected areas, washing linens and clothing, and cleaning contaminated surfaces. Sharing personal items such as towels and razors increases transmission risk and should be avoided.",
+    "takeaway": "Anything that limits contact with wound drainage or contaminated items helps prevent MRSA spread; sharing personal items increases risk.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "103",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "103"
+      }
+     ]
+    }
+   },
+   {
+    "id": "HR2-EXAM-1-SATA-026",
+    "type": "SATA",
+    "topic": "Integumentary & Wounds",
+    "stem": "Which findings are characteristic of a psoriatic plaque? (Select all that apply)",
+    "options": [
+     {
+      "id": "HR2-EXAM-1-SATA-026-O1",
+      "letter": "A",
+      "text": "Thick, reddened papules covered by silvery white scales",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-026-O2",
+      "letter": "B",
+      "text": "Sharply defined borders",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-026-O3",
+      "letter": "C",
+      "text": "Present unilaterally only",
+      "correct": false
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-026-O4",
+      "letter": "D",
+      "text": "Common on the scalp, elbows, knees, and sacrum",
+      "correct": true
+     },
+     {
+      "id": "HR2-EXAM-1-SATA-026-O5",
+      "letter": "E",
+      "text": "May be itchy, painful, or bleeding",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "HR2-EXAM-1-SATA-026-O1",
+     "HR2-EXAM-1-SATA-026-O2",
+     "HR2-EXAM-1-SATA-026-O4",
+     "HR2-EXAM-1-SATA-026-O5"
+    ],
+    "rationale": "Classic psoriatic plaques are thick and reddened with silvery white scale, sharply defined borders, bilateral distribution, and commonly found on the scalp, elbows, knees, and sacrum, and they may itch, hurt, or bleed. They present bilaterally rather than only on one side.",
+    "takeaway": "Psoriasis plaques tend to mirror each other on both sides of the body, not appear on just one side.",
+    "origin": {
+     "source": "pens/Health Restoration 2/HR 2 exam 1",
+     "sourceId": "108",
+     "mergedFrom": [
+      {
+       "source": "netlify-sites/Health Restoration 2/Exam 1 practice exam",
+       "sourceId": "108"
+      }
+     ]
+    }
+   }
+  ],
+  "bowtie": [],
+  "match": [],
+  "fill": [],
+  "numeric": []
+ },
+ "matching": {
+  "pairs": []
+ }
+}

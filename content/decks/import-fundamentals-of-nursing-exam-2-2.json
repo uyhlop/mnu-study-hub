@@ -1,0 +1,585 @@
+{
+  "year": 1,
+  "semester": "fall",
+  "course": "fundamentals",
+  "courseLabel": "Fundamentals of Nursing",
+  "subject": "Fundamentals of Nursing",
+  "title": "Exam 2 — Terms (Fundamentals)",
+  "sourceUrl": "https://codepen.io/Ray-Kosgei/pen/emJRNXJ",
+  "cards": [
+    {
+      "term": "Infectious Agent",
+      "definition": "The first link in the chain of infection. A pathogen, such as a bacterium, virus, fungus, or parasite, that is capable of causing disease.",
+      "category": "Infection Control",
+      "source": "author-original",
+      "tip": "Examples include Influenza virus, Staphylococcus aureus, and Candida albicans."
+    },
+    {
+      "term": "Reservoir",
+      "definition": "The second link in the chain of infection. The place where a pathogen lives, grows, and multiplies. Can be humans, animals, water, food, or contaminated surfaces.",
+      "category": "Infection Control",
+      "source": "author-original",
+      "tip": "A person with a cold is a reservoir for the rhinovirus."
+    },
+    {
+      "term": "Portal of Exit",
+      "definition": "The third link in the chain of infection. The path by which a pathogen leaves its reservoir. Examples include the respiratory tract (coughing, sneezing), GI tract (feces), and blood.",
+      "category": "Infection Control",
+      "source": "author-original",
+      "tip": "When you sneeze, you create a portal of exit for respiratory viruses."
+    },
+    {
+      "term": "Mode of Transmission",
+      "definition": "The fourth link in the chain of infection. How a pathogen travels from one reservoir to another. Main modes are contact (direct/indirect), droplet, and airborne.",
+      "category": "Infection Control",
+      "source": "author-original",
+      "tip": "Handshaking is direct contact transmission; a contaminated doorknob is indirect."
+    },
+    {
+      "term": "Portal of Entry",
+      "definition": "The fifth link in the chain of infection. The path by which a pathogen enters a new host. Often the same as the portal of exit (e.g., mucous membranes, non-intact skin).",
+      "category": "Infection Control",
+      "source": "author-original",
+      "tip": "An IV site or a surgical wound can be a portal of entry."
+    },
+    {
+      "term": "Susceptible Host",
+      "definition": "The final link in the chain of infection. A person who is at risk for developing an infection. Risk is increased by factors like old age, chronic illness, and immunosuppression.",
+      "category": "Infection Control",
+      "source": "author-original",
+      "tip": "A patient undergoing chemotherapy is a highly susceptible host."
+    },
+    {
+      "term": "Breaking the Chain of Infection",
+      "definition": "Interrupting the spread of a pathogen by targeting any of the six links. Interventions are specific to the link being broken.",
+      "category": "Infection Control",
+      "source": "author-original",
+      "tip": "Examples: Hand hygiene breaks 'Mode of Transmission'. Vaccinations affect the 'Susceptible Host'. Cleaning equipment targets the 'Reservoir'."
+    },
+    {
+      "term": "Incubation Period",
+      "definition": "The first stage of infection. It is the time interval between the initial invasion by the pathogen and the appearance of the first signs and symptoms.",
+      "category": "Infection Control",
+      "source": "author-original",
+      "tip": "During this stage, the person is often unaware they are sick but may be contagious."
+    },
+    {
+      "term": "Prodromal Stage",
+      "definition": "The second stage of infection. Characterized by the onset of non-specific signs and symptoms like malaise, low-grade fever, and fatigue. The person is most contagious during this stage.",
+      "category": "Infection Control",
+      "source": "author-original",
+      "tip": "This is the 'I feel like I'm coming down with something' stage."
+    },
+    {
+      "term": "Illness Stage",
+      "definition": "The third stage of infection. The patient manifests signs and symptoms specific to the type of infection. This is when the illness is most severe.",
+      "category": "Infection Control",
+      "source": "author-original",
+      "tip": "A sore throat and swollen lymph nodes are specific signs of a throat infection during the illness stage."
+    },
+    {
+      "term": "Convalescence",
+      "definition": "The final stage of infection. It is the recovery period, when the acute symptoms of the infection disappear and the body returns to a state of health.",
+      "category": "Infection Control",
+      "source": "author-original",
+      "tip": "The length of recovery varies depending on the severity of the infection and the host's general health."
+    },
+    {
+      "term": "Medical Asepsis (Clean Technique)",
+      "definition": "Practices and procedures to reduce the number of microorganisms and prevent their transfer. Examples include hand hygiene and using clean gloves.",
+      "category": "Infection Control",
+      "source": "author-original",
+      "tip": "Medical Asepsis = Reduce. Surgical Asepsis = Eliminate."
+    },
+    {
+      "term": "Surgical Asepsis (Sterile Technique)",
+      "definition": "Practices that eliminate all microorganisms, including spores, from an object or area. Used for surgery and invasive procedures like catheter insertion.",
+      "category": "Infection Control",
+      "source": "author-original",
+      "tip": "Think 'Sterile for Surgery'. Anything non-sterile that touches the field contaminates it."
+    },
+    {
+      "term": "Standard Precautions",
+      "definition": "The minimum infection prevention practices that apply to all patient care. Based on the principle that all blood, body fluids (except sweat), non-intact skin, and mucous membranes may contain infectious agents.",
+      "category": "Infection Control",
+      "source": "author-original",
+      "tip": "Use for EVERY patient, EVERY time. It's the 'standard' of care."
+    },
+    {
+      "term": "Contact Precautions",
+      "definition": "Used for infections spread by direct or indirect contact (e.g., MRSA, C. diff). Requires a private room, gown, and gloves for all interactions.",
+      "category": "Infection Control",
+      "source": "author-original",
+      "tip": "If you might 'contact' it, you need a gown and gloves."
+    },
+    {
+      "term": "Droplet Precautions",
+      "definition": "Used for infections spread by large droplets that travel 3-6 feet (e.g., influenza, pertussis). Requires a surgical mask when within 3 feet of the patient.",
+      "category": "Infection Control",
+      "source": "author-original",
+      "tip": "'Droplet' = 'Mask'. The droplets are too large to stay in the air for long."
+    },
+    {
+      "term": "Airborne Precautions",
+      "definition": "Used for infections spread by small droplets that remain in the air (e.g., TB, measles, varicella). Requires a negative-pressure room and an N95 respirator.",
+      "category": "Infection Control",
+      "source": "author-original",
+      "tip": "It's 'in the air,' so you need special air handling (negative pressure) and a special mask (N95)."
+    },
+    {
+      "term": "Healthcare-Associated Infections (HAIs)",
+      "definition": "Infections acquired during the course of receiving health care. Iatrogenic HAIs result from a procedure (like a catheter insertion). Endogenous HAIs are from the patient's own flora.",
+      "category": "Infection Control",
+      "source": "author-original",
+      "tip": "The most common HAIs are CAUTI, CLABSI, and SSI (Surgical Site Infection)."
+    },
+    {
+      "term": "Immune Defenses",
+      "definition": "Innate (native) immunity is the body's non-specific first line of defense (e.g., skin, inflammation). Adaptive (active) immunity is antigen-specific and provides long-term protection via antibodies (e.g., from vaccination or prior infection).",
+      "category": "Infection Control",
+      "source": "author-original",
+      "tip": "Innate is immediate but general. Adaptive is acquired and specific."
+    },
+    {
+      "term": "Latex Sensitivity",
+      "definition": "An allergic reaction to proteins in natural rubber latex. Reactions can range from contact dermatitis to life-threatening anaphylaxis. Requires use of latex-free supplies.",
+      "category": "Infection Control",
+      "source": "author-original",
+      "tip": "Always assess for latex allergy as part of admission and pre-procedure safety checks."
+    },
+    {
+      "term": "Dysuria",
+      "definition": "Painful or difficult urination, often described as a burning sensation. It is a classic symptom of a lower urinary tract infection (cystitis).",
+      "category": "Elimination",
+      "source": "author-original",
+      "tip": "Dys- means 'painful' or 'difficult,' and -uria refers to urine."
+    },
+    {
+      "term": "Oliguria",
+      "definition": "Scant or greatly diminished amount of urine output. Clinically defined as urine output less than 400 mL in 24 hours or less than 0.5 mL/kg/hr.",
+      "category": "Elimination",
+      "source": "author-original",
+      "tip": "Oligo- means 'few' or 'scant.' This is a critical finding that can indicate dehydration or kidney failure."
+    },
+    {
+      "term": "Diuresis",
+      "definition": "Increased or excessive production of urine. This can be a normal response to increased fluid intake or a therapeutic effect of diuretic medications.",
+      "category": "Elimination",
+      "source": "author-original",
+      "tip": "Diuretics are medications that cause diuresis to remove excess fluid from the body."
+    },
+    {
+      "term": "Polyuria",
+      "definition": "Excessive output of urine (voiding abnormally large amounts). Often associated with uncontrolled diabetes mellitus or diabetes insipidus.",
+      "category": "Elimination",
+      "source": "author-original",
+      "tip": "Poly- means 'many' or 'much.' The 'Three Ps' of diabetes are Polyuria, Polydipsia (thirst), and Polyphagia (hunger)."
+    },
+    {
+      "term": "Urgency",
+      "definition": "A strong, sudden feeling of needing to urinate immediately. It is a key symptom of urge incontinence and UTIs.",
+      "category": "Elimination",
+      "source": "author-original",
+      "tip": "The bladder muscle contracts involuntarily, giving the patient very little warning time to get to the toilet."
+    },
+    {
+      "term": "Anuria",
+      "definition": "The absence of urine production, clinically defined as urine output of less than 100 mL in 24 hours. This indicates kidney failure or a complete obstruction and is a medical emergency.",
+      "category": "Elimination",
+      "source": "author-original",
+      "tip": "An- means 'without.' Anuria is a sign of severe kidney shutdown."
+    },
+    {
+      "term": "Kegel Exercises",
+      "definition": "Repetitive contractions of the pelvic floor muscles to strengthen them. These exercises are the first-line treatment for stress incontinence.",
+      "category": "Elimination",
+      "source": "author-original",
+      "tip": "To identify the muscles, try to stop the flow of urine midstream. That's the muscle to contract."
+    },
+    {
+      "term": "Residual Urine",
+      "definition": "The volume of urine remaining in the bladder after a normal void. A post-void residual (PVR) of over 100-200 mL is abnormal and indicates urinary retention.",
+      "category": "Elimination",
+      "source": "author-original",
+      "tip": "A bladder scanner is a non-invasive ultrasound used to measure PVR at the bedside."
+    },
+    {
+      "term": "Hematuria",
+      "definition": "The presence of blood in the urine. It can be gross (visible to the naked eye) or microscopic. It is a symptom of many conditions, including UTIs, kidney stones, and cancer.",
+      "category": "Elimination",
+      "source": "author-original",
+      "tip": "Hema- refers to blood. The urine may appear pink, red, or cola-colored."
+    },
+    {
+      "term": "Nocturia",
+      "definition": "Waking up from sleep one or more times to void. While common in older adults, it can also be a symptom of conditions like heart failure or BPH.",
+      "category": "Elimination",
+      "source": "author-original",
+      "tip": "Noct- refers to night. Limiting fluids before bedtime can help manage this."
+    },
+    {
+      "term": "Micturition",
+      "definition": "The process of emptying the bladder. It is a complex reflex involving the brain, spinal cord, and bladder muscles. The urge to void typically occurs when the bladder contains 150-300 mL of urine.",
+      "category": "Elimination",
+      "source": "author-original",
+      "tip": "This process involves both voluntary control (external sphincter) and involuntary control (detrusor muscle)."
+    },
+    {
+      "term": "Urinary Retention",
+      "definition": "The inability to partially or completely empty the bladder, leading to bladder distention. Post-void residual (PVR) is used to diagnose this condition.",
+      "category": "Elimination",
+      "source": "author-original",
+      "tip": "Common causes include anesthesia, urethral obstruction (like an enlarged prostate), and certain medications."
+    },
+    {
+      "term": "CAUTI",
+      "definition": "Catheter-Associated Urinary Tract Infection. This is the most common type of HAI and is largely preventable by following evidence-based guidelines.",
+      "category": "Elimination",
+      "source": "author-original",
+      "tip": "Key prevention includes sterile insertion, maintaining a closed system, and removing the catheter as soon as it is no longer medically necessary."
+    },
+    {
+      "term": "Specific Gravity of Urine",
+      "definition": "A measurement of the concentration of particles in urine, which reflects the kidney's ability to concentrate urine. Normal range is 1.015-1.025. High values indicate dehydration; low values indicate overhydration or kidney disease.",
+      "category": "Elimination",
+      "source": "author-original",
+      "tip": "Think of it like syrup vs. water. Concentrated urine is heavier and has a higher specific gravity."
+    },
+    {
+      "term": "Stress Incontinence",
+      "definition": "Involuntary loss of small amounts of urine associated with increased intra-abdominal pressure from activities like coughing, sneezing, or lifting. It is most often caused by weakened pelvic floor muscles.",
+      "category": "Elimination",
+      "source": "author-original",
+      "tip": "Physical 'stress' on the abdomen causes leakage. Kegel exercises are the first-line treatment to strengthen pelvic muscles."
+    },
+    {
+      "term": "Urge Incontinence",
+      "definition": "Involuntary leakage of urine accompanied by or immediately preceded by a strong, sudden urge to void (also known as overactive bladder). The bladder muscle contracts when it shouldn't.",
+      "category": "Elimination",
+      "source": "author-original",
+      "tip": "The bladder 'urges' you to go, and you can't wait. Often managed with bladder training and avoiding bladder irritants like caffeine."
+    },
+    {
+      "term": "Functional Incontinence",
+      "definition": "Urine loss caused by factors outside the urinary tract that prevent the person from reaching the toilet in time. The urinary system itself functions properly.",
+      "category": "Elimination",
+      "source": "author-original",
+      "tip": "Common causes include mobility issues (arthritis), cognitive impairment (dementia), or environmental barriers."
+    },
+    {
+      "term": "Clean-Catch Midstream Specimen",
+      "definition": "A method of collecting a urine sample for culture that minimizes contamination from the external genitalia. The patient cleanses the area, starts voiding, and then collects the 'midstream' portion of the urine.",
+      "category": "Elimination",
+      "source": "author-original",
+      "tip": "This technique is crucial to ensure that any bacteria found in the culture are from the bladder, not the skin."
+    },
+    {
+      "term": "Positive Urinalysis for UTI",
+      "definition": "Key findings on a urine dipstick that suggest a bacterial infection. These include the presence of an enzyme released by white blood cells (pyuria) and byproducts formed when bacteria reduce urinary nitrates.",
+      "category": "Elimination",
+      "source": "author-original",
+      "tip": "The two main findings are positive Leukocyte Esterase and Nitrites. Their combined presence is highly specific for a UTI."
+    },
+    {
+      "term": "Pyelonephritis",
+      "definition": "An infection and inflammation of the kidneys (upper urinary tract). It is a more serious condition than a lower UTI (cystitis) and presents with systemic symptoms like high fever, chills, and costovertebral angle (flank) pain.",
+      "category": "Elimination",
+      "source": "author-original",
+      "tip": "Flank pain + Fever + UTI symptoms = Suspect pyelonephritis. This requires prompt antibiotic treatment to prevent kidney damage."
+    },
+    {
+      "term": "Bristol Stool Chart",
+      "definition": "A 7-point diagnostic scale used to classify the form of human feces based on consistency. It is an objective tool for assessing constipation and diarrhea.",
+      "category": "Elimination",
+      "source": "author-original",
+      "tip": "Type 1-2 indicates constipation, Types 3-4 are considered ideal, and Types 5-7 suggest diarrhea."
+    },
+    {
+      "term": "Fecal Impaction",
+      "definition": "A large, hard mass of stool that becomes stuck in the rectum or colon and cannot be expelled. A cardinal sign is the seepage of continuous liquid stool (overflow diarrhea) around the blockage.",
+      "category": "Elimination",
+      "source": "author-original",
+      "tip": "Don't be fooled by liquid stool in an immobile, constipated patient—it could be an impaction! Digital removal may be necessary."
+    },
+    {
+      "term": "Ileostomy",
+      "definition": "A surgical opening created in the ileum (the final section of the small intestine). The output (effluent) is liquid, continuous, and contains digestive enzymes that are very corrosive to the skin.",
+      "category": "Elimination",
+      "source": "author-original",
+      "tip": "Ileostomy = Liquid. Patients are at high risk for dehydration, electrolyte imbalance, and peristomal skin breakdown."
+    },
+    {
+      "term": "Colostomy",
+      "definition": "A surgical opening in the colon (large intestine). The consistency of the stool depends on the location of the stoma. The further down the colon the stoma is, the more formed the stool will be.",
+      "category": "Elimination",
+      "source": "author-original",
+      "tip": "Location determines consistency: Ascending = liquid, Transverse = soft/mushy, Descending/Sigmoid = formed."
+    },
+    {
+      "term": "Normal Stoma Appearance",
+      "definition": "A healthy stoma should be moist and beefy-red or pink in color, indicating good blood supply. A stoma that is pale, dusky, purple, or black is a sign of ischemia and is a medical emergency requiring immediate notification of the surgeon.",
+      "category": "Elimination",
+      "source": "author-original",
+      "tip": "Think 'red is rosy.' Any other color is a reason to worry and report immediately."
+    },
+    {
+      "term": "Enema Positioning",
+      "definition": "The patient should be placed in the left lateral Sims' position (lying on the left side with the right knee flexed). This allows the enema solution to flow by gravity along the natural curve of the sigmoid colon.",
+      "category": "Elimination",
+      "source": "author-original",
+      "tip": "Left side is the best side for an enema. Remember to raise the bag no more than 12-18 inches above the anus."
+    },
+    {
+      "term": "C. difficile Infection",
+      "definition": "An opportunistic bacterial infection that causes severe diarrhea, often after a course of antibiotics disrupts the normal gut flora. It is highly contagious and requires contact precautions.",
+      "category": "Elimination",
+      "source": "author-original",
+      "tip": "Vigorous handwashing with soap and water is required because alcohol-based sanitizers do not kill C. difficile spores."
+    },
+    {
+      "term": "Stool Color: White/Clay",
+      "definition": "An acholic (pale) stool color indicates an absence of bile. This suggests a biliary obstruction, which prevents bile from entering the intestine. It can be caused by liver disease or a blocked bile duct.",
+      "category": "Elimination",
+      "source": "author-original",
+      "tip": "Think 'no bile, stool is pale.'"
+    },
+    {
+      "term": "Stool Color: Black/Tarry (Melena)",
+      "definition": "Indicates bleeding in the upper GI tract (e.g., from a stomach ulcer). The black, sticky, foul-smelling appearance is due to the digestion of blood as it passes through the intestines. This is distinct from the hard, black stool caused by iron supplements.",
+      "category": "Elimination",
+      "source": "author-original",
+      "tip": "Melena is a sign of a slow, upper GI bleed. Bright red blood (hematochezia) indicates a lower GI bleed."
+    },
+    {
+      "term": "Stool with Fat (Steatorrhea)",
+      "definition": "Pale, bulky, frothy, foul-smelling stool that often floats on water. It is a sign of fat malabsorption, which can be caused by conditions that affect the pancreas (like pancreatitis) or small intestine (like celiac disease).",
+      "category": "Elimination",
+      "source": "author-original",
+      "tip": "Steato- means 'fat' and -rrhea means 'flow.'"
+    },
+    {
+      "term": "Stool with Mucus",
+      "definition": "The passage of large amounts of visible, stringy mucus in the stool is abnormal. It can indicate an inflammatory condition of the intestines, such as Crohn's disease, ulcerative colitis, or a severe infection.",
+      "category": "Elimination",
+      "source": "author-original",
+      "tip": "Small, unnoticeable amounts of mucus are normal as it lubricates the colon, but if you can see it easily, it's a sign to investigate."
+    },
+    {
+      "term": "Dysphagia",
+      "definition": "The medical term for difficulty swallowing. It can lead to malnutrition, dehydration, and aspiration pneumonia, making it a serious patient safety concern.",
+      "category": "Nutrition",
+      "source": "author-original",
+      "tip": "Signs include coughing while eating, a gurgly/wet voice after swallowing, and pocketing food in the cheeks."
+    },
+    {
+      "term": "Aspiration Precautions",
+      "definition": "A set of nursing interventions to reduce the risk of food or fluid entering the lungs. Key actions include high-Fowler's positioning, using prescribed thickened liquids, and instructing the patient in the 'chin tuck' maneuver.",
+      "category": "Nutrition",
+      "source": "author-original",
+      "tip": "The goal is to protect the airway. HOB up, chin down, liquids thick. Suction should always be available at the bedside."
+    },
+    {
+      "term": "NG Tube Placement Verification",
+      "definition": "The method used to ensure a feeding tube is correctly positioned in the stomach. X-ray is the only definitive method to confirm initial placement. For subsequent checks, testing the pH of aspirated contents is the most reliable bedside method (gastric pH should be ≤ 5.5).",
+      "category": "Nutrition",
+      "source": "author-original",
+      "tip": "X-ray to start, pH to stay. The 'whoosh test' (auscultating air) is no longer considered a reliable practice."
+    },
+    {
+      "term": "Gastric Residual Volume (GRV)",
+      "definition": "The volume of fluid aspirated from the stomach to assess tolerance of enteral feeding. High GRVs (e.g., >500 mL) may indicate delayed gastric emptying and an increased risk for aspiration.",
+      "category": "Nutrition",
+      "source": "author-original",
+      "tip": "Always return the aspirated residual to the stomach unless the amount is excessive per facility policy to prevent electrolyte loss."
+    },
+    {
+      "term": "Therapeutic Diets",
+      "definition": "Diets modified to manage a patient's illness or condition. Examples include Clear Liquid (post-op), Full Liquid (adds dairy), Pureed (for dysphagia), and Mechanical Soft (for chewing difficulty).",
+      "category": "Nutrition",
+      "source": "author-original",
+      "tip": "Diets are typically advanced in stages as a patient's condition improves: NPO → Clear → Full → Soft → Regular."
+    },
+    {
+      "term": "NG Tube Decompression",
+      "definition": "The process of removing gas and fluid from the stomach to relieve abdominal distention, nausea, and vomiting. It is commonly used for patients with a bowel obstruction or paralytic ileus.",
+      "category": "Nutrition",
+      "source": "author-original",
+      "tip": "A large-bore Salem Sump tube is typically used for decompression, connected to low intermittent suction."
+    },
+    {
+      "term": "Salem Sump Pigtail",
+      "definition": "The blue air vent on a double-lumen Salem Sump NG tube. This vent allows for a continuous flow of air into the stomach, preventing the tube from adhering to the gastric mucosa and causing damage.",
+      "category": "Nutrition",
+      "source": "author-original",
+      "tip": "Never clamp, plug, or instill anything into the blue pigtail. It must remain open to the air and positioned above the level of the patient's stomach."
+    },
+    {
+      "term": "Obturator",
+      "definition": "The guide used during the insertion of a tracheostomy tube. It has a smooth, rounded tip to prevent scraping of the tracheal lining. It is removed immediately after the outer cannula is in place.",
+      "category": "Oxygenation",
+      "source": "author-original",
+      "tip": "The obturator must be kept at the patient's bedside, easily accessible in case of accidental decannulation for emergency reinsertion."
+    },
+    {
+      "term": "Tracheostomy Suctioning",
+      "definition": "A sterile procedure to remove secretions from the lower airway. It is only done when indicated (PRN), limited to 10-15 seconds per pass, and requires hyperoxygenation before and after to prevent hypoxia.",
+      "category": "Oxygenation",
+      "source": "author-original",
+      "tip": "Suction is only applied intermittently while withdrawing the catheter, never while inserting it. Get in and get out quickly."
+    },
+    {
+      "term": "Tracheostomy Tie Change",
+      "definition": "A critical safety procedure to prevent skin breakdown and infection. The new ties must be securely in place before the old ties are removed to prevent accidental decannulation (the tube falling out).",
+      "category": "Oxygenation",
+      "source": "author-original",
+      "tip": "This is often performed as a two-person job for safety. Ensure one to two fingers can fit under the new ties."
+    },
+    {
+      "term": "Tracheostomy Cuff",
+      "definition": "An inflatable balloon at the distal end of a trach tube that seals the airway. It is used for patients on a ventilator or at high risk for aspiration. Cuff pressure must be monitored regularly (usually 20-30 cm H2O) to prevent tracheal tissue necrosis.",
+      "category": "Oxygenation",
+      "source": "author-original",
+      "tip": "The small pilot balloon on the outside of the tube indicates if the internal cuff is inflated or deflated."
+    },
+    {
+      "term": "Primary Intention",
+      "definition": "Wound healing that occurs when the edges are clean, straight, and surgically approximated (e.g., with sutures or staples). Healing is rapid with minimal granulation tissue and scarring.",
+      "category": "Wound Care",
+      "source": "author-original",
+      "tip": "Think 'P' for 'Perfect' or 'Precise' edges."
+    },
+    {
+      "term": "Secondary Intention",
+      "definition": "Wound healing that occurs in wounds with significant tissue loss and wide, unapproximated edges (e.g., a pressure injury). The wound heals from the bottom up by filling with granulation tissue.",
+      "category": "Wound Care",
+      "source": "author-original",
+      "tip": "Think 'S' for 'Scar' or 'Separated' edges. This process is slower and results in a larger scar."
+    },
+    {
+      "term": "Dehiscence",
+      "definition": "The partial or total separation of previously approximated wound layers, often in an abdominal surgical wound. It may be preceded by a patient reporting a 'pop' or 'giving way' sensation.",
+      "category": "Wound Care",
+      "source": "author-original",
+      "tip": "If this occurs, cover the wound with a sterile dressing and notify the provider. It is a serious complication."
+    },
+    {
+      "term": "Evisceration",
+      "definition": "The total separation of wound layers with protrusion of visceral organs through the opening. This is a surgical emergency that requires immediate intervention.",
+      "category": "Wound Care",
+      "source": "author-original",
+      "tip": "Evisceration = Emergency! Cover the protruding organs with sterile towels soaked in sterile saline and prepare the patient for surgery."
+    },
+    {
+      "term": "Braden Scale",
+      "definition": "A standardized tool used to assess a patient's risk for developing a pressure injury. It evaluates six factors: sensory perception, moisture, activity, mobility, nutrition, and friction/shear.",
+      "category": "Wound Care",
+      "source": "author-original",
+      "tip": "A lower score on the Braden scale indicates a higher risk for skin breakdown. Interventions should be based on the score."
+    },
+    {
+      "term": "Stage 1 Pressure Injury",
+      "definition": "Intact skin with a localized area of non-blanchable erythema (redness). The area may be painful, firm, soft, warmer, or cooler compared to adjacent tissue.",
+      "category": "Wound Care",
+      "source": "author-original",
+      "tip": "The key is 'non-blanchable' - when you press it, it stays red."
+    },
+    {
+      "term": "Stage 2 Pressure Injury",
+      "definition": "Partial-thickness loss of skin with exposed dermis. The wound bed is pink or red, moist, and may present as an intact or ruptured serum-filled blister.",
+      "category": "Wound Care",
+      "source": "author-original",
+      "tip": "Looks like a shallow open sore or a blister. No fat or deeper tissues are visible."
+    },
+    {
+      "term": "Stage 3 Pressure Injury",
+      "definition": "Full-thickness loss of skin, in which adipose (fat) is visible in the ulcer. Granulation tissue and epibole (rolled wound edges) are often present. Slough and/or eschar may be visible.",
+      "category": "Wound Care",
+      "source": "author-original",
+      "tip": "You can see the fatty tissue, but not muscle, tendon, or bone."
+    },
+    {
+      "term": "Stage 4 Pressure Injury",
+      "definition": "Full-thickness skin and tissue loss with exposed or directly palpable fascia, muscle, tendon, ligament, cartilage or bone in the ulcer. Slough, eschar, epibole, undermining, and tunneling often occur.",
+      "category": "Wound Care",
+      "source": "author-original",
+      "tip": "The deepest stage, where you can see down to muscle or bone. High risk for osteomyelitis."
+    },
+    {
+      "term": "Unstageable Pressure Injury",
+      "definition": "Full-thickness tissue loss in which the base of the ulcer is completely obscured by slough (yellow, tan, stringy tissue) and/or eschar (black, brown, leathery necrotic tissue). The true depth cannot be determined until the base is exposed.",
+      "category": "Wound Care",
+      "source": "author-original",
+      "tip": "If you can't see the bottom, you can't stage it. The eschar or slough must be debrided to stage accurately."
+    },
+    {
+      "term": "Deep Tissue Pressure Injury (DTPI)",
+      "definition": "A persistent, non-blanchable deep red, maroon, or purple discoloration of intact or non-intact skin, or a blood-filled blister. The damage is in the underlying soft tissue from intense or prolonged pressure.",
+      "category": "Wound Care",
+      "source": "author-original",
+      "tip": "Looks like a deep bruise that doesn't blanch. The skin may be intact, but the tissue underneath is damaged."
+    },
+    {
+      "term": "Serous Drainage",
+      "definition": "Exudate that is clear, watery, and composed primarily of plasma. Considered a normal part of the healing process in early stages.",
+      "category": "Wound Care",
+      "source": "author-original",
+      "tip": "Think 'serum' - it's the clear/yellowish fluid part of blood."
+    },
+    {
+      "term": "Sanguineous Drainage",
+      "definition": "Exudate that is fresh, bright red bleeding. It indicates active bleeding and is common immediately after trauma or surgery.",
+      "category": "Wound Care",
+      "source": "author-original",
+      "tip": "Sanguis is Latin for 'blood'. Seeing this in large amounts or after the initial period is a concern."
+    },
+    {
+      "term": "Serosanguineous Drainage",
+      "definition": "A thin, watery exudate that is a pale pink or reddish color, representing a mixture of clear and bloody fluids. Common in early stages of wound healing.",
+      "category": "Wound Care",
+      "source": "author-original",
+      "tip": "A mix of serous and sanguineous. It's thinner than blood but not completely clear."
+    },
+    {
+      "term": "Purulent Drainage",
+      "definition": "Thick, opaque exudate that is yellow, green, tan, or brown. It has a foul odor and is a definitive sign of wound infection.",
+      "category": "Wound Care",
+      "source": "author-original",
+      "tip": "Purulent = Pus. This always indicates an infection that needs to be addressed."
+    },
+    {
+      "term": "RYB Wound Care",
+      "definition": "A simple, color-based guide for wound management: Red (granulation tissue) indicates healing and should be protected. Yellow (slough) indicates non-viable tissue that needs to be cleaned/removed. Black (eschar) indicates necrotic tissue that requires debridement.",
+      "category": "Wound Care",
+      "source": "author-original",
+      "tip": "Match your intervention to the color of the wound bed to promote healing."
+    },
+    {
+      "term": "Hydrocolloid Dressing",
+      "definition": "An occlusive, adhesive dressing made of gel-forming agents. It absorbs light to moderate exudate and maintains a moist wound environment to promote autolytic debridement. Used for non-infected Stage 2 or 3 pressure injuries.",
+      "category": "Wound Care",
+      "source": "author-original",
+      "tip": "Hydrocolloids are designed to stay in place for 3-5 days and should not be removed daily."
+    },
+    {
+      "term": "Legal Documentation",
+      "definition": "A confidential, permanent record of a patient's health status and the care provided. It serves as a tool for communication, legal accountability, and quality improvement.",
+      "category": "Documentation",
+      "source": "author-original",
+      "tip": "The guiding principle is: 'If it wasn't documented, it wasn't done.' Your documentation is your best defense."
+    },
+    {
+      "term": "FACT Principle",
+      "definition": "A guideline for quality documentation, stating that entries should be Factual (objective data), Accurate (correct information), Complete (contains all relevant data), and Timely (documented as soon as possible after care is given).",
+      "category": "Documentation",
+      "source": "author-original",
+      "tip": "Avoid using vague terms like 'good' or 'normal.' Instead, describe exactly what you observed."
+    },
+    {
+      "term": "HIPAA",
+      "definition": "Health Insurance Portability and Accountability Act. A federal law that establishes national standards to protect sensitive patient health information from being disclosed without the patient's consent or knowledge.",
+      "category": "Documentation",
+      "source": "author-original",
+      "tip": "This includes not discussing patients in public areas, not sharing your password, and only accessing the records of patients you are directly caring for."
+    }
+  ]
+}

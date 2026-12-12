@@ -1,0 +1,313 @@
+{
+  "year": 2,
+  "semester": "spring",
+  "course": "leadership",
+  "courseLabel": "Leadership & Management",
+  "examId": "leadership-exam",
+  "examName": "Delegation & Communication & Quality",
+  "subject": "Leadership & Management",
+  "examDate": "",
+  "targetQuestions": 100,
+  "questions": [
+    {
+      "id": "LEAD-001",
+      "category": "Delegation",
+      "difficulty": "easy",
+      "stem": "Which task is appropriate to delegate to unlicensed assistive personnel (UAP)?",
+      "options": [
+        "Measuring vital signs on a stable patient",
+        "Administering oral medications",
+        "Developing a nursing care plan",
+        "Assessing a postoperative patient"
+      ],
+      "correctIndex": 0,
+      "rationale": "==UAP can perform tasks within their scope such as measuring vital signs on stable patients, bathing, and ambulation.== They cannot perform assessments, medication administration, or care planning.",
+      "source": "author-original"
+    },
+    {
+      "id": "LEAD-002",
+      "category": "Delegation",
+      "difficulty": "medium",
+      "stem": "A nurse delegates a task to a UAP. Which responsibility remains with the nurse?",
+      "options": [
+        "The nurse retains accountability for the overall care",
+        "The charge nurse takes over responsibility",
+        "The UAP is fully responsible for the outcome",
+        "The task is no longer the nurse's concern"
+      ],
+      "correctIndex": 0,
+      "rationale": "==The delegating nurse retains accountability for the overall care and outcomes.== The UAP is responsible for performing the task correctly, but the nurse is accountable.",
+      "source": "author-original"
+    },
+    {
+      "id": "LEAD-003",
+      "category": "Communication",
+      "difficulty": "easy",
+      "stem": "Which component of SBAR includes the nurse's recommendation for action?",
+      "options": [
+        "Situation",
+        "Background",
+        "Assessment",
+        "Recommendation"
+      ],
+      "correctIndex": 3,
+      "rationale": "==SBAR = Situation, Background, Assessment, Recommendation.== The Recommendation component includes what the nurse thinks should be done.",
+      "source": "author-original"
+    },
+    {
+      "id": "LEAD-004",
+      "category": "Quality",
+      "difficulty": "medium",
+      "stem": "A patient receives the wrong medication but suffers no harm. Which process should be initiated?",
+      "options": [
+        "Criminal investigation",
+        "Root cause analysis",
+        "Incident report and root cause analysis",
+        "Peer review"
+      ],
+      "correctIndex": 2,
+      "rationale": "==A near-miss or adverse event requires an incident report and may trigger a root cause analysis to identify system failures and prevent recurrence.==",
+      "source": "author-original"
+    },
+    {
+      "id": "LEAD-005",
+      "category": "Culture",
+      "difficulty": "medium",
+      "stem": "A nurse makes a medication error due to a confusingly similar drug label. Which response is most consistent with a just culture?",
+      "options": [
+        "Investigate the system and implement label changes",
+        "Ignore the error since the patient was unharmed",
+        "Terminate the nurse immediately",
+        "Blame the nurse for not being careful"
+      ],
+      "correctIndex": 0,
+      "rationale": "==Just culture focuses on system improvements rather than blame.== Confusing labels are a system problem that requires process change.",
+      "source": "author-original"
+    },
+    {
+      "id": "LEAD-006",
+      "category": "Leadership",
+      "difficulty": "medium",
+      "stem": "Which leadership style focuses on inspiring and motivating staff to exceed expectations?",
+      "options": [
+        "Transformational",
+        "Autocratic",
+        "Laissez-faire",
+        "Transactional"
+      ],
+      "correctIndex": 0,
+      "rationale": "==Transformational leadership inspires and motivates followers toward a shared vision.== Autocratic is directive. Laissez-faire is hands-off. Transactional focuses on rewards and consequences.",
+      "source": "author-original"
+    },
+    {
+      "id": "LEAD-007",
+      "category": "Management",
+      "difficulty": "medium",
+      "stem": "Which task is a primary responsibility of a charge nurse?",
+      "options": [
+        "Coordinate patient flow and staffing for the shift",
+        "Set organizational strategic goals",
+        "Perform all patient assessments",
+        "Hire and fire staff"
+      ],
+      "correctIndex": 0,
+      "rationale": "==Charge nurses coordinate patient flow, assign staff, manage resources, and ensure quality and safety during their shift.==",
+      "source": "author-original"
+    },
+    {
+      "id": "LEAD-008",
+      "category": "Assessment",
+      "difficulty": "easy",
+      "stem": "Which statement best describes a nursing diagnosis?",
+      "options": [
+        "A laboratory finding",
+        "A surgical procedure",
+        "A patient response to illness that nurses can treat independently",
+        "A medical disease identified by a physician"
+      ],
+      "correctIndex": 2,
+      "rationale": "==A nursing diagnosis describes a patient's response to illness that nurses can treat independently, such as impaired mobility or risk for falls.==",
+      "source": "author-original"
+    },
+    {
+      "id": "LEAD-009",
+      "category": "Documentation",
+      "difficulty": "medium",
+      "stem": "A nurse discovers a documentation error in a patient's medical record. Which action is correct?",
+      "options": [
+        "White out the error and rewrite",
+        "Ignore the error if it is minor",
+        "Draw a single line through the error, write 'error,' initial, and date",
+        "Tear out the page and rewrite"
+      ],
+      "correctIndex": 2,
+      "rationale": "==Documentation errors should be corrected with a single line through the error, the word 'error,' and the nurse's initials and date.== Never white out or remove pages.",
+      "source": "author-original"
+    },
+    {
+      "id": "LEAD-010",
+      "category": "Regulation",
+      "difficulty": "easy",
+      "stem": "Which document defines the legal scope of nursing practice in each state?",
+      "options": [
+        "ANA Code of Ethics",
+        "Hospital policy manual",
+        "Nurse Practice Act",
+        "Joint Commission standards"
+      ],
+      "correctIndex": 2,
+      "rationale": "==The Nurse Practice Act is state law that defines the scope of nursing practice, licensure requirements, and disciplinary actions.==",
+      "source": "author-original"
+    },
+    {
+      "id": "LEAD-011",
+      "category": "Staffing",
+      "difficulty": "medium",
+      "stem": "Which staffing method matches nurse-to-patient ratios based on patient severity and care needs?",
+      "options": [
+        "Acuity-based staffing",
+        "Census-based staffing",
+        "Seniority-based staffing",
+        "Budget-based staffing"
+      ],
+      "correctIndex": 0,
+      "rationale": "==Acuity-based staffing matches nurse staffing to patient severity and care needs.== Census-based staffing uses raw patient numbers and may not reflect workload.",
+      "source": "author-original"
+    },
+    {
+      "id": "LEAD-012",
+      "category": "Safety",
+      "difficulty": "medium",
+      "stem": "Which action is most effective in reducing medication errors?",
+      "options": [
+        "Increasing nurse workload",
+        "Reducing documentation requirements",
+        "Implementing barcode medication administration",
+        "Punishing nurses who make errors"
+      ],
+      "correctIndex": 2,
+      "rationale": "==Barcode medication administration (BCMA) is a system-level intervention that reduces medication errors by verifying the right patient, drug, dose, route, and time.==",
+      "source": "author-original"
+    },
+    {
+      "id": "LEAD-013",
+      "category": "Professional Development",
+      "difficulty": "medium",
+      "stem": "Which is the primary purpose of continuing education for nurses?",
+      "options": [
+        "To increase salary",
+        "To maintain licensure only",
+        "To avoid disciplinary action",
+        "To improve knowledge, skills, and patient outcomes"
+      ],
+      "correctIndex": 3,
+      "rationale": "==Continuing education improves nursing knowledge, skills, and patient outcomes.== While it may be required for licensure, the primary purpose is professional growth.",
+      "source": "author-original"
+    },
+    {
+      "id": "LEAD-014",
+      "category": "Management",
+      "difficulty": "medium",
+      "stem": "Which model gives nurses control over their practice and decision-making about patient care?",
+      "options": [
+        "Bureaucratic model",
+        "Shared governance",
+        "Hierarchical model",
+        "Autocratic model"
+      ],
+      "correctIndex": 1,
+      "rationale": "==Shared governance is a model that gives nurses control over their practice, including decision-making about patient care, policies, and professional development.==",
+      "source": "author-original"
+    },
+    {
+      "id": "LEAD-015",
+      "category": "Delegation",
+      "difficulty": "hard",
+      "stem": "A nurse has 6 patients and is behind on medication administration. Which task is most appropriate to delegate to an LPN?",
+      "options": [
+        "IV push medications",
+        "Patient education on discharge",
+        "Initial admission assessment",
+        "Medication administration for stable patients"
+      ],
+      "correctIndex": 3,
+      "rationale": "==An LPN can administer medications to stable patients within their scope of practice.== They cannot perform initial assessments, IV push medications, or discharge education.",
+      "source": "author-original"
+    },
+    {
+      "id": "LEAD-016",
+      "category": "Communication",
+      "difficulty": "medium",
+      "stem": "A nurse calls a provider about a change in patient condition using SBAR. Which component includes the vital signs and assessment findings?",
+      "options": [
+        "Situation",
+        "Background",
+        "Recommendation",
+        "Assessment"
+      ],
+      "correctIndex": 3,
+      "rationale": "==The Assessment component of SBAR includes the nurse's clinical assessment, vital signs, and current status.==",
+      "source": "author-original"
+    },
+    {
+      "id": "LEAD-017",
+      "category": "Quality",
+      "difficulty": "medium",
+      "stem": "Which quality improvement tool is used to identify the most frequent causes of a problem?",
+      "options": [
+        "Pareto chart",
+        "Run chart",
+        "Fishbone diagram",
+        "Flowchart"
+      ],
+      "correctIndex": 0,
+      "rationale": "==A Pareto chart displays causes in descending order of frequency, following the 80/20 rule.== It helps teams focus on the vital few causes.",
+      "source": "author-original"
+    },
+    {
+      "id": "LEAD-018",
+      "category": "Safety",
+      "difficulty": "medium",
+      "stem": "Which action is the nurse's priority after discovering a medication error?",
+      "options": [
+        "Document the error in the patient's chart with blame language",
+        "Complete the incident report first",
+        "Assess the patient and implement appropriate interventions",
+        "Notify the charge nurse only"
+      ],
+      "correctIndex": 2,
+      "rationale": "Patient safety is the priority. ==The nurse must first assess the patient, implement interventions, then notify the provider, and complete the incident report.==",
+      "source": "author-original"
+    },
+    {
+      "id": "LEAD-019",
+      "category": "Finance",
+      "difficulty": "medium",
+      "stem": "Which factor has the greatest impact on a nursing unit budget?",
+      "options": [
+        "Education costs",
+        "Equipment purchases",
+        "Supply costs",
+        "Staffing and salaries"
+      ],
+      "correctIndex": 3,
+      "rationale": "==Staffing and salaries typically account for 50-60% of a nursing unit budget.== FTE management and overtime control have the greatest impact.",
+      "source": "author-original"
+    },
+    {
+      "id": "LEAD-020",
+      "category": "Leadership",
+      "difficulty": "medium",
+      "stem": "Which characteristic is most important for emotional intelligence in nursing leadership?",
+      "options": [
+        "Authoritative demeanor",
+        "Self-awareness and empathy",
+        "High IQ",
+        "Technical expertise"
+      ],
+      "correctIndex": 1,
+      "rationale": "==Emotional intelligence includes self-awareness, self-regulation, motivation, empathy, and social skills.== It is critical for effective leadership and team dynamics.",
+      "source": "author-original"
+    }
+  ]
+}

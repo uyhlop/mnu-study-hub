@@ -1,0 +1,1898 @@
+{
+  "examId": "import-pharm-exam-5-practice",
+  "examName": "Exam 5 — NEXT-GEN ATI Clinical Practice (Pharmacology)",
+  "year": 1,
+  "semester": "fall",
+  "course": "pharmacology",
+  "courseLabel": "Pharmacology",
+  "subject": "Pharmacology",
+  "sourceUrl": "https://codepen.io/Ray-Kosgei/pen/yyaxxNo",
+  "targetQuestions": 110,
+  "questions": [
+    {
+      "id": "pharm-exam-5-practice-q1",
+      "category": "Diabetes",
+      "difficulty": "medium",
+      "rationale": "All cues actively confirm hypoglycemia. NPH peaks at 4-12 hours, meaning the 1300 timeframe is the exact window of highest danger. Key takeaway: Hypoglycemia = BG < 70 + Adrenergic (shaking) & Neuroglycopenic (confusion) symptoms.",
+      "source": "author-original",
+      "type": "sata",
+      "stem": "NEXT-GEN ATI - Cue Interpretation: A patient with Type 1 DM received NPH insulin at 0800. At 1300, the patient reports shakiness, sweating, and confusion. Blood glucose is 58 mg/dL. The last meal was a light breakfast at 0730. For each cue, select whether it supports hypoglycemia (H) or is unrelated (U). SELECT the cues that support the finding indicated in the rationale.",
+      "options": [
+        "A. Blood glucose of 58 mg/dL",
+        "B. Shakiness and diaphoresis",
+        "C. Confusion at 1300",
+        "D. NPH given 5 hours ago",
+        "E. Light breakfast before the NPH peak"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "pharm-exam-5-practice-q2",
+      "category": "Reproductive",
+      "difficulty": "medium",
+      "rationale": "A suspected DVT is a medical emergency requiring immediate provider notification and discontinuation of the COC. Do not reassure or delay. Key takeaway: DVT in COC users = Medical Emergency (Stop COC immediately).",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "NEXT-GEN ATI - Priority Action: A 43-year-old woman on combined oral contraceptives (COCs) presents with sudden right calf pain, swelling, and redness. She smokes half a pack per day. BP 140/90, HR 104, SpO2 97%. Which action should the nurse take FIRST?",
+      "options": [
+        "Reassure the patient that leg cramps are a known COC side effect and offer ibuprofen",
+        "Schedule a routine Doppler ultrasound for next week",
+        "Notify the provider immediately and discontinue the COC",
+        "Educate the patient to elevate the leg and use warm compresses"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-5-practice-q3",
+      "category": "Reproductive",
+      "difficulty": "medium",
+      "rationale": "Priapism (erection > 4 hours) is a urological emergency that requires immediate treatment to prevent tissue ischemia and permanent erectile dysfunction. B is a known side effect, C is a normal lab. Key takeaway: Priapism = Urological Emergency (Risk of permanent ischemia).",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "NEXT-GEN ATI - Prioritization:\nPatient A: 57-year-old male on sildenafil with a painful erection lasting 3.5 hours.\nPatient B: 64-year-old male on finasteride reporting decreased libido for 3 weeks.\nPatient C: 71-year-old male on testosterone gel with a hematocrit of 48%.\nWhich patient requires the MOST immediate intervention?",
+      "options": [
+        "Patient A",
+        "Patient B",
+        "Patient C",
+        "All three require simultaneous urgent intervention"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-5-practice-q4",
+      "category": "Diabetes",
+      "difficulty": "medium",
+      "rationale": "Metformin must be held prior to contrast dye due to the severe risk of lactic acidosis if renal clearance is impaired by the dye. Key takeaway: Metformin + Contrast Dye = Hold Metformin (Lactic Acidosis Risk).",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "NEXT-GEN ATI - Clinical Judgment: A patient with Type 2 DM is scheduled for a CT scan with iodinated contrast. Their current medication list includes metformin, glipizide, and lisinopril. Which action is the priority to prevent a life-threatening complication?",
+      "options": [
+        "Hold the glipizide to prevent hypoglycemia during the NPO period",
+        "Hold the metformin before the procedure to prevent lactic acidosis",
+        "Administer all medications as ordered with a sip of water",
+        "Switch the patient to sliding-scale regular insulin"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-5-practice-q5",
+      "category": "Endocrine/Thyroid",
+      "difficulty": "medium",
+      "rationale": "Suppressed TSH and high Free T4 coupled with palpitations and tremors indicate iatrogenic hyperthyroidism (overmedication of levothyroxine). Key takeaway: Levothyroxine Overdose = Symptoms of Hyperthyroidism.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "NEXT-GEN ATI - Clinical Evaluation: A patient prescribed levothyroxine for primary hypothyroidism has follow-up labs: TSH is 0.08 mIU/L (Low) and Free T4 is 3.4 ng/dL (High). The patient reports insomnia, tremors, and a heart rate of 110 bpm. What does the nurse conclude?",
+      "options": [
+        "The patient is experiencing iatrogenic hyperthyroidism (overmedication)",
+        "The patient is experiencing worsening hypothyroidism (undermedication)",
+        "The patient's underlying disease has resolved",
+        "The patient requires an additional dose of levothyroxine"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-5-practice-q6",
+      "category": "Endocrine/Thyroid",
+      "difficulty": "medium",
+      "rationale": "Liver function tests (AST/ALT) must be monitored for PTU-specific hepatotoxicity. Key takeaway: PTU = Black Box Warning for severe Hepatotoxicity.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "Complete the following: In PTU therapy, which lab must be monitored specifically for hepatotoxicity—a risk not shared equally by methimazole?",
+      "options": [
+        "Complete blood count (CBC)",
+        "Serum creatinine",
+        "Thyroid-stimulating hormone",
+        "Liver function tests (AST/ALT)"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-5-practice-q7",
+      "category": "Diabetes",
+      "difficulty": "medium",
+      "rationale": "An A1C of 5.7% to 6.4% falls exactly into the prediabetes range. Diabetes is diagnosed at 6.5% or higher. Key takeaway: Prediabetes A1C Range = 5.7% to 6.4%.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "A patient's A1C is 6.2%. The nurse should classify this result as:",
+      "options": [
+        "Normal (non-diabetic range)",
+        "Prediabetes",
+        "Diagnostic of diabetes mellitus",
+        "Critically abnormal"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-5-practice-q8",
+      "category": "Diabetes",
+      "difficulty": "medium",
+      "rationale": "GLP-1 agonists slow gastric emptying, which makes the patient feel full and delays glucose entering the bloodstream. Key takeaway: Semaglutide = Slows gastric emptying.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "Semaglutide reduces postprandial glucose spikes partly by slowing _______________, which delays glucose absorption from the gut.",
+      "options": [
+        "Renal glucose reabsorption",
+        "Hepatic glycogen storage",
+        "Gastric emptying",
+        "Insulin receptor binding"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-5-practice-q9",
+      "category": "Diabetes",
+      "difficulty": "medium",
+      "rationale": "Regular insulin has a 30-to-60-minute onset and must be given 30 minutes prior to a meal. Key takeaway: Regular Insulin = Administer 30 minutes prior to eating.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "Regular insulin must be given _______________ before a meal, while insulin lispro may be given immediately before eating.",
+      "options": [
+        "5 to 10 minutes",
+        "30 minutes",
+        "15 minutes",
+        "2 hours"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-5-practice-q10",
+      "category": "Reproductive",
+      "difficulty": "medium",
+      "rationale": "Rifampin is a potent CYP450 inducer that increases the metabolism of contraceptives, thereby lowering their effectiveness. Key takeaway: Rifampin + COCs = Decreased Effectiveness (Use backup!).",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "A patient taking COCs is also prescribed rifampin for TB. The nurse should counsel the patient that rifampin will _______________ the effectiveness of the contraceptive.",
+      "options": [
+        "Increase",
+        "Not change",
+        "Temporarily enhance",
+        "Decrease"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-5-practice-q11",
+      "category": "Diabetes",
+      "difficulty": "medium",
+      "rationale": "Insulin glargine provides steady 24-hour peakless basal coverage. Key takeaway: Insulin Glargine = Long-acting, Peakless, lasts 24 hours.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "Insulin with a flat, peakless profile lasting approximately 24 hours is best described as:",
+      "options": [
+        "Insulin lispro (Humalog)",
+        "NPH insulin",
+        "Regular insulin",
+        "Insulin glargine (Lantus)"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-5-practice-q12",
+      "category": "Endocrine/Thyroid",
+      "difficulty": "medium",
+      "rationale": "Levothyroxine absorption is maximized when taken strictly on an empty stomach, 30-60 mins before food. Key takeaway: Levothyroxine = Empty stomach, 30-60 mins before meals.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "To maximize absorption, levothyroxine should be taken on an empty stomach _______________ before food or other medications.",
+      "options": [
+        "10 to 15 minutes",
+        "30 to 60 minutes",
+        "2 hours",
+        "4 hours"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-5-practice-q13",
+      "category": "Endocrine/Thyroid",
+      "difficulty": "medium",
+      "rationale": "High TSH with low Free T4 is the classic diagnostic pattern for primary hypothyroidism. The pituitary shouts louder because T4 is low. Key takeaway: Primary Hypothyroidism = High TSH, Low Free T4.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "The hallmark lab pattern for primary hypothyroidism is _______________ TSH and _______________ Free T4.",
+      "options": [
+        "High; High",
+        "Low; Low",
+        "High; Low",
+        "Low; High"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-5-practice-q14",
+      "category": "Diabetes",
+      "difficulty": "medium",
+      "rationale": "SGLT2 inhibitors block reabsorption specifically in the proximal renal tubule, causing glucose to be spilled into the urine. Key takeaway: SGLT2 Inhibitor MOA = Blocks proximal renal tubule reabsorption.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "SGLT2 inhibitors like canagliflozin lower blood glucose by preventing glucose reabsorption in the _______________.",
+      "options": [
+        "Pancreatic beta cells",
+        "Liver",
+        "Proximal renal tubules",
+        "Distal collecting ducts"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-5-practice-q15",
+      "category": "Reproductive",
+      "difficulty": "medium",
+      "rationale": "Finasteride blocks the conversion to DHT (dihydrotestosterone), which is the active hormone that causes prostate growth. Key takeaway: Finasteride blocks DHT conversion, shrinking the prostate over time.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "Finasteride treats BPH by inhibiting 5-alpha reductase, which blocks the conversion of testosterone to _______________.",
+      "options": [
+        "Estrogen",
+        "DHT",
+        "Progesterone",
+        "LH"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-5-practice-q16",
+      "category": "Diabetes",
+      "difficulty": "medium",
+      "rationale": "Regular insulin is the only insulin formulation approved for intravenous (IV) administration. Key takeaway: Regular Insulin = The ONLY insulin approved for IV use.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "A patient receiving an IV infusion of insulin for severe hyperglycemia is receiving _______________ insulin, as it is the only type approved for this route.",
+      "options": [
+        "NPH",
+        "Glargine",
+        "Regular",
+        "Lispro"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-5-practice-q17",
+      "category": "Endocrine/Thyroid",
+      "difficulty": "medium",
+      "rationale": "Free fluid intake worsens hyponatremia risk. Patients on DDAVP must follow strict fluid restrictions to prevent water intoxication. Key takeaway: DDAVP Care = Strict fluid restriction to prevent water intoxication.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "A nurse is teaching a patient starting desmopressin (DDAVP). Which statement indicates a need for further teaching?",
+      "options": [
+        "'I will weigh myself daily and report sudden weight gain.'",
+        "'I can drink as much fluid as I want since I have a water problem.'",
+        "'I should report confusion, headache, or muscle cramps right away.'",
+        "'I will carry medical identification stating I have diabetes insipidus.'"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-5-practice-q18",
+      "category": "Endocrine/Thyroid",
+      "difficulty": "medium",
+      "rationale": "Calcium, iron, and antacids heavily bind to levothyroxine in the gut and must be separated by at least 4 hours. Key takeaway: Separate Calcium, Iron, and Antacids from Levothyroxine by 4 hours.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "A nurse is teaching a patient about levothyroxine interactions. Which statement shows correct understanding?",
+      "options": [
+        "'I will take my iron supplement right after my thyroid pill each morning.'",
+        "'My calcium antacid is fine to take at the same time as levothyroxine.'",
+        "'Aluminum antacids do not affect thyroid medication absorption.'",
+        "'I will take calcium and iron at least 4 hours after my levothyroxine.'"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-5-practice-q19",
+      "category": "Endocrine/Thyroid",
+      "difficulty": "medium",
+      "rationale": "PTU must not be stopped abruptly due to the severe risk of rebound hyperthyroidism (thyroid storm). Key takeaway: Never stop antithyroid medications abruptly without provider guidance.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "A nurse is teaching a patient prescribed PTU. Which statement requires follow-up?",
+      "options": [
+        "'Since I feel better I can stop taking this medication on my own.'",
+        "'I will report yellowing of my skin or dark-colored urine right away.'",
+        "'I will avoid foods that are very high in iodine while on this drug.'",
+        "'I will call the clinic if I develop a sore throat and fever.'"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-5-practice-q20",
+      "category": "Diabetes",
+      "difficulty": "medium",
+      "rationale": "GI upset (nausea, diarrhea) is the most common side effect when starting metformin and generally improves over time. Key takeaway: Metformin = GI upset (Nausea/Diarrhea) is common initially.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "A nurse is teaching a patient starting metformin. Which statement shows correct understanding of common side effects?",
+      "options": [
+        "'I should expect my urine to turn orange while on this medication.'",
+        "'I may have nausea and diarrhea at first, especially before my body adjusts.'",
+        "'I need to check blood sugar every hour because severe lows are very common.'",
+        "'I should avoid all exercise since this medication causes muscle breakdown.'"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-5-practice-q21",
+      "category": "Diabetes",
+      "difficulty": "medium",
+      "rationale": "Semaglutide is administered via subcutaneous injection once weekly. Nausea is common but not a reason to stop abruptly. Key takeaway: Semaglutide (Ozempic) = Subcutaneous injection ONCE WEEKLY.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "A nurse is teaching a patient starting semaglutide (Ozempic). Which statement shows correct understanding?",
+      "options": [
+        "'I will give myself this injection under the skin once a week.'",
+        "'I should take this pill every morning before breakfast.'",
+        "'I inject this directly into my vein for full effect.'",
+        "'I should stop the drug immediately if I feel nauseated.'"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-5-practice-q22",
+      "category": "Diabetes",
+      "difficulty": "medium",
+      "rationale": "Good genital hygiene is the best defense against yeast infections caused by glucosuria. Key takeaway: SGLT2 Yeast Infection Prevention = Excellent genital hygiene.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "A nurse is teaching a patient starting canagliflozin. Which patient statement shows correct understanding?",
+      "options": [
+        "'I will limit fluids to prevent the drug from flushing out of my kidneys.'",
+        "'I should apply antifungal cream daily to prevent infection proactively.'",
+        "'I need to stop this medication if I notice any changes in my urine output.'",
+        "'I should practice good genital hygiene to help prevent yeast infections.'"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-5-practice-q23",
+      "category": "Diabetes",
+      "difficulty": "medium",
+      "rationale": "Skipping meals on a sulfonylurea like glipizide causes severe hypoglycemia because the drug forces insulin release regardless of food intake. Key takeaway: Sulfonylureas mandate strict meal adherence to prevent hypoglycemia.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "A nurse is teaching a patient about glipizide safety. Which patient statement needs further teaching?",
+      "options": [
+        "'I will always carry fast-acting carbs in case my blood sugar drops.'",
+        "'I can skip meals as long as I take my medication at the same time each day.'",
+        "'I should take this medication 30 minutes before I eat.'",
+        "'I will report frequent low blood sugars to my provider.'"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-5-practice-q24",
+      "category": "Diabetes",
+      "difficulty": "medium",
+      "rationale": "Leg swelling and SOB are signs of fluid retention leading to heart failure—the major Black Box Warning for pioglitazone. Key takeaway: Pioglitazone (Actos) = Report swelling and SOB immediately (Heart Failure risk).",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "A nurse is teaching a patient prescribed pioglitazone. Which statement shows correct understanding?",
+      "options": [
+        "'I should expect to lose significant weight while on this medication.'",
+        "'This drug will crash my blood sugar if I skip a meal.'",
+        "'I only take this on days when my blood sugar is elevated.'",
+        "'I need to call my doctor right away if I notice leg swelling or trouble breathing.'"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-5-practice-q25",
+      "category": "Diabetes",
+      "difficulty": "medium",
+      "rationale": "This correctly identifies the 15-15 rule. High-fat meals slow glucose absorption and are inappropriate for acute lows. Key takeaway: The 15-15 Rule = 15g fast carbs (4oz juice), recheck in 15 mins.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "A patient with Type 2 DM on insulin asks about home hypoglycemia management. Which statement shows correct understanding?",
+      "options": [
+        "'I will eat a large high-fat meal to bring my sugar up quickly.'",
+        "'Going to bed when I feel shaky is the safest thing to do.'",
+        "'Taking an extra insulin dose will stabilize my blood glucose faster.'",
+        "'I will drink 4 ounces of juice and recheck my blood sugar in 15 minutes.'"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-5-practice-q26",
+      "category": "Reproductive",
+      "difficulty": "medium",
+      "rationale": "Estrogen therapy requires continuous monitoring and should only be used at the lowest effective dose for the shortest duration. Key takeaway: Estrogen Therapy = Lowest dose for the shortest duration possible.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "A nurse is educating a patient starting estrogen therapy. Which patient statement requires follow-up?",
+      "options": [
+        "'I will not smoke while taking this medication.'",
+        "'I will attend regular breast and pelvic exams during therapy.'",
+        "'I will report chest pain, leg swelling, or sudden shortness of breath right away.'",
+        "'As long as I feel better I can keep taking this indefinitely without monitoring.'"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-5-practice-q27",
+      "category": "Reproductive",
+      "difficulty": "medium",
+      "rationale": "Take it as soon as remembered. If more than one is missed, backup contraception is mandatory for 7 days. Key takeaway: Missed COC Pill = Take ASAP, use backup if multiple missed.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "A patient on COCs asks what to do if she misses a pill. Which response is most appropriate?",
+      "options": [
+        "'Missing one pill has no impact as long as all others are taken on schedule.'",
+        "'Take the missed pill as soon as you remember and use a backup method for 7 days if you missed more than one.'",
+        "'Stop the current pack and start a new pack at your next cycle.'",
+        "'You only need to worry if you miss 3 or more pills in a row.'"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-5-practice-q28",
+      "category": "Reproductive",
+      "difficulty": "medium",
+      "rationale": "Finasteride is highly teratogenic to male fetuses. Pregnant staff must strictly avoid skin contact with crushed or broken tablets. Key takeaway: Finasteride = Teratogenic. Pregnant staff must NEVER handle crushed tablets.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "A pregnant nurse aide will administer medications including finasteride. Which instruction is most important?",
+      "options": [
+        "'Finasteride is safe to handle for all healthcare workers.'",
+        "'Crush the tablet for easier swallowing - it is safe to handle.'",
+        "'Standard gloves are sufficient; use the same precautions as all oral medications.'",
+        "'If pregnant or possibly pregnant, never handle crushed or broken finasteride tablets.'"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-5-practice-q29",
+      "category": "Reproductive",
+      "difficulty": "medium",
+      "rationale": "Combining sildenafil with nitroglycerin is absolutely contraindicated due to the risk of severe, fatal hypotension. Key takeaway: Sildenafil + Nitrates = Absolutely Contraindicated (Fatal Hypotension).",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "A nurse is providing discharge teaching for a patient prescribed sildenafil. Which statement by the patient requires immediate follow-up?",
+      "options": [
+        "'I will take this on an empty stomach about 1 hour before activity.'",
+        "'I will avoid grapefruit juice while taking this medication.'",
+        "'I take my nitroglycerin spray for chest pain—I can use both if needed.'",
+        "'I know I need to go to the ER if I have an erection lasting more than 4 hours.'"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-5-practice-q30",
+      "category": "Reproductive",
+      "difficulty": "medium",
+      "rationale": "Secondary exposure causes virilization in women and premature puberty in children. The site must be covered. Key takeaway: Testosterone Gel = Prevent secondary exposure (cover site, wash hands).",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "A male patient uses transdermal testosterone gel. Which instruction is most critical to prevent harm to others?",
+      "options": [
+        "'Apply the gel vigorously to increase the absorption rate.'",
+        "'Apply the gel to the face for the best systemic absorption.'",
+        "'Women and children must not contact the application site; cover it after applying.'",
+        "'Use the same site daily to ensure consistent drug levels.'"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-5-practice-q31",
+      "category": "Reproductive",
+      "difficulty": "medium",
+      "rationale": "Finasteride takes months of consistent therapy to actually shrink the prostate gland. Key takeaway: Finasteride = Takes up to 6 months for BPH symptom relief.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "A patient asks when they will notice improvement in BPH symptoms from finasteride. Which response is most accurate?",
+      "options": [
+        "'You should feel full relief within 48 to 72 hours of starting the drug.'",
+        "'Improvement in BPH symptoms typically takes up to 6 months of consistent therapy.'",
+        "'Finasteride provides immediate relief of urinary symptoms on the first dose.'",
+        "'Results are typically seen within 2 weeks of starting the medication.'"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-5-practice-q32",
+      "category": "Endocrine/Thyroid",
+      "difficulty": "medium",
+      "rationale": "Levothyroxine must be taken on an empty stomach. Taking it with breakfast will prevent its absorption. Key takeaway: Levothyroxine must NEVER be taken with food.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "A patient is starting levothyroxine. Which statement indicates the need for further teaching?",
+      "options": [
+        "'I will take this medication first thing in the morning.'",
+        "'I will take it with breakfast to improve stomach tolerance.'",
+        "'I will take it with a full glass of water.'",
+        "'I will separate it from my iron pills by 4 hours.'"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-5-practice-q33",
+      "category": "Diabetes",
+      "difficulty": "medium",
+      "rationale": "Taking metformin with meals significantly reduces the common side effects of nausea and diarrhea. Key takeaway: Metformin GI Upset = Take with meals to minimize.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "A patient on metformin asks how to minimize GI upset. Which instruction is best?",
+      "options": [
+        "Take the medication on an empty stomach.",
+        "Take the medication with meals.",
+        "Take the medication only at bedtime.",
+        "Crush the extended-release tablet and mix it in applesauce."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-5-practice-q34",
+      "category": "Endocrine/Thyroid",
+      "difficulty": "medium",
+      "rationale": "Fluid restriction, not free drinking, is required to prevent water intoxication and hyponatremia. Key takeaway: DDAVP Care: Strict I&O, monitor sodium, enforce fluid restrictions.",
+      "source": "author-original",
+      "type": "sata",
+      "stem": "A nurse is planning care for a patient on desmopressin (DDAVP). Which interventions are appropriate? (Select all that apply)",
+      "options": [
+        "Monitor serum sodium levels regularly",
+        "Encourage the patient to drink freely beyond their thirst",
+        "Record daily weights and intake and output",
+        "Assess for signs of water intoxication such as seizures",
+        "Review cardiovascular history before administration"
+      ],
+      "correctIndices": [
+        0,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "pharm-exam-5-practice-q35",
+      "category": "Endocrine/Thyroid",
+      "difficulty": "medium",
+      "rationale": "Hair loss is not a normal, unreportable side effect. All other points are correct teachings for antithyroid medications. Key takeaway: Methimazole = Category D, Avoid Iodine, Report Sore Throat immediately.",
+      "source": "author-original",
+      "type": "sata",
+      "stem": "A nurse is teaching a patient newly started on methimazole. Which points should be included? (Select all that apply)",
+      "options": [
+        "Report sore throat, fever, or unusual bruising immediately",
+        "Avoid high-iodine foods such as kelp and iodized salt",
+        "Take with food to reduce GI upset",
+        "Use reliable contraception (Category D in pregnancy)",
+        "Hair loss is a normal side effect requiring no reporting"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "pharm-exam-5-practice-q36",
+      "category": "Diabetes",
+      "difficulty": "medium",
+      "rationale": "Metformin alone does not cause severe hypoglycemia. It must be held prior to surgery and contrast dye. Key takeaway: Metformin Education: Take with food, hold for contrast, watch for lactic acidosis.",
+      "source": "author-original",
+      "type": "sata",
+      "stem": "A nurse is reviewing discharge teaching for a patient starting metformin. Which instructions are correct? (Select all that apply)",
+      "options": [
+        "Take metformin with meals to reduce GI upset",
+        "Inform all providers about metformin before any imaging with contrast dye",
+        "This medication causes severe hypoglycemia when used as the only diabetes drug",
+        "Report unusual muscle pain, difficulty breathing, or stomach pain with dizziness",
+        "Continue metformin during all surgical procedures without notification"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "id": "pharm-exam-5-practice-q37",
+      "category": "Diabetes",
+      "difficulty": "medium",
+      "rationale": "Euglycemic DKA can occur with normal glucose levels on SGLT2 inhibitors. Rise slowly due to diuretic effect. Key takeaway: SGLT2 Care: Hydrate, monitor BP, watch for yeast/UTIs.",
+      "source": "author-original",
+      "type": "sata",
+      "stem": "Which nursing actions are appropriate when caring for a patient newly started on canagliflozin? (Select all that apply)",
+      "options": [
+        "Assess renal function before initiating therapy",
+        "Educate the patient to stay well hydrated",
+        "Instruct the patient to rise slowly to prevent orthostatic hypotension",
+        "Tell the patient that ketoacidosis only occurs when glucose exceeds 300 mg/dL",
+        "Monitor for signs of urinary tract infection"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "id": "pharm-exam-5-practice-q38",
+      "category": "Diabetes",
+      "difficulty": "medium",
+      "rationale": "These are signs of heart failure exacerbation, which is a Black Box Warning for TZDs. Key takeaway: Report signs of Heart Failure (Edema, SOB, sudden weight gain) with TZDs.",
+      "source": "author-original",
+      "type": "sata",
+      "stem": "A nurse is monitoring a patient on pioglitazone. Which findings require immediate provider notification? (Select all that apply)",
+      "options": [
+        "Sudden weight gain of 3 pounds in 48 hours",
+        "Bilateral lower extremity edema",
+        "New onset or worsening shortness of breath",
+        "Fasting blood glucose of 118 mg/dL",
+        "Mild headache reported once this week"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "pharm-exam-5-practice-q39",
+      "category": "Diabetes",
+      "difficulty": "medium",
+      "rationale": "High-fat meals delay glucose absorption and are dangerous during active hypoglycemia. Use fast-acting simple carbs. Key takeaway: Glipizide Education: Prevent Hypoglycemia, strictly adhere to meals.",
+      "source": "author-original",
+      "type": "sata",
+      "stem": "A nurse is providing hypoglycemia education to a patient taking glipizide. Which teaching points should be included? (Select all that apply)",
+      "options": [
+        "Always carry fast-acting carbohydrates such as glucose tablets or juice",
+        "Never skip meals after taking this medication",
+        "Wear or carry medical identification stating you have diabetes",
+        "Treat low blood sugar with a high-fat meal for sustained energy",
+        "Recheck blood glucose 15 minutes after treating a low"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "id": "pharm-exam-5-practice-q40",
+      "category": "Reproductive",
+      "difficulty": "medium",
+      "rationale": "All five options are part of the ACHES mnemonic, indicating severe thromboembolic complications. Key takeaway: ACHES Mnemonic = Dangerous thromboembolic complications of COCs.",
+      "source": "author-original",
+      "type": "sata",
+      "stem": "A nurse is teaching a patient about COC warning signs using the ACHES mnemonic. Which signs should be included? (Select all that apply)",
+      "options": [
+        "Abdominal pain",
+        "Chest pain",
+        "Headache that is severe or unusual",
+        "Eye problems or sudden vision changes",
+        "Severe leg pain or swelling"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "pharm-exam-5-practice-q41",
+      "category": "Reproductive",
+      "difficulty": "medium",
+      "rationale": "Testosterone therapy is an ongoing treatment, not a permanent cure. Key takeaway: Testosterone Adverse Effects = Edema, Acne, Prostate CA risk, Virilization.",
+      "source": "author-original",
+      "type": "sata",
+      "stem": "A nurse is reviewing adverse effects of testosterone therapy with a patient. Which effects should be discussed? (Select all that apply)",
+      "options": [
+        "Fluid retention and edema",
+        "Acne and skin irritation at application sites",
+        "Stimulation of undiagnosed prostate cancer growth",
+        "Virilization in women or children from secondary exposure",
+        "Immediate permanent cure of hypogonadism after one dose"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "pharm-exam-5-practice-q42",
+      "category": "Endocrine/Thyroid",
+      "difficulty": "medium",
+      "rationale": "Hyperthyroidism produces a hypermetabolic state resulting in heat intolerance, tachycardia, and weight loss. Key takeaway: Hyperthyroidism = Hypermetabolism (Tachycardia, Heat Intolerance, Weight Loss).",
+      "source": "author-original",
+      "type": "sata",
+      "stem": "A patient with untreated hyperthyroidism would most likely exhibit which findings? (Select all that apply)",
+      "options": [
+        "Tachycardia",
+        "Weight loss",
+        "Cold intolerance",
+        "Heat intolerance",
+        "Tremors"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "pharm-exam-5-practice-q43",
+      "category": "Endocrine/Thyroid",
+      "difficulty": "medium",
+      "rationale": "Confusion, headaches, and muscle cramps are neurological/muscular signs of brain swelling from hyponatremia. Key takeaway: Hyponatremia Signs = Confusion, headache, muscle cramps.",
+      "source": "author-original",
+      "type": "sata",
+      "stem": "Which of the following are potential signs of hyponatremia caused by desmopressin water intoxication? (Select all that apply)",
+      "options": [
+        "Confusion",
+        "Hyperglycemia",
+        "Headache",
+        "Muscle cramps",
+        "Constipation"
+      ],
+      "correctIndices": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "pharm-exam-5-practice-q44",
+      "category": "Endocrine/Thyroid",
+      "difficulty": "medium",
+      "rationale": "Levothyroxine overdose pushes the body into an iatrogenic hyperthyroid state (palpitations, insomnia, tremors). Key takeaway: Levothyroxine Overdose = Symptoms of Hyperthyroidism.",
+      "source": "author-original",
+      "type": "sata",
+      "stem": "A patient on levothyroxine develops signs of overdose. Which symptoms would the nurse expect? (Select all that apply)",
+      "options": [
+        "Palpitations",
+        "Bradycardia",
+        "Insomnia",
+        "Tremors",
+        "Weight gain"
+      ],
+      "correctIndices": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "pharm-exam-5-practice-q45",
+      "category": "Endocrine/Thyroid",
+      "difficulty": "medium",
+      "rationale": "Hepatotoxicity and peripheral blockade are specific to PTU. Both cause rash, agranulocytosis, and potential overtreatment. Key takeaway: Both Methimazole & PTU = Risk of Agranulocytosis.",
+      "source": "author-original",
+      "type": "sata",
+      "stem": "Which adverse effects are shared by BOTH methimazole and propylthiouracil (PTU)? (Select all that apply)",
+      "options": [
+        "Rash and skin hypersensitivity",
+        "Agranulocytosis",
+        "Hepatotoxicity",
+        "Overmedication causing hypothyroid symptoms",
+        "Peripheral conversion blockade of T4 to T3"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "id": "pharm-exam-5-practice-q46",
+      "category": "Diabetes",
+      "difficulty": "medium",
+      "rationale": "Metformin improves sensitivity and reduces liver production. It does not stimulate insulin or excrete glucose in urine. Key takeaway: Metformin = Decreases hepatic glucose production + Increases sensitivity.",
+      "source": "author-original",
+      "type": "sata",
+      "stem": "Metformin lowers blood glucose through which of the following mechanisms? (Select all that apply)",
+      "options": [
+        "Improving insulin receptor sensitivity",
+        "Reducing hepatic glucose production",
+        "Promoting urinary glucose excretion",
+        "Stimulating beta cells to release more insulin",
+        "Decreasing intestinal glucose absorption"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        4
+      ]
+    },
+    {
+      "id": "pharm-exam-5-practice-q47",
+      "category": "Diabetes",
+      "difficulty": "medium",
+      "rationale": "The Black Box Warning strictly contraindicates use in patients with a history of medullary thyroid cancer or MEN 2. Key takeaway: Semaglutide = Risk of Thyroid C-cell Tumors.",
+      "source": "author-original",
+      "type": "sata",
+      "stem": "Which of the following are contraindications or cautions for semaglutide use? (Select all that apply)",
+      "options": [
+        "Personal history of medullary thyroid carcinoma",
+        "Family history of MEN 2 syndrome",
+        "Severe gastrointestinal disease",
+        "History of hypertension",
+        "Age over 65"
+      ],
+      "correctIndices": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "pharm-exam-5-practice-q48",
+      "category": "Diabetes",
+      "difficulty": "medium",
+      "rationale": "Lactic acidosis is metformin. SGLT2s do not cause solo hypoglycemia. They do cause yeast infections, bone fractures, and euglycemic DKA. Key takeaway: SGLT2 Inhibitors = Yeast Infections, Bone Fractures, Euglycemic DKA.",
+      "source": "author-original",
+      "type": "sata",
+      "stem": "A patient taking canagliflozin should be monitored for which of the following adverse effects? (Select all that apply)",
+      "options": [
+        "Genital yeast infections",
+        "Lactic acidosis",
+        "Bone fractures",
+        "Hypoglycemia (when used alone)",
+        "Euglycemic diabetic ketoacidosis"
+      ],
+      "correctIndices": [
+        0,
+        2,
+        4
+      ]
+    },
+    {
+      "id": "pharm-exam-5-practice-q49",
+      "category": "Diabetes",
+      "difficulty": "medium",
+      "rationale": "TZDs cause severe fluid retention leading to heart failure, and increase the risk of bone fractures. Key takeaway: Pioglitazone = Increased Heart Failure and Bone Fracture Risk.",
+      "source": "author-original",
+      "type": "sata",
+      "stem": "Pioglitazone is known to cause or worsen which of the following conditions? (Select all that apply)",
+      "options": [
+        "Heart failure",
+        "Pancreatitis",
+        "Fluid retention",
+        "Osteoporosis (increased fracture risk)",
+        "Agranulocytosis"
+      ],
+      "correctIndices": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "pharm-exam-5-practice-q50",
+      "category": "Diabetes",
+      "difficulty": "medium",
+      "rationale": "Glargine is a peakless, long-acting basal insulin lasting 24 hours. Key takeaway: Insulin Glargine = Long-acting, Peakless, lasts 24 hours.",
+      "source": "author-original",
+      "type": "sata",
+      "stem": "Which statements correctly describe the pharmacokinetics of insulin glargine? (Select all that apply)",
+      "options": [
+        "It has an onset of 1 to 2 hours.",
+        "It has a pronounced peak at 4 to 12 hours.",
+        "It lasts approximately 24 hours.",
+        "It should be given immediately before meals.",
+        "It does not have a pronounced peak."
+      ],
+      "correctIndices": [
+        0,
+        2,
+        4
+      ]
+    },
+    {
+      "id": "pharm-exam-5-practice-q51",
+      "category": "Diabetes",
+      "difficulty": "medium",
+      "rationale": "Polyuria and Kussmaul respirations are signs of hyperglycemia/DKA, not hypoglycemia. Key takeaway: Hypoglycemia = Adrenergic (sweating/shaking) + Neuroglycopenic (confusion).",
+      "source": "author-original",
+      "type": "sata",
+      "stem": "Which of the following symptoms represent the adrenergic or neuroglycopenic signs of hypoglycemia? (Select all that apply)",
+      "options": [
+        "Shakiness",
+        "Diaphoresis (sweating)",
+        "Confusion",
+        "Polyuria",
+        "Deep, rapid respirations (Kussmaul)"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "pharm-exam-5-practice-q52",
+      "category": "Reproductive",
+      "difficulty": "medium",
+      "rationale": "The BBW for Premarin covers Endometrial Cancer, Cardiovascular events, and Dementia. Key takeaway: Conjugated Estrogens = Cardiovascular Risk, Endometrial Cancer, Dementia.",
+      "source": "author-original",
+      "type": "sata",
+      "stem": "Which risks are specifically highlighted in the Black Box Warning for conjugated estrogens? (Select all that apply)",
+      "options": [
+        "Endometrial cancer (with unopposed use)",
+        "Cardiovascular events (stroke, MI)",
+        "Dementia in postmenopausal women",
+        "Medullary thyroid cancer",
+        "Lactic acidosis"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "pharm-exam-5-practice-q53",
+      "category": "Reproductive",
+      "difficulty": "medium",
+      "rationale": "Hypertension, age >35 with smoking, prior DVT, and estrogen-dependent cancers are all strict contraindications. Key takeaway: Age >35 + Smoking = Absolute Contraindication for COCs.",
+      "source": "author-original",
+      "type": "sata",
+      "stem": "Combined oral contraceptives (COCs) are contraindicated in which of the following patients? (Select all that apply)",
+      "options": [
+        "A 38-year-old who smokes 1 pack per day",
+        "A 25-year-old with a history of deep vein thrombosis",
+        "A 30-year-old with a history of estrogen-dependent breast cancer",
+        "A 22-year-old with primary dysmenorrhea",
+        "A 40-year-old with untreated severe hypertension"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "id": "pharm-exam-5-practice-q54",
+      "category": "Reproductive",
+      "difficulty": "medium",
+      "rationale": "All nitrate-based medications are absolutely contraindicated with PDE5 inhibitors. Key takeaway: Sildenafil + Nitrates = Fatal Hypotension.",
+      "source": "author-original",
+      "type": "sata",
+      "stem": "Sildenafil (Viagra) is contraindicated in patients taking which of the following medications due to the risk of severe hypotension? (Select all that apply)",
+      "options": [
+        "Nitroglycerin",
+        "Isosorbide mononitrate",
+        "Levothyroxine",
+        "Metformin",
+        "Isosorbide dinitrate"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        4
+      ]
+    },
+    {
+      "id": "pharm-exam-5-practice-q55",
+      "category": "Reproductive",
+      "difficulty": "medium",
+      "rationale": "Testosterone binds androgen receptors to promote sex characteristics, protein synthesis, and RBC production. It GROWS the prostate, it doesn't shrink it. Key takeaway: Testosterone MOA = Promotes male sex characteristics and erythropoiesis.",
+      "source": "author-original",
+      "type": "sata",
+      "stem": "Testosterone replacement therapy promotes which of the following physiological effects? (Select all that apply)",
+      "options": [
+        "Male sex characteristics",
+        "Protein synthesis in muscle and bone",
+        "Erythropoiesis (increased RBC production)",
+        "Shrinkage of the prostate gland",
+        "Inhibition of 5-alpha reductase"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "pharm-exam-5-practice-q56",
+      "category": "Endocrine/Thyroid",
+      "difficulty": "medium",
+      "rationale": "DI is a lack of ADH, causing the kidneys to release massive amounts of dilute water. Key takeaway: Diabetes Insipidus = ADH Deficiency.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "Diabetes insipidus results from which underlying pathophysiologic mechanism?",
+      "options": [
+        "Deficiency of ADH causing large volumes of dilute urine",
+        "Autoimmune destruction of pancreatic beta cells",
+        "Excess ADH causing fluid retention and concentrated urine",
+        "Overproduction of T3 and T4 by the thyroid gland"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-5-practice-q57",
+      "category": "Diabetes",
+      "difficulty": "medium",
+      "rationale": "Type 2 DM is primarily a disease of insulin resistance at the cellular level. Key takeaway: Type 2 DM = Insulin Resistance.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "A patient with Type 2 DM asks why their cells don't respond to insulin. Which response is most accurate?",
+      "options": [
+        "'Your pancreas produces no insulin at all due to autoimmune damage.'",
+        "'Your body makes insulin but your cells have become resistant to its effects.'",
+        "'Your kidneys are excreting insulin before it can reach your cells.'",
+        "'Your immune system destroyed the cells that make insulin.'"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-5-practice-q58",
+      "category": "Endocrine/Thyroid",
+      "difficulty": "medium",
+      "rationale": "The pituitary produces high TSH trying to stimulate a failing thyroid gland that is producing low T4. Key takeaway: Primary Hypothyroidism = High TSH, Low Free T4.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "Which lab pattern is consistent with primary hypothyroidism?",
+      "options": [
+        "Low TSH, high Free T4",
+        "Normal TSH, elevated T3 only",
+        "High TSH, high Free T4",
+        "High TSH, low Free T4"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-5-practice-q59",
+      "category": "Endocrine/Thyroid",
+      "difficulty": "medium",
+      "rationale": "DI involves water balance (normal glucose), while DM involves glucose balance. Key takeaway: Diabetes Insipidus = Normal Blood Glucose.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "Which feature most clearly distinguishes diabetes insipidus from diabetes mellitus?",
+      "options": [
+        "Normal blood glucose with large volumes of dilute urine in DI",
+        "Elevated blood glucose occurring in DI but not DM",
+        "Ketone production in DI but not in Type 2 DM",
+        "Polyuria occurring only in DI and not DM"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-5-practice-q60",
+      "category": "Endocrine/Thyroid",
+      "difficulty": "medium",
+      "rationale": "Low thyroid hormone removes the 'stop' signal, causing the pituitary to pump out more TSH. Key takeaway: Low Thyroid Hormones = Loss of negative feedback = High TSH.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "In hypothyroidism, why does the pituitary increase TSH secretion?",
+      "options": [
+        "Elevated T4 signals the pituitary to produce more TSH",
+        "TSH directly stimulates T3 production in peripheral tissues",
+        "Low T4 removes negative feedback, causing the pituitary to release more TSH",
+        "Low ADH triggers compensatory TSH secretion"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-5-practice-q61",
+      "category": "Diabetes",
+      "difficulty": "medium",
+      "rationale": "Without beta cells, the body produces absolute zero insulin, requiring lifelong replacement. Key takeaway: Type 1 DM = Absolute insulin deficiency.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "Which mechanism explains why Type 1 diabetes requires lifelong insulin therapy?",
+      "options": [
+        "Peripheral cells develop permanent resistance to all forms of insulin",
+        "Renal tubules lose the ability to reabsorb glucose effectively",
+        "The liver produces excess glucose that overwhelms available insulin",
+        "Autoimmune destruction of beta cells eliminates endogenous insulin production"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-5-practice-q62",
+      "category": "Endocrine/Thyroid",
+      "difficulty": "medium",
+      "rationale": "Desmopressin acts directly on the kidneys to hold onto water. Key takeaway: DDAVP MOA = Increases water reabsorption in renal collecting ducts.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "Which mechanism of action explains how desmopressin treats diabetes insipidus?",
+      "options": [
+        "Stimulates pancreatic beta cells to release insulin",
+        "Blocks aldosterone receptors in the distal tubule",
+        "Inhibits ADH breakdown by hypothalamic enzymes",
+        "Acts on renal collecting duct V2 receptors to increase water reabsorption"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-5-practice-q63",
+      "category": "Endocrine/Thyroid",
+      "difficulty": "medium",
+      "rationale": "IM is not a standard route. PO, IV, and Intranasal are common. Key takeaway: DDAVP Routes = PO, Intranasal, SQ, IV. (Not IM).",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "Which route of administration is NOT available for desmopressin (DDAVP)?",
+      "options": [
+        "Oral tablet",
+        "Intravenous infusion",
+        "Intramuscular injection",
+        "Intranasal spray"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-5-practice-q64",
+      "category": "Endocrine/Thyroid",
+      "difficulty": "medium",
+      "rationale": "Water retention dilutes the blood, dropping sodium to dangerously low levels. Key takeaway: DDAVP = Hyponatremia Risk.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "The Black Box Warning for desmopressin specifically warns of which complication?",
+      "options": [
+        "Agranulocytosis and bone marrow suppression",
+        "Severe hyponatremia from water retention",
+        "Risk of thyroid C-cell tumor development",
+        "Hepatotoxicity and liver failure"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-5-practice-q65",
+      "category": "Endocrine/Thyroid",
+      "difficulty": "medium",
+      "rationale": "You must know the baseline sodium before giving a drug that lowers sodium. Key takeaway: Always assess baseline serum sodium before DDAVP.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "Before administering desmopressin, which assessment is most critical for the nurse to complete first?",
+      "options": [
+        "Baseline serum sodium and fluid status",
+        "Fasting blood glucose and HbA1c",
+        "Liver enzymes and bilirubin levels",
+        "Platelet count and coagulation studies"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-5-practice-q66",
+      "category": "Endocrine/Thyroid",
+      "difficulty": "medium",
+      "rationale": "It blocks the enzyme that builds thyroid hormones, preventing new synthesis. Key takeaway: Methimazole = Blocks synthesis by inhibiting thyroid peroxidase.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "Methimazole treats hyperthyroidism by which mechanism?",
+      "options": [
+        "Destroying existing thyroid follicles through oxidative damage",
+        "Blocking TSH receptors on thyroid cells",
+        "Inhibiting thyroid peroxidase to block T3 and T4 synthesis",
+        "Increasing renal clearance of circulating thyroid hormones"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-5-practice-q67",
+      "category": "Endocrine/Thyroid",
+      "difficulty": "medium",
+      "rationale": "This is the hallmark sign of agranulocytosis (loss of white blood cells). Key takeaway: Methimazole/PTU = Agranulocytosis Risk (Monitor for fever/sore throat).",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "A patient on methimazole develops a fever of 101.6 F and sore throat. Which is the priority nursing action?",
+      "options": [
+        "Hold the medication and notify the provider immediately",
+        "Administer acetaminophen and reassess in 4 hours",
+        "Reassure the patient that infections are expected on antithyroid drugs",
+        "Document and continue the current medication schedule"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-5-practice-q68",
+      "category": "Endocrine/Thyroid",
+      "difficulty": "medium",
+      "rationale": "PTU has a Black Box Warning for severe liver injury. Key takeaway: PTU = Black Box for Hepatotoxicity.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "Which adverse effect is uniquely associated with PTU but not methimazole?",
+      "options": [
+        "Rash and skin hypersensitivity",
+        "Blood dyscrasia and agranulocytosis",
+        "Overmedication causing hypothyroid symptoms",
+        "Serious hepatotoxicity and liver failure"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-5-practice-q69",
+      "category": "Endocrine/Thyroid",
+      "difficulty": "medium",
+      "rationale": "PTU is safer in the first trimester; methimazole is associated with scalp defects. Key takeaway: PTU = Preferred antithyroid for 1st Trimester Pregnancy.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "A pregnant patient in the first trimester is diagnosed with hyperthyroidism. Which antithyroid medication is preferred?",
+      "options": [
+        "Methimazole, due to lower teratogenic risk in early pregnancy",
+        "Propylthiouracil, which is preferred in the first trimester",
+        "Radioactive iodine, because it is safe at low doses in pregnancy",
+        "Levothyroxine, to counterbalance excess thyroid hormone"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-5-practice-q70",
+      "category": "Endocrine/Thyroid",
+      "difficulty": "medium",
+      "rationale": "PTU blocks T4 from turning into the more potent T3 out in the body tissues. Key takeaway: PTU = Blocks peripheral T4 to T3 conversion.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "What additional mechanism does PTU have that methimazole does not?",
+      "options": [
+        "Destroys thyroid follicles to reduce gland size",
+        "Suppresses pituitary TSH secretion directly",
+        "Blocks peripheral conversion of T4 to the active T3",
+        "Promotes iodine excretion through renal clearance"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-5-practice-q71",
+      "category": "Endocrine/Thyroid",
+      "difficulty": "medium",
+      "rationale": "A CBC will show if the white blood cell count is dropping dangerously low. Key takeaway: Agranulocytosis = Monitor CBC for low WBC count.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "A patient on methimazole should have which lab monitored regularly to detect agranulocytosis?",
+      "options": [
+        "Liver function tests (AST/ALT)",
+        "Serum thyroid-stimulating hormone (TSH)",
+        "Serum creatinine and BUN",
+        "Complete blood count (CBC)"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-5-practice-q72",
+      "category": "Endocrine/Thyroid",
+      "difficulty": "medium",
+      "rationale": "Methimazole is the standard of care due to daily dosing and less liver toxicity, except in specific cases. Key takeaway: Methimazole is generally preferred over PTU (except 1st trimester & thyroid storm).",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "Which statement correctly compares methimazole and PTU?",
+      "options": [
+        "PTU is preferred over methimazole in all clinical situations",
+        "Methimazole carries the same hepatotoxicity risk as PTU",
+        "Methimazole is preferred in most cases except first-trimester pregnancy and thyroid storm",
+        "PTU does not require CBC monitoring unlike methimazole"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-5-practice-q73",
+      "category": "Diabetes",
+      "difficulty": "medium",
+      "rationale": "Most diabetics target an A1C of < 7%. 7.8% indicates a need for therapy adjustment. Key takeaway: Goal A1C for Diabetics = Less than 7%.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "A patient's HbA1c is 7.8%. How should the nurse interpret this for a Type 2 DM patient?",
+      "options": [
+        "Normal range; no medication adjustment needed",
+        "Prediabetes range; lifestyle coaching only",
+        "Critically elevated requiring immediate hospitalization",
+        "Above the typical goal of less than 7%; adjustment may be needed"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-5-practice-q74",
+      "category": "Diabetes",
+      "difficulty": "medium",
+      "rationale": "Diabetes is diagnosed at an A1C of 6.5% or higher. Key takeaway: A1C >= 6.5% = Diagnostic for Diabetes Mellitus.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "Which A1C value meets the diagnostic threshold for diabetes mellitus?",
+      "options": [
+        "6.6%",
+        "5.4%",
+        "6.1%",
+        "6.4%"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-5-practice-q75",
+      "category": "Diabetes",
+      "difficulty": "medium",
+      "rationale": "Post-meal sugars should be under 180 mg/dL. 162 is within the goal. Key takeaway: Postprandial Glucose Target = Less than 180 mg/dL.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "A patient's blood glucose is 162 mg/dL two hours after eating. How should the nurse interpret this?",
+      "options": [
+        "Dangerously high; immediate insulin required",
+        "Below the postprandial goal; hypoglycemia risk present",
+        "Within the acceptable postprandial goal of less than 180 mg/dL",
+        "Suggests the patient skipped preprandial insulin"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-5-practice-q76",
+      "category": "Diabetes",
+      "difficulty": "medium",
+      "rationale": "80-130 mg/dL is the standard ADA fasting goal. Key takeaway: Fasting Glucose Target = 80 to 130 mg/dL.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "What is the correct fasting blood glucose target range for most DM patients?",
+      "options": [
+        "60 to 80 mg/dL",
+        "80 to 130 mg/dL",
+        "140 to 180 mg/dL",
+        "100 to 160 mg/dL"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-5-practice-q77",
+      "category": "Diabetes",
+      "difficulty": "medium",
+      "rationale": "A GFR below 45 mL/min severely increases the risk of lactic acidosis. Key takeaway: Metformin Contraindication = GFR < 45 mL/min.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "Metformin is contraindicated when a patient's GFR falls below which threshold?",
+      "options": [
+        "90 mL/min",
+        "45 mL/min",
+        "60 mL/min",
+        "30 mL/min"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-5-practice-q78",
+      "category": "Diabetes",
+      "difficulty": "medium",
+      "rationale": "Metformin blocks B12 absorption in the ileum over time. Key takeaway: Long-term Metformin = Vitamin B12 Deficiency Risk.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "Long-term metformin use should prompt periodic screening for deficiency of which nutrient?",
+      "options": [
+        "Vitamin D",
+        "Vitamin C",
+        "Vitamin K",
+        "Vitamin B12"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-5-practice-q79",
+      "category": "Diabetes",
+      "difficulty": "medium",
+      "rationale": "Lactic acidosis is the Black Box Warning for Metformin. Key takeaway: Metformin = Lactic Acidosis Risk.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "Which rare but life-threatening adverse effect is most specifically associated with metformin?",
+      "options": [
+        "Lactic acidosis from drug accumulation",
+        "Pancreatitis from GLP-1 pathway stimulation",
+        "Agranulocytosis from bone marrow suppression",
+        "Hepatotoxicity from first-pass liver metabolism"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-5-practice-q80",
+      "category": "Diabetes",
+      "difficulty": "medium",
+      "rationale": "It mimics incretin to enhance insulin release and slow gastric emptying. Key takeaway: Semaglutide = GLP-1 Agonist = Incretin Mimetic.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "Semaglutide (Ozempic) belongs to which drug class?",
+      "options": [
+        "SGLT2 inhibitor",
+        "Sulfonylurea",
+        "Thiazolidinedione",
+        "GLP-1 receptor agonist (incretin mimetic)"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-5-practice-q81",
+      "category": "Diabetes",
+      "difficulty": "medium",
+      "rationale": "This is the critical Black Box Warning screening question for all GLP-1s. Key takeaway: GLP-1 Agonist Contraindication = Family history of medullary thyroid cancer.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "Before starting semaglutide, the nurse must screen for which contraindication?",
+      "options": [
+        "Personal or family history of medullary thyroid carcinoma or MEN 2 syndrome",
+        "History of hypertension or heart failure",
+        "Prior use of metformin or other oral antidiabetics",
+        "Age over 65 or history of osteoporosis"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-5-practice-q82",
+      "category": "Diabetes",
+      "difficulty": "medium",
+      "rationale": "Severe back-radiating abdominal pain is the classic presentation of acute pancreatitis. Key takeaway: GLP-1 Agonists = Risk of Pancreatitis.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "A patient on semaglutide calls reporting severe abdominal pain radiating to the back. Which complication should the nurse suspect first?",
+      "options": [
+        "Constipation from slowed gastric emptying",
+        "Pancreatitis from GLP-1 receptor stimulation",
+        "Lactic acidosis from renal accumulation",
+        "Gastroesophageal reflux from increased acid production"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-5-practice-q83",
+      "category": "Diabetes",
+      "difficulty": "medium",
+      "rationale": "GLP-1s are 'glucose-dependent', meaning they only tell the pancreas to work if blood sugar is currently high. Key takeaway: GLP-1 Agonists = Glucose-dependent insulin release = Low Hypo Risk.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "A patient asks why semaglutide causes less hypoglycemia than glipizide. Which explanation is most accurate?",
+      "options": [
+        "Semaglutide blocks glucose absorption in the intestines entirely",
+        "Semaglutide stimulates glucagon, which balances the insulin it releases",
+        "Semaglutide works exclusively on the liver and not the pancreas",
+        "Semaglutide only enhances insulin release when blood glucose is elevated"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-5-practice-q84",
+      "category": "Diabetes",
+      "difficulty": "medium",
+      "rationale": "SGLT2s can cause DKA even when blood glucose is normal (euglycemic DKA). Key takeaway: SGLT2 Inhibitors = Risk of Euglycemic DKA (Normal BG).",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "A patient on canagliflozin has nausea, vomiting, and fatigue with a blood glucose of 145 mg/dL. Which serious complication should the nurse suspect?",
+      "options": [
+        "Hypoglycemia from excessive insulin release",
+        "Lactic acidosis from renal clearance failure",
+        "Euglycemic diabetic ketoacidosis",
+        "Pancreatitis from incretin stimulation"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-5-practice-q85",
+      "category": "Diabetes",
+      "difficulty": "medium",
+      "rationale": "Dumping glucose into the urine creates a perfect environment for yeast to grow. Key takeaway: SGLT2 Inhibitor (-gliflozin) = Glucosuria = Yeast Infections.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "A patient on canagliflozin reports recurrent genital itching and discharge. The nurse recognizes this as which expected side effect?",
+      "options": [
+        "Genital yeast infection due to sugar in the urine",
+        "Urinary tract infection from altered urine pH",
+        "Drug-induced vaginitis from estrogen suppression",
+        "A sign of euglycemic diabetic ketoacidosis"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-5-practice-q86",
+      "category": "Diabetes",
+      "difficulty": "medium",
+      "rationale": "SGLT2s protect the heart and kidneys, making them a top choice for patients with CVD or CKD. Key takeaway: SGLT2 Inhibitors = Cardioprotective and Renoprotective benefits.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "Beyond glucose lowering, SGLT2 inhibitors like canagliflozin provide which additional benefit?",
+      "options": [
+        "Pancreatic beta cell regeneration over time",
+        "Thyroid C-cell tumor prevention",
+        "Direct reduction of LDL cholesterol levels",
+        "Cardioprotective effects and reduction of diabetic nephropathy progression"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-5-practice-q87",
+      "category": "Diabetes",
+      "difficulty": "medium",
+      "rationale": "Sulfonylureas squeeze the pancreas to release insulin continuously. Key takeaway: Sulfonylureas = Stimulate pancreatic insulin release.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "Glipizide lowers blood glucose through which mechanism?",
+      "options": [
+        "Improves insulin receptor sensitivity in adipose tissue",
+        "Promotes renal glucose excretion through SGLT2 inhibition",
+        "Stimulates insulin release from pancreatic beta cells",
+        "Mimics GLP-1 to suppress glucagon after meals"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-5-practice-q88",
+      "category": "Diabetes",
+      "difficulty": "medium",
+      "rationale": "Never give an insulin secretagogue to a patient who is already hypoglycemic. Key takeaway: Hold Sulfonylurea if BG is < 70 mg/dL.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "Before administering the morning dose of glimepiride, the nurse notes a blood glucose of 54 mg/dL. Which action is correct?",
+      "options": [
+        "Administer the dose and offer a snack immediately after",
+        "Administer half the prescribed dose and recheck in one hour",
+        "Document the finding and administer when glucose reaches 70 mg/dL",
+        "Hold the dose, treat the hypoglycemia, and notify the provider"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-5-practice-q89",
+      "category": "Diabetes",
+      "difficulty": "medium",
+      "rationale": "Insulin is a storage hormone; squeezing more of it out causes weight gain. Key takeaway: Sulfonylureas = Weight Gain.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "Which effect on body weight is most associated with sulfonylurea therapy?",
+      "options": [
+        "Weight gain from increased insulin secretion and anabolic effects",
+        "Significant weight loss from appetite suppression",
+        "No clinically significant change in body weight",
+        "Fluid-related weight loss from mild diuretic effect"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-5-practice-q90",
+      "category": "Diabetes",
+      "difficulty": "medium",
+      "rationale": "TZDs make the body's cells more sensitive to the insulin that is already there. Key takeaway: TZDs (Pioglitazone) = Increase Insulin Sensitivity.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "Pioglitazone reduces insulin resistance through which mechanism?",
+      "options": [
+        "Stimulates pancreatic beta cells to secrete more insulin",
+        "Activates PPAR-gamma receptors, increasing insulin sensitivity in muscle, fat, and liver",
+        "Blocks SGLT2 to promote urinary glucose excretion",
+        "Inhibits hepatic gluconeogenesis by activating AMP kinase"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-5-practice-q91",
+      "category": "Diabetes",
+      "difficulty": "medium",
+      "rationale": "TZDs cause massive fluid retention, which can throw a patient into heart failure. Key takeaway: Pioglitazone (Actos) = Fluid Retention = Heart Failure Risk.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "Which adverse effect is the most clinically significant concern limiting pioglitazone use?",
+      "options": [
+        "Severe hypoglycemia from insulin over-secretion",
+        "Agranulocytosis from white blood cell suppression",
+        "Fluid retention leading to heart failure exacerbation",
+        "Lactic acidosis from drug accumulation in tissues"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-5-practice-q92",
+      "category": "Diabetes",
+      "difficulty": "medium",
+      "rationale": "TZDs increase the risk of bone fractures, especially in women. Key takeaway: Pioglitazone = Increased Bone Fracture Risk.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "A patient on pioglitazone is also treated for osteoporosis. Which additional risk should the nurse discuss with the provider?",
+      "options": [
+        "Pioglitazone is associated with increased bone fracture risk",
+        "Pioglitazone prevents all forms of calcium absorption",
+        "Pioglitazone is contraindicated with all bisphosphonate therapy",
+        "Pioglitazone reverses osteoporosis over time"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-5-practice-q93",
+      "category": "Diabetes",
+      "difficulty": "medium",
+      "rationale": "Lispro peaks in 30-90 minutes. You must monitor during the peak. Key takeaway: Lispro Peak = 30-90 minutes. Monitor for hypoglycemia during this window.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "A patient receives insulin lispro at 0745 with breakfast. At which time should the nurse most closely monitor for hypoglycemia?",
+      "options": [
+        "0750 (within 5 minutes)",
+        "0815 to 0915 (during the 30 to 90-minute peak window)",
+        "1145 (at the 4-hour mark)",
+        "1445 (at the 7-hour mark)"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-5-practice-q94",
+      "category": "Diabetes",
+      "difficulty": "medium",
+      "rationale": "Never give any other insulin IV. Regular insulin is safe for IV DKA protocols. Key takeaway: Regular Insulin = Only insulin approved for IV administration.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "Regular insulin differs from all other insulin types in which important way?",
+      "options": [
+        "It is the only insulin with a completely flat, peakless action",
+        "It is the only insulin approved for subcutaneous use only",
+        "It is the only insulin that requires refrigeration",
+        "It is the only insulin that can be administered intravenously"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-5-practice-q95",
+      "category": "Diabetes",
+      "difficulty": "medium",
+      "rationale": "NPH has a pronounced peak 4 to 12 hours after injection. Key takeaway: NPH Peak = 4 to 12 hours.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "NPH insulin is given at 0800. At which time is the patient at highest risk for hypoglycemia?",
+      "options": [
+        "1200 to 2000 (during the 4 to 12-hour peak window)",
+        "0815 to 0900 (within the first hour)",
+        "0200 the next morning (during the long tail of action)",
+        "Immediately upon injection before distribution occurs"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-5-practice-q96",
+      "category": "Diabetes",
+      "difficulty": "medium",
+      "rationale": "Glargine mimics the body's steady basal rate, while NPH peaks and drops off. Key takeaway: Glargine = Peakless. NPH = Pronounced Peak (4-12 hrs).",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "What is the key pharmacokinetic difference between insulin glargine and NPH?",
+      "options": [
+        "Glargine peaks at 4 to 12 hours while NPH has no peak",
+        "NPH lasts 24 hours while glargine only lasts 12 hours",
+        "Both are peakless but NPH has a shorter duration",
+        "Glargine is peakless and lasts 24 hours while NPH has a pronounced peak"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-5-practice-q97",
+      "category": "Diabetes",
+      "difficulty": "medium",
+      "rationale": "NPH is a suspension. Rolling mixes it without creating bubbles that would alter the dose. Key takeaway: NPH Insulin = Cloudy, Must be rolled gently.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "A nurse is preparing NPH insulin. Which action is correct before drawing the dose?",
+      "options": [
+        "Shake the vial vigorously to fully mix the suspension",
+        "Draw the dose immediately after removing from the refrigerator",
+        "Gently roll the vial between palms to re-suspend the cloudy particles",
+        "Clear the vial with warm water before use"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-5-practice-q98",
+      "category": "Diabetes",
+      "difficulty": "medium",
+      "rationale": "Glargine is clear and does not need to be rolled. Key takeaway: Insulin Glargine = Clear, peakless basal insulin.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "Which insulin requires no rolling or mixing before use because it is a clear solution with no suspended particles?",
+      "options": [
+        "Insulin glargine (Lantus)",
+        "NPH insulin",
+        "Premixed 70/30 insulin",
+        "Neutral protamine Hagedorn with lispro"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-5-practice-q99",
+      "category": "Diabetes",
+      "difficulty": "medium",
+      "rationale": "Always use oral carbs first if the patient is alert and can swallow safely. Key takeaway: Alert Hypoglycemia = 15g fast-acting carbs (e.g., 4 oz juice).",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "A patient reports a blood glucose of 52 mg/dL and is awake and alert. Which intervention should the nurse implement first?",
+      "options": [
+        "Administer subcutaneous glucagon immediately",
+        "Give 15 to 20 grams of fast-acting carbohydrate orally",
+        "Start a dextrose IV infusion at 50 mL/hr",
+        "Notify the provider and await orders before acting"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-5-practice-q100",
+      "category": "Diabetes",
+      "difficulty": "medium",
+      "rationale": "Glucagon is the emergency treatment of choice when a patient cannot swallow and lacks IV access. Key takeaway: Unresponsive Hypoglycemia (No IV) = IM/SQ Glucagon.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "An unresponsive patient has a blood glucose of 28 mg/dL and no IV access is available. Which intervention is the priority?",
+      "options": [
+        "Place oral glucose gel between the cheek and gum",
+        "Insert an IV line and begin 50% dextrose",
+        "Perform a fingerstick recheck before any treatment",
+        "Administer subcutaneous or intramuscular glucagon"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-5-practice-q101",
+      "category": "Diabetes",
+      "difficulty": "medium",
+      "rationale": "Fats and complex carbs slow absorption. You need pure, fast-acting sugar. Key takeaway: Best Hypoglycemia Treatment = Pure fast-acting carbs (juice, glucose tabs).",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "Which option is the most appropriate treatment for a blood glucose of 61 mg/dL in an alert, conscious patient?",
+      "options": [
+        "Peanut butter and whole grain crackers",
+        "Four ounces of regular (not diet) fruit juice",
+        "A glass of whole milk with a protein bar",
+        "A handful of mixed nuts and cheese"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-5-practice-q102",
+      "category": "Reproductive",
+      "difficulty": "medium",
+      "rationale": "They simply replace the estrogen that the menopausal body is no longer making. Key takeaway: Conjugated Estrogens MOA = Bind estrogen receptors to replace deficiency.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "Conjugated estrogens produce therapeutic effects through which mechanism?",
+      "options": [
+        "Suppressing FSH and LH release to prevent ovulation",
+        "Stimulating progesterone receptors to thicken the endometrium",
+        "Binding to estrogen receptors to restore hormonal balance in deficient states",
+        "Blocking androgen receptors to reduce virilization"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-5-practice-q103",
+      "category": "Reproductive",
+      "difficulty": "medium",
+      "rationale": "Unopposed estrogen thickens the uterine lining and causes cancer. Progestogen sheds it safely. Key takeaway: Estrogen + Intact Uterus = Must add Progestogen.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "A postmenopausal woman with an intact uterus is prescribed conjugated estrogens. Which additional medication should the nurse expect?",
+      "options": [
+        "A progestogen to protect the endometrium from cancer risk",
+        "A beta-blocker to reduce cardiovascular risk from estrogen",
+        "An anticoagulant to counteract estrogen-related clot promotion",
+        "A bisphosphonate to offset bone resorption caused by estrogen"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-5-practice-q104",
+      "category": "Reproductive",
+      "difficulty": "medium",
+      "rationale": "By shutting down FSH and LH, the ovaries never release an egg. Key takeaway: COC MOA = Suppresses FSH/LH to prevent ovulation.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "Combined oral contraceptives primarily prevent pregnancy through which mechanism?",
+      "options": [
+        "Destroying sperm in the cervical canal through local enzymes",
+        "Suppressing FSH and LH from the pituitary, inhibiting ovulation",
+        "Stimulating endometrial proliferation to prevent fertilization",
+        "Blocking progesterone receptors to prevent implantation"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-5-practice-q105",
+      "category": "Reproductive",
+      "difficulty": "medium",
+      "rationale": "This combination drastically increases the risk of stroke, DVT, and PE. Key takeaway: Age >35 + Smoking = Absolute Contraindication for COCs.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "A 39-year-old female who smokes 1 pack per day requests combined oral contraceptives. The nurse recognizes which priority concern?",
+      "options": [
+        "Smoking over age 35 combined with COCs significantly increases thromboembolic risk",
+        "Smoking decreases estrogen metabolism, increasing COC hormone levels",
+        "Smoking is only a relative contraindication in patients over 45",
+        "There is no documented safety concern with smoking and COC use"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-5-practice-q106",
+      "category": "Reproductive",
+      "difficulty": "medium",
+      "rationale": "Testosterone feeds prostate cancer. You must ensure the patient doesn't have it before starting therapy. Key takeaway: Testosterone Therapy = Screen for Prostate Cancer first.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "Before initiating testosterone replacement therapy, which assessment is most critical?",
+      "options": [
+        "Fasting blood glucose and complete metabolic panel",
+        "Serum sodium, potassium, and bicarbonate levels",
+        "Thyroid function tests including TSH and Free T4",
+        "Prostate-specific antigen (PSA) and digital rectal exam"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-5-practice-q107",
+      "category": "Reproductive",
+      "difficulty": "medium",
+      "rationale": "Providers must double the resulting PSA number to get the true value when a patient is on Finasteride. Key takeaway: Finasteride = Artificially lowers PSA levels by 50%.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "A patient on finasteride has a PSA of 1.8 ng/mL, down from 3.6 ng/mL before starting the drug. How should the nurse interpret this?",
+      "options": [
+        "This confirms prostate cancer is responding to finasteride treatment",
+        "This is a lab error; finasteride has no effect on PSA",
+        "This indicates the patient's BPH has been fully resolved",
+        "This is expected; finasteride suppresses PSA by about 50%, which can mask prostate cancer"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-5-practice-q108",
+      "category": "Reproductive",
+      "difficulty": "medium",
+      "rationale": "PDE5 normally destroys cGMP. Sildenafil stops this, keeping cGMP high and blood vessels open. Key takeaway: Sildenafil MOA = PDE5 Inhibitor (Increases cGMP & blood flow).",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "Sildenafil produces an erection by which mechanism?",
+      "options": [
+        "Directly stimulates penile nerve fibers causing smooth muscle contraction",
+        "Blocks androgen receptors to reduce DHT in cavernosal tissue",
+        "Inhibits PDE5 to increase cGMP, causing smooth muscle relaxation and increased penile blood flow",
+        "Stimulates nitric oxide synthesis from scratch without requiring sexual stimulation"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-5-practice-q109",
+      "category": "Reproductive",
+      "difficulty": "medium",
+      "rationale": "Both drugs cause massive vasodilation. Taking them together causes lethal hypotension. Key takeaway: Sildenafil + Nitrates = Absolutely Contraindicated (Fatal Hypotension).",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "A patient prescribed sildenafil also takes isosorbide mononitrate for angina. Which is the correct nursing action?",
+      "options": [
+        "Hold sildenafil and notify the provider; this combination is absolutely contraindicated",
+        "Administer both and monitor blood pressure every 15 minutes",
+        "Reduce the sildenafil dose by half when taking nitrates together",
+        "Separate the doses by at least 4 hours to minimize the interaction"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-5-practice-q110",
+      "category": "Diabetes",
+      "difficulty": "medium",
+      "rationale": "Glipizide (a sulfonylurea) forces insulin secretion regardless of blood sugar levels, causing high hypo risk. Key takeaway: Sulfonylureas = Highest oral risk of hypoglycemia.",
+      "source": "author-original",
+      "type": "mcq",
+      "stem": "Which antidiabetic medication carries the HIGHEST risk of hypoglycemia when used as the only antidiabetic drug?",
+      "options": [
+        "Metformin",
+        "Glipizide",
+        "Canagliflozin",
+        "Pioglitazone"
+      ],
+      "correctIndex": 1
+    }
+  ]
+}

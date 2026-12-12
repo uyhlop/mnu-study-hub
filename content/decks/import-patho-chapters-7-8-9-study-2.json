@@ -1,0 +1,641 @@
+{
+  "year": 1,
+  "semester": "fall",
+  "course": "pathophysiology",
+  "courseLabel": "Pathophysiology",
+  "subject": "Pathophysiology",
+  "title": "Chapters 7–9 — Terms",
+  "sourceUrl": "https://codepen.io/Ray-Kosgei/pen/raxxBWg",
+  "cards": [
+    {
+      "term": "Proliferation",
+      "definition": "The generation of new daughter cells from a progenitor (parent) cell. This process becomes unregulated and infinite in cancer.",
+      "category": "Cancer Fundamentals",
+      "source": "author-original",
+      "tip": "Think 'pro-life-eration' - the creation of more life (cells). From Latin `proles` (offspring) + `ferre` (to bear). Cancer cells are hyper-proliferative."
+    },
+    {
+      "term": "Differentiation",
+      "definition": "The orderly process where a cell matures to achieve a specific function. Cancer cells lose this ability and become 'anaplastic'.",
+      "category": "Cancer Fundamentals",
+      "source": "author-original",
+      "tip": "Differentiation is a cell getting its 'degree' for a specific job. From Latin 'dis-' (apart) + 'ferre' (to carry), meaning to carry apart into specific types. Cancer cells are high school dropouts."
+    },
+    {
+      "term": "Stem Cells",
+      "definition": "Highly undifferentiated units that can develop into various specialized cell types. Cancer stem cells are thought to drive tumor growth and recurrence.",
+      "category": "Cancer Fundamentals",
+      "source": "author-original",
+      "tip": "Stem cells are the 'blank slate' rookies of the body. Cancer hijacks their potential for endless, chaotic growth."
+    },
+    {
+      "term": "Neoplasm",
+      "definition": "A new, abnormal growth of cells, also known as a tumor. Can be benign (non-cancerous) or malignant (cancerous).",
+      "category": "Cancer Fundamentals",
+      "source": "author-original",
+      "tip": "'Neo' means new, 'plasm' means growth. It's simply a 'new growth'."
+    },
+    {
+      "term": "Carcinogenesis",
+      "definition": "The origin and development of cancerous neoplasms, following the initiation-promotion-progression theory.",
+      "category": "Cancer Fundamentals",
+      "source": "author-original",
+      "tip": "'Carcino' = cancer, 'genesis' = beginning. It's the 'origin story' of a cancer."
+    },
+    {
+      "term": "Autonomy (Cancer)",
+      "definition": "The unregulated proliferation of cancer cells, meaning they are independent of normal growth signals and controls.",
+      "category": "Cancer Fundamentals",
+      "source": "author-original",
+      "tip": "A cancer cell is an 'autonomous vehicle' on autopilot with the gas pedal stuck down. Word breakdown: 'auto' (self) + 'nomos' (law) = self-governing."
+    },
+    {
+      "term": "Anaplasia",
+      "definition": "The loss of cellular differentiation and function. Anaplastic cells are poorly differentiated and often indicate aggressive cancer.",
+      "category": "Cancer Fundamentals",
+      "source": "author-original",
+      "tip": "'Ana' means backward. Anaplasia is a cell taking a 'step backward' in development, becoming primitive and chaotic."
+    },
+    {
+      "term": "Metastasis",
+      "definition": "The spread of cancer cells from a primary site to a distant location in the body, forming a secondary tumor.",
+      "category": "Cancer Fundamentals",
+      "source": "author-original",
+      "tip": "Think 'metastasis' sounds like 'my new address is...' The cancer cell has moved. Word breakdown: 'meta' (beyond) + 'stasis' (standing) = a change of position."
+    },
+    {
+      "term": "Tropism (Organ Tropism)",
+      "definition": "The tendency of a specific cancer type to metastasize to a particular organ (e.g., colon cancer has a tropism for the liver).",
+      "category": "Cancer Fundamentals",
+      "source": "author-original",
+      "tip": "Like a plant has 'phototropism' (growing towards light), a tumor has 'organotropism' (growing towards a preferred organ)."
+    },
+    {
+      "term": "Oncogenes",
+      "definition": "Mutated genes that become overactive, promoting uncontrolled cell proliferation. They act like a 'stuck gas pedal'.",
+      "category": "Cancer Fundamentals",
+      "source": "author-original",
+      "tip": "Oncogenes turn the cell cycle 'ON' and keep it on. From Greek 'onkos' (tumor) + 'genes' (born of)."
+    },
+    {
+      "term": "Proto-oncogenes",
+      "definition": "Normal genes that code for proteins that help regulate cell growth. When mutated, they can become oncogenes.",
+      "category": "Cancer Fundamentals",
+      "source": "author-original",
+      "tip": "A 'proto-oncogene' has the 'potential' to become a bad guy, but it's currently a normal, well-behaved gene."
+    },
+    {
+      "term": "Tumor Suppressor Genes",
+      "definition": "Genes that normally inhibit cell proliferation and regulate apoptosis. When inactivated, they act like 'failed brakes'. Example: p53.",
+      "category": "Cancer Fundamentals",
+      "source": "author-original",
+      "tip": "These genes 'suppress' tumors. If they're broken, the tumor is free to grow."
+    },
+    {
+      "term": "Mutator Genes",
+      "definition": "Genes responsible for repairing DNA. When mutated, they can't fix replication errors, leading to an accumulation of mutations.",
+      "category": "Cancer Fundamentals",
+      "source": "author-original",
+      "tip": "Mutator genes are the 'mechanics' of the DNA. If the mechanic is asleep, the cell's 'car' falls apart."
+    },
+    {
+      "term": "Angiogenesis",
+      "definition": "The formation of new blood vessels. Tumors induce angiogenesis to create their own blood supply to fuel their rapid growth.",
+      "category": "Cancer Fundamentals",
+      "source": "author-original",
+      "tip": "'Angio' = vessel, 'genesis' = beginning. Tumors build their own 'highways' for nutrients and metastasis."
+    },
+    {
+      "term": "Cachexia",
+      "definition": "A severe wasting syndrome in advanced cancer, characterized by involuntary weight loss, muscle atrophy, and weakness due to metabolic changes.",
+      "category": "Cancer Fundamentals",
+      "source": "author-original",
+      "tip": "The cancer is 'cashing in' all the body's resources for itself. From Greek 'kakos' (bad) + 'hexis' (condition)."
+    },
+    {
+      "term": "TNM Classification",
+      "definition": "A staging system for cancer describing the Tumor size (T), lymph Node involvement (N), and presence of Metastasis (M).",
+      "category": "Cancer Fundamentals",
+      "source": "author-original",
+      "tip": "Remember TNM: 'Tumor, Node, Metastasis'. The higher the numbers, the more advanced the cancer."
+    },
+    {
+      "term": "Benign",
+      "definition": "A non-cancerous tumor that is localized, encapsulated, and well-differentiated. Does not metastasize.",
+      "category": "Cancer Fundamentals",
+      "source": "author-original",
+      "tip": "Benign is 'be-nice'. From Latin 'bene' (well). It stays put in its own neighborhood."
+    },
+    {
+      "term": "Malignant",
+      "definition": "A cancerous tumor that is invasive, anaplastic, and can metastasize.",
+      "category": "Cancer Fundamentals",
+      "source": "author-original",
+      "tip": "Malignant is 'malicious'. From Latin 'malus' (bad). It invades other neighborhoods and spreads."
+    },
+    {
+      "term": "Carcinoma in situ",
+      "definition": "Malignant epithelial cells that are confined to the original layer, having not yet invaded the basement membrane.",
+      "category": "Cancer Fundamentals",
+      "source": "author-original",
+      "tip": "'In situ' is Latin for 'in its original place'. The cancer is there, but it hasn't broken out of its 'house' yet."
+    },
+    {
+      "term": "Tumor Markers",
+      "definition": "Substances produced by cancer cells or the body in response to cancer, that can be detected in blood or urine. Used for monitoring.",
+      "category": "Cancer Fundamentals",
+      "source": "author-original",
+      "tip": "These are 'breadcrumbs' left by the cancer. They can tell you if the cancer is active or coming back."
+    },
+    {
+      "term": "Paraneoplastic Syndromes",
+      "definition": "Disorders triggered by an altered immune response to a neoplasm, with signs and symptoms at sites distant from the tumor itself.",
+      "category": "Cancer Fundamentals",
+      "source": "author-original",
+      "tip": "'Para' means 'beside' or 'beyond'. These are weird symptoms 'beyond' the tumor's location, like SIADH in lung cancer."
+    },
+    {
+      "term": "Local Spread",
+      "definition": "The proliferation of the neoplasm within the tissue of origin.",
+      "category": "Cancer Fundamentals",
+      "source": "author-original",
+      "tip": "This is the first step: the tumor is getting bigger but hasn't left its original tissue yet."
+    },
+    {
+      "term": "Direct Extension",
+      "definition": "Process of tumor cells moving into adjacent tissues and organs.",
+      "category": "Cancer Fundamentals",
+      "source": "author-original",
+      "tip": "The tumor is now breaking through its original 'walls' and invading the neighbors' property."
+    },
+    {
+      "term": "Seeding",
+      "definition": "A form of direct extension where neoplastic proliferation occurs within body cavities.",
+      "category": "Cancer Fundamentals",
+      "source": "author-original",
+      "tip": "Imagine a plant dropping seeds. Cancer cells 'drop' into a body cavity (like the abdomen) and start new tumors."
+    },
+    {
+      "term": "Grading (Tumors)",
+      "definition": "The level of anaplasia depicted in the tumor. Grade I is well-differentiated, Grade IV is highly anaplastic and aggressive.",
+      "category": "Cancer Fundamentals",
+      "source": "author-original",
+      "tip": "Grading is like a report card for how 'bad' the cancer cells look. Grade IV is an 'F' - very undifferentiated and dangerous."
+    },
+    {
+      "term": "Staging (Tumors)",
+      "definition": "Refers to the extent of disease spread. The TNM system is a common staging method.",
+      "category": "Cancer Fundamentals",
+      "source": "author-original",
+      "tip": "Staging tells you 'where' the cancer is and how far it has traveled. It's the 'GPS' of the cancer's journey."
+    },
+    {
+      "term": "Immunotherapy",
+      "definition": "A cancer treatment that uses the body's own immune system to find and destroy cancer cells.",
+      "category": "Cancer Fundamentals",
+      "source": "author-original",
+      "tip": "Immunotherapy is like training the body's 'police force' (immune system) to recognize and arrest the cancer 'criminals'."
+    },
+    {
+      "term": "Palliative Care",
+      "definition": "Holistic care focused on relieving symptoms and improving quality of life at any stage of a serious illness, not just end-of-life.",
+      "category": "Cancer Fundamentals",
+      "source": "author-original",
+      "tip": "Palliative care is about making the 'pal' (patient) feel better throughout their journey."
+    },
+    {
+      "term": "Leukemias",
+      "definition": "Malignant neoplasms of blood and blood-forming organs, characterized by an overproduction of abnormal white blood cells (blasts).",
+      "category": "Cancer Clinical",
+      "source": "author-original",
+      "tip": "Leads to 'lousy leukocytes' (blasts) that crowd out healthy cells. From Greek 'leukos' (white) + 'haima' (blood)."
+    },
+    {
+      "term": "Lymphomas",
+      "definition": "Solid tumors derived from lymph tissues and white blood cells.",
+      "category": "Cancer Clinical",
+      "source": "author-original",
+      "tip": "Lymphomas are 'lumps' in the lymph system. From 'lymph' + Greek '-oma' (tumor). The key difference is Hodgkin vs. Non-Hodgkin."
+    },
+    {
+      "term": "Hodgkin Lymphoma (HL)",
+      "definition": "A type of lymphoma characterized by the presence of Reed-Sternberg cells.",
+      "category": "Cancer Clinical",
+      "source": "author-original",
+      "tip": "Hodgkin has the 'H-uge' Reed-Sternberg cells. You can 'Read' the diagnosis when you see their 'Stern' owl-eye appearance."
+    },
+    {
+      "term": "Non-Hodgkin Lymphoma (NHL)",
+      "definition": "A diverse group of lymphomas that are not Hodgkin lymphoma (i.e., they lack Reed-Sternberg cells).",
+      "category": "Cancer Clinical",
+      "source": "author-original",
+      "tip": "If you look for Reed-Sternberg cells and find 'Non'e, it's 'Non-Hodgkin'."
+    },
+    {
+      "term": "Philadelphia Chromosome",
+      "definition": "An abnormal chromosome from a translocation between chromosomes 9 and 22, creating the BCR-ABL oncogene. Hallmark of CML.",
+      "category": "Cancer Clinical",
+      "source": "author-original",
+      "tip": "Think of Philadelphia Cream Cheese being 'translocated' onto two crackers (chromosomes 9 & 22) to make a tasty, but abnormal, CML sandwich."
+    },
+    {
+      "term": "Asterixis",
+      "definition": "A flapping hand tremor seen in hepatic encephalopathy due to high ammonia levels or CO2 retention in respiratory acidosis.",
+      "category": "Cancer Clinical",
+      "source": "author-original",
+      "tip": "Think 'Asterix' the Gaul flapping his arms after a fight! A key sign of high ammonia or high CO2 in the brain."
+    },
+    {
+      "term": "Esophageal Varices",
+      "definition": "Swollen, fragile veins in the esophagus caused by portal hypertension, which can lead to life-threatening bleeding.",
+      "category": "Cancer Clinical",
+      "source": "author-original",
+      "tip": "Varices are dangerous 'detours' for blood that can't get through a scarred liver. These detours can burst easily."
+    },
+    {
+      "term": "Splenomegaly",
+      "definition": "Enlargement of the spleen due to blood being shunted into the splenic vein from portal hypertension, leading to anemia, leukopenia, and thrombocytopenia.",
+      "category": "Cancer Clinical",
+      "source": "author-original",
+      "tip": "The spleen becomes a 'swollen' parking lot for blood cells that can't get through the liver. From Greek 'splen' (spleen) + 'megas' (great)."
+    },
+    {
+      "term": "Hyponatremia",
+      "definition": "Serum sodium level < 135 mEq/L. Can cause nausea, malaise, headache, and in severe cases (<125 mEq/L), seizures and coma.",
+      "category": "Fluids Electrolytes",
+      "source": "author-original",
+      "tip": "Hypo (low) + Natr (sodium) + emia (in the blood). Often caused by too much water (dilutional) or loss of sodium."
+    },
+    {
+      "term": "Hypernatremia",
+      "definition": "Serum sodium level > 145 mEq/L. Leads to thirst, altered mental status, seizures, and coma.",
+      "category": "Fluids Electrolytes",
+      "source": "author-original",
+      "tip": "Hyper (high) + Natr (sodium) + emia (in the blood). Usually a water deficit problem, not a sodium excess problem."
+    },
+    {
+      "term": "Hypokalemia",
+      "definition": "Serum potassium level < 3.5 mEq/L. Can cause weakness, cramps, and arrhythmias. Look for U waves on ECG.",
+      "category": "Fluids Electrolytes",
+      "source": "author-original",
+      "tip": "Hypo (low) + Kal (potassium) + emia (in the blood). 'Low and slow' symptoms. Remember bananas and potatoes are high in K+."
+    },
+    {
+      "term": "Hyperkalemia",
+      "definition": "Serum potassium level > 5.0 mEq/L. Can cause weakness, paralysis, and cardiac arrest. Look for peaked T waves on ECG.",
+      "category": "Fluids Electrolytes",
+      "source": "author-original",
+      "tip": "Hyper (high) + Kal (potassium) + emia (in the blood). The most dangerous electrolyte abnormality! The heart can't handle it."
+    },
+    {
+      "term": "Hypocalcemia",
+      "definition": "Serum calcium level < 8.5 mg/dL. Leads to neuromuscular excitability: tetany, Chvostek's & Trousseau's signs.",
+      "category": "Fluids Electrolytes",
+      "source": "author-original",
+      "tip": "Hypo (low) + Calc (calcium) + emia (in the blood). Calcium 'calms' nerves and muscles. Without it, they get hyper."
+    },
+    {
+      "term": "Hypercalcemia",
+      "definition": "Serum calcium level > 10.5 mg/dL. Clinical signs are 'stones, bones, groans, psychiatric moans'.",
+      "category": "Fluids Electrolytes",
+      "source": "author-original",
+      "tip": "Hyper (high) + Calc (calcium) + emia (in the blood). Too much calcium makes everything 'slow and stoned'."
+    },
+    {
+      "term": "Hypomagnesemia",
+      "definition": "Serum magnesium level < 1.7 mg/dL. Presents similarly to hypocalcemia (tetany) and can cause refractory hypokalemia.",
+      "category": "Fluids Electrolytes",
+      "source": "author-original",
+      "tip": "Magnesium is a 'gatekeeper' for potassium. If Mg is low, you can't fix low K+."
+    },
+    {
+      "term": "Hypermagnesemia",
+      "definition": "Serum magnesium level > 2.2 mg/dL. Causes weakness, hyporeflexia, and respiratory depression. The antidote is calcium gluconate.",
+      "category": "Fluids Electrolytes",
+      "source": "author-original",
+      "tip": "Too much magnesium is like a system-wide sedative. Seen in renal failure with Mg intake (e.g., milk of magnesia)."
+    },
+    {
+      "term": "Hypophosphatemia",
+      "definition": "Serum phosphate level < 2.5 mg/dL. Causes severe muscle weakness, including respiratory failure, and rhabdomyolysis.",
+      "category": "Fluids Electrolytes",
+      "source": "author-original",
+      "tip": "Phosphate is key for ATP (energy). No phosphate = no energy = muscle failure."
+    },
+    {
+      "term": "Hyperphosphatemia",
+      "definition": "Serum phosphate level > 4.5 mg/dL. Often asymptomatic but causes hypocalcemia by binding calcium. Seen in renal failure and TLS.",
+      "category": "Fluids Electrolytes",
+      "source": "author-original",
+      "tip": "Phosphate and calcium have an inverse relationship. If one is high, the other is often low."
+    },
+    {
+      "term": "Chvostek's Sign",
+      "definition": "Facial twitching when tapping the facial nerve. A classic sign of hypocalcemia.",
+      "category": "Fluids Electrolytes",
+      "source": "author-original",
+      "tip": "Chvostek for 'Cheek'. Tapping the cheek causes a twitch."
+    },
+    {
+      "term": "Trousseau's Sign",
+      "definition": "Carpopedal spasm (hand clawing) when a blood pressure cuff is inflated above systolic pressure. Sign of hypocalcemia.",
+      "category": "Fluids Electrolytes",
+      "source": "author-original",
+      "tip": "Trousseau's involves a 'tourniquet' (the BP cuff) causing a spasm."
+    },
+    {
+      "term": "Respiratory Acidosis",
+      "definition": "Primary disorder from CO₂ retention (hypoventilation). pH 45. Kidneys compensate by retaining HCO₃⁻.",
+      "category": "Acid Base",
+      "source": "author-original",
+      "tip": "Caused by not breathing enough (e.g., COPD, opioids). The body holds onto acidic CO₂."
+    },
+    {
+      "term": "Respiratory Alkalosis",
+      "definition": "Primary disorder from CO₂ loss (hyperventilation). pH > 7.45, PaCO₂ < 35. Kidneys compensate by excreting HCO₃⁻.",
+      "category": "Acid Base",
+      "source": "author-original",
+      "tip": "Caused by breathing too fast (e.g., anxiety, pain). The body blows off too much acidic CO₂."
+    },
+    {
+      "term": "Metabolic Acidosis",
+      "definition": "Primary disorder with HCO₃⁻ loss or acid gain. pH < 7.35, HCO₃⁻ < 22. Lungs compensate with Kussmaul respirations.",
+      "category": "Acid Base",
+      "source": "author-original",
+      "tip": "The problem is metabolic, so the lungs try to fix it. Use the anion gap to find the cause (MUDPILES vs. diarrhea)."
+    },
+    {
+      "term": "Metabolic Alkalosis",
+      "definition": "Primary disorder with HCO₃⁻ gain or acid loss. pH > 7.45, HCO₃⁻ > 26. Lungs compensate by hypoventilating.",
+      "category": "Acid Base",
+      "source": "author-original",
+      "tip": "Classic cause is vomiting or NG suction (losing stomach acid). The lungs slow down breathing to hold onto CO₂."
+    },
+    {
+      "term": "Kussmaul Respirations",
+      "definition": "Deep, rapid breathing pattern seen as a compensatory mechanism for metabolic acidosis.",
+      "category": "Acid Base",
+      "source": "author-original",
+      "tip": "The body is desperately trying to blow off CO₂ (an acid) to raise the pH. Think 'Kussmaul's in DKA'."
+    },
+    {
+      "term": "Anion Exchange",
+      "definition": "The transport of one negatively charged ion for another in the opposite direction across a cell membrane.",
+      "category": "Fluids Electrolytes",
+      "source": "author-original",
+      "tip": "It's a simple trade: one negative out, one negative in, to keep the electrical balance."
+    },
+    {
+      "term": "Anions",
+      "definition": "Negatively charged ions. Major examples include Chloride (Cl-), Bicarbonate (HCO3-), and Phosphate (PO4 3-).",
+      "category": "Fluids Electrolytes",
+      "source": "author-original",
+      "tip": "Remember AN-ion = A Negative Ion."
+    },
+    {
+      "term": "Anuria",
+      "definition": "The absence of urine production, defined as less than 100 mL of urine output in 24 hours.",
+      "category": "Fluids Electrolytes",
+      "source": "author-original",
+      "tip": "'A' means 'without', 'uria' means 'urine'. 'Without urine' - a very serious sign of kidney failure."
+    },
+    {
+      "term": "Aquaporins",
+      "definition": "Protein channels in cell membranes that allow water to pass through.",
+      "category": "Fluids Electrolytes",
+      "source": "author-original",
+      "tip": "'Aqua' = water, 'porin' = pore/channel. These are the 'water pores' of the cell."
+    },
+    {
+      "term": "Ascites",
+      "definition": "The abnormal accumulation of fluid in the peritoneal (abdominal) cavity, a common complication of cirrhosis.",
+      "category": "Fluids Electrolytes",
+      "source": "author-original",
+      "tip": "Think of a 'sack' of fluid in the abdomen. A key sign of liver failure and portal hypertension."
+    },
+    {
+      "term": "Cation Exchange",
+      "definition": "The transport of one positively charged ion for another in the opposite direction across a cell membrane.",
+      "category": "Fluids Electrolytes",
+      "source": "author-original",
+      "tip": "A trade of positives: for example, the kidney can trade a Potassium ion for a Hydrogen ion."
+    },
+    {
+      "term": "Cations",
+      "definition": "Positively charged ions. Major examples include Sodium (Na+), Potassium (K+), Calcium (Ca2+), and Magnesium (Mg2+).",
+      "category": "Fluids Electrolytes",
+      "source": "author-original",
+      "tip": "Remember the 't' in caTion looks like a plus sign for 'positive'."
+    },
+    {
+      "term": "Cirrhosis",
+      "definition": "End-stage liver disease with scarring that impairs liver function and causes portal hypertension.",
+      "category": "Fluids Electrolytes",
+      "source": "author-original",
+      "tip": "Cirrhosis 'scars' the liver, making it hard and lumpy, which blocks blood flow like a dam."
+    },
+    {
+      "term": "Colloid Osmotic Pressure",
+      "definition": "The 'pulling' force created by plasma proteins (especially albumin) that draws fluid INTO the capillary.",
+      "category": "Fluids Electrolytes",
+      "source": "author-original",
+      "tip": "Think of albumin as a 'water magnet' or 'sponge' that keeps fluid inside the blood vessels."
+    },
+    {
+      "term": "Dehydration",
+      "definition": "A negative fluid balance in the body, which can be caused by decreased intake or increased output.",
+      "category": "Fluids Electrolytes",
+      "source": "author-original",
+      "tip": "Dehydration leads to hypovolemia. Look for tachycardia, hypotension, and poor skin turgor."
+    },
+    {
+      "term": "Diuretics",
+      "definition": "Medications that increase urine output to remove excess fluid from the body.",
+      "category": "Fluids Electrolytes",
+      "source": "author-original",
+      "tip": "Diuretics make you 'die-urese' (urinate a lot). Different types (loop, thiazide, potassium-sparing) work on different parts of the nephron."
+    },
+    {
+      "term": "Edema",
+      "definition": "The accumulation of excess fluid in the interstitial space, causing swelling.",
+      "category": "Fluids Electrolytes",
+      "source": "author-original",
+      "tip": "Caused by either too much push (high hydrostatic pressure) or not enough pull (low osmotic pressure)."
+    },
+    {
+      "term": "Extracellular Compartment",
+      "definition": "The fluid space outside the cells, including plasma and interstitial fluid. Comprises 1/3 of total body water.",
+      "category": "Fluids Electrolytes",
+      "source": "author-original",
+      "tip": "'Extra' means outside. ECF is the fluid 'Extra' to the cells."
+    },
+    {
+      "term": "Filtration",
+      "definition": "The process of moving fluid from an area of high pressure to one of low pressure.",
+      "category": "Fluids Electrolytes",
+      "source": "author-original",
+      "tip": "This is the 'push' that moves fluid out of the capillaries and into the tissues."
+    },
+    {
+      "term": "Hydrostatic Pressure",
+      "definition": "The 'pushing' force exerted by a fluid. In capillaries, it pushes fluid OUT of the vessel into the interstitial space.",
+      "category": "Fluids Electrolytes",
+      "source": "author-original",
+      "tip": "Hydro = water, static = pressure. It's the water pressure pushing outwards, like water in a leaky hose."
+    },
+    {
+      "term": "Hypertonic",
+      "definition": "A solution with a higher solute concentration than the cell. Water moves out of the cell, causing it to shrink.",
+      "category": "Fluids Electrolytes",
+      "source": "author-original",
+      "tip": "'Hyper' people are skinny (cells shrink). Water 'Exits' the cell."
+    },
+    {
+      "term": "Hypotonic",
+      "definition": "A solution with a lower solute concentration than the cell. Water moves into the cell, causing it to swell.",
+      "category": "Fluids Electrolytes",
+      "source": "author-original",
+      "tip": "'Hypo' makes the cell go 'hippo' (get big and swell). Water moves 'Into' the cell."
+    },
+    {
+      "term": "Intracellular Compartment",
+      "definition": "The fluid space within the body's cells. Comprises 2/3 of total body water.",
+      "category": "Fluids Electrolytes",
+      "source": "author-original",
+      "tip": "'Intra' means inside. ICF is the fluid 'Inside' the cells."
+    },
+    {
+      "term": "Isotonic",
+      "definition": "A solution with the same solute concentration as the cell. There is no net water movement.",
+      "category": "Fluids Electrolytes",
+      "source": "author-original",
+      "tip": "'Iso' means same. 'I-so-perfect' - it stays where you put it in the vascular space (e.g., 0.9% NS)."
+    },
+    {
+      "term": "Lymphedema",
+      "definition": "Swelling due to the accumulation of lymph fluid when the lymphatic system is damaged or blocked.",
+      "category": "Fluids Electrolytes",
+      "source": "author-original",
+      "tip": "Lymphedema is a 'plumbing backup' in the lymphatic drainage system."
+    },
+    {
+      "term": "Oliguria",
+      "definition": "Decreased urine output, defined as less than 400 mL in 24 hours.",
+      "category": "Fluids Electrolytes",
+      "source": "author-original",
+      "tip": "'Oligo' means 'few' or 'scanty'. 'Scanty urine' - often an early sign of kidney problems."
+    },
+    {
+      "term": "Osmosis",
+      "definition": "The movement of water across a semipermeable membrane from an area of lower solute concentration to an area of higher solute concentration.",
+      "category": "Fluids Electrolytes",
+      "source": "author-original",
+      "tip": "Water always follows salt (or other solutes). Osmosis is water moving to dilute the more concentrated side."
+    },
+    {
+      "term": "Paresthesia",
+      "definition": "An abnormal sensation, typically tingling or pricking ('pins and needles'), caused by pressure on or damage to peripheral nerves.",
+      "category": "Fluids Electrolytes",
+      "source": "author-original",
+      "tip": "A common symptom in electrolyte imbalances (Ca, K). From Greek 'para' (abnormal) + 'aisthesis' (sensation)."
+    },
+    {
+      "term": "Tonicity",
+      "definition": "The effective osmotic pressure of a solution; its ability to cause water movement across a cell membrane.",
+      "category": "Fluids Electrolytes",
+      "source": "author-original",
+      "tip": "It's the 'tone' of the solution. Isotonic has the same tone as the cell, hypotonic has less tone, hypertonic has more tone."
+    },
+    {
+      "term": "Turgor",
+      "definition": "The elasticity of the skin; a clinical sign used to assess for dehydration.",
+      "category": "Fluids Electrolytes",
+      "source": "author-original",
+      "tip": "Poor turgor ('tenting') indicates significant fluid loss from the interstitial space."
+    },
+    {
+      "term": "Acids",
+      "definition": "Substances that donate hydrogen ions (H+). An increase in acid lowers the pH.",
+      "category": "Acid Base",
+      "source": "author-original",
+      "tip": "Acids are H+ 'donors'. The more donors, the more acidic the party (blood)."
+    },
+    {
+      "term": "Bases",
+      "definition": "Substances that accept hydrogen ions (H+). An increase in base raises the pH.",
+      "category": "Acid Base",
+      "source": "author-original",
+      "tip": "Bases are H+ 'acceptors' or 'takers'. They clean up the excess H+ to make the blood more alkaline."
+    },
+    {
+      "term": "pH",
+      "definition": "A measure of the hydrogen ion (H+) concentration in the blood, indicating acidity or alkalinity. Normal range is 7.35-7.45.",
+      "category": "Acid Base",
+      "source": "author-original",
+      "tip": "pH is 'potential of Hydrogen'. Low pH = High H+ (Acidosis). High pH = Low H+ (Alkalosis)."
+    },
+    {
+      "term": "Anion Gap",
+      "definition": "A calculation of the difference between measured cations (Na⁺) and anions (Cl⁻ + HCO₃⁻). An elevated gap indicates the presence of unmeasured acids.",
+      "category": "Acid Base",
+      "source": "author-original",
+      "tip": "A high anion gap helps you remember the causes of metabolic acidosis with the mnemonic 'MUDPILES': Methanol, Uremia, DKA, Paraldehyde, Iron, Lactic acidosis, Ethylene glycol, Salicylates."
+    },
+    {
+      "term": "Buffer Systems",
+      "definition": "Systems that resist pH change by converting strong acids or bases into weaker ones. The three main systems are plasma, respiratory, and renal.",
+      "category": "Acid Base",
+      "source": "author-original",
+      "tip": "Buffers are the body's 'peacekeepers', trying to keep the pH from swinging too wildly."
+    },
+    {
+      "term": "Plasma Buffer System",
+      "definition": "The fastest-acting buffer system, using proteins and phosphates to immediately bind or release H+ ions.",
+      "category": "Acid Base",
+      "source": "author-original",
+      "tip": "This is the 'first responder' to a pH change, acting in seconds."
+    },
+    {
+      "term": "Respiratory Buffer System",
+      "definition": "A rapid buffer system where the lungs regulate CO2 levels to change pH. Acts within minutes.",
+      "category": "Acid Base",
+      "source": "author-original",
+      "tip": "The lungs can quickly 'blow off' acid (CO2) by hyperventilating or 'hold onto' acid by hypoventilating."
+    },
+    {
+      "term": "Renal Buffer System",
+      "definition": "The slowest but most powerful buffer system, where the kidneys excrete or retain H+ and HCO3- to adjust pH. Takes hours to days.",
+      "category": "Acid Base",
+      "source": "author-original",
+      "tip": "The kidneys are the 'long-term planners', making slow but permanent adjustments to fix the pH."
+    },
+    {
+      "term": "Volatile (Acid)",
+      "definition": "An acid that can be excreted by the lungs. Carbonic acid (H2CO3), which breaks down into CO2 and H2O, is the body's only volatile acid.",
+      "category": "Acid Base",
+      "source": "author-original",
+      "tip": "Volatile means it can turn into a gas (from Latin 'volare' - to fly). CO2 is a gas, so the lungs can get rid of it."
+    },
+    {
+      "term": "Nonvolatile (Acid)",
+      "definition": "Acids that cannot be excreted by the lungs and must be buffered and excreted by the kidneys. Examples include lactic acid and ketoacids.",
+      "category": "Acid Base",
+      "source": "author-original",
+      "tip": "Nonvolatile acids are 'stuck' in liquid form and can only be eliminated by the 'plumbing system' (kidneys). From 'non-' + Latin 'volare' (to fly)."
+    },
+    {
+      "term": "Hypocapnia",
+      "definition": "A state of reduced carbon dioxide in the blood (PaCO2 < 35 mmHg), usually as a result of hyperventilation.",
+      "category": "Acid Base",
+      "source": "author-original",
+      "tip": "'Hypo' means low, 'capnia' refers to CO2. Low CO2 from blowing it all off."
+    },
+    {
+      "term": "Amphoteric",
+      "definition": "A substance that can act as either an acid or a base. Proteins are amphoteric and can buffer pH by accepting or donating H+ ions.",
+      "category": "Acid Base",
+      "source": "author-original",
+      "tip": "Think 'amphibian' - lives in both water and land. Amphoteric substances can live in both acidic and basic worlds."
+    }
+  ]
+}

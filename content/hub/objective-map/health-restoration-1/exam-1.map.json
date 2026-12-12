@@ -1,0 +1,7822 @@
+{
+ "schema": "mnu-hub-objective-map/1",
+ "classSlug": "health-restoration-1",
+ "examSlug": "exam-1",
+ "course": "Health Restoration 1",
+ "exam": "Exam 1",
+ "status": "aligned-pending",
+ "method": "automated-lexical",
+ "methodNote": "Automated lexical match (TF-IDF cosine with nursing abbreviation expansion) against the course objective text. Primary objective is the best match scoring 0.18 or higher; up to 2 more are listed when within 75% of the best. Confidence: high 0.45 or more, medium 0.30 to 0.44, low under 0.30. Not human verified. legacyTags shows older provisional tags already in the bank.",
+ "generated": "2026-11-23",
+ "objectives": [
+  {
+   "code": "HR1-E1-O01",
+   "text": "Apply the principles of infection control when caring for a patient with an eye infection.",
+   "source": "NURS-3068-51955-202650 - Health Restoration I/Exam 1 - Fluid Electrolytes and Pain/Objectives/objectives.txt",
+   "itemCount": 7
+  },
+  {
+   "code": "HR1-E1-O02",
+   "text": "Orient the patient with reduced vision to his or her immediate environment.",
+   "source": "NURS-3068-51955-202650 - Health Restoration I/Exam 1 - Fluid Electrolytes and Pain/Objectives/objectives.txt",
+   "itemCount": 2
+  },
+  {
+   "code": "HR1-E1-O03",
+   "text": "Teach the patient with reduced vision about techniques for performing ADLs and self-care independently.",
+   "source": "NURS-3068-51955-202650 - Health Restoration I/Exam 1 - Fluid Electrolytes and Pain/Objectives/objectives.txt",
+   "itemCount": 5
+  },
+  {
+   "code": "HR1-E1-O04",
+   "text": "Provide opportunities for the patient and family to express concerns about a change in vision.",
+   "source": "NURS-3068-51955-202650 - Health Restoration I/Exam 1 - Fluid Electrolytes and Pain/Objectives/objectives.txt",
+   "itemCount": 1
+  },
+  {
+   "code": "HR1-E1-O05",
+   "text": "Identify common actions, conditions, and positions that increase IOP.",
+   "source": "NURS-3068-51955-202650 - Health Restoration I/Exam 1 - Fluid Electrolytes and Pain/Objectives/objectives.txt",
+   "itemCount": 8
+  },
+  {
+   "code": "HR1-E1-O06",
+   "text": "Prioritize educational needs for the patient with cataracts and after cataract surgery with lens replacement.",
+   "source": "NURS-3068-51955-202650 - Health Restoration I/Exam 1 - Fluid Electrolytes and Pain/Objectives/objectives.txt",
+   "itemCount": 4
+  },
+  {
+   "code": "HR1-E1-O07",
+   "text": "Describe the mechanisms of action and nursing implications of drug therapy for glaucoma.",
+   "source": "NURS-3068-51955-202650 - Health Restoration I/Exam 1 - Fluid Electrolytes and Pain/Objectives/objectives.txt",
+   "itemCount": 8
+  },
+  {
+   "code": "HR1-E1-O08",
+   "text": "&nbsp;Describe assessment of, and nursing interventions for patients with glaucoma, macular degeneration and cataracts.",
+   "source": "NURS-3068-51955-202650 - Health Restoration I/Exam 1 - Fluid Electrolytes and Pain/Objectives/objectives.txt",
+   "itemCount": 15
+  },
+  {
+   "code": "HR1-E1-O09",
+   "text": "Describe the causes and treatment options for patients with corneal abrasions and disorders.",
+   "source": "NURS-3068-51955-202650 - Health Restoration I/Exam 1 - Fluid Electrolytes and Pain/Objectives/objectives.txt",
+   "itemCount": 11
+  },
+  {
+   "code": "HR1-E1-O10",
+   "text": "Identify signs and symptoms of macular degeneration and retinal detachment.",
+   "source": "NURS-3068-51955-202650 - Health Restoration I/Exam 1 - Fluid Electrolytes and Pain/Objectives/objectives.txt",
+   "itemCount": 6
+  },
+  {
+   "code": "HR1-E1-O11",
+   "text": "&nbsp;Apply principles of infection control when examining an ear with drainage.",
+   "source": "NURS-3068-51955-202650 - Health Restoration I/Exam 1 - Fluid Electrolytes and Pain/Objectives/objectives.txt",
+   "itemCount": 4
+  },
+  {
+   "code": "HR1-E1-O12",
+   "text": "Teach patients using hearing aids how to use and care for them properly",
+   "source": "NURS-3068-51955-202650 - Health Restoration I/Exam 1 - Fluid Electrolytes and Pain/Objectives/objectives.txt",
+   "itemCount": 5
+  },
+  {
+   "code": "HR1-E1-O13",
+   "text": "Perform psychosocial assessment and provide support for the patient and family to express feelings and concerns about a change in hearing.",
+   "source": "NURS-3068-51955-202650 - Health Restoration I/Exam 1 - Fluid Electrolytes and Pain/Objectives/objectives.txt",
+   "itemCount": 3
+  },
+  {
+   "code": "HR1-E1-O14",
+   "text": "&nbsp;Compare the clinical manifestations and interventions for external otitis with those of otitis media.",
+   "source": "NURS-3068-51955-202650 - Health Restoration I/Exam 1 - Fluid Electrolytes and Pain/Objectives/objectives.txt",
+   "itemCount": 12
+  },
+  {
+   "code": "HR1-E1-O15",
+   "text": "&nbsp;Identify assessments and intervention to prevent and detect mastoiditis.",
+   "source": "NURS-3068-51955-202650 - Health Restoration I/Exam 1 - Fluid Electrolytes and Pain/Objectives/objectives.txt",
+   "itemCount": 5
+  },
+  {
+   "code": "HR1-E1-O16",
+   "text": "&nbsp;&nbsp;Coordinate the care of the patient with Meniere's disease.",
+   "source": "NURS-3068-51955-202650 - Health Restoration I/Exam 1 - Fluid Electrolytes and Pain/Objectives/objectives.txt",
+   "itemCount": 6
+  },
+  {
+   "code": "HR1-E1-O17",
+   "text": "&nbsp;&nbsp;Prioritize educational needs for the patient with hearing loss",
+   "source": "NURS-3068-51955-202650 - Health Restoration I/Exam 1 - Fluid Electrolytes and Pain/Objectives/objectives.txt",
+   "itemCount": 6
+  },
+  {
+   "code": "HR1-E1-O18",
+   "text": "&nbsp;&nbsp;Identify an appropriate method for communicating with a patient who has recently become hearing impaired.",
+   "source": "NURS-3068-51955-202650 - Health Restoration I/Exam 1 - Fluid Electrolytes and Pain/Objectives/objectives.txt",
+   "itemCount": 4
+  },
+  {
+   "code": "HR1-E1-O19",
+   "text": "Implement precautions to prevent falls in patients experiencing sensory perceptual disorders.",
+   "source": "NURS-3068-51955-202650 - Health Restoration I/Exam 1 - Fluid Electrolytes and Pain/Objectives/objectives.txt",
+   "itemCount": 4
+  },
+  {
+   "code": "HR1-E1-O20",
+   "text": "Teach the patient and family how to alter the home environment for patient safety. &nbsp;",
+   "source": "NURS-3068-51955-202650 - Health Restoration I/Exam 1 - Fluid Electrolytes and Pain/Objectives/objectives.txt",
+   "itemCount": 2
+  },
+  {
+   "code": "HR1-E1-O21",
+   "text": "Assess the patient with a fluid or electrolyte imbalance for falls, especially older adults.",
+   "source": "NURS-3068-51955-202650 - Health Restoration I/Exam 1 - Fluid Electrolytes and Pain/Objectives/objectives.txt",
+   "itemCount": 4
+  },
+  {
+   "code": "HR1-E1-O22",
+   "text": "Teach adults and patients how to prevent dehydration or fluid overload.",
+   "source": "NURS-3068-51955-202650 - Health Restoration I/Exam 1 - Fluid Electrolytes and Pain/Objectives/objectives.txt",
+   "itemCount": 9
+  },
+  {
+   "code": "HR1-E1-O23",
+   "text": "Assess patients for factors that increase the risk for fluid and electrolyte imbalances, especially for high risk populations.",
+   "source": "NURS-3068-51955-202650 - Health Restoration I/Exam 1 - Fluid Electrolytes and Pain/Objectives/objectives.txt",
+   "itemCount": 6
+  },
+  {
+   "code": "HR1-E1-O24",
+   "text": "Teach patients at risk for fluid or electrolyte imbalances, as a result of drug therapy, about the manifestations of the imbalance.",
+   "source": "NURS-3068-51955-202650 - Health Restoration I/Exam 1 - Fluid Electrolytes and Pain/Objectives/objectives.txt",
+   "itemCount": 2
+  },
+  {
+   "code": "HR1-E1-O25",
+   "text": "Explain the relationship between weight gain or loss and fluid imbalances.",
+   "source": "NURS-3068-51955-202650 - Health Restoration I/Exam 1 - Fluid Electrolytes and Pain/Objectives/objectives.txt",
+   "itemCount": 9
+  },
+  {
+   "code": "HR1-E1-O26",
+   "text": "Interpret blood chemistry laboratory results to determine whether the patient has a fluid or electrolyte imbalance and to determine effectiveness of interventions.",
+   "source": "NURS-3068-51955-202650 - Health Restoration I/Exam 1 - Fluid Electrolytes and Pain/Objectives/objectives.txt",
+   "itemCount": 5
+  },
+  {
+   "code": "HR1-E1-O27",
+   "text": "Prioritize interventions for patients who have dehydration or fluid overload.",
+   "source": "NURS-3068-51955-202650 - Health Restoration I/Exam 1 - Fluid Electrolytes and Pain/Objectives/objectives.txt",
+   "itemCount": 15
+  },
+  {
+   "code": "HR1-E1-O28",
+   "text": "Use safety precautions to prevent injury or death when administering parenteral electrolyte solutions (e.g. potassium-containing solutions).",
+   "source": "NURS-3068-51955-202650 - Health Restoration I/Exam 1 - Fluid Electrolytes and Pain/Objectives/objectives.txt",
+   "itemCount": 6
+  },
+  {
+   "code": "HR1-E1-O29",
+   "text": "Use laboratory data and clinical manifestations to determine the presence of fluid or electrolyte imbalances.",
+   "source": "NURS-3068-51955-202650 - Health Restoration I/Exam 1 - Fluid Electrolytes and Pain/Objectives/objectives.txt",
+   "itemCount": 26
+  },
+  {
+   "code": "HR1-E1-O30",
+   "text": "Assess the breathing effectiveness of any patient with skeletal muscle weakness from an electrolyte imbalance.",
+   "source": "NURS-3068-51955-202650 - Health Restoration I/Exam 1 - Fluid Electrolytes and Pain/Objectives/objectives.txt",
+   "itemCount": 4
+  },
+  {
+   "code": "HR1-E1-O31",
+   "text": "Prioritize interventions for patients who have specific electrolyte imbalances.",
+   "source": "NURS-3068-51955-202650 - Health Restoration I/Exam 1 - Fluid Electrolytes and Pain/Objectives/objectives.txt",
+   "itemCount": 26
+  },
+  {
+   "code": "HR1-E1-O32",
+   "text": "Assess for and intervene for cardiac complications related to electrolyte imbalances.",
+   "source": "NURS-3068-51955-202650 - Health Restoration I/Exam 1 - Fluid Electrolytes and Pain/Objectives/objectives.txt",
+   "detail": "Overview: Acid Base Imbalances",
+   "itemCount": 14
+  },
+  {
+   "code": "HR1-E1-O33",
+   "text": "Identify patients at risk for acid-base imbalances.",
+   "source": "NURS-3068-51955-202650 - Health Restoration I/Exam 1 - Fluid Electrolytes and Pain/Objectives/objectives.txt",
+   "itemCount": 22
+  },
+  {
+   "code": "HR1-E1-O34",
+   "text": "Compare the roles of the respiratory system and the kidneys in maintaining acid-base balance.",
+   "source": "NURS-3068-51955-202650 - Health Restoration I/Exam 1 - Fluid Electrolytes and Pain/Objectives/objectives.txt",
+   "itemCount": 12
+  },
+  {
+   "code": "HR1-E1-O35",
+   "text": "Use laboratory data and clinical manifestations to determine the presence of acid-base imbalances.",
+   "source": "NURS-3068-51955-202650 - Health Restoration I/Exam 1 - Fluid Electrolytes and Pain/Objectives/objectives.txt",
+   "itemCount": 23
+  },
+  {
+   "code": "HR1-E1-O36",
+   "text": "Prioritize nursing care for the patient with an acid-base imbalance.",
+   "source": "NURS-3068-51955-202650 - Health Restoration I/Exam 1 - Fluid Electrolytes and Pain/Objectives/objectives.txt",
+   "itemCount": 17
+  },
+  {
+   "code": "HR1-E1-O37",
+   "text": "Identify the role of the nurse as an advocate for patients in acute pain and chronic pain.",
+   "source": "NURS-3068-51955-202650 - Health Restoration I/Exam 1 - Fluid Electrolytes and Pain/Objectives/objectives.txt",
+   "itemCount": 17
+  },
+  {
+   "code": "HR1-E1-O38",
+   "text": "Explain the importance of collaborating with the health care team in developing the pain management plan of care.",
+   "source": "NURS-3068-51955-202650 - Health Restoration I/Exam 1 - Fluid Electrolytes and Pain/Objectives/objectives.txt",
+   "itemCount": 0
+  },
+  {
+   "code": "HR1-E1-O39",
+   "text": "Develop a teaching plan for patients to include complementary and alternative therapies for pain management.",
+   "source": "NURS-3068-51955-202650 - Health Restoration I/Exam 1 - Fluid Electrolytes and Pain/Objectives/objectives.txt",
+   "itemCount": 4
+  },
+  {
+   "code": "HR1-E1-O40",
+   "text": "Differentiate between addiction, tolerance, and physical dependence.",
+   "source": "NURS-3068-51955-202650 - Health Restoration I/Exam 1 - Fluid Electrolytes and Pain/Objectives/objectives.txt",
+   "itemCount": 4
+  },
+  {
+   "code": "HR1-E1-O41",
+   "text": "Develop a plan of care to prevent common side effects of opioid analgesics.",
+   "source": "NURS-3068-51955-202650 - Health Restoration I/Exam 1 - Fluid Electrolytes and Pain/Objectives/objectives.txt",
+   "itemCount": 33
+  },
+  {
+   "code": "HR1-E1-O42",
+   "text": "Compare and contrast the characteristics of the major types of pain and examples of each.",
+   "source": "NURS-3068-51955-202650 - Health Restoration I/Exam 1 - Fluid Electrolytes and Pain/Objectives/objectives.txt",
+   "itemCount": 3
+  },
+  {
+   "code": "HR1-E1-O43",
+   "text": "Explain the role of non-opioid analgesics in pain management.",
+   "source": "NURS-3068-51955-202650 - Health Restoration I/Exam 1 - Fluid Electrolytes and Pain/Objectives/objectives.txt",
+   "itemCount": 34
+  },
+  {
+   "code": "HR1-E1-O44",
+   "text": "&nbsp;Determine the patient’s need for pain medication, including PRN and adjuvant therapy.",
+   "source": "NURS-3068-51955-202650 - Health Restoration I/Exam 1 - Fluid Electrolytes and Pain/Objectives/objectives.txt",
+   "itemCount": 33
+  },
+  {
+   "code": "HR1-E1-O45",
+   "text": "&nbsp;Prevent IV administration errors by following best practices that ensure patient and staff safety.",
+   "source": "NURS-3068-51955-202650 - Health Restoration I/Exam 1 - Fluid Electrolytes and Pain/Objectives/objectives.txt",
+   "itemCount": 5
+  },
+  {
+   "code": "HR1-E1-O46",
+   "text": "Differentiate types of vascular access devices (VADs) used for peripheral and central IV therapy.",
+   "source": "NURS-3068-51955-202650 - Health Restoration I/Exam 1 - Fluid Electrolytes and Pain/Objectives/objectives.txt",
+   "itemCount": 17
+  },
+  {
+   "code": "HR1-E1-O47",
+   "text": "&nbsp;Assess, prevent, and manage local and systemic complications related to infusion therapy and VADs.",
+   "source": "NURS-3068-51955-202650 - Health Restoration I/Exam 1 - Fluid Electrolytes and Pain/Objectives/objectives.txt",
+   "itemCount": 30
+  },
+  {
+   "code": "HR1-E1-O48",
+   "text": "&nbsp;Identify alternative sites for infusions and explain the complications of each.",
+   "source": "NURS-3068-51955-202650 - Health Restoration I/Exam 1 - Fluid Electrolytes and Pain/Objectives/objectives.txt",
+   "itemCount": 16
+  }
+ ],
+ "uncoveredObjectives": [
+  "HR1-E1-O38"
+ ],
+ "files": {
+  "exam": {
+   "items": 100,
+   "mapped": 95,
+   "unmapped": 5,
+   "unmappedIds": [
+    "HR1-EXAM-1-MCQ-007",
+    "HR1-EXAM-1-MCQ-011",
+    "HR1-EXAM-1-MCQ-012",
+    "HR1-EXAM-1-MCQ-013",
+    "HR1-EXAM-1-SATA-007"
+   ],
+   "map": [
+    {
+     "id": "HR1-EXAM-1-MCQ-001",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O08"
+     ],
+     "method": "human-reviewed",
+     "score": 0.235,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O09",
+       "HR1-E1-O08",
+       "HR1-E1-O17"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-002",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O10"
+     ],
+     "method": "human-reviewed",
+     "score": 0.304,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O01"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-003",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O05"
+     ],
+     "method": "human-reviewed",
+     "score": 0.369,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O01"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-004",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O08",
+      "HR1-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.277,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-005",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O08"
+     ],
+     "method": "human-reviewed",
+     "score": 0.402,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O06"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-006",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O02"
+     ],
+     "method": "automated-lexical",
+     "score": 0.456,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-007",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.43,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "unmapped",
+      "previous": [
+       "HR1-E1-O10"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-008",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O07"
+     ],
+     "method": "human-reviewed",
+     "score": 0.194,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O06",
+       "HR1-E1-O28"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-009",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O08"
+     ],
+     "method": "human-reviewed",
+     "score": 0.256,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O02",
+       "HR1-E1-O01",
+       "HR1-E1-O04"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-010",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O06"
+     ],
+     "method": "automated-lexical",
+     "score": 0.453,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-011",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.26,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "unmapped",
+      "previous": [
+       "HR1-E1-O09",
+       "HR1-E1-O17"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-012",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.309,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "unmapped",
+      "previous": [
+       "HR1-E1-O05"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-013",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.342,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "unmapped",
+      "previous": [
+       "HR1-E1-O28",
+       "HR1-E1-O11"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-014",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O12",
+      "HR1-E1-O17"
+     ],
+     "method": "automated-lexical",
+     "score": 0.503,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-015",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O14"
+     ],
+     "method": "human-reviewed",
+     "score": 0.325,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O14",
+       "HR1-E1-O11",
+       "HR1-E1-O01"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-016",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O18"
+     ],
+     "method": "human-reviewed",
+     "score": 0.443,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O17",
+       "HR1-E1-O18"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-017",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O16"
+     ],
+     "method": "human-reviewed",
+     "score": 0.388,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O44",
+       "HR1-E1-O16"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-018",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O14"
+     ],
+     "method": "human-reviewed",
+     "score": 0.335,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O05",
+       "HR1-E1-O11"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-019",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O14"
+     ],
+     "method": "human-reviewed",
+     "score": 0.28,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O31",
+       "HR1-E1-O27",
+       "HR1-E1-O06"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-020",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O16"
+     ],
+     "method": "human-reviewed",
+     "score": 0.385,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O16",
+       "HR1-E1-O23"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-021",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O29"
+     ],
+     "method": "human-reviewed",
+     "score": 0.435,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O30"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-022",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O32",
+      "HR1-E1-O31"
+     ],
+     "method": "human-reviewed",
+     "score": 0.276,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O45",
+       "HR1-E1-O28",
+       "HR1-E1-O30"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-023",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O31"
+     ],
+     "method": "human-reviewed",
+     "score": 0.322,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O19",
+       "HR1-E1-O28"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-024",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O31"
+     ],
+     "method": "human-reviewed",
+     "score": 0.391,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O28",
+       "HR1-E1-O22",
+       "HR1-E1-O27"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-025",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O47",
+      "HR1-E1-O27"
+     ],
+     "method": "human-reviewed",
+     "score": 0.248,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O26",
+       "HR1-E1-O01",
+       "HR1-E1-O48"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-026",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O31"
+     ],
+     "method": "human-reviewed",
+     "score": 0.346,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O23"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-027",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O31"
+     ],
+     "method": "human-reviewed",
+     "score": 0.441,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O28"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-028",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O25"
+     ],
+     "method": "automated-lexical",
+     "score": 0.553,
+     "confidence": "high",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "high-sha256-50",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-029",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O31"
+     ],
+     "method": "human-reviewed",
+     "score": 0.412,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O44"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-030",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O31",
+      "HR1-E1-O26"
+     ],
+     "method": "human-reviewed",
+     "score": 0.247,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O28",
+       "HR1-E1-O47"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-031",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O29"
+     ],
+     "method": "human-reviewed",
+     "score": 0.22,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O16",
+       "HR1-E1-O26",
+       "HR1-E1-O05"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-032",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O29",
+      "HR1-E1-O32"
+     ],
+     "method": "human-reviewed",
+     "score": 0.275,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O24",
+       "HR1-E1-O44"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-033",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O31"
+     ],
+     "method": "human-reviewed",
+     "score": 0.345,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O44",
+       "HR1-E1-O31"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-034",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O35"
+     ],
+     "method": "human-reviewed",
+     "score": 0.411,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O26",
+       "HR1-E1-O34"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-035",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O36"
+     ],
+     "method": "human-reviewed",
+     "score": 0.232,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O30",
+       "HR1-E1-O26",
+       "HR1-E1-O36"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-036",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O35",
+      "HR1-E1-O34"
+     ],
+     "method": "human-reviewed",
+     "score": 0.401,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O34",
+       "HR1-E1-O26"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-037",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O35",
+      "HR1-E1-O33"
+     ],
+     "method": "human-reviewed",
+     "score": 0.351,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O26",
+       "HR1-E1-O36",
+       "HR1-E1-O33"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-038",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O35"
+     ],
+     "method": "human-reviewed",
+     "score": 0.405,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O26",
+       "HR1-E1-O34"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-039",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O36"
+     ],
+     "method": "human-reviewed",
+     "score": 0.325,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O34",
+       "HR1-E1-O05"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-040",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O35"
+     ],
+     "method": "human-reviewed",
+     "score": 0.412,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O34"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-041",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O35",
+      "HR1-E1-O36"
+     ],
+     "method": "human-reviewed",
+     "score": 0.28,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O26",
+       "HR1-E1-O36",
+       "HR1-E1-O33"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-042",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O36"
+     ],
+     "method": "human-reviewed",
+     "score": 0.321,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O34"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-043",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O33",
+      "HR1-E1-O36",
+      "HR1-E1-O34"
+     ],
+     "method": "automated-lexical",
+     "score": 0.586,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-044",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O43",
+      "HR1-E1-O41"
+     ],
+     "method": "automated-lexical",
+     "score": 0.56,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-045",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O36"
+     ],
+     "method": "human-reviewed",
+     "score": 0.348,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O05"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-046",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O35"
+     ],
+     "method": "human-reviewed",
+     "score": 0.304,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O34",
+       "HR1-E1-O35",
+       "HR1-E1-O26"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-047",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O36"
+     ],
+     "method": "human-reviewed",
+     "score": 0.327,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O26",
+       "HR1-E1-O05"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-048",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O43",
+      "HR1-E1-O41"
+     ],
+     "method": "automated-lexical",
+     "score": 0.679,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-049",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O40",
+      "HR1-E1-O41",
+      "HR1-E1-O43"
+     ],
+     "method": "automated-lexical",
+     "score": 0.525,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-050",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O41"
+     ],
+     "method": "human-reviewed",
+     "score": 0.218,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O44"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-051",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O42"
+     ],
+     "method": "human-reviewed",
+     "score": 0.413,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O43",
+       "HR1-E1-O44",
+       "HR1-E1-O41"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-052",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O43",
+      "HR1-E1-O44",
+      "HR1-E1-O41"
+     ],
+     "method": "automated-lexical",
+     "score": 0.483,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-053",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O43",
+      "HR1-E1-O41"
+     ],
+     "method": "automated-lexical",
+     "score": 0.661,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-054",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O41"
+     ],
+     "method": "human-reviewed",
+     "score": 0.309,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O44",
+       "HR1-E1-O06"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-055",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O43",
+      "HR1-E1-O41"
+     ],
+     "method": "automated-lexical",
+     "score": 0.45,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-056",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O40"
+     ],
+     "method": "automated-lexical",
+     "score": 0.561,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-057",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O44",
+      "HR1-E1-O43",
+      "HR1-E1-O41"
+     ],
+     "method": "automated-lexical",
+     "score": 0.467,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-058",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O37"
+     ],
+     "method": "human-reviewed",
+     "score": 0.427,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O37",
+       "HR1-E1-O43"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-059",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O43",
+      "HR1-E1-O41"
+     ],
+     "method": "automated-lexical",
+     "score": 0.471,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-060",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O43",
+      "HR1-E1-O41"
+     ],
+     "method": "automated-lexical",
+     "score": 0.479,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-061",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O37"
+     ],
+     "method": "automated-lexical",
+     "score": 0.501,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-062",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O47"
+     ],
+     "method": "human-reviewed",
+     "score": 0.266,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O46",
+       "HR1-E1-O01"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-063",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O27"
+     ],
+     "method": "human-reviewed",
+     "score": 0.286,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O46",
+       "HR1-E1-O28"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-064",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O47"
+     ],
+     "method": "human-reviewed",
+     "score": 0.385,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O05"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-065",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O46"
+     ],
+     "method": "human-reviewed",
+     "score": 0.445,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O28",
+       "HR1-E1-O46"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-MCQ-066",
+     "kind": "exam-mcq",
+     "objectives": [
+      "HR1-E1-O48"
+     ],
+     "method": "human-reviewed",
+     "score": 0.432,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O46"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-SATA-001",
+     "kind": "exam-sata",
+     "objectives": [
+      "HR1-E1-O01"
+     ],
+     "method": "automated-lexical",
+     "score": 0.614,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-SATA-002",
+     "kind": "exam-sata",
+     "objectives": [
+      "HR1-E1-O06"
+     ],
+     "method": "human-reviewed",
+     "score": 0.311,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O06",
+       "HR1-E1-O01"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-SATA-003",
+     "kind": "exam-sata",
+     "objectives": [
+      "HR1-E1-O07"
+     ],
+     "method": "human-reviewed",
+     "score": 0.288,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O44",
+       "HR1-E1-O45"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-SATA-004",
+     "kind": "exam-sata",
+     "objectives": [
+      "HR1-E1-O09"
+     ],
+     "method": "human-reviewed",
+     "score": 0.339,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O05",
+       "HR1-E1-O41"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-SATA-005",
+     "kind": "exam-sata",
+     "objectives": [
+      "HR1-E1-O08",
+      "HR1-E1-O07"
+     ],
+     "method": "human-reviewed",
+     "score": 0.287,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O45",
+       "HR1-E1-O37"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-SATA-006",
+     "kind": "exam-sata",
+     "objectives": [
+      "HR1-E1-O08"
+     ],
+     "method": "human-reviewed",
+     "score": 0.425,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O23"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-SATA-007",
+     "kind": "exam-sata",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.398,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "unmapped",
+      "previous": [
+       "HR1-E1-O01"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-SATA-008",
+     "kind": "exam-sata",
+     "objectives": [
+      "HR1-E1-O09",
+      "HR1-E1-O05"
+     ],
+     "method": "human-reviewed",
+     "score": 0.35,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O44",
+       "HR1-E1-O06"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-SATA-009",
+     "kind": "exam-sata",
+     "objectives": [
+      "HR1-E1-O08"
+     ],
+     "method": "human-reviewed",
+     "score": 0.256,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O01",
+       "HR1-E1-O43"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-SATA-010",
+     "kind": "exam-sata",
+     "objectives": [
+      "HR1-E1-O14"
+     ],
+     "method": "human-reviewed",
+     "score": 0.415,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O11",
+       "HR1-E1-O14"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-SATA-011",
+     "kind": "exam-sata",
+     "objectives": [
+      "HR1-E1-O19"
+     ],
+     "method": "automated-lexical",
+     "score": 0.508,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-SATA-012",
+     "kind": "exam-sata",
+     "objectives": [
+      "HR1-E1-O12"
+     ],
+     "method": "automated-lexical",
+     "score": 0.591,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-SATA-013",
+     "kind": "exam-sata",
+     "objectives": [
+      "HR1-E1-O15"
+     ],
+     "method": "human-reviewed",
+     "score": 0.409,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O14"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-SATA-014",
+     "kind": "exam-sata",
+     "objectives": [
+      "HR1-E1-O17"
+     ],
+     "method": "human-reviewed",
+     "score": 0.308,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O17",
+       "HR1-E1-O11",
+       "HR1-E1-O23"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-SATA-015",
+     "kind": "exam-sata",
+     "objectives": [
+      "HR1-E1-O09"
+     ],
+     "method": "automated-lexical",
+     "score": 0.604,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-SATA-016",
+     "kind": "exam-sata",
+     "objectives": [
+      "HR1-E1-O22",
+      "HR1-E1-O21"
+     ],
+     "method": "automated-lexical",
+     "score": 0.477,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-SATA-017",
+     "kind": "exam-sata",
+     "objectives": [
+      "HR1-E1-O25"
+     ],
+     "method": "automated-lexical",
+     "score": 0.491,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-SATA-018",
+     "kind": "exam-sata",
+     "objectives": [
+      "HR1-E1-O28"
+     ],
+     "method": "automated-lexical",
+     "score": 0.379,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-SATA-019",
+     "kind": "exam-sata",
+     "objectives": [
+      "HR1-E1-O31"
+     ],
+     "method": "human-reviewed",
+     "score": 0.271,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O23",
+       "HR1-E1-O28"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-SATA-020",
+     "kind": "exam-sata",
+     "objectives": [
+      "HR1-E1-O29",
+      "HR1-E1-O32"
+     ],
+     "method": "human-reviewed",
+     "score": 0.327,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O26",
+       "HR1-E1-O32"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-SATA-021",
+     "kind": "exam-sata",
+     "objectives": [
+      "HR1-E1-O22"
+     ],
+     "method": "automated-lexical",
+     "score": 0.608,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-SATA-022",
+     "kind": "exam-sata",
+     "objectives": [
+      "HR1-E1-O29",
+      "HR1-E1-O32"
+     ],
+     "method": "human-reviewed",
+     "score": 0.365,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O30"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-SATA-023",
+     "kind": "exam-sata",
+     "objectives": [
+      "HR1-E1-O28",
+      "HR1-E1-O32"
+     ],
+     "method": "human-reviewed",
+     "score": 0.338,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O45",
+       "HR1-E1-O28"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-SATA-024",
+     "kind": "exam-sata",
+     "objectives": [
+      "HR1-E1-O24"
+     ],
+     "method": "human-reviewed",
+     "score": 0.268,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O31",
+       "HR1-E1-O32",
+       "HR1-E1-O46"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-SATA-025",
+     "kind": "exam-sata",
+     "objectives": [
+      "HR1-E1-O29",
+      "HR1-E1-O32"
+     ],
+     "method": "human-reviewed",
+     "score": 0.41,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O30",
+       "HR1-E1-O21"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-SATA-026",
+     "kind": "exam-sata",
+     "objectives": [
+      "HR1-E1-O47"
+     ],
+     "method": "human-reviewed",
+     "score": 0.342,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O46",
+       "HR1-E1-O45"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-SATA-027",
+     "kind": "exam-sata",
+     "objectives": [
+      "HR1-E1-O21",
+      "HR1-E1-O23"
+     ],
+     "method": "automated-lexical",
+     "score": 0.438,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-SATA-028",
+     "kind": "exam-sata",
+     "objectives": [
+      "HR1-E1-O33"
+     ],
+     "method": "automated-lexical",
+     "score": 0.581,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-SATA-029",
+     "kind": "exam-sata",
+     "objectives": [
+      "HR1-E1-O43",
+      "HR1-E1-O41"
+     ],
+     "method": "automated-lexical",
+     "score": 0.455,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-SATA-030",
+     "kind": "exam-sata",
+     "objectives": [
+      "HR1-E1-O44"
+     ],
+     "method": "automated-lexical",
+     "score": 0.455,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-SATA-031",
+     "kind": "exam-sata",
+     "objectives": [
+      "HR1-E1-O44"
+     ],
+     "method": "automated-lexical",
+     "score": 0.531,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-SATA-032",
+     "kind": "exam-sata",
+     "objectives": [
+      "HR1-E1-O41"
+     ],
+     "method": "human-reviewed",
+     "score": 0.282,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O06",
+       "HR1-E1-O42"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-SATA-033",
+     "kind": "exam-sata",
+     "objectives": [
+      "HR1-E1-O41",
+      "HR1-E1-O43"
+     ],
+     "method": "automated-lexical",
+     "score": 0.476,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-SATA-034",
+     "kind": "exam-sata",
+     "objectives": [
+      "HR1-E1-O39"
+     ],
+     "method": "automated-lexical",
+     "score": 0.59,
+     "confidence": "high"
+    }
+   ]
+  },
+  "terms": {
+   "items": 342,
+   "mapped": 311,
+   "unmapped": 31,
+   "unmappedIds": [
+    "HR1-EXAM-1-FC-001",
+    "HR1-EXAM-1-FC-002",
+    "HR1-EXAM-1-FC-003",
+    "HR1-EXAM-1-FC-004",
+    "HR1-EXAM-1-FC-006",
+    "HR1-EXAM-1-FC-022",
+    "HR1-EXAM-1-FC-028",
+    "HR1-EXAM-1-FC-029",
+    "HR1-EXAM-1-FC-034",
+    "HR1-EXAM-1-FC-039",
+    "HR1-EXAM-1-FC-040",
+    "HR1-EXAM-1-FC-047",
+    "HR1-EXAM-1-FC-051",
+    "HR1-EXAM-1-FC-062",
+    "HR1-EXAM-1-FC-076",
+    "HR1-EXAM-1-FC-082",
+    "HR1-EXAM-1-FC-106",
+    "HR1-EXAM-1-FC-143",
+    "HR1-EXAM-1-TQ-MCQ-001",
+    "HR1-EXAM-1-TQ-MCQ-002",
+    "HR1-EXAM-1-TQ-MCQ-003",
+    "HR1-EXAM-1-TQ-MCQ-006",
+    "HR1-EXAM-1-TQ-MCQ-022",
+    "HR1-EXAM-1-TQ-MCQ-023",
+    "HR1-EXAM-1-TQ-MCQ-024",
+    "HR1-EXAM-1-TQ-MCQ-029",
+    "HR1-EXAM-1-TQ-MCQ-034",
+    "HR1-EXAM-1-TQ-MCQ-039",
+    "HR1-EXAM-1-TQ-MCQ-047",
+    "HR1-EXAM-1-TQ-MCQ-082",
+    "HR1-EXAM-1-TQ-MCQ-106"
+   ],
+   "map": [
+    {
+     "id": "HR1-EXAM-1-FC-001",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.425,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "unmapped",
+      "previous": [
+       "HR1-E1-O01"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-002",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.425,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "unmapped",
+      "previous": [
+       "HR1-E1-O01"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-003",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.257,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "unmapped",
+      "previous": [
+       "HR1-E1-O01",
+       "HR1-E1-O17",
+       "HR1-E1-O06"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-004",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.3,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "medium-random-100",
+      "result": "unmapped",
+      "previous": [
+       "HR1-E1-O01",
+       "HR1-E1-O09"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-005",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O09"
+     ],
+     "method": "automated-lexical",
+     "score": 0.363,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-006",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.339,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "unmapped",
+      "previous": [
+       "HR1-E1-O01"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-007",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O01"
+     ],
+     "method": "automated-lexical",
+     "score": 0.647,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-FC-008",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O08"
+     ],
+     "method": "human-reviewed",
+     "score": 0.363,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O06"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-009",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O06"
+     ],
+     "method": "human-reviewed",
+     "score": 0.311,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O06",
+       "HR1-E1-O01",
+       "HR1-E1-O08"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-010",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O01"
+     ],
+     "method": "automated-lexical",
+     "score": 0.565,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-FC-011",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O05"
+     ],
+     "method": "human-reviewed",
+     "score": 0.335,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O05",
+       "HR1-E1-O01"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-012",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O05"
+     ],
+     "method": "automated-lexical",
+     "score": 0.457,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-FC-013",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O08"
+     ],
+     "method": "human-reviewed",
+     "score": 0.308,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O01"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-014",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O07"
+     ],
+     "method": "human-reviewed",
+     "score": 0.273,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O07",
+       "HR1-E1-O01",
+       "HR1-E1-O08"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-015",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O07"
+     ],
+     "method": "human-reviewed",
+     "score": 0.29,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O44",
+       "HR1-E1-O01"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-016",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O07"
+     ],
+     "method": "human-reviewed",
+     "score": 0.335,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O01"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-017",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O09"
+     ],
+     "method": "automated-lexical",
+     "score": 0.418,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-018",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O09",
+      "HR1-E1-O05"
+     ],
+     "method": "human-reviewed",
+     "score": 0.435,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O01",
+       "HR1-E1-O05"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-019",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O10"
+     ],
+     "method": "human-reviewed",
+     "score": 0.32,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O08",
+       "HR1-E1-O46",
+       "HR1-E1-O10"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-020",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O03"
+     ],
+     "method": "human-reviewed",
+     "score": 0.225,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O01",
+       "HR1-E1-O41",
+       "HR1-E1-O46"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-021",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.436,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-022",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.388,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "unmapped",
+      "previous": [
+       "HR1-E1-O01"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-023",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O09"
+     ],
+     "method": "human-reviewed",
+     "score": 0.3,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "medium-random-100",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O28",
+       "HR1-E1-O01"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-024",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O09"
+     ],
+     "method": "human-reviewed",
+     "score": 0.273,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O05",
+       "HR1-E1-O01",
+       "HR1-E1-O26"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-025",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O02"
+     ],
+     "method": "human-reviewed",
+     "score": 0.288,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O02",
+       "HR1-E1-O01",
+       "HR1-E1-O18"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-026",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O03"
+     ],
+     "method": "automated-lexical",
+     "score": 0.407,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-027",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O13"
+     ],
+     "method": "automated-lexical",
+     "score": 0.432,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-028",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.387,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "unmapped",
+      "previous": [
+       "HR1-E1-O11"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-029",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.373,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "unmapped",
+      "previous": [
+       "HR1-E1-O11"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-030",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O14"
+     ],
+     "method": "human-reviewed",
+     "score": 0.39,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O14",
+       "HR1-E1-O11"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-031",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O14"
+     ],
+     "method": "automated-lexical",
+     "score": 0.468,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-FC-032",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O14"
+     ],
+     "method": "human-reviewed",
+     "score": 0.415,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O11"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-033",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O14"
+     ],
+     "method": "human-reviewed",
+     "score": 0.323,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "medium-random-100",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O11",
+       "HR1-E1-O14"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-034",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.397,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "unmapped",
+      "previous": [
+       "HR1-E1-O11"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-035",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O15"
+     ],
+     "method": "human-reviewed",
+     "score": 0.417,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O11"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-036",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O15"
+     ],
+     "method": "automated-lexical",
+     "score": 0.369,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-037",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O16"
+     ],
+     "method": "human-reviewed",
+     "score": 0.311,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O17",
+       "HR1-E1-O16"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-038",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O16"
+     ],
+     "method": "human-reviewed",
+     "score": 0.381,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O16",
+       "HR1-E1-O11"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-039",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.367,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "unmapped",
+      "previous": [
+       "HR1-E1-O17"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-040",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.373,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "unmapped",
+      "previous": [
+       "HR1-E1-O11"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-041",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O12"
+     ],
+     "method": "automated-lexical",
+     "score": 0.502,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-FC-042",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O18"
+     ],
+     "method": "automated-lexical",
+     "score": 0.385,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-043",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O11"
+     ],
+     "method": "automated-lexical",
+     "score": 0.664,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-FC-044",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O13"
+     ],
+     "method": "automated-lexical",
+     "score": 0.577,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-FC-045",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O19"
+     ],
+     "method": "human-reviewed",
+     "score": 0.322,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O11"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-046",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O27"
+     ],
+     "method": "automated-lexical",
+     "score": 0.672,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-FC-047",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.304,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "unmapped",
+      "previous": [
+       "HR1-E1-O22",
+       "HR1-E1-O27",
+       "HR1-E1-O29"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-048",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O25"
+     ],
+     "method": "automated-lexical",
+     "score": 0.421,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-049",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O29",
+      "HR1-E1-O30"
+     ],
+     "method": "human-reviewed",
+     "score": 0.442,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O30"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-050",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O23"
+     ],
+     "method": "human-reviewed",
+     "score": 0.316,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O05",
+       "HR1-E1-O09"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-051",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.406,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "unmapped",
+      "previous": [
+       "HR1-E1-O25",
+       "HR1-E1-O23"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-052",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O29"
+     ],
+     "method": "human-reviewed",
+     "score": 0.315,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O22",
+       "HR1-E1-O27",
+       "HR1-E1-O23"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-053",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O29"
+     ],
+     "method": "human-reviewed",
+     "score": 0.393,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O22",
+       "HR1-E1-O27"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-054",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O22",
+      "HR1-E1-O27"
+     ],
+     "method": "automated-lexical",
+     "score": 0.476,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-FC-055",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O26"
+     ],
+     "method": "human-reviewed",
+     "score": 0.354,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O23",
+       "HR1-E1-O22",
+       "HR1-E1-O27"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-056",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O25",
+      "HR1-E1-O17"
+     ],
+     "method": "automated-lexical",
+     "score": 0.472,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-FC-057",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O29"
+     ],
+     "method": "human-reviewed",
+     "score": 0.304,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O22",
+       "HR1-E1-O27",
+       "HR1-E1-O29"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-058",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O27"
+     ],
+     "method": "human-reviewed",
+     "score": 0.217,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O28",
+       "HR1-E1-O46",
+       "HR1-E1-O45"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-059",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O29"
+     ],
+     "method": "human-reviewed",
+     "score": 0.349,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O22",
+       "HR1-E1-O27",
+       "HR1-E1-O23"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-060",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O22",
+      "HR1-E1-O27"
+     ],
+     "method": "automated-lexical",
+     "score": 0.492,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-FC-061",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O23"
+     ],
+     "method": "human-reviewed",
+     "score": 0.401,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O33",
+       "HR1-E1-O23",
+       "HR1-E1-O24"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-062",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.387,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "unmapped",
+      "previous": [
+       "HR1-E1-O30"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-063",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O29"
+     ],
+     "method": "human-reviewed",
+     "score": 0.32,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O30",
+       "HR1-E1-O29"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-064",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O29"
+     ],
+     "method": "human-reviewed",
+     "score": 0.423,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O05"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-065",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O31"
+     ],
+     "method": "human-reviewed",
+     "score": 0.304,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O22",
+       "HR1-E1-O27",
+       "HR1-E1-O29"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-066",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O29"
+     ],
+     "method": "human-reviewed",
+     "score": 0.285,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O23",
+       "HR1-E1-O26",
+       "HR1-E1-O29"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-067",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O31"
+     ],
+     "method": "human-reviewed",
+     "score": 0.304,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O22",
+       "HR1-E1-O27",
+       "HR1-E1-O29"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-068",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O30"
+     ],
+     "method": "automated-lexical",
+     "score": 0.288,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-069",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O29",
+      "HR1-E1-O32"
+     ],
+     "method": "human-reviewed",
+     "score": 0.302,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O23",
+       "HR1-E1-O33",
+       "HR1-E1-O30"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-070",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O32"
+     ],
+     "method": "human-reviewed",
+     "score": 0.314,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O20"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-071",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O28",
+      "HR1-E1-O45"
+     ],
+     "method": "automated-lexical",
+     "score": 0.301,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-072",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O32"
+     ],
+     "method": "human-reviewed",
+     "score": 0.245,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O23",
+       "HR1-E1-O32",
+       "HR1-E1-O30"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-073",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O31",
+      "HR1-E1-O32"
+     ],
+     "method": "human-reviewed",
+     "score": 0.304,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O22",
+       "HR1-E1-O27",
+       "HR1-E1-O29"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-074",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O31"
+     ],
+     "method": "human-reviewed",
+     "score": 0.428,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O23"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-075",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O31"
+     ],
+     "method": "human-reviewed",
+     "score": 0.304,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O22",
+       "HR1-E1-O27",
+       "HR1-E1-O29"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-076",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.304,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "unmapped",
+      "previous": [
+       "HR1-E1-O22",
+       "HR1-E1-O27",
+       "HR1-E1-O29"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-077",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O29"
+     ],
+     "method": "human-reviewed",
+     "score": 0.353,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O26",
+       "HR1-E1-O29"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-078",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O29"
+     ],
+     "method": "human-reviewed",
+     "score": 0.353,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O26",
+       "HR1-E1-O29"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-079",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O31"
+     ],
+     "method": "human-reviewed",
+     "score": 0.304,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O22",
+       "HR1-E1-O27",
+       "HR1-E1-O29"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-080",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O29"
+     ],
+     "method": "human-reviewed",
+     "score": 0.32,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O30",
+       "HR1-E1-O29"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-081",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O31"
+     ],
+     "method": "human-reviewed",
+     "score": 0.304,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O22",
+       "HR1-E1-O27",
+       "HR1-E1-O29"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-082",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.387,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "unmapped",
+      "previous": [
+       "HR1-E1-O30"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-083",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O29"
+     ],
+     "method": "automated-lexical",
+     "score": 0.466,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-FC-084",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O31"
+     ],
+     "method": "human-reviewed",
+     "score": 0.32,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O06"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-085",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O29"
+     ],
+     "method": "automated-lexical",
+     "score": 0.466,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-FC-086",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O31"
+     ],
+     "method": "human-reviewed",
+     "score": 0.304,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O22",
+       "HR1-E1-O27",
+       "HR1-E1-O29"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-087",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O34"
+     ],
+     "method": "human-reviewed",
+     "score": 0.411,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O34",
+       "HR1-E1-O36",
+       "HR1-E1-O33"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-088",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O35"
+     ],
+     "method": "human-reviewed",
+     "score": 0.411,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O34",
+       "HR1-E1-O36",
+       "HR1-E1-O33"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-089",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O36",
+      "HR1-E1-O33"
+     ],
+     "method": "automated-lexical",
+     "score": 0.469,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-FC-090",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O43",
+      "HR1-E1-O41"
+     ],
+     "method": "automated-lexical",
+     "score": 0.538,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-FC-091",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O35"
+     ],
+     "method": "human-reviewed",
+     "score": 0.366,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O35",
+       "HR1-E1-O36",
+       "HR1-E1-O33"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-092",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O33",
+      "HR1-E1-O34"
+     ],
+     "method": "human-reviewed",
+     "score": 0.412,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O35",
+       "HR1-E1-O36",
+       "HR1-E1-O33"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-093",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O35"
+     ],
+     "method": "human-reviewed",
+     "score": 0.366,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O35",
+       "HR1-E1-O36",
+       "HR1-E1-O33"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-094",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O36",
+      "HR1-E1-O33",
+      "HR1-E1-O35"
+     ],
+     "method": "automated-lexical",
+     "score": 0.451,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-FC-095",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O35"
+     ],
+     "method": "human-reviewed",
+     "score": 0.437,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O35",
+       "HR1-E1-O36",
+       "HR1-E1-O33"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-096",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O33"
+     ],
+     "method": "human-reviewed",
+     "score": 0.432,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O36",
+       "HR1-E1-O33",
+       "HR1-E1-O35"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-097",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O35"
+     ],
+     "method": "human-reviewed",
+     "score": 0.293,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O35",
+       "HR1-E1-O23",
+       "HR1-E1-O36"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-098",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O34"
+     ],
+     "method": "automated-lexical",
+     "score": 0.55,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-FC-099",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O33",
+      "HR1-E1-O34"
+     ],
+     "method": "human-reviewed",
+     "score": 0.411,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O34",
+       "HR1-E1-O36",
+       "HR1-E1-O33"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-100",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O36",
+      "HR1-E1-O33"
+     ],
+     "method": "automated-lexical",
+     "score": 0.469,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-FC-101",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O33",
+      "HR1-E1-O34"
+     ],
+     "method": "human-reviewed",
+     "score": 0.411,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O34",
+       "HR1-E1-O36",
+       "HR1-E1-O33"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-102",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O36",
+      "HR1-E1-O33"
+     ],
+     "method": "automated-lexical",
+     "score": 0.469,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-FC-103",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O36",
+      "HR1-E1-O33"
+     ],
+     "method": "automated-lexical",
+     "score": 0.469,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-FC-104",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O36",
+      "HR1-E1-O33"
+     ],
+     "method": "automated-lexical",
+     "score": 0.469,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-FC-105",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O33"
+     ],
+     "method": "automated-lexical",
+     "score": 0.513,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-FC-106",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.427,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "unmapped",
+      "previous": [
+       "HR1-E1-O37",
+       "HR1-E1-O43"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-107",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O42"
+     ],
+     "method": "human-reviewed",
+     "score": 0.427,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O37",
+       "HR1-E1-O43"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-108",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O37"
+     ],
+     "method": "human-reviewed",
+     "score": 0.427,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O37",
+       "HR1-E1-O43"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-109",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O37",
+      "HR1-E1-O05",
+      "HR1-E1-O18"
+     ],
+     "method": "automated-lexical",
+     "score": 0.266,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-110",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O44"
+     ],
+     "method": "automated-lexical",
+     "score": 0.544,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-FC-111",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O37"
+     ],
+     "method": "human-reviewed",
+     "score": 0.427,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O37",
+       "HR1-E1-O43"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-112",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O37"
+     ],
+     "method": "human-reviewed",
+     "score": 0.359,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O03"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-113",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O44"
+     ],
+     "method": "automated-lexical",
+     "score": 0.528,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-FC-114",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O43"
+     ],
+     "method": "human-reviewed",
+     "score": 0.377,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O33",
+       "HR1-E1-O23"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-115",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O43"
+     ],
+     "method": "human-reviewed",
+     "score": 0.26,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O28",
+       "HR1-E1-O33",
+       "HR1-E1-O34"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-116",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O43",
+      "HR1-E1-O41"
+     ],
+     "method": "automated-lexical",
+     "score": 0.743,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-FC-117",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O43",
+      "HR1-E1-O41"
+     ],
+     "method": "automated-lexical",
+     "score": 0.779,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-FC-118",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O43",
+      "HR1-E1-O41"
+     ],
+     "method": "automated-lexical",
+     "score": 0.742,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-FC-119",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O41"
+     ],
+     "method": "automated-lexical",
+     "score": 0.451,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-FC-120",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O41",
+      "HR1-E1-O43"
+     ],
+     "method": "automated-lexical",
+     "score": 0.767,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-FC-121",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O43",
+      "HR1-E1-O41"
+     ],
+     "method": "automated-lexical",
+     "score": 0.712,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-FC-122",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O40"
+     ],
+     "method": "automated-lexical",
+     "score": 0.951,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-FC-123",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O43",
+      "HR1-E1-O41"
+     ],
+     "method": "automated-lexical",
+     "score": 0.742,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-FC-124",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O44"
+     ],
+     "method": "automated-lexical",
+     "score": 0.544,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-FC-125",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O44"
+     ],
+     "method": "automated-lexical",
+     "score": 0.544,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-FC-126",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O37",
+      "HR1-E1-O44"
+     ],
+     "method": "automated-lexical",
+     "score": 0.461,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-FC-127",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O44"
+     ],
+     "method": "automated-lexical",
+     "score": 0.544,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-FC-128",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O44"
+     ],
+     "method": "automated-lexical",
+     "score": 0.544,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-FC-129",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O43",
+      "HR1-E1-O41"
+     ],
+     "method": "automated-lexical",
+     "score": 0.7,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-FC-130",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O44"
+     ],
+     "method": "human-reviewed",
+     "score": 0.277,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O46",
+       "HR1-E1-O45",
+       "HR1-E1-O37"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-131",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O44"
+     ],
+     "method": "human-reviewed",
+     "score": 0.277,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O46",
+       "HR1-E1-O45",
+       "HR1-E1-O37"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-132",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O44",
+      "HR1-E1-O41"
+     ],
+     "method": "human-reviewed",
+     "score": 0.307,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "medium-random-100",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O20",
+       "HR1-E1-O37"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-133",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O44"
+     ],
+     "method": "human-reviewed",
+     "score": 0.445,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O44",
+       "HR1-E1-O17"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-134",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O44"
+     ],
+     "method": "human-reviewed",
+     "score": 0.303,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O41",
+       "HR1-E1-O30"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-135",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O44"
+     ],
+     "method": "human-reviewed",
+     "score": 0.307,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O33",
+       "HR1-E1-O23",
+       "HR1-E1-O21"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-136",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O44"
+     ],
+     "method": "automated-lexical",
+     "score": 0.725,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-FC-137",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O37",
+      "HR1-E1-O44"
+     ],
+     "method": "automated-lexical",
+     "score": 0.525,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-FC-138",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O47"
+     ],
+     "method": "automated-lexical",
+     "score": 0.541,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-FC-139",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O37"
+     ],
+     "method": "human-reviewed",
+     "score": 0.328,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O37",
+       "HR1-E1-O43"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-140",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O39"
+     ],
+     "method": "human-reviewed",
+     "score": 0.427,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O37",
+       "HR1-E1-O43"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-141",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O44"
+     ],
+     "method": "human-reviewed",
+     "score": 0.427,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O37",
+       "HR1-E1-O43"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-142",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O39"
+     ],
+     "method": "human-reviewed",
+     "score": 0.307,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O20",
+       "HR1-E1-O37"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-143",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.316,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "unmapped",
+      "previous": [
+       "HR1-E1-O45"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-144",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O37"
+     ],
+     "method": "human-reviewed",
+     "score": 0.421,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O43",
+       "HR1-E1-O33"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-145",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O47"
+     ],
+     "method": "human-reviewed",
+     "score": 0.358,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O48",
+       "HR1-E1-O47"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-146",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O47"
+     ],
+     "method": "human-reviewed",
+     "score": 0.358,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O48",
+       "HR1-E1-O47"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-147",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O47"
+     ],
+     "method": "human-reviewed",
+     "score": 0.358,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O48",
+       "HR1-E1-O47"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-148",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O48",
+      "HR1-E1-O47"
+     ],
+     "method": "automated-lexical",
+     "score": 0.478,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-FC-149",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O48",
+      "HR1-E1-O47"
+     ],
+     "method": "automated-lexical",
+     "score": 0.478,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-FC-150",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O27"
+     ],
+     "method": "human-reviewed",
+     "score": 0.412,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O48",
+       "HR1-E1-O47"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-151",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O28"
+     ],
+     "method": "automated-lexical",
+     "score": 0.477,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-FC-152",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O27"
+     ],
+     "method": "human-reviewed",
+     "score": 0.368,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O28",
+       "HR1-E1-O48"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-153",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O48",
+      "HR1-E1-O47"
+     ],
+     "method": "automated-lexical",
+     "score": 0.639,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-FC-154",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O45"
+     ],
+     "method": "human-reviewed",
+     "score": 0.312,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O45",
+       "HR1-E1-O20"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-155",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O46"
+     ],
+     "method": "automated-lexical",
+     "score": 0.423,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-156",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O48"
+     ],
+     "method": "human-reviewed",
+     "score": 0.269,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O45",
+       "HR1-E1-O48",
+       "HR1-E1-O41"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-157",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O46"
+     ],
+     "method": "human-reviewed",
+     "score": 0.311,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O48",
+       "HR1-E1-O46",
+       "HR1-E1-O47"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-158",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O46"
+     ],
+     "method": "automated-lexical",
+     "score": 0.465,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-FC-159",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O46"
+     ],
+     "method": "human-reviewed",
+     "score": 0.356,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O37",
+       "HR1-E1-O48"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-160",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O46"
+     ],
+     "method": "human-reviewed",
+     "score": 0.396,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O01",
+       "HR1-E1-O47",
+       "HR1-E1-O48"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-161",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O48",
+      "HR1-E1-O47"
+     ],
+     "method": "automated-lexical",
+     "score": 0.478,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-FC-162",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O46"
+     ],
+     "method": "human-reviewed",
+     "score": 0.328,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O48",
+       "HR1-E1-O47"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-163",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O47"
+     ],
+     "method": "human-reviewed",
+     "score": 0.358,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O48",
+       "HR1-E1-O47"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-164",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O47"
+     ],
+     "method": "automated-lexical",
+     "score": 0.523,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-FC-165",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O45",
+      "HR1-E1-O47"
+     ],
+     "method": "human-reviewed",
+     "score": 0.311,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O48",
+       "HR1-E1-O46",
+       "HR1-E1-O47"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-166",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O48",
+      "HR1-E1-O47"
+     ],
+     "method": "automated-lexical",
+     "score": 0.478,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-FC-167",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O48",
+      "HR1-E1-O47"
+     ],
+     "method": "automated-lexical",
+     "score": 0.533,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-FC-168",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O48"
+     ],
+     "method": "human-reviewed",
+     "score": 0.311,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O48",
+       "HR1-E1-O46",
+       "HR1-E1-O47"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-169",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O46"
+     ],
+     "method": "human-reviewed",
+     "score": 0.292,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O23",
+       "HR1-E1-O28"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-170",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O19"
+     ],
+     "method": "human-reviewed",
+     "score": 0.254,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O43",
+       "HR1-E1-O21"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-FC-171",
+     "kind": "flashcard",
+     "objectives": [
+      "HR1-E1-O20"
+     ],
+     "method": "automated-lexical",
+     "score": 0.604,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-001",
+     "kind": "term-quiz-mcq",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.3,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "unmapped",
+      "previous": [
+       "HR1-E1-O01",
+       "HR1-E1-O45"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-002",
+     "kind": "term-quiz-mcq",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.291,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "unmapped",
+      "previous": [
+       "HR1-E1-O06",
+       "HR1-E1-O01",
+       "HR1-E1-O08"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-003",
+     "kind": "term-quiz-mcq",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.228,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "unmapped",
+      "previous": [
+       "HR1-E1-O01",
+       "HR1-E1-O08",
+       "HR1-E1-O17"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-004",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O01",
+      "HR1-E1-O09"
+     ],
+     "method": "automated-lexical",
+     "score": 0.265,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-005",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O08"
+     ],
+     "method": "automated-lexical",
+     "score": 0.466,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-006",
+     "kind": "term-quiz-mcq",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.425,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "unmapped",
+      "previous": [
+       "HR1-E1-O01"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-007",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O01"
+     ],
+     "method": "automated-lexical",
+     "score": 0.608,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-008",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O08",
+      "HR1-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.653,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-009",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O06"
+     ],
+     "method": "automated-lexical",
+     "score": 0.451,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-010",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O01"
+     ],
+     "method": "automated-lexical",
+     "score": 0.496,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-011",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O05"
+     ],
+     "method": "human-reviewed",
+     "score": 0.326,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O01",
+       "HR1-E1-O06"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-012",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O08"
+     ],
+     "method": "automated-lexical",
+     "score": 0.629,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-013",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O08"
+     ],
+     "method": "human-reviewed",
+     "score": 0.361,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O10",
+       "HR1-E1-O01"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-014",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O07"
+     ],
+     "method": "human-reviewed",
+     "score": 0.28,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O01",
+       "HR1-E1-O08",
+       "HR1-E1-O07"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-015",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O07"
+     ],
+     "method": "human-reviewed",
+     "score": 0.366,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O01"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-016",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O01"
+     ],
+     "method": "automated-lexical",
+     "score": 0.574,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-017",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O09"
+     ],
+     "method": "human-reviewed",
+     "score": 0.39,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O09",
+       "HR1-E1-O10"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-018",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O09",
+      "HR1-E1-O05"
+     ],
+     "method": "human-reviewed",
+     "score": 0.307,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O01",
+       "HR1-E1-O05"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-019",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O08"
+     ],
+     "method": "automated-lexical",
+     "score": 0.578,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-020",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O08",
+      "HR1-E1-O03"
+     ],
+     "method": "human-reviewed",
+     "score": 0.394,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O08",
+       "HR1-E1-O10"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-021",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O10"
+     ],
+     "method": "human-reviewed",
+     "score": 0.377,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O10",
+       "HR1-E1-O08",
+       "HR1-E1-O01"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-022",
+     "kind": "term-quiz-mcq",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.353,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "unmapped",
+      "previous": [
+       "HR1-E1-O01"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-023",
+     "kind": "term-quiz-mcq",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.425,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "unmapped",
+      "previous": [
+       "HR1-E1-O01"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-024",
+     "kind": "term-quiz-mcq",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.326,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "unmapped",
+      "previous": [
+       "HR1-E1-O01"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-025",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O03"
+     ],
+     "method": "human-reviewed",
+     "score": 0.411,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O18"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-026",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O03"
+     ],
+     "method": "human-reviewed",
+     "score": 0.265,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O01",
+       "HR1-E1-O23"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-027",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O04"
+     ],
+     "method": "human-reviewed",
+     "score": 0.313,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O17",
+       "HR1-E1-O25"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-028",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O17"
+     ],
+     "method": "automated-lexical",
+     "score": 0.32,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "medium-random-100",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-029",
+     "kind": "term-quiz-mcq",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.332,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "unmapped",
+      "previous": [
+       "HR1-E1-O11"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-030",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O14"
+     ],
+     "method": "automated-lexical",
+     "score": 0.565,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-031",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O14"
+     ],
+     "method": "automated-lexical",
+     "score": 0.654,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-032",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O14"
+     ],
+     "method": "human-reviewed",
+     "score": 0.348,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O11",
+       "HR1-E1-O22"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-033",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O14"
+     ],
+     "method": "automated-lexical",
+     "score": 0.587,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-034",
+     "kind": "term-quiz-mcq",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.397,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "unmapped",
+      "previous": [
+       "HR1-E1-O11"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-035",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O15"
+     ],
+     "method": "human-reviewed",
+     "score": 0.332,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O11",
+       "HR1-E1-O14",
+       "HR1-E1-O15"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-036",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O15"
+     ],
+     "method": "automated-lexical",
+     "score": 0.426,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-037",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O16"
+     ],
+     "method": "human-reviewed",
+     "score": 0.372,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O16",
+       "HR1-E1-O17",
+       "HR1-E1-O11"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-038",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O16"
+     ],
+     "method": "automated-lexical",
+     "score": 0.539,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-039",
+     "kind": "term-quiz-mcq",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.311,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "unmapped",
+      "previous": [
+       "HR1-E1-O16",
+       "HR1-E1-O11",
+       "HR1-E1-O09"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-040",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O11"
+     ],
+     "method": "automated-lexical",
+     "score": 0.527,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-041",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O11",
+      "HR1-E1-O12"
+     ],
+     "method": "automated-lexical",
+     "score": 0.466,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-042",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O18"
+     ],
+     "method": "human-reviewed",
+     "score": 0.291,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O12",
+       "HR1-E1-O11",
+       "HR1-E1-O18"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-043",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O11"
+     ],
+     "method": "automated-lexical",
+     "score": 0.505,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-044",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O13"
+     ],
+     "method": "human-reviewed",
+     "score": 0.443,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O17"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-045",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O19"
+     ],
+     "method": "human-reviewed",
+     "score": 0.407,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O11"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-046",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O21"
+     ],
+     "method": "automated-lexical",
+     "score": 0.676,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-047",
+     "kind": "term-quiz-mcq",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.428,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "unmapped",
+      "previous": [
+       "HR1-E1-O23"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-048",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O25"
+     ],
+     "method": "automated-lexical",
+     "score": 0.528,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-049",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O30",
+      "HR1-E1-O34"
+     ],
+     "method": "automated-lexical",
+     "score": 0.288,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-050",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O23"
+     ],
+     "method": "human-reviewed",
+     "score": 0.343,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O34"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-051",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O25"
+     ],
+     "method": "automated-lexical",
+     "score": 0.496,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-052",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O22",
+      "HR1-E1-O27"
+     ],
+     "method": "automated-lexical",
+     "score": 0.6,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-053",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O22",
+      "HR1-E1-O27"
+     ],
+     "method": "automated-lexical",
+     "score": 0.6,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-054",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O26"
+     ],
+     "method": "human-reviewed",
+     "score": 0.441,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O31",
+       "HR1-E1-O22",
+       "HR1-E1-O27"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-055",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O22",
+      "HR1-E1-O27"
+     ],
+     "method": "automated-lexical",
+     "score": 0.6,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-056",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O25",
+      "HR1-E1-O17"
+     ],
+     "method": "automated-lexical",
+     "score": 0.475,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-057",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O25"
+     ],
+     "method": "automated-lexical",
+     "score": 0.528,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-058",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O27"
+     ],
+     "method": "human-reviewed",
+     "score": 0.304,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O22",
+       "HR1-E1-O27",
+       "HR1-E1-O29"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-059",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O22",
+      "HR1-E1-O27"
+     ],
+     "method": "automated-lexical",
+     "score": 0.773,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-060",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O26"
+     ],
+     "method": "human-reviewed",
+     "score": 0.392,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O22",
+       "HR1-E1-O27"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-061",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O22",
+      "HR1-E1-O27",
+      "HR1-E1-O23"
+     ],
+     "method": "automated-lexical",
+     "score": 0.492,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-062",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O26"
+     ],
+     "method": "automated-lexical",
+     "score": 0.329,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "medium-random-100",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-063",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O29"
+     ],
+     "method": "human-reviewed",
+     "score": 0.377,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O17",
+       "HR1-E1-O42"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-064",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O29"
+     ],
+     "method": "human-reviewed",
+     "score": 0.422,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O22",
+       "HR1-E1-O27"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-065",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O31"
+     ],
+     "method": "human-reviewed",
+     "score": 0.267,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O09"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-066",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O29"
+     ],
+     "method": "human-reviewed",
+     "score": 0.304,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O22",
+       "HR1-E1-O27",
+       "HR1-E1-O29"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-067",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O31"
+     ],
+     "method": "human-reviewed",
+     "score": 0.318,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O09"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-068",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O32"
+     ],
+     "method": "human-reviewed",
+     "score": 0.217,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O26",
+       "HR1-E1-O32",
+       "HR1-E1-O30"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-069",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O32"
+     ],
+     "method": "human-reviewed",
+     "score": 0.353,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O04",
+       "HR1-E1-O13"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-070",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O24"
+     ],
+     "method": "human-reviewed",
+     "score": 0.273,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O28"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-071",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O28",
+      "HR1-E1-O45"
+     ],
+     "method": "automated-lexical",
+     "score": 0.336,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-072",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O32"
+     ],
+     "method": "human-reviewed",
+     "score": 0.304,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O22",
+       "HR1-E1-O27",
+       "HR1-E1-O29"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-073",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O31"
+     ],
+     "method": "human-reviewed",
+     "score": 0.319,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O44"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-074",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O31"
+     ],
+     "method": "human-reviewed",
+     "score": 0.319,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O23"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-075",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O31"
+     ],
+     "method": "human-reviewed",
+     "score": 0.273,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O28"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-076",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O29"
+     ],
+     "method": "human-reviewed",
+     "score": 0.284,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O26",
+       "HR1-E1-O30"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-077",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O29"
+     ],
+     "method": "human-reviewed",
+     "score": 0.304,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O22",
+       "HR1-E1-O27",
+       "HR1-E1-O29"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-078",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O29"
+     ],
+     "method": "human-reviewed",
+     "score": 0.426,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O26"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-079",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O31"
+     ],
+     "method": "human-reviewed",
+     "score": 0.32,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O06"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-080",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O30"
+     ],
+     "method": "automated-lexical",
+     "score": 0.576,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-081",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O31"
+     ],
+     "method": "human-reviewed",
+     "score": 0.373,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O09"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-082",
+     "kind": "term-quiz-mcq",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.396,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "unmapped",
+      "previous": [
+       "HR1-E1-O36",
+       "HR1-E1-O33"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-083",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O32"
+     ],
+     "method": "automated-lexical",
+     "score": 0.388,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-084",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O28"
+     ],
+     "method": "human-reviewed",
+     "score": 0.282,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O46",
+       "HR1-E1-O45"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-085",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O25",
+      "HR1-E1-O17"
+     ],
+     "method": "automated-lexical",
+     "score": 0.481,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-086",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O31"
+     ],
+     "method": "human-reviewed",
+     "score": 0.304,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O22",
+       "HR1-E1-O27",
+       "HR1-E1-O29"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-087",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O34",
+      "HR1-E1-O36"
+     ],
+     "method": "automated-lexical",
+     "score": 0.645,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-088",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O35"
+     ],
+     "method": "human-reviewed",
+     "score": 0.4,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O34"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-089",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O36",
+      "HR1-E1-O33"
+     ],
+     "method": "automated-lexical",
+     "score": 0.469,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-090",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O43",
+      "HR1-E1-O41"
+     ],
+     "method": "automated-lexical",
+     "score": 0.496,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-091",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O35"
+     ],
+     "method": "human-reviewed",
+     "score": 0.411,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O34",
+       "HR1-E1-O36",
+       "HR1-E1-O33"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-092",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O33",
+      "HR1-E1-O34"
+     ],
+     "method": "human-reviewed",
+     "score": 0.4,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O34"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-093",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O35"
+     ],
+     "method": "human-reviewed",
+     "score": 0.411,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O34",
+       "HR1-E1-O36",
+       "HR1-E1-O33"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-094",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O33"
+     ],
+     "method": "human-reviewed",
+     "score": 0.41,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O34"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-095",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O35"
+     ],
+     "method": "human-reviewed",
+     "score": 0.411,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O34",
+       "HR1-E1-O36",
+       "HR1-E1-O33"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-096",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O35",
+      "HR1-E1-O33"
+     ],
+     "method": "human-reviewed",
+     "score": 0.4,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "medium-random-100",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O34"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-097",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O35"
+     ],
+     "method": "human-reviewed",
+     "score": 0.411,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O34",
+       "HR1-E1-O36",
+       "HR1-E1-O33"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-098",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O34"
+     ],
+     "method": "automated-lexical",
+     "score": 0.604,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-099",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O35"
+     ],
+     "method": "human-reviewed",
+     "score": 0.387,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O34",
+       "HR1-E1-O36",
+       "HR1-E1-O33"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-100",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O35"
+     ],
+     "method": "human-reviewed",
+     "score": 0.441,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O34"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-101",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O35"
+     ],
+     "method": "human-reviewed",
+     "score": 0.441,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O34"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-102",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O33"
+     ],
+     "method": "human-reviewed",
+     "score": 0.441,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O34"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-103",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O34",
+      "HR1-E1-O35"
+     ],
+     "method": "human-reviewed",
+     "score": 0.391,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O34",
+       "HR1-E1-O36",
+       "HR1-E1-O33"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-104",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O36",
+      "HR1-E1-O33"
+     ],
+     "method": "automated-lexical",
+     "score": 0.602,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-105",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O33",
+      "HR1-E1-O36"
+     ],
+     "method": "automated-lexical",
+     "score": 0.569,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-106",
+     "kind": "term-quiz-mcq",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.427,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "unmapped",
+      "previous": [
+       "HR1-E1-O37",
+       "HR1-E1-O43"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-107",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O42"
+     ],
+     "method": "human-reviewed",
+     "score": 0.427,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O37",
+       "HR1-E1-O43"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-108",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O37"
+     ],
+     "method": "human-reviewed",
+     "score": 0.427,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O37",
+       "HR1-E1-O43"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-109",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O37"
+     ],
+     "method": "human-reviewed",
+     "score": 0.427,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O37",
+       "HR1-E1-O43"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-110",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O44"
+     ],
+     "method": "human-reviewed",
+     "score": 0.207,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O45",
+       "HR1-E1-O06",
+       "HR1-E1-O04"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-111",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O43"
+     ],
+     "method": "automated-lexical",
+     "score": 0.521,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-112",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O37",
+      "HR1-E1-O44"
+     ],
+     "method": "human-reviewed",
+     "score": 0.328,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "medium-random-100",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O37",
+       "HR1-E1-O43"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-113",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O43"
+     ],
+     "method": "human-reviewed",
+     "score": 0.32,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O37",
+       "HR1-E1-O43"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-114",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O43"
+     ],
+     "method": "human-reviewed",
+     "score": 0.276,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O09",
+       "HR1-E1-O34"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-115",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O43"
+     ],
+     "method": "human-reviewed",
+     "score": 0.322,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O42",
+       "HR1-E1-O37"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-116",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O43",
+      "HR1-E1-O41"
+     ],
+     "method": "automated-lexical",
+     "score": 0.819,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-117",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O43",
+      "HR1-E1-O41"
+     ],
+     "method": "automated-lexical",
+     "score": 0.634,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-118",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O44"
+     ],
+     "method": "human-reviewed",
+     "score": 0.427,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O37",
+       "HR1-E1-O43"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-119",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O41",
+      "HR1-E1-O43"
+     ],
+     "method": "automated-lexical",
+     "score": 0.692,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-120",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O41",
+      "HR1-E1-O43"
+     ],
+     "method": "automated-lexical",
+     "score": 0.805,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-121",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O43",
+      "HR1-E1-O41"
+     ],
+     "method": "automated-lexical",
+     "score": 0.821,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-122",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O40"
+     ],
+     "method": "automated-lexical",
+     "score": 0.894,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-123",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O43",
+      "HR1-E1-O41"
+     ],
+     "method": "automated-lexical",
+     "score": 0.673,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-124",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O43",
+      "HR1-E1-O41"
+     ],
+     "method": "automated-lexical",
+     "score": 0.838,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-125",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O44"
+     ],
+     "method": "human-reviewed",
+     "score": 0.381,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O30"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-126",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O44"
+     ],
+     "method": "human-reviewed",
+     "score": 0.427,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O37",
+       "HR1-E1-O43"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-127",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O44"
+     ],
+     "method": "human-reviewed",
+     "score": 0.331,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O33",
+       "HR1-E1-O34",
+       "HR1-E1-O23"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-128",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O37"
+     ],
+     "method": "automated-lexical",
+     "score": 0.465,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-129",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O33",
+      "HR1-E1-O23"
+     ],
+     "method": "automated-lexical",
+     "score": 0.486,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-130",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O44"
+     ],
+     "method": "human-reviewed",
+     "score": 0.312,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O37",
+       "HR1-E1-O43"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-131",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O44"
+     ],
+     "method": "human-reviewed",
+     "score": 0.388,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O45"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-132",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O41"
+     ],
+     "method": "human-reviewed",
+     "score": 0.307,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O20",
+       "HR1-E1-O04",
+       "HR1-E1-O37"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-133",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O44"
+     ],
+     "method": "human-reviewed",
+     "score": 0.307,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O46",
+       "HR1-E1-O45"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-134",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O44"
+     ],
+     "method": "human-reviewed",
+     "score": 0.427,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O37",
+       "HR1-E1-O43"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-135",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O44"
+     ],
+     "method": "human-reviewed",
+     "score": 0.427,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O37",
+       "HR1-E1-O43"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-136",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O44"
+     ],
+     "method": "automated-lexical",
+     "score": 0.424,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-137",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O43"
+     ],
+     "method": "human-reviewed",
+     "score": 0.427,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O37",
+       "HR1-E1-O43"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-138",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O37"
+     ],
+     "method": "human-reviewed",
+     "score": 0.339,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O41",
+       "HR1-E1-O47"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-139",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O37"
+     ],
+     "method": "human-reviewed",
+     "score": 0.427,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O37",
+       "HR1-E1-O43"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-140",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O39"
+     ],
+     "method": "human-reviewed",
+     "score": 0.381,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O30"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-141",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O37"
+     ],
+     "method": "automated-lexical",
+     "score": 0.634,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-142",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O12"
+     ],
+     "method": "automated-lexical",
+     "score": 0.52,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-143",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O44"
+     ],
+     "method": "human-reviewed",
+     "score": 0.427,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O37",
+       "HR1-E1-O43"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-144",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O47"
+     ],
+     "method": "human-reviewed",
+     "score": 0.347,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O43"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-145",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O47"
+     ],
+     "method": "human-reviewed",
+     "score": 0.38,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O22",
+       "HR1-E1-O27"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-146",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O47"
+     ],
+     "method": "human-reviewed",
+     "score": 0.354,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O01",
+       "HR1-E1-O48"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-147",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O47"
+     ],
+     "method": "human-reviewed",
+     "score": 0.338,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O48",
+       "HR1-E1-O24",
+       "HR1-E1-O07"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-148",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O47"
+     ],
+     "method": "human-reviewed",
+     "score": 0.26,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O48",
+       "HR1-E1-O46",
+       "HR1-E1-O47"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-149",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O48",
+      "HR1-E1-O47"
+     ],
+     "method": "automated-lexical",
+     "score": 0.478,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-150",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O48",
+      "HR1-E1-O47"
+     ],
+     "method": "automated-lexical",
+     "score": 0.478,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-151",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O27"
+     ],
+     "method": "human-reviewed",
+     "score": 0.339,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O26",
+       "HR1-E1-O48"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-152",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O48",
+      "HR1-E1-O47"
+     ],
+     "method": "automated-lexical",
+     "score": 0.478,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-153",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O47"
+     ],
+     "method": "human-reviewed",
+     "score": 0.267,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O09",
+       "HR1-E1-O48",
+       "HR1-E1-O24"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-154",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O45"
+     ],
+     "method": "automated-lexical",
+     "score": 0.396,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-155",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O46"
+     ],
+     "method": "human-reviewed",
+     "score": 0.311,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O48",
+       "HR1-E1-O46",
+       "HR1-E1-O47"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-156",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O48",
+      "HR1-E1-O47"
+     ],
+     "method": "automated-lexical",
+     "score": 0.478,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-157",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O46"
+     ],
+     "method": "automated-lexical",
+     "score": 0.465,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-158",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O46"
+     ],
+     "method": "automated-lexical",
+     "score": 0.423,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-159",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O46"
+     ],
+     "method": "human-reviewed",
+     "score": 0.302,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O20",
+       "HR1-E1-O37",
+       "HR1-E1-O48"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-160",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O46"
+     ],
+     "method": "human-reviewed",
+     "score": 0.368,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O01",
+       "HR1-E1-O33",
+       "HR1-E1-O48"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-161",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O46"
+     ],
+     "method": "human-reviewed",
+     "score": 0.311,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O48",
+       "HR1-E1-O43",
+       "HR1-E1-O47"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-162",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O46"
+     ],
+     "method": "human-reviewed",
+     "score": 0.29,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O26",
+       "HR1-E1-O48"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-163",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O47"
+     ],
+     "method": "human-reviewed",
+     "score": 0.26,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O48",
+       "HR1-E1-O13",
+       "HR1-E1-O47"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-164",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O47"
+     ],
+     "method": "automated-lexical",
+     "score": 0.442,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-165",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O48",
+      "HR1-E1-O47"
+     ],
+     "method": "automated-lexical",
+     "score": 0.478,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-166",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O48"
+     ],
+     "method": "human-reviewed",
+     "score": 0.369,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O46"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-167",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O48"
+     ],
+     "method": "human-reviewed",
+     "score": 0.401,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O48",
+       "HR1-E1-O47",
+       "HR1-E1-O42"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-168",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O46"
+     ],
+     "method": "automated-lexical",
+     "score": 0.496,
+     "confidence": "high"
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-169",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O46"
+     ],
+     "method": "automated-lexical",
+     "score": 0.448,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-170",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O21"
+     ],
+     "method": "human-reviewed",
+     "score": 0.383,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "HR1-E1-O23"
+      ]
+     }
+    },
+    {
+     "id": "HR1-EXAM-1-TQ-MCQ-171",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "HR1-E1-O20"
+     ],
+     "method": "automated-lexical",
+     "score": 0.487,
+     "confidence": "high"
+    }
+   ]
+  }
+ },
+ "humanReview": {
+  "date": "2026-11-23",
+  "by": "Study QA",
+  "scope": "Review coverage is recorded by sample on each reviewed row. Unreviewed rows retain automated mappings.",
+  "lowReviewed": 59,
+  "mediumSampled": 8,
+  "corrected": 55,
+  "movedToUnmapped": 5,
+  "mediumAdditionalReviewed": 241,
+  "highSampled": 1,
+  "mediumAdditionalSourceUnverified": 0
+ }
+}

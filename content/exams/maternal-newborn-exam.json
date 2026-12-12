@@ -1,0 +1,388 @@
+{
+  "year": 2,
+  "semester": "fall",
+  "course": "maternal-newborn",
+  "courseLabel": "Maternal-Newborn Nursing",
+  "examId": "maternal-newborn-exam",
+  "examName": "Postpartum & Pregnancy Complications & Newborn Care",
+  "subject": "Maternal-Newborn Nursing",
+  "examDate": "",
+  "targetQuestions": 100,
+  "questions": [
+    {
+      "id": "MN-001",
+      "category": "Newborn Assessment",
+      "difficulty": "easy",
+      "stem": "A newborn's heart rate is 95 bpm. Which action is the priority?",
+      "options": [
+        "Begin positive pressure ventilation",
+        "Document as normal",
+        "Stimulate and reassess",
+        "Call the provider"
+      ],
+      "correctIndex": 2,
+      "rationale": "==A newborn HR less than 100 requires stimulation and reassessment.== If HR remains less than 100 after drying and stimulating, positive pressure ventilation is needed.",
+      "source": "author-original"
+    },
+    {
+      "id": "MN-002",
+      "category": "Newborn Assessment",
+      "difficulty": "easy",
+      "stem": "A newborn has an Apgar score of 9 at 1 minute and 10 at 5 minutes. Which interpretation is correct?",
+      "options": [
+        "The newborn needs resuscitation",
+        "The newborn is in distress",
+        "The newborn is transitioning normally",
+        "The newborn has congenital anomalies"
+      ],
+      "correctIndex": 2,
+      "rationale": "Apgar scores of 7-10 are normal. ==A score of 9-10 indicates a healthy newborn transitioning well.==",
+      "source": "author-original"
+    },
+    {
+      "id": "MN-003",
+      "category": "Newborn Care",
+      "difficulty": "medium",
+      "stem": "When suctioning a newborn's airway, which is the correct sequence?",
+      "options": [
+        "Nose first, then mouth",
+        "Only suction the mouth",
+        "Only suction the nose",
+        "Mouth first, then nose"
+      ],
+      "correctIndex": 3,
+      "rationale": "==Suction the mouth first, then the nose.== If the nose is suctioned first, the newborn may gasp and aspirate oral secretions.",
+      "source": "author-original"
+    },
+    {
+      "id": "MN-004",
+      "category": "Newborn Nutrition",
+      "difficulty": "medium",
+      "stem": "A breastfed newborn has lost 8% of birth weight by day 3. Which action is most appropriate?",
+      "options": [
+        "Reassess feeding technique and frequency",
+        "Start IV fluids",
+        "Supplement with formula immediately",
+        "Admit to NICU"
+      ],
+      "correctIndex": 0,
+      "rationale": "Weight loss up to 10% is normal in the first 3-5 days. ==Assess latch, feeding frequency, and maternal milk supply.== Supplement only if weight loss exceeds 10% or there are signs of dehydration.",
+      "source": "author-original"
+    },
+    {
+      "id": "MN-005",
+      "category": "Newborn Safety",
+      "difficulty": "easy",
+      "stem": "Which sleep position is recommended to reduce the risk of SIDS?",
+      "options": [
+        "Elevated head of bed",
+        "Side-lying",
+        "Supine",
+        "Prone"
+      ],
+      "correctIndex": 2,
+      "rationale": "==The supine (back) sleep position is recommended for all infants to reduce SIDS risk.== Side-lying is unstable and prone increases SIDS risk.",
+      "source": "author-original"
+    },
+    {
+      "id": "MN-006",
+      "category": "Fetal Monitoring",
+      "difficulty": "medium",
+      "stem": "A fetal heart tracing shows moderate variability and accelerations with fetal movement. Which interpretation is correct?",
+      "options": [
+        "Reassuring pattern",
+        "Uteroplacental insufficiency",
+        "Umbilical cord compression",
+        "Fetal distress"
+      ],
+      "correctIndex": 0,
+      "rationale": "==Moderate variability and accelerations are reassuring signs of fetal well-being.== Fetal distress would show late decelerations, minimal variability, or bradycardia.",
+      "source": "author-original"
+    },
+    {
+      "id": "MN-007",
+      "category": "Fetal Monitoring",
+      "difficulty": "medium",
+      "stem": "A fetal heart tracing shows late decelerations with every contraction. Which intervention is the priority?",
+      "options": [
+        "Administer terbutaline",
+        "Increase pitocin infusion",
+        "Change maternal position and give O2",
+        "Prepare for immediate delivery"
+      ],
+      "correctIndex": 2,
+      "rationale": "Late decelerations indicate uteroplacental insufficiency. ==First-line interventions include maternal repositioning, supplemental O2, IV fluids, and stopping pitocin.== If no improvement, delivery may be needed.",
+      "source": "author-original"
+    },
+    {
+      "id": "MN-008",
+      "category": "Labor Complications",
+      "difficulty": "hard",
+      "stem": "During labor, the umbilical cord protrudes from the vagina. Which is the priority nursing action?",
+      "options": [
+        "Call the provider in 10 minutes",
+        "Start pitocin to expedite delivery",
+        "Push the cord back into the vagina",
+        "Place the patient in knee-chest position and elevate the presenting part"
+      ],
+      "correctIndex": 3,
+      "rationale": "Umbilical cord prolapse is an emergency. ==The nurse should place the patient in knee-chest or Trendelenburg, manually elevate the presenting part, give O2, and call for emergent delivery.==",
+      "source": "author-original"
+    },
+    {
+      "id": "MN-009",
+      "category": "Pregnancy Complications",
+      "difficulty": "medium",
+      "stem": "A pregnant patient at 32 weeks has a BP of 158/104 and proteinuria 2+. Which condition is most likely?",
+      "options": [
+        "Eclampsia",
+        "Preeclampsia",
+        "Chronic hypertension",
+        "Gestational hypertension"
+      ],
+      "correctIndex": 1,
+      "rationale": "==Preeclampsia is defined as hypertension (BP greater than or equal to 140/90) and proteinuria after 20 weeks gestation.== Severe features include BP greater than or equal to 160/110.",
+      "source": "author-original"
+    },
+    {
+      "id": "MN-010",
+      "category": "Pregnancy Complications",
+      "difficulty": "medium",
+      "stem": "A patient with severe preeclampsia has a seizure. Which medication is the first-line treatment?",
+      "options": [
+        "Magnesium sulfate",
+        "Phenytoin",
+        "Labetalol",
+        "Diazepam"
+      ],
+      "correctIndex": 0,
+      "rationale": "==Magnesium sulfate is the first-line treatment for eclampsia and seizure prophylaxis in severe preeclampsia.== Monitor for toxicity.",
+      "source": "author-original"
+    },
+    {
+      "id": "MN-011",
+      "category": "Pregnancy Complications",
+      "difficulty": "medium",
+      "stem": "A patient receiving magnesium sulfate has absent deep tendon reflexes and a respiratory rate of 10/min. Which is the priority action?",
+      "options": [
+        "Administer naloxone",
+        "Discontinue magnesium and notify the provider",
+        "Increase the magnesium infusion",
+        "Give calcium gluconate"
+      ],
+      "correctIndex": 1,
+      "rationale": "Loss of DTRs and respiratory depression indicate magnesium toxicity. ==Stop the infusion immediately, give calcium gluconate as the antidote, and notify the provider.==",
+      "source": "author-original"
+    },
+    {
+      "id": "MN-012",
+      "category": "Postpartum",
+      "difficulty": "easy",
+      "stem": "Which is the most common cause of postpartum hemorrhage?",
+      "options": [
+        "Retained placenta",
+        "Coagulopathy",
+        "Uterine atony",
+        "Lacerations"
+      ],
+      "correctIndex": 2,
+      "rationale": "==Uterine atony accounts for 70-80% of postpartum hemorrhage.== The first-line treatment is uterine massage and oxytocin.",
+      "source": "author-original"
+    },
+    {
+      "id": "MN-013",
+      "category": "Postpartum",
+      "difficulty": "medium",
+      "stem": "A postpartum patient has a boggy uterus and heavy bleeding. Which is the priority nursing action?",
+      "options": [
+        "Administer methylergonovine",
+        "Prepare for surgery",
+        "Insert a Foley catheter",
+        "Massage the fundus"
+      ],
+      "correctIndex": 3,
+      "rationale": "A boggy uterus indicates atony. ==Fundal massage is the first-line intervention to stimulate uterine contraction and control bleeding.==",
+      "source": "author-original"
+    },
+    {
+      "id": "MN-014",
+      "category": "Postpartum",
+      "difficulty": "medium",
+      "stem": "A postpartum patient develops a fever of 38.5C on postpartum day 2 with uterine tenderness and foul-smelling lochia. Which condition is most likely?",
+      "options": [
+        "Endometritis",
+        "Wound infection",
+        "Urinary tract infection",
+        "Mastitis"
+      ],
+      "correctIndex": 0,
+      "rationale": "==Endometritis presents with fever, uterine tenderness, and foul lochia in the first few days postpartum.== Broad-spectrum antibiotics are needed.",
+      "source": "author-original"
+    },
+    {
+      "id": "MN-015",
+      "category": "Breastfeeding",
+      "difficulty": "easy",
+      "stem": "Which sign indicates a proper breastfeeding latch?",
+      "options": [
+        "Lips turned inward",
+        "Shallow latch with nipple pain",
+        "Smacking sounds",
+        "Chin touching breast with audible swallowing"
+      ],
+      "correctIndex": 3,
+      "rationale": "==A proper latch includes chin touching breast, lips flanged outward, audible swallowing, and minimal nipple pain.==",
+      "source": "author-original"
+    },
+    {
+      "id": "MN-016",
+      "category": "Postpartum",
+      "difficulty": "medium",
+      "stem": "A breastfeeding patient has a tender, red, warm area on the right breast with fever. Which condition is most likely?",
+      "options": [
+        "Blocked duct",
+        "Breast abscess",
+        "Engorgement",
+        "Mastitis"
+      ],
+      "correctIndex": 3,
+      "rationale": "==Mastitis causes localized erythema, warmth, tenderness, and fever.== Treatment includes continued breastfeeding, antibiotics, and supportive care.",
+      "source": "author-original"
+    },
+    {
+      "id": "MN-017",
+      "category": "Postpartum",
+      "difficulty": "medium",
+      "stem": "A postpartum patient reports heavy bleeding with large clots 5 days after delivery. Which finding is most concerning?",
+      "options": [
+        "Return to lochia rubra after lochia serosa",
+        "Mild cramping",
+        "Lochia alba",
+        "Small clots"
+      ],
+      "correctIndex": 0,
+      "rationale": "==Return to bright red bleeding (lochia rubra) after progressing to serosa or alba suggests retained placental tissue or subinvolution.== This requires evaluation.",
+      "source": "author-original"
+    },
+    {
+      "id": "MN-018",
+      "category": "Newborn Care",
+      "difficulty": "easy",
+      "stem": "When should the newborn's first bath be given?",
+      "options": [
+        "Within 1 hour of birth",
+        "After the first feeding",
+        "Delayed at least 24 hours",
+        "After the umbilical cord falls off"
+      ],
+      "correctIndex": 2,
+      "rationale": "==Delayed bathing for at least 24 hours promotes thermoregulation, breastfeeding, and skin-to-skin bonding.== Vernix is protective.",
+      "source": "author-original"
+    },
+    {
+      "id": "MN-019",
+      "category": "Newborn Complications",
+      "difficulty": "medium",
+      "stem": "A newborn is born to a mother with opioid use disorder. At 36 hours, the infant has tremors, high-pitched cry, poor feeding, and diarrhea. Which condition is most likely?",
+      "options": [
+        "Neonatal abstinence syndrome",
+        "Hypocalcemia",
+        "Hypoglycemia",
+        "Sepsis"
+      ],
+      "correctIndex": 0,
+      "rationale": "==NAS presents 24-72 hours after birth with tremors, high-pitched cry, poor feeding, diarrhea, and autonomic instability.== Finnegan scoring guides treatment.",
+      "source": "author-original"
+    },
+    {
+      "id": "MN-020",
+      "category": "Newborn Care",
+      "difficulty": "medium",
+      "stem": "Which newborn behavior is a warning sign requiring immediate evaluation?",
+      "options": [
+        "Sneezing",
+        "Grunting respirations",
+        "Yawning",
+        "Hiccups"
+      ],
+      "correctIndex": 1,
+      "rationale": "==Grunting is a sign of respiratory distress in newborns, indicating the infant is trying to create positive end-expiratory pressure.== It requires immediate evaluation.",
+      "source": "author-original"
+    },
+    {
+      "id": "MN-021",
+      "category": "Fetal Monitoring",
+      "difficulty": "hard",
+      "stem": "A fetal heart tracing shows absent variability and recurrent late decelerations. Which interpretation is correct?",
+      "options": [
+        "Category II",
+        "Normal tracing",
+        "Category III",
+        "Reassuring pattern"
+      ],
+      "correctIndex": 2,
+      "rationale": "==Category III tracing includes absent variability plus recurrent late decelerations, recurrent variable decelerations, or bradycardia.== This is non-reassuring and requires immediate intervention.",
+      "source": "author-original"
+    },
+    {
+      "id": "MN-022",
+      "category": "Postpartum",
+      "difficulty": "medium",
+      "stem": "Which uterotonic medication is contraindicated in a patient with hypertension?",
+      "options": [
+        "Methylergonovine",
+        "Carboprost",
+        "Misoprostol",
+        "Oxytocin"
+      ],
+      "correctIndex": 0,
+      "rationale": "==Methylergonovine causes vasoconstriction and is contraindicated in hypertension.== Carboprost is contraindicated in asthma.",
+      "source": "author-original"
+    },
+    {
+      "id": "MN-023",
+      "category": "Newborn Medications",
+      "difficulty": "easy",
+      "stem": "Why is vitamin K given to newborns?",
+      "options": [
+        "To boost immunity",
+        "To prevent eye infections",
+        "To prevent bleeding",
+        "To prevent jaundice"
+      ],
+      "correctIndex": 2,
+      "rationale": "==Newborns have low vitamin K stores, which are needed for clotting factor synthesis.== Vitamin K prevents hemorrhagic disease of the newborn.",
+      "source": "author-original"
+    },
+    {
+      "id": "MN-024",
+      "category": "Labor",
+      "difficulty": "easy",
+      "stem": "Which stage of labor begins with full cervical dilation and ends with the birth of the baby?",
+      "options": [
+        "Second stage",
+        "Third stage",
+        "First stage",
+        "Fourth stage"
+      ],
+      "correctIndex": 0,
+      "rationale": "==The second stage of labor begins with full dilation (10 cm) and ends with delivery of the infant.== The first stage is dilation; the third is placental delivery; the fourth is recovery.",
+      "source": "author-original"
+    },
+    {
+      "id": "MN-025",
+      "category": "Pregnancy Complications",
+      "difficulty": "hard",
+      "stem": "A patient with preeclampsia has a headache, visual disturbances, and epigastric pain. Which finding indicates progression to severe features?",
+      "options": [
+        "Mild edema",
+        "Thrombocytopenia",
+        "Proteinuria 1+",
+        "BP 150/95"
+      ],
+      "correctIndex": 1,
+      "rationale": "==Severe features of preeclampsia include BP greater than or equal to 160/110, thrombocytopenia, elevated liver enzymes, renal insufficiency, pulmonary edema, cerebral symptoms, and visual== disturbances.",
+      "source": "author-original"
+    }
+  ]
+}

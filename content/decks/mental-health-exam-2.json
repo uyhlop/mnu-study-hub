@@ -1,0 +1,634 @@
+{
+  "year": 1,
+  "semester": "spring",
+  "course": "mental-health-nursing",
+  "courseLabel": "Mental Health Nursing",
+  "title": "Mental Health Nursing — Exam 2",
+  "subject": "Mental Health Nursing",
+  "examDate": "April 21, 2026",
+  "cards": [
+    {
+      "term": "How does mild anxiety usually affect function?",
+      "definition": "It usually sharpens attention and can support learning or problem solving instead of shutting the person down.",
+      "tip": "Remember that mild anxiety is the only level that can still be productive.",
+      "category": "Anxiety",
+      "source": "author-original"
+    },
+    {
+      "term": "What change often marks the move from mild to moderate anxiety?",
+      "definition": "Attention narrows, so the person can still function but starts missing details and may need direction.",
+      "tip": "Moderate anxiety is not total loss of control — it is reduced flexibility and selective inattention.",
+      "category": "Anxiety",
+      "source": "author-original"
+    },
+    {
+      "term": "What makes severe anxiety different from moderate anxiety?",
+      "definition": "Thinking becomes fragmented enough that the person cannot manage independently and physical symptoms are much more intense.",
+      "tip": "Severe anxiety is the point where focused teaching usually has to wait until the person stabilizes.",
+      "category": "Anxiety",
+      "source": "author-original"
+    },
+    {
+      "term": "What is the hallmark of panic-level anxiety?",
+      "definition": "Reality testing and rational thinking break down, with terror and extreme physiologic distress taking over.",
+      "tip": "If the presentation looks like a medical emergency, rule out medical causes while still protecting the patient from harm.",
+      "category": "Anxiety",
+      "source": "author-original"
+    },
+    {
+      "term": "What physical signs commonly accompany a panic attack?",
+      "definition": "Palpitations, chest tightness, shortness of breath, trembling, diaphoresis, dizziness, and a sense of impending doom are classic.",
+      "tip": "Panic attacks peak within 10 minutes and typically resolve within 20-30 minutes.",
+      "category": "Anxiety",
+      "source": "author-original"
+    },
+    {
+      "term": "What is generalized anxiety disorder (GAD)?",
+      "definition": "Excessive, difficult-to-control worry about multiple life areas lasting at least 6 months with physical symptoms such as muscle tension, fatigue, and sleep disturbance.",
+      "tip": "GAD worry is pervasive across topics, not triggered by one feared object or situation.",
+      "category": "Anxiety",
+      "source": "author-original"
+    },
+    {
+      "term": "How is social anxiety disorder defined?",
+      "definition": "Marked fear of social situations where the person may be judged, embarrassed, or humiliated, leading to avoidance or distress.",
+      "tip": "Social anxiety is about fear of negative evaluation by others — not general shyness.",
+      "category": "Anxiety",
+      "source": "author-original"
+    },
+    {
+      "term": "What distinguishes a specific phobia from other anxiety disorders?",
+      "definition": "Fear is tied to one specific object or situation, and the fear is disproportionate to the actual danger and persistent.",
+      "tip": "Common specific phobias include animals, heights, blood-injection-injury, and enclosed spaces.",
+      "category": "Anxiety",
+      "source": "author-original"
+    },
+    {
+      "term": "What is the first-line nursing approach during a patient's acute anxiety episode?",
+      "definition": "Stay calm, use a quiet low-stimulation environment, offer presence without overwhelming the patient with questions, and use simple reassuring language.",
+      "tip": "Calm nurse presence reduces the patient's sense of danger — your tone matters as much as your words.",
+      "category": "Anxiety",
+      "source": "author-original"
+    },
+    {
+      "term": "Which medication class is commonly used long-term for anxiety disorders without addiction risk?",
+      "definition": "SSRIs and SNRIs are first-line long-term pharmacotherapy for most anxiety disorders because they carry no physical dependence risk.",
+      "tip": "Buspirone is another non-habit-forming anxiolytic option, especially for GAD.",
+      "category": "Anxiety",
+      "source": "author-original"
+    },
+    {
+      "term": "When are benzodiazepines used cautiously in anxiety treatment?",
+      "definition": "They may be used short-term for acute anxiety because they carry tolerance, dependence, and withdrawal risks with long-term use.",
+      "tip": "Abrupt benzodiazepine withdrawal can be life-threatening — never instruct sudden discontinuation.",
+      "category": "Anxiety",
+      "source": "author-original"
+    },
+    {
+      "term": "What pattern best fits panic disorder?",
+      "definition": "Unexpected panic attacks followed by persistent fear of another attack or behavior changes to avoid one.",
+      "tip": "Look for the combination of the attack itself plus ongoing anticipatory anxiety afterward.",
+      "category": "Anxiety Disorders",
+      "source": "author-original"
+    },
+    {
+      "term": "What pattern points toward agoraphobia?",
+      "definition": "Avoidance of places where escape feels difficult or help may not be available if panic symptoms start.",
+      "tip": "Agoraphobia is about feared situations and escape barriers, not simply a preference to stay home.",
+      "category": "Anxiety Disorders",
+      "source": "author-original"
+    },
+    {
+      "term": "What is separation anxiety disorder?",
+      "definition": "Excessive fear or anxiety about separation from attachment figures, which is disproportionate to the person's developmental stage.",
+      "tip": "Separation anxiety disorder occurs in adults as well as children — do not assume it is always pediatric.",
+      "category": "Anxiety Disorders",
+      "source": "author-original"
+    },
+    {
+      "term": "What is an obsession in OCD?",
+      "definition": "An unwanted intrusive thought, image, or urge that repeatedly drives anxiety upward.",
+      "tip": "Obsessions happen in the mind; compulsions are the behaviors used to try to neutralize them.",
+      "category": "OCD",
+      "source": "author-original"
+    },
+    {
+      "term": "What is a compulsion in OCD?",
+      "definition": "A repeated act or ritual performed to lower anxiety linked to an obsession.",
+      "tip": "When the ritual starts consuming time or daily functioning, OCD becomes easier to recognize clinically.",
+      "category": "OCD",
+      "source": "author-original"
+    },
+    {
+      "term": "Why do compulsions in OCD not actually solve the problem?",
+      "definition": "They provide only temporary relief, which reinforces the cycle — the obsession returns and the compulsion must be repeated.",
+      "tip": "OCD is a reinforcement trap: relief keeps the compulsion going.",
+      "category": "OCD",
+      "source": "author-original"
+    },
+    {
+      "term": "What is the evidence-based behavioral therapy for OCD?",
+      "definition": "Exposure and response prevention (ERP) — exposing the patient to feared triggers while preventing the compulsive response.",
+      "tip": "ERP allows anxiety to naturally decrease without performing the ritual, breaking the cycle.",
+      "category": "OCD",
+      "source": "author-original"
+    },
+    {
+      "term": "What nursing approach is therapeutic when a patient with OCD performs rituals?",
+      "definition": "Do not forcibly interrupt rituals during acute anxiety, acknowledge the patient's distress, and work toward planned reduction with the treatment team.",
+      "tip": "Abruptly blocking rituals without therapeutic support can escalate anxiety severely.",
+      "category": "OCD",
+      "source": "author-original"
+    },
+    {
+      "term": "What medication class is first-line for OCD?",
+      "definition": "SSRIs at higher doses than used for depression are first-line, with clomipramine (a TCA) as an alternative.",
+      "tip": "OCD often requires higher SSRI doses and a longer trial period than depression treatment.",
+      "category": "OCD",
+      "source": "author-original"
+    },
+    {
+      "term": "What is hoarding disorder?",
+      "definition": "Persistent difficulty discarding possessions regardless of value, leading to severe clutter that disrupts living spaces and function.",
+      "tip": "Hoarding is now recognized as distinct from OCD — the person usually does not find possessions distressing to keep.",
+      "category": "OCD",
+      "source": "author-original"
+    },
+    {
+      "term": "What is body dysmorphic disorder?",
+      "definition": "Preoccupation with a perceived or slight physical defect that the person believes is severe, causing significant distress or impairment.",
+      "tip": "BDD is often missed because patients avoid disclosing the perceived flaw — look for mirror-checking and camouflaging behaviors.",
+      "category": "OCD",
+      "source": "author-original"
+    },
+    {
+      "term": "What two features anchor the symptom picture of major depressive disorder?",
+      "definition": "A depressed mood or loss of interest must be present along with other symptoms that impair function.",
+      "tip": "When reviewing depression symptoms, always check whether anhedonia or depressed mood is actually there.",
+      "category": "Depressive Disorders",
+      "source": "author-original"
+    },
+    {
+      "term": "How is persistent depressive disorder different from a major depressive episode?",
+      "definition": "It is a lower-grade depressed mood that lasts for a long time rather than a shorter episode with a sharper cluster of symptoms.",
+      "tip": "Think long duration and chronic hopeless tone when you hear persistent depressive disorder.",
+      "category": "Depressive Disorders",
+      "source": "author-original"
+    },
+    {
+      "term": "What are vegetative signs of depression?",
+      "definition": "Changes in sleep (insomnia or hypersomnia), appetite (loss or increase), energy (fatigue), and psychomotor activity (agitation or slowing).",
+      "tip": "Vegetative signs are the physical-functional changes that accompany low mood in depression.",
+      "category": "Depressive Disorders",
+      "source": "author-original"
+    },
+    {
+      "term": "How does psychomotor retardation appear in depression?",
+      "definition": "The patient moves slowly, speaks slowly, and may have a flat affect and prolonged response time in conversation.",
+      "tip": "Psychomotor retardation is not laziness — it is a sign of neurobiological severity.",
+      "category": "Depressive Disorders",
+      "source": "author-original"
+    },
+    {
+      "term": "What cognitive patterns are common in major depression?",
+      "definition": "Difficulty concentrating, indecisiveness, negative thinking about self, the world, and the future (cognitive triad), and hopelessness.",
+      "tip": "The cognitive triad — negative view of self, world, and future — is a hallmark of depressive thinking.",
+      "category": "Depressive Disorders",
+      "source": "author-original"
+    },
+    {
+      "term": "What distinguishes grief from clinical depression?",
+      "definition": "Grief is a normal response to loss with sadness that fluctuates and can include positive memories, while clinical depression is pervasive, more persistent, and includes negative self-worth.",
+      "tip": "Grief does not typically include profound worthlessness or guilt about one's value as a person.",
+      "category": "Depressive Disorders",
+      "source": "author-original"
+    },
+    {
+      "term": "What is premenstrual dysphoric disorder?",
+      "definition": "A severe form of premenstrual syndrome where significant depression, irritability, and anxiety occur in the luteal phase and resolve after menstruation.",
+      "tip": "PMDD impairs daily function — it is more than typical PMS mood changes.",
+      "category": "Depressive Disorders",
+      "source": "author-original"
+    },
+    {
+      "term": "When is electroconvulsive therapy considered for depression?",
+      "definition": "ECT is considered for severe, treatment-resistant depression, depression with psychosis, or when rapid response is needed due to safety risk.",
+      "tip": "ECT works faster than medication and is not a last resort — it can be life-saving in acute high-risk situations.",
+      "category": "Depressive Disorders",
+      "source": "author-original"
+    },
+    {
+      "term": "What is the most common short-term side effect of ECT?",
+      "definition": "Short-term memory loss and confusion immediately after treatment, which usually improve over time.",
+      "tip": "Patients need reassurance that post-ECT confusion is temporary, not permanent brain damage.",
+      "category": "Depressive Disorders",
+      "source": "author-original"
+    },
+    {
+      "term": "What is the safest way to ask about suicide when risk is present?",
+      "definition": "Ask directly about suicidal thoughts, plans, intent, and available means instead of hinting around the topic.",
+      "tip": "Direct questions improve safety because vague language can miss urgent risk.",
+      "category": "Suicide Safety",
+      "source": "author-original"
+    },
+    {
+      "term": "Which behaviors should raise immediate concern for suicide risk?",
+      "definition": "Giving away possessions, saying there is no reason to live, arranging affairs, or developing a specific plan are major warning signs.",
+      "tip": "A sudden brightening in mood after severe hopelessness can also be a danger signal if it reflects a decision to act.",
+      "category": "Suicide Safety",
+      "source": "author-original"
+    },
+    {
+      "term": "What unit safety steps matter most when a patient is actively suicidal?",
+      "definition": "Remove potential weapons, avoid private isolation, keep close observation, and secure high-risk spaces such as bathrooms and non-patient areas.",
+      "tip": "Environmental safety is not a one-time room check — it is an ongoing nursing responsibility.",
+      "category": "Suicide Safety",
+      "source": "author-original"
+    },
+    {
+      "term": "What is non-suicidal self-injury and how does it differ from suicidal behavior?",
+      "definition": "NSSI is deliberate self-harm without the intent to die, often used to regulate overwhelming emotion or express distress.",
+      "tip": "NSSI and suicidal behavior require different but equally serious nursing responses.",
+      "category": "Suicide Safety",
+      "source": "author-original"
+    },
+    {
+      "term": "What factors increase suicide risk?",
+      "definition": "Prior attempt, specific plan, access to means, hopelessness, substance use, social isolation, impulsivity, and recent loss all elevate risk.",
+      "tip": "A prior attempt is one of the strongest predictors of future attempt — never minimize its significance.",
+      "category": "Suicide Safety",
+      "source": "author-original"
+    },
+    {
+      "term": "What is lethality in suicide risk assessment?",
+      "definition": "Lethality refers to how likely the chosen method is to cause death — firearms and jumping from height carry higher lethality than many other means.",
+      "tip": "High lethality with high access to means is an acute emergency requiring immediate intervention.",
+      "category": "Suicide Safety",
+      "source": "author-original"
+    },
+    {
+      "term": "Why is a no-harm contract no longer considered sufficient for suicide safety?",
+      "definition": "Research does not support contracts as protective — they may give false reassurance while not addressing underlying risk.",
+      "tip": "Safety planning with concrete coping steps and contacts is more effective than a verbal promise.",
+      "category": "Suicide Safety",
+      "source": "author-original"
+    },
+    {
+      "term": "What is a safety plan in suicide prevention?",
+      "definition": "A written, collaborative document listing the patient's early warning signs, coping strategies, support contacts, and steps to take before acting on urges.",
+      "tip": "A good safety plan is specific and patient-authored, not a generic hospital handout.",
+      "category": "Suicide Safety",
+      "source": "author-original"
+    },
+    {
+      "term": "How does level of observation relate to suicide risk?",
+      "definition": "Higher risk requires more frequent or continuous monitoring — some units use 1:1 staff, arm's-length observation, or 15-minute checks depending on acuity.",
+      "tip": "Observation level should be adjusted as risk changes, not kept static for the whole admission.",
+      "category": "Suicide Safety",
+      "source": "author-original"
+    },
+    {
+      "term": "How is somatic symptom disorder different from illness anxiety disorder?",
+      "definition": "Somatic symptom disorder centers on distressing physical symptoms, while illness anxiety focuses more on fear of having a serious illness even when symptoms are limited.",
+      "tip": "Both involve health anxiety, but the symptom burden and focus are not the same.",
+      "category": "Somatic Symptom Disorders",
+      "source": "author-original"
+    },
+    {
+      "term": "How do factitious disorder and malingering differ?",
+      "definition": "Factitious disorder is driven by wanting the sick role, while malingering involves a concrete external gain such as avoiding duty or getting money.",
+      "tip": "Both involve intentional symptom production, so the motive is the key distinction.",
+      "category": "Somatic Symptom Disorders",
+      "source": "author-original"
+    },
+    {
+      "term": "What is functional neurological symptom disorder (conversion disorder)?",
+      "definition": "Neurological symptoms such as paralysis, blindness, or seizures that cannot be explained by a neurological disease but are not intentionally produced.",
+      "tip": "Conversion disorder is not faking — the symptoms are real to the patient even without structural cause.",
+      "category": "Somatic Symptom Disorders",
+      "source": "author-original"
+    },
+    {
+      "term": "What is the therapeutic nursing approach for somatic symptom disorder?",
+      "definition": "Avoid challenging whether symptoms are real, build a consistent therapeutic relationship, gradually shift focus to functioning and coping, and set clear boundaries around reassurance-seeking.",
+      "tip": "Excessive reassurance maintains the disorder — productive focus is on daily functioning, not symptom elimination.",
+      "category": "Somatic Symptom Disorders",
+      "source": "author-original"
+    },
+    {
+      "term": "What patterns distinguish somatic symptom disorder from malingering at the bedside?",
+      "definition": "In somatic symptom disorder the distress and impairment are genuine even if unexplained; in malingering the patient deliberately falsifies symptoms for an obvious external reward.",
+      "tip": "If you catch someone suddenly symptom-free when they think they are not being watched, consider malingering.",
+      "category": "Somatic Symptom Disorders",
+      "source": "author-original"
+    },
+    {
+      "term": "Which physical findings in anorexia nervosa signal higher medical risk?",
+      "definition": "Marked weight loss with bradycardia, hypotension, electrolyte imbalance, dehydration, or dysrhythmia should raise concern quickly.",
+      "tip": "When eating disorder questions ask for priority, think cardiac rhythm, hydration, and electrolyte stability.",
+      "category": "Eating Disorders",
+      "source": "author-original"
+    },
+    {
+      "term": "What pattern is most characteristic of bulimia nervosa?",
+      "definition": "Recurrent binge eating followed by compensatory behaviors such as self-induced vomiting or misuse of laxatives or diuretics.",
+      "tip": "Bulimia often hides behind normal-looking weight, so the behavior pattern matters more than appearance alone.",
+      "category": "Eating Disorders",
+      "source": "author-original"
+    },
+    {
+      "term": "What physical signs result from repeated self-induced vomiting in bulimia?",
+      "definition": "Dental erosion, parotid gland enlargement, and calluses on the back of the hand (Russell's sign) from using fingers to induce vomiting.",
+      "tip": "Oral and skin findings can reveal purging behavior when the patient does not disclose it directly.",
+      "category": "Eating Disorders",
+      "source": "author-original"
+    },
+    {
+      "term": "What electrolyte imbalance is most dangerous in bulimia nervosa?",
+      "definition": "Hypokalemia from purging creates the highest cardiac risk, including life-threatening dysrhythmias.",
+      "tip": "Low potassium plus cardiac symptoms in a young woman should prompt eating disorder screening.",
+      "category": "Eating Disorders",
+      "source": "author-original"
+    },
+    {
+      "term": "What is refeeding syndrome and why does it matter in eating disorders?",
+      "definition": "A potentially fatal metabolic complication that occurs when nutrition is restarted too rapidly in severely malnourished patients, causing dangerous electrolyte shifts especially in phosphate.",
+      "tip": "Refeeding must be slow and monitored — a too-fast calorie restoration can be more dangerous than the malnutrition itself.",
+      "category": "Eating Disorders",
+      "source": "author-original"
+    },
+    {
+      "term": "What is binge eating disorder?",
+      "definition": "Recurrent episodes of eating large amounts of food with a feeling of loss of control, without the compensatory behaviors seen in bulimia.",
+      "tip": "Binge eating disorder is the most common eating disorder but is often underrecognized in medical settings.",
+      "category": "Eating Disorders",
+      "source": "author-original"
+    },
+    {
+      "term": "What is avoidant/restrictive food intake disorder (ARFID)?",
+      "definition": "Significant restriction of food intake based on sensory characteristics, fear of choking or vomiting, or lack of interest in food — not driven by body image concerns.",
+      "tip": "ARFID is not about weight or shape the way anorexia is — it is about food-related anxiety or aversion.",
+      "category": "Eating Disorders",
+      "source": "author-original"
+    },
+    {
+      "term": "What therapeutic milieu features matter most in eating disorder inpatient care?",
+      "definition": "Consistent meal supervision, clear behavioral expectations, no body-focused comparisons among patients, and structured therapeutic programming.",
+      "tip": "Eating disorder units require boundaries around food behavior and body talk that are enforced by all staff consistently.",
+      "category": "Eating Disorders",
+      "source": "author-original"
+    },
+    {
+      "term": "What should a nurse emphasize when starting an SSRI for depression or anxiety?",
+      "definition": "The medication may take several weeks to show full benefit, and mood changes or rising suicidal thoughts should be reported promptly instead of stopping the drug abruptly.",
+      "tip": "Early teaching prevents patients from quitting too soon or missing worsening symptoms during the first weeks.",
+      "category": "Medication Teaching",
+      "source": "author-original"
+    },
+    {
+      "term": "What is serotonin syndrome and what causes it?",
+      "definition": "A potentially life-threatening reaction caused by excess serotonin activity, typically from combining serotonergic drugs, presenting with agitation, tremor, diaphoresis, hyperthermia, and clonus.",
+      "tip": "Think serotonin syndrome when a patient on multiple serotonergic agents develops agitation plus muscle rigidity plus fever.",
+      "category": "Medication Teaching",
+      "source": "author-original"
+    },
+    {
+      "term": "What are the most common SSRI side effects patients need to know before starting?",
+      "definition": "Nausea, sexual dysfunction, insomnia or sedation, headache, and weight changes are common — many improve after the first few weeks.",
+      "tip": "Sexual side effects often persist and are a major reason patients stop SSRIs without telling their provider.",
+      "category": "Medication Teaching",
+      "source": "author-original"
+    },
+    {
+      "term": "What is SSRI discontinuation syndrome?",
+      "definition": "Flu-like symptoms, dizziness, irritability, and sensory disturbances that occur when an SSRI is stopped abruptly rather than tapered.",
+      "tip": "Teach patients to taper and call before stopping — symptoms are unpleasant but not dangerous in most cases.",
+      "category": "Medication Teaching",
+      "source": "author-original"
+    },
+    {
+      "term": "What monitoring is required for a patient started on lithium?",
+      "definition": "Serum lithium levels, renal function, thyroid function, and fluid/sodium intake need monitoring because lithium has a narrow therapeutic index.",
+      "tip": "Low sodium or dehydration raises lithium levels — hydration and consistent salt intake are key teaching points.",
+      "category": "Medication Teaching",
+      "source": "author-original"
+    },
+    {
+      "term": "What are early signs of lithium toxicity?",
+      "definition": "Coarse tremor, nausea, vomiting, diarrhea, drowsiness, and muscle twitching — these appear before more serious neurological toxicity.",
+      "tip": "Fine tremor is expected with lithium; coarse tremor or confusion signals toxicity requiring urgent evaluation.",
+      "category": "Medication Teaching",
+      "source": "author-original"
+    },
+    {
+      "term": "What is the main advantage of buspirone for anxiety?",
+      "definition": "It reduces anxiety without sedation, addiction risk, or withdrawal — though it takes 2-4 weeks to show effect.",
+      "tip": "Buspirone does not work for acute panic — it is a maintenance medication that requires patience.",
+      "category": "Medication Teaching",
+      "source": "author-original"
+    },
+    {
+      "term": "Why are MAOIs rarely used first-line despite being antidepressants?",
+      "definition": "They require strict dietary restrictions on tyramine-containing foods because the combination can cause a hypertensive crisis.",
+      "tip": "Aged cheeses, cured meats, red wine, and soy products are high in tyramine — MAOI patients must avoid them.",
+      "category": "Medication Teaching",
+      "source": "author-original"
+    },
+    {
+      "term": "What is a key nursing concern when giving tricyclic antidepressants?",
+      "definition": "TCAs can cause lethal cardiac dysrhythmias in overdose, so the quantity dispensed must be monitored carefully in patients with suicidal risk.",
+      "tip": "TCA overdose causes QRS widening and life-threatening arrhythmia — medication supply control is a safety issue.",
+      "category": "Medication Teaching",
+      "source": "author-original"
+    },
+    {
+      "term": "What is the difference between physical dependence and addiction to medication?",
+      "definition": "Physical dependence means the body adapts and withdrawal occurs if stopped — it does not mean addiction, which also involves compulsive use despite harm.",
+      "tip": "A patient who experiences withdrawal after stopping a medication is not automatically addicted.",
+      "category": "Medication Teaching",
+      "source": "author-original"
+    },
+    {
+      "term": "When should antipsychotics be added to a depression treatment plan?",
+      "definition": "When depression has psychotic features (delusions or hallucinations) or when augmentation is needed for treatment-resistant depression.",
+      "tip": "Atypical antipsychotics like quetiapine, aripiprazole, and olanzapine have evidence as depression augmentation agents.",
+      "category": "Medication Teaching",
+      "source": "author-original"
+    },
+    {
+      "term": "What is the black box warning on antidepressants in young people?",
+      "definition": "Antidepressants carry an FDA black box warning for increased risk of suicidal thinking and behavior in children, adolescents, and young adults under 25 during the first weeks of treatment.",
+      "tip": "Close follow-up is required in the first few weeks — not because the drug causes suicide, but because monitoring catches worsening early.",
+      "category": "Medication Teaching",
+      "source": "author-original"
+    },
+    {
+      "term": "What is the therapeutic nurse-patient relationship built on?",
+      "definition": "Trust, respect, genuine concern, consistency, and professional boundaries that keep the focus on the patient's goals.",
+      "tip": "The therapeutic relationship is a clinical tool — it should have a purpose, boundaries, and a termination phase.",
+      "category": "Therapeutic Communication",
+      "source": "author-original"
+    },
+    {
+      "term": "What technique encourages a patient to keep talking without directing the conversation?",
+      "definition": "Using general leads and open-ended questions such as 'Tell me more' or 'What was that like for you' invites elaboration without steering.",
+      "tip": "Open-ended questions give patients control of the content, which builds safety in the relationship.",
+      "category": "Therapeutic Communication",
+      "source": "author-original"
+    },
+    {
+      "term": "What is the difference between empathy and sympathy in therapeutic communication?",
+      "definition": "Empathy is understanding and reflecting the patient's emotional experience, while sympathy is feeling sorry for them, which shifts focus to the nurse.",
+      "tip": "Empathy keeps the patient at the center; sympathy can accidentally minimize or redirect.",
+      "category": "Therapeutic Communication",
+      "source": "author-original"
+    },
+    {
+      "term": "What is an example of a non-therapeutic response the nurse should avoid?",
+      "definition": "Giving advice, offering false reassurance ('Everything will be fine'), changing the subject, or asking 'why' questions that put the patient on the defensive.",
+      "tip": "'Why did you do that?' can feel judgmental and shut the conversation down.",
+      "category": "Therapeutic Communication",
+      "source": "author-original"
+    },
+    {
+      "term": "What is the therapeutic communication technique of reflection?",
+      "definition": "Restating the emotional content of what the patient said to show understanding and encourage them to explore feelings further.",
+      "tip": "Reflection sounds like: 'It sounds like you're feeling overwhelmed by everything happening at once.'",
+      "category": "Therapeutic Communication",
+      "source": "author-original"
+    },
+    {
+      "term": "What is the role of limit setting in psychiatric nursing?",
+      "definition": "Limit setting establishes clear behavioral expectations to maintain safety and a therapeutic environment, applied consistently and without punishing tone.",
+      "tip": "Effective limit setting is calm and matter-of-fact — it states consequences without personal judgment.",
+      "category": "Therapeutic Communication",
+      "source": "author-original"
+    },
+    {
+      "term": "What are the phases of a therapeutic nurse-patient relationship?",
+      "definition": "Orientation (introduction and trust building), working (active therapeutic interaction), and termination (reviewing goals and ending the relationship).",
+      "tip": "Termination must be addressed explicitly — abrupt endings can feel like abandonment to vulnerable patients.",
+      "category": "Therapeutic Communication",
+      "source": "author-original"
+    },
+    {
+      "term": "What is a milieu in psychiatric nursing?",
+      "definition": "The overall therapeutic environment of the unit — physical safety, routines, relationships, and norms that together promote healing.",
+      "tip": "Milieu therapy is a 24-hour treatment — every nurse-patient interaction is part of it.",
+      "category": "Psychiatric Fundamentals",
+      "source": "author-original"
+    },
+    {
+      "term": "What is the least restrictive alternative principle in psychiatric care?",
+      "definition": "Patients should receive care in the least restrictive setting and with the least restrictive interventions that still ensure safety.",
+      "tip": "Restraint and seclusion are last resorts, not management tools for inconvenient behavior.",
+      "category": "Psychiatric Fundamentals",
+      "source": "author-original"
+    },
+    {
+      "term": "What does involuntary hospitalization require?",
+      "definition": "Criteria typically include imminent danger to self or others or grave disability — not simply unusual behavior or family preference.",
+      "tip": "Mental health holds require a formal process — they are not a punishment and must be clinically justified.",
+      "category": "Psychiatric Fundamentals",
+      "source": "author-original"
+    },
+    {
+      "term": "What is countertransference and why does it matter for the nurse?",
+      "definition": "Countertransference is when the nurse's own emotional reactions to a patient influence care in unintended ways.",
+      "tip": "Nurses who recognize countertransference can reflect on it and keep care patient-centered — unrecognized, it distorts judgment.",
+      "category": "Psychiatric Fundamentals",
+      "source": "author-original"
+    },
+    {
+      "term": "What is the difference between a delusion and a hallucination?",
+      "definition": "A delusion is a fixed false belief, while a hallucination is a sensory experience without an external stimulus.",
+      "tip": "Delusions are beliefs; hallucinations are perceptions — both can coexist in psychosis.",
+      "category": "Psychiatric Fundamentals",
+      "source": "author-original"
+    },
+    {
+      "term": "What is the CAGE screening tool used for?",
+      "definition": "Screening for alcohol use disorder with four questions: Cut down, Annoyed, Guilty, Eye-opener — two or more positive answers suggest a problem.",
+      "tip": "CAGE is a quick bedside screen, not a diagnosis — a positive screen warrants further assessment.",
+      "category": "Psychiatric Fundamentals",
+      "source": "author-original"
+    },
+    {
+      "term": "What is the therapeutic technique of confrontation in psychiatric nursing?",
+      "definition": "Pointing out discrepancies between what the patient says and what they do or feel, done in a non-attacking way to promote self-awareness.",
+      "tip": "Confrontation is used after trust is established — premature confrontation damages the relationship.",
+      "category": "Psychiatric Fundamentals",
+      "source": "author-original"
+    },
+    {
+      "term": "What is the nurse's priority when a patient becomes agitated on the psychiatric unit?",
+      "definition": "Ensure safety by de-escalating verbally first — calm voice, non-threatening posture, offering space and choices — before any physical intervention.",
+      "tip": "De-escalation prevents escalation: early intervention before the patient reaches peak arousal is most effective.",
+      "category": "Psychiatric Fundamentals",
+      "source": "author-original"
+    },
+    {
+      "term": "What is the difference between insight-oriented and supportive therapy approaches?",
+      "definition": "Insight-oriented therapy explores unconscious patterns, while supportive therapy focuses on immediate coping, reality testing, and emotional support.",
+      "tip": "Supportive approaches are used more in acute care — insight work requires stability and cognitive capacity.",
+      "category": "Psychiatric Fundamentals",
+      "source": "author-original"
+    },
+    {
+      "term": "What are the DSM-5 criteria duration requirements for MDD versus bipolar I disorder diagnosis?",
+      "definition": "MDD requires symptoms for at least 2 weeks; a manic episode in bipolar I requires at least 7 days or any duration if hospitalization is required.",
+      "tip": "Duration criteria help distinguish episodic mood disorders from normal mood variation.",
+      "category": "Depressive Disorders",
+      "source": "author-original"
+    },
+    {
+      "term": "How does a nurse best support a newly admitted psychiatric patient who is frightened?",
+      "definition": "Introduce yourself, explain what to expect, orient the patient to the unit, acknowledge their fear as understandable, and remain calm and available.",
+      "tip": "Orientation to the environment reduces the unfamiliarity that amplifies anxiety in new admissions.",
+      "category": "Therapeutic Communication",
+      "source": "author-original"
+    },
+    {
+      "term": "What is the nursing priority when a patient discloses active suicidal ideation for the first time?",
+      "definition": "Do not leave the patient alone, notify the provider immediately, assess lethality and means, remove dangerous objects, and initiate appropriate observation level.",
+      "tip": "First disclosure is an opportunity — the patient chose to tell you. The response in that moment shapes whether they disclose again.",
+      "category": "Suicide Safety",
+      "source": "author-original"
+    },
+    {
+      "term": "What does ambivalence mean in the context of suicidal patients?",
+      "definition": "Most people considering suicide feel pulled between wanting to die and wanting relief from pain — the part that reaches out is the part that wants to live.",
+      "tip": "Ambivalence is leverage: affirming the part that wants to live can be an entry point for therapeutic work.",
+      "category": "Suicide Safety",
+      "source": "author-original"
+    },
+    {
+      "term": "What is the primary goal of cognitive behavioral therapy for depression?",
+      "definition": "Identify and restructure distorted automatic negative thoughts that maintain depression, replacing them with more balanced, realistic thinking.",
+      "tip": "CBT gives patients a skill set they can use between sessions and after treatment ends.",
+      "category": "Depressive Disorders",
+      "source": "author-original"
+    },
+    {
+      "term": "What is the relationship between substance use and anxiety/depressive disorders?",
+      "definition": "Substance use commonly co-occurs with anxiety and depression — substances can cause, worsen, or be used to self-medicate psychiatric symptoms.",
+      "tip": "Treat both conditions — addressing only one while ignoring the other leads to relapse in both.",
+      "category": "Psychiatric Fundamentals",
+      "source": "author-original"
+    },
+    {
+      "term": "What is delusional disorder?",
+      "definition": "The presence of one or more non-bizarre delusions for at least one month, with relatively intact functioning outside of the delusion's impact.",
+      "tip": "Delusional disorder patients often resist treatment because they believe their fixed belief is real and the problem lies elsewhere.",
+      "category": "Psychiatric Fundamentals",
+      "source": "author-original"
+    },
+    {
+      "term": "What is the nurse's role in medication psychoeducation for a psychiatric inpatient?",
+      "definition": "Explain the medication's purpose, expected timeline, side effects to report, what to do if a dose is missed, and why not to stop abruptly.",
+      "tip": "Include the patient in the conversation rather than just informing them — shared understanding improves adherence.",
+      "category": "Medication Teaching",
+      "source": "author-original"
+    }
+  ]
+}

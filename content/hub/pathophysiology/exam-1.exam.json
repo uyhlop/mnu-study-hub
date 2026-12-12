@@ -1,0 +1,1025 @@
+{
+ "schema": "mnu-hub/exam@1",
+ "id": "pathophysiology/exam-1",
+ "class": "Pathophysiology",
+ "classSlug": "pathophysiology",
+ "examTitle": "Exam 1",
+ "examSlug": "exam-1",
+ "title": "Pathophysiology Exam 1",
+ "status": "not-updated",
+ "disclaimer": "Built from this course's class materials. These questions have not been updated against current course objectives.",
+ "sources": [
+  "pens/Pathophysiology/patho exam 1 hard version"
+ ],
+ "exam": {
+  "mcq": [
+   {
+    "id": "PATHO-EXAM-1-MCQ-001",
+    "type": "MCQ",
+    "scenario": "A 68-year-old male is admitted with shortness of breath, bilateral pitting edema in his lower extremities, and crackles on lung auscultation. His medical history includes hypertension and a previous myocardial infarction.",
+    "stem": "Which pathophysiological condition is the most likely cause of these clinical manifestations?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-1-MCQ-001-O1",
+      "letter": "A",
+      "text": "Chronic Obstructive Pulmonary Disease (COPD)",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-001-O2",
+      "letter": "B",
+      "text": "Heart Failure",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-001-O3",
+      "letter": "C",
+      "text": "Pneumonia",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-001-O4",
+      "letter": "D",
+      "text": "Acute Kidney Injury",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-1-MCQ-001-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "The patient's symptoms (dyspnea, edema, crackles) are classic signs of fluid overload, which occurs when the heart cannot effectively pump blood, leading to backup in the pulmonary and systemic circuits. This is the hallmark of heart failure. <br><br><strong>Key Differentiator:</strong> While COPD causes shortness of breath, it doesn't typically cause pitting edema. Pneumonia would likely present with fever and productive cough. Acute Kidney Injury would cause edema but the prominent lung crackles point more directly to a cardiac origin.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho exam 1 hard version",
+     "sourceId": "1"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-1-MCQ-002",
+    "type": "MCQ",
+    "scenario": "A 25-year-old female presents with cramping abdominal pain, bloody diarrhea, and weight loss. A colonoscopy reveals continuous inflammation of the mucosal layer, starting in the rectum and extending proximally.",
+    "stem": "These findings are most characteristic of which inflammatory bowel disease?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-1-MCQ-002-O1",
+      "letter": "A",
+      "text": "Crohn's Disease",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-002-O2",
+      "letter": "B",
+      "text": "Diverticulitis",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-002-O3",
+      "letter": "C",
+      "text": "Irritable Bowel Syndrome (IBS)",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-002-O4",
+      "letter": "D",
+      "text": "Ulcerative Colitis",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-1-MCQ-002-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "This condition is characterized by continuous inflammation limited to the colon's mucosal layer, typically starting in the rectum. <br><br><strong>Memory Tip:</strong> Remember <strong>U.C.</strong> = <strong>U</strong>niform & <strong>C</strong>ontinuous inflammation in the <strong>C</strong>olon. Crohn's Disease, in contrast, features 'skip lesions' (skips around) and can affect any part of the GI tract with transmural (full-thickness) inflammation.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho exam 1 hard version",
+     "sourceId": "2"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-1-MCQ-003",
+    "type": "MCQ",
+    "scenario": "A patient who smokes two packs of cigarettes per day undergoes a bronchoscopy. The report notes that the normal ciliated columnar epithelial cells of the bronchus have been replaced by stratified squamous epithelial cells.",
+    "stem": "This cellular adaptation is known as:",
+    "options": [
+     {
+      "id": "PATHO-EXAM-1-MCQ-003-O1",
+      "letter": "A",
+      "text": "Hyperplasia",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-003-O2",
+      "letter": "B",
+      "text": "Dysplasia",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-003-O3",
+      "letter": "C",
+      "text": "Metaplasia",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-003-O4",
+      "letter": "D",
+      "text": "Anaplasia",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-1-MCQ-003-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "This is the reversible replacement of one mature cell type with another, often in response to chronic irritation like smoking. The body substitutes more resilient squamous cells for the delicate columnar cells. <br><br><strong>Key Differentiator:</strong> It's not Dysplasia (disordered, precancerous growth) or Hyperplasia (increase in cell number). It's a change in cell *type*.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho exam 1 hard version",
+     "sourceId": "3"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-1-MCQ-004",
+    "type": "MCQ",
+    "scenario": "A patient is brought to the emergency department after a severe motor vehicle accident with massive blood loss. The patient is tachycardic (130 bpm) and hypotensive (80/50 mmHg).",
+    "stem": "Which type of shock is this patient most likely experiencing?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-1-MCQ-004-O1",
+      "letter": "A",
+      "text": "Cardiogenic",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-004-O2",
+      "letter": "B",
+      "text": "Septic",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-004-O3",
+      "letter": "C",
+      "text": "Hypovolemic",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-004-O4",
+      "letter": "D",
+      "text": "Anaphylactic",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-1-MCQ-004-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "This type of shock is caused by a significant loss of intravascular volume, such as from hemorrhage. The body compensates with tachycardia to maintain cardiac output, while hypotension occurs due to the decreased volume. <br><br><strong>Key Differentiator:</strong> The cause is a volume problem ('hypo' = low, 'volemic' = volume), not a pump problem (Cardiogenic) or a pipe problem (Distributive shocks like Septic/Anaphylactic).",
+    "origin": {
+     "source": "pens/Pathophysiology/patho exam 1 hard version",
+     "sourceId": "4"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-1-MCQ-005",
+    "type": "MCQ",
+    "scenario": "A 55-year-old male with a history of chronic alcoholism is admitted with severe epigastric pain that radiates to his back, nausea, and vomiting. Lab results show elevated serum amylase and lipase levels.",
+    "stem": "The nurse should suspect which condition?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-1-MCQ-005-O1",
+      "letter": "A",
+      "text": "Gastritis",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-005-O2",
+      "letter": "B",
+      "text": "Cholecystitis",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-005-O3",
+      "letter": "C",
+      "text": "Pancreatitis",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-005-O4",
+      "letter": "D",
+      "text": "Peptic Ulcer Disease",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-1-MCQ-005-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "The classic presentation includes severe epigastric pain radiating to the back, nausea/vomiting, and elevated pancreatic enzymes (amylase and lipase). Chronic alcoholism is a major risk factor. <br><br><strong>Key Differentiator:</strong> The combination of the specific pain location (epigastric radiating to back) and the elevated lipase is highly indicative of pancreatic inflammation.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho exam 1 hard version",
+     "sourceId": "5"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-1-MCQ-006",
+    "type": "MCQ",
+    "scenario": "A nurse is reviewing lab results for a patient with a bacterial infection. The white blood cell (WBC) count is 15,000 cells/mm³. The differential shows a high percentage of neutrophils.",
+    "stem": "This finding is most consistent with which process?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-1-MCQ-006-O1",
+      "letter": "A",
+      "text": "Chronic Inflammation",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-006-O2",
+      "letter": "B",
+      "text": "Acute Inflammation",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-006-O3",
+      "letter": "C",
+      "text": "A viral infection",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-006-O4",
+      "letter": "D",
+      "text": "An allergic reaction",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-1-MCQ-006-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "This process is characterized by a rapid response to an injurious agent, with neutrophils being the first responders. An elevated WBC count with a 'left shift' (high neutrophils) is a hallmark of an acute bacterial infection. <br><br><strong>Key Differentiator:</strong> Chronic inflammation would show more macrophages/lymphocytes. Viral infections often show an increase in lymphocytes. Allergic reactions show an increase in eosinophils.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho exam 1 hard version",
+     "sourceId": "6"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-1-MCQ-007",
+    "type": "MCQ",
+    "scenario": "A patient with uncontrolled hypertension develops an enlarged heart muscle. An echocardiogram confirms an increase in the size of the myocardial cells.",
+    "stem": "This increase in cell size is an example of:",
+    "options": [
+     {
+      "id": "PATHO-EXAM-1-MCQ-007-O1",
+      "letter": "A",
+      "text": "Atrophy",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-007-O2",
+      "letter": "B",
+      "text": "Hyperplasia",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-007-O3",
+      "letter": "C",
+      "text": "Neoplasia",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-007-O4",
+      "letter": "D",
+      "text": "Hypertrophy",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-1-MCQ-007-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "This is an increase in the size of existing cells, which is a common adaptive response of the heart muscle to an increased workload, such as that caused by chronic hypertension. <br><br><strong>Memory Tip:</strong> Think 'trophy' for getting bigger muscles. Hyperplasia is an increase in the *number* of cells.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho exam 1 hard version",
+     "sourceId": "7"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-1-MCQ-008",
+    "type": "MCQ",
+    "scenario": "A patient with end-stage liver cirrhosis presents with confusion, asterixis (flapping tremor), and lethargy. An elevated ammonia level is noted.",
+    "stem": "These signs and symptoms are indicative of which complication?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-1-MCQ-008-O1",
+      "letter": "A",
+      "text": "Ascites",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-008-O2",
+      "letter": "B",
+      "text": "Jaundice",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-008-O3",
+      "letter": "C",
+      "text": "Hepatic Encephalopathy",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-008-O4",
+      "letter": "D",
+      "text": "Portal Hypertension",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-1-MCQ-008-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "When the liver fails, it cannot detoxify ammonia. The buildup of ammonia in the bloodstream is neurotoxic and leads to the neurological dysfunction seen in this condition. <br><br><strong>Key Differentiator:</strong> Ascites is fluid in the abdomen and jaundice is yellowing of the skin. The key here is the set of *neurological* symptoms (confusion, tremor) linked to liver failure.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho exam 1 hard version",
+     "sourceId": "8"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-1-MCQ-009",
+    "type": "MCQ",
+    "scenario": "A patient is diagnosed with Type 1 Diabetes Mellitus. The underlying pathophysiology involves the destruction of pancreatic beta cells.",
+    "stem": "This destruction is primarily caused by what type of process?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-1-MCQ-009-O1",
+      "letter": "A",
+      "text": "Insulin resistance",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-009-O2",
+      "letter": "B",
+      "text": "An autoimmune reaction",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-009-O3",
+      "letter": "C",
+      "text": "A viral infection",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-009-O4",
+      "letter": "D",
+      "text": "Genetic mutation in insulin receptors",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-1-MCQ-009-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Type 1 Diabetes is an autoimmune disease where the body's own immune system mistakenly attacks and destroys the insulin-producing beta cells in the pancreas. <br><br><strong>Key Differentiator:</strong> Insulin resistance is the hallmark of Type 2 Diabetes. In Type 1, the problem isn't resistance; it's a complete lack of insulin production.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho exam 1 hard version",
+     "sourceId": "9"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-1-MCQ-010",
+    "type": "MCQ",
+    "scenario": "A patient presents with a 'beefy red,' highly vascular wound bed during the healing of a large, open ulcer.",
+    "stem": "The nurse recognizes this tissue as:",
+    "options": [
+     {
+      "id": "PATHO-EXAM-1-MCQ-010-O1",
+      "letter": "A",
+      "text": "Eschar",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-010-O2",
+      "letter": "B",
+      "text": "Slough",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-010-O3",
+      "letter": "C",
+      "text": "Granulation Tissue",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-010-O4",
+      "letter": "D",
+      "text": "Epithelial tissue",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-1-MCQ-010-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "This is new connective tissue and microscopic blood vessels that form on the surfaces of a wound during the healing process. It has a characteristic 'beefy red' or pink, bumpy appearance. <br><br><strong>Key Differentiator:</strong> Eschar is black, dead tissue. Slough is yellow/white, stringy dead tissue. Granulation tissue is the healthy, red tissue that indicates healing is underway.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho exam 1 hard version",
+     "sourceId": "10"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-1-MCQ-011",
+    "type": "MCQ",
+    "scenario": "A 70-year-old patient with a history of atherosclerosis suddenly develops right-sided weakness and slurred speech. A CT scan confirms an infarction in the left cerebral hemisphere.",
+    "stem": "Which term best describes this event?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-1-MCQ-011-O1",
+      "letter": "A",
+      "text": "Transient Ischemic Attack (TIA)",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-011-O2",
+      "letter": "B",
+      "text": "Myocardial Infarction (MI)",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-011-O3",
+      "letter": "C",
+      "text": "Ischemic Stroke (CVA)",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-011-O4",
+      "letter": "D",
+      "text": "Hemorrhagic Stroke (CVA)",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-1-MCQ-011-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "The sudden onset of focal neurological deficits combined with confirmed infarction (tissue death) from a lack of blood flow is the definition of this condition. <br><br><strong>Key Differentiator:</strong> It is not a TIA because a TIA has temporary symptoms with no infarction. It is not an MI, which affects the heart. It is Ischemic (clot) rather than Hemorrhagic (bleed) because atherosclerosis is the primary risk factor for clots.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho exam 1 hard version",
+     "sourceId": "11"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-1-MCQ-012",
+    "type": "MCQ",
+    "scenario": "A patient has a wound with clean, approximated edges from a surgical incision. The wound is closed with sutures.",
+    "stem": "This wound is expected to heal by which process?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-1-MCQ-012-O1",
+      "letter": "A",
+      "text": "Secondary Intention",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-012-O2",
+      "letter": "B",
+      "text": "Tertiary Intention",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-012-O3",
+      "letter": "C",
+      "text": "Primary Intention",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-012-O4",
+      "letter": "D",
+      "text": "Fibrosis",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-1-MCQ-012-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "This type of healing occurs in clean wounds with minimal tissue loss where the edges can be brought together (approximated). This leads to faster healing with minimal scarring. <br><br><strong>Key Differentiator:</strong> Secondary intention is for large, open wounds that heal from the bottom up. Think 'S' for 'Separated' edges.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho exam 1 hard version",
+     "sourceId": "12"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-1-MCQ-013",
+    "type": "MCQ",
+    "scenario": "A patient with chronic kidney disease has a decreased production of erythropoietin.",
+    "stem": "The nurse should monitor this patient for which complication?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-1-MCQ-013-O1",
+      "letter": "A",
+      "text": "Hyperkalemia",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-013-O2",
+      "letter": "B",
+      "text": "Anemia",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-013-O3",
+      "letter": "C",
+      "text": "Fluid overload",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-013-O4",
+      "letter": "D",
+      "text": "Metabolic acidosis",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-1-MCQ-013-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Erythropoietin is a hormone produced by the kidneys that stimulates red blood cell production. In CKD, decreased production of this hormone leads to a deficiency of red blood cells. <br><br><strong>Key Differentiator:</strong> While the other options are also complications of CKD, erythropoietin is *specifically* linked to red blood cell production.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho exam 1 hard version",
+     "sourceId": "13"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-1-MCQ-014",
+    "type": "MCQ",
+    "scenario": "A child falls and scrapes their knee. Within minutes, the area becomes red, swollen, and warm to the touch.",
+    "stem": "The redness and heat are primarily caused by which vascular response of inflammation?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-1-MCQ-014-O1",
+      "letter": "A",
+      "text": "Vasoconstriction",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-014-O2",
+      "letter": "B",
+      "text": "Increased capillary permeability",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-014-O3",
+      "letter": "C",
+      "text": "Vasodilation",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-014-O4",
+      "letter": "D",
+      "text": "Chemotaxis",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-1-MCQ-014-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "During the initial vascular response of inflammation, arterioles in the area dilate, increasing blood flow. This increased blood flow is responsible for the characteristic redness (rubor) and heat (calor). <br><br><strong>Key Differentiator:</strong> Increased permeability causes the swelling (edema), but vasodilation (widening of blood vessels) is what brings more blood to the area, causing redness and heat.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho exam 1 hard version",
+     "sourceId": "14"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-1-MCQ-015",
+    "type": "MCQ",
+    "scenario": "A patient with a peanut allergy accidentally ingests a cookie containing peanuts. They rapidly develop wheezing, hives, and hypotension.",
+    "stem": "This life-threatening reaction is a form of which type of shock?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-1-MCQ-015-O1",
+      "letter": "A",
+      "text": "Cardiogenic",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-015-O2",
+      "letter": "B",
+      "text": "Hypovolemic",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-015-O3",
+      "letter": "C",
+      "text": "Septic",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-015-O4",
+      "letter": "D",
+      "text": "Anaphylactic",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-1-MCQ-015-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "Anaphylaxis is a severe, systemic allergic reaction. It causes widespread vasodilation and increased capillary permeability, leading to a type of distributive shock. <br><br><strong>Memory Tip:</strong> Think '<strong>A</strong>naphylactic' for '<strong>A</strong>llergy'. The widespread vasodilation is the key pathophysiological event leading to the drop in blood pressure.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho exam 1 hard version",
+     "sourceId": "15"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-1-MCQ-016",
+    "type": "MCQ",
+    "scenario": "A biopsy of a tumor reveals that the cells are poorly differentiated and have invaded the surrounding tissues. The pathologist's report confirms a malignant neoplasm.",
+    "stem": "Which term describes the loss of cellular differentiation seen in this tumor?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-1-MCQ-016-O1",
+      "letter": "A",
+      "text": "Hypertrophy",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-016-O2",
+      "letter": "B",
+      "text": "Metaplasia",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-016-O3",
+      "letter": "C",
+      "text": "Anaplasia",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-016-O4",
+      "letter": "D",
+      "text": "Dysplasia",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-1-MCQ-016-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "This is the loss of structural and functional differentiation of normal cells and is a hallmark of malignant tumors. It indicates a more aggressive cancer. <br><br><strong>Key Differentiator:</strong> Dysplasia is disordered growth, but the cells are still recognizable. Anaplasia is a more severe change where the cells lose all resemblance to the parent tissue.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho exam 1 hard version",
+     "sourceId": "16"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-1-MCQ-017",
+    "type": "MCQ",
+    "stem": "A patient is diagnosed with pernicious anemia. This condition is caused by a deficiency in which substance?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-1-MCQ-017-O1",
+      "letter": "A",
+      "text": "Iron",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-017-O2",
+      "letter": "B",
+      "text": "Folic Acid",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-017-O3",
+      "letter": "C",
+      "text": "Intrinsic Factor",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-017-O4",
+      "letter": "D",
+      "text": "Vitamin K",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-1-MCQ-017-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "This is a specific type of vitamin B12 deficiency anemia caused by the lack of a protein made in the stomach that is necessary for the absorption of vitamin B12 in the intestine. <br><br><strong>Key Differentiator:</strong> While a lack of dietary B12 can cause anemia, the term 'pernicious' specifically refers to the inability to absorb it due to a lack of intrinsic factor.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho exam 1 hard version",
+     "sourceId": "17"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-1-MCQ-018",
+    "type": "MCQ",
+    "scenario": "A patient with long-standing COPD retains carbon dioxide, leading to an acidic pH in the blood.",
+    "stem": "This acid-base imbalance is best described as:",
+    "options": [
+     {
+      "id": "PATHO-EXAM-1-MCQ-018-O1",
+      "letter": "A",
+      "text": "Respiratory Alkalosis",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-018-O2",
+      "letter": "B",
+      "text": "Metabolic Acidosis",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-018-O3",
+      "letter": "C",
+      "text": "Respiratory Acidosis",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-018-O4",
+      "letter": "D",
+      "text": "Metabolic Alkalosis",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-1-MCQ-018-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "In COPD, impaired gas exchange leads to the retention of CO2 (an acid). This increase in CO2 in the blood lowers the pH, resulting in this condition. <br><br><strong>Key Differentiator:</strong> The cause is a problem with the lungs/breathing, so it's 'Respiratory'. Since CO2 is an acid and it's being retained, the result is 'Acidosis'.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho exam 1 hard version",
+     "sourceId": "18"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-1-MCQ-019",
+    "type": "MCQ",
+    "scenario": "A patient has developed a localized collection of pus in their skin tissue following a bacterial infection.",
+    "stem": "This formation is known as an:",
+    "options": [
+     {
+      "id": "PATHO-EXAM-1-MCQ-019-O1",
+      "letter": "A",
+      "text": "Ulcer",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-019-O2",
+      "letter": "B",
+      "text": "Abscess",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-019-O3",
+      "letter": "C",
+      "text": "Keloid",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-019-O4",
+      "letter": "D",
+      "text": "Fistula",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-1-MCQ-019-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "This is a confined pocket of pus that collects in tissues, organs, or spaces inside the body. It is a result of the inflammatory response to an infection. <br><br><strong>Key Differentiator:</strong> An ulcer is an open sore or break in a membrane, not a collection *within* the tissue. A keloid is scar tissue. A fistula is an abnormal connection between two body parts.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho exam 1 hard version",
+     "sourceId": "19"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-1-MCQ-020",
+    "type": "MCQ",
+    "scenario": "A patient has a serum sodium level of 125 mEq/L (normal is 135-145 mEq/L). The patient is confused and reports a headache.",
+    "stem": "This electrolyte imbalance can lead to which dangerous cellular event in the brain?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-1-MCQ-020-O1",
+      "letter": "A",
+      "text": "Cellular crenation (shrinking)",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-020-O2",
+      "letter": "B",
+      "text": "Cellular swelling (edema)",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-020-O3",
+      "letter": "C",
+      "text": "Apoptosis",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-020-O4",
+      "letter": "D",
+      "text": "Hyperplasia",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-1-MCQ-020-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Hyponatremia (low sodium) creates a hypotonic environment outside the cells. Due to osmosis, water moves from this area of low solute concentration into the brain cells, which have a higher solute concentration, causing them to swell. This cerebral edema is responsible for the neurological symptoms. <br><br><strong>Memory Tip:</strong> Water follows solute. With low sodium in the blood, the brain cells are 'saltier', so water rushes into them.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho exam 1 hard version",
+     "sourceId": "20"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-1-MCQ-021",
+    "type": "MCQ",
+    "scenario": "A 50-year-old woman presents with symmetrical swelling and pain in the small joints of her hands and wrists, with morning stiffness that lasts for over an hour.",
+    "stem": "These symptoms are classic for which autoimmune condition?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-1-MCQ-021-O1",
+      "letter": "A",
+      "text": "Osteoarthritis",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-021-O2",
+      "letter": "B",
+      "text": "Systemic Lupus Erythematosus",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-021-O3",
+      "letter": "C",
+      "text": "Rheumatoid Arthritis",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-021-O4",
+      "letter": "D",
+      "text": "Gout",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-1-MCQ-021-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "This condition is characterized by symmetrical, inflammatory polyarthritis affecting small joints, with prolonged morning stiffness. <br><br><strong>Key Differentiator:</strong> Osteoarthritis is typically asymmetrical, involves wear-and-tear, and has morning stiffness that resolves quickly (<30 min). Gout usually affects one joint (like the big toe) and is extremely painful.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho exam 1 hard version",
+     "sourceId": "21"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-1-MCQ-022",
+    "type": "MCQ",
+    "scenario": "A blood clot forms in a deep vein of the leg. A piece of this clot breaks off, travels through the bloodstream, and lodges in a pulmonary artery.",
+    "stem": "The piece of clot that traveled to the lungs is called a(n):",
+    "options": [
+     {
+      "id": "PATHO-EXAM-1-MCQ-022-O1",
+      "letter": "A",
+      "text": "Thrombus",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-022-O2",
+      "letter": "B",
+      "text": "Atheroma",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-022-O3",
+      "letter": "C",
+      "text": "Stenosis",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-022-O4",
+      "letter": "D",
+      "text": "Embolus",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-1-MCQ-022-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "A stationary clot is a thrombus. A piece of a thrombus or other material that travels through the circulation and lodges in a distant vessel is an embolus. <br><br><strong>Memory Tip:</strong> An '<strong>E</strong>mbolus' is on the '<strong>E</strong>xit' and on the move. A '<strong>T</strong>hrombus' is '<strong>T</strong>here' to stay.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho exam 1 hard version",
+     "sourceId": "22"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-1-MCQ-023",
+    "type": "MCQ",
+    "scenario": "A patient with severe dehydration is given a hypertonic intravenous (IV) solution.",
+    "stem": "What effect will this hypertonic solution have on the patient's red blood cells?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-1-MCQ-023-O1",
+      "letter": "A",
+      "text": "They will swell and lyse (burst)",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-023-O2",
+      "letter": "B",
+      "text": "They will shrink (crenate)",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-023-O3",
+      "letter": "C",
+      "text": "They will remain unchanged",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-023-O4",
+      "letter": "D",
+      "text": "They will begin to divide",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-1-MCQ-023-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "A hypertonic solution has a higher solute concentration than the inside of the cells. Due to osmosis, water will move out of the red blood cells and into the surrounding solution, causing the cells to lose volume and shrink. <br><br><strong>Key Differentiator:</strong> Hyper = more solute, so water leaves the cell to dilute it. Hypo = less solute, so water enters the cell.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho exam 1 hard version",
+     "sourceId": "23"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-1-MCQ-024",
+    "type": "MCQ",
+    "scenario": "A patient's lab report shows a high Erythrocyte Sedimentation Rate (ESR) and high C-reactive protein (CRP).",
+    "stem": "These findings are nonspecific indicators of what process in the body?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-1-MCQ-024-O1",
+      "letter": "A",
+      "text": "Dehydration",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-024-O2",
+      "letter": "B",
+      "text": "Inflammation",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-024-O3",
+      "letter": "C",
+      "text": "Anemia",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-024-O4",
+      "letter": "D",
+      "text": "Renal failure",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-1-MCQ-024-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "ESR and CRP are known as acute-phase reactants. Their levels in the blood increase significantly in response to inflammation, making them useful but nonspecific markers for inflammatory processes. <br><br><strong>Memory Tip:</strong> Think '<strong>C</strong>-<strong>R</strong>eactive <strong>P</strong>rotein' = '<strong>C</strong>ondition <strong>R</strong>eally <strong>P</strong>ainful' (indicating inflammation).",
+    "origin": {
+     "source": "pens/Pathophysiology/patho exam 1 hard version",
+     "sourceId": "24"
+    }
+   },
+   {
+    "id": "PATHO-EXAM-1-MCQ-025",
+    "type": "MCQ",
+    "scenario": "A patient is diagnosed with a benign tumor of the adipose tissue.",
+    "stem": "What is the correct medical term for this tumor?",
+    "options": [
+     {
+      "id": "PATHO-EXAM-1-MCQ-025-O1",
+      "letter": "A",
+      "text": "Adenoma",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-025-O2",
+      "letter": "B",
+      "text": "Lipoma",
+      "correct": true
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-025-O3",
+      "letter": "C",
+      "text": "Fibroma",
+      "correct": false
+     },
+     {
+      "id": "PATHO-EXAM-1-MCQ-025-O4",
+      "letter": "D",
+      "text": "Osteoma",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-EXAM-1-MCQ-025-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "The suffix '-oma' is used for tumors. The prefix 'lip-' refers to fat or adipose tissue. Therefore, this is a benign tumor composed of fat cells. <br><br><strong>Key Differentiator:</strong> Adeno- = gland; Fibro- = fibrous tissue; Osteo- = bone.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho exam 1 hard version",
+     "sourceId": "25"
+    }
+   }
+  ],
+  "sata": [],
+  "bowtie": [],
+  "match": [],
+  "fill": [],
+  "numeric": []
+ },
+ "matching": {
+  "pairs": []
+ }
+}

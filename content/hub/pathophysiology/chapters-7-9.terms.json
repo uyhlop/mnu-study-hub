@@ -1,0 +1,2169 @@
+{
+ "schema": "mnu-hub/terms@1",
+ "id": "pathophysiology/chapters-7-9",
+ "class": "Pathophysiology",
+ "classSlug": "pathophysiology",
+ "examTitle": "Chapters 7 to 9 (week 6 exam)",
+ "examSlug": "chapters-7-9",
+ "title": "Pathophysiology Chapters 7 to 9 (week 6 exam) terms",
+ "status": "not-updated",
+ "disclaimer": "Built from this course's class materials. These questions have not been updated against current course objectives.",
+ "sources": [
+  "pens/Pathophysiology/patho chapter 7",
+  "pens/Pathophysiology/patho chapters 7,8,9 study",
+  "pens/Pathophysiology/patho revised week 6 exam"
+ ],
+ "flashcards": [
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-001",
+   "front": "Proliferation",
+   "back": "The generation of new daughter cells through division from progenitor (parent) cells. This is a fundamental process for growth and tissue repair.",
+   "hint": "Think 'prolife' as in 'for life' - making new life/cells.",
+   "topic": "fundamentals",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 7",
+    "sourceId": "1"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-002",
+   "front": "Differentiation",
+   "back": "An orderly, regulated process of cellular maturation that allows cells to achieve specific functions. It's how a generic cell becomes a specialized cell, like a neuron or a muscle cell.",
+   "hint": "Differentiation makes cells 'different' and specialized for a specific job.",
+   "topic": "fundamentals",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 7",
+    "sourceId": "2"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-003",
+   "front": "Stem Cells",
+   "back": "Highly undifferentiated cellular units that serve as the foundation for specialized cell development. They are the body's raw materials.",
+   "topic": "fundamentals",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 7",
+    "sourceId": "3"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-004",
+   "front": "Carcinogenesis",
+   "back": "The origin and development of cancerous neoplasms. It's a multi-step process involving gene mutations.",
+   "hint": "Genesis means 'origin' or 'creation'. So, Carcinogenesis is the 'creation of cancer'.",
+   "topic": "carcinogenesis",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 7",
+    "sourceId": "4"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-005",
+   "front": "Mutator Genes",
+   "back": "Genes that repair DNA damage and protect the genome. When mutated, they can't fix errors, leading to an accumulation of more mutations.",
+   "topic": "carcinogenesis",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 7",
+    "sourceId": "5"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-006",
+   "front": "Oncogenes",
+   "back": "Genes that code for proteins involved in normal cell growth. When mutated, they become overactive, like a stuck accelerator pedal, promoting excessive cell proliferation.",
+   "hint": "'Onco' is related to cancer. These are genes that, when activated, can lead to cancer.",
+   "topic": "carcinogenesis",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 7",
+    "sourceId": "6"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-007",
+   "front": "Tumor Suppressor Genes",
+   "back": "Genes that prohibit overproliferation and regulate apoptosis (programmed cell death). When mutated, they are inactivated, like losing the brakes on a car.",
+   "topic": "carcinogenesis",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 7",
+    "sourceId": "7"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-008",
+   "front": "Epigenetic Changes",
+   "back": "Modifications like DNA methylation or histone modification that turn genes 'on' or 'off' without changing the DNA sequence itself. These can silence crucial tumor suppressor genes.",
+   "topic": "carcinogenesis",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 7",
+    "sourceId": "8"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-009",
+   "front": "Initiation-Promotion-Progression Theory",
+   "back": "A three-stage theory of cancer development: 1. Initiation (DNA damage), 2. Promotion (activation of proliferation), 3. Progression (independent growth and invasion).",
+   "hint": "Think of it like starting a fire: Initiation is the spark, Promotion is adding kindling, and Progression is the fire spreading uncontrollably.",
+   "topic": "carcinogenesis",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 7",
+    "sourceId": "9"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-010",
+   "front": "Autonomy (in cancer)",
+   "back": "The unregulated proliferation of neoplastic cells. They no longer respond to normal growth control signals and divide uncontrollably.",
+   "hint": "Autonomy means 'self-governing'. Cancer cells govern their own growth, ignoring the body's rules.",
+   "topic": "neoplasms",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 7",
+    "sourceId": "10"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-011",
+   "front": "Anaplasia",
+   "back": "The loss of cellular differentiation and specialized function in cancer cells. They revert to a more primitive, less functional state.",
+   "hint": "Ana- means 'backward'. Anaplasia is a 'backward formation' to a less specialized cell.",
+   "topic": "neoplasms",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 7",
+    "sourceId": "11"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-012",
+   "front": "Benign Tumor",
+   "back": "A tumor that remains localized, resembles its tissue of origin, and is usually slow-growing and well-contained. It does not metastasize.",
+   "topic": "neoplasms",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 7",
+    "sourceId": "12"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-013",
+   "front": "Malignant Tumor",
+   "back": "An invasive and destructive tumor that proliferates rapidly, does not resemble its tissue of origin, and can metastasize to distant sites.",
+   "hint": "Think 'malicious' for malignant. They are harmful and spread.",
+   "topic": "neoplasms",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 7",
+    "sourceId": "13"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-014",
+   "front": "Metastasis",
+   "back": "The spread of cancer cells from the primary site to distant sites through the bloodstream or lymphatic system.",
+   "hint": "Remember this is the defining feature of a malignant tumor and is what makes cancer so deadly.",
+   "topic": "neoplasms",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 7",
+    "sourceId": "14"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-015",
+   "front": "Tropism (in cancer)",
+   "back": "The tendency of certain cancers to metastasize to specific organs. For example, prostate cancer often spreads to the bone.",
+   "topic": "neoplasms",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 7",
+    "sourceId": "15"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-016",
+   "front": "Seeding",
+   "back": "A mechanism of cancer spread where cancer cells are shed into a body cavity, such as the peritoneal cavity.",
+   "topic": "neoplasms",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 7",
+    "sourceId": "16"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-017",
+   "front": "Cancer Nomenclature",
+   "back": "The system for naming tumors based on tissue of origin. Suffix '-oma' for benign, '-carcinoma' for malignant epithelial, and '-sarcoma' for malignant connective tissue.",
+   "topic": "neoplasms",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 7",
+    "sourceId": "17"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-018",
+   "front": "TNM Classification System",
+   "back": "A standardized staging system for cancer. T = Tumor size/extent; N = Lymph Node involvement; M = Metastasis presence.",
+   "hint": "Think of it as a story: T tells the size of the main character (the tumor), N describes its friends (lymph nodes), and M reveals if it has traveled (metastasized).",
+   "topic": "diagnosis_treatment",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 7",
+    "sourceId": "18"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-019",
+   "front": "Cachexia",
+   "back": "A severe cancer wasting syndrome characterized by involuntary weight loss, muscle atrophy, and weakness. It's caused by metabolic changes from the tumor.",
+   "hint": "This is more than just weight loss from not eating; it's a complex metabolic problem indicating advanced disease.",
+   "topic": "diagnosis_treatment",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 7",
+    "sourceId": "19"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-020",
+   "front": "Tumor Markers",
+   "back": "Blood tests for specific cancer-associated proteins (e.g., CEA for colon cancer). They are useful for monitoring treatment response but are not definitive for diagnosis alone.",
+   "topic": "diagnosis_treatment",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 7",
+    "sourceId": "20"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-021",
+   "front": "Biopsy",
+   "back": "The removal and examination of tissue to make a definitive diagnosis of cancer. It is considered the 'gold standard' for diagnosis.",
+   "topic": "diagnosis_treatment",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 7",
+    "sourceId": "21"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-022",
+   "front": "Adenocarcinoma (Lung)",
+   "back": "The most common type of lung cancer, often found in non-smokers and in the outer regions of the lungs.",
+   "topic": "lung_cancer",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 7",
+    "sourceId": "22"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-023",
+   "front": "Small Cell Carcinoma (Lung)",
+   "back": "A highly aggressive type of lung cancer strongly associated with smoking, characterized by rapid growth and early metastasis. Often inoperable.",
+   "hint": "Think 'S' for Smoking, Speedy, and Spreads early. Primarily treated with Chemotherapy.",
+   "topic": "lung_cancer",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 7",
+    "sourceId": "23"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-024",
+   "front": "Hemoptysis",
+   "back": "Coughing up blood, a key clinical manifestation of lung cancer.",
+   "topic": "lung_cancer",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 7",
+    "sourceId": "24"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-025",
+   "front": "Neoplastic Polyps",
+   "back": "Precancerous growths in the colon that can develop into adenocarcinomas. Their removal during colonoscopy is a key prevention strategy.",
+   "topic": "colon_cancer",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 7",
+    "sourceId": "25"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-026",
+   "front": "CEA (Carcinoembryonic Antigen)",
+   "back": "A tumor marker used to monitor colon cancer, especially for recurrence after treatment. It is not used for initial screening.",
+   "topic": "colon_cancer",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 7",
+    "sourceId": "26"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-027",
+   "front": "Colonoscopy",
+   "back": "The gold standard for diagnosing and preventing colon cancer, allowing for direct visualization and biopsy of suspicious lesions.",
+   "topic": "colon_cancer",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 7",
+    "sourceId": "27"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-028",
+   "front": "Gliomas",
+   "back": "The most common type of primary brain tumor, arising from glial (support) cells within the brain.",
+   "topic": "brain_cancer",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 7",
+    "sourceId": "28"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-029",
+   "front": "Metastatic Brain Tumors",
+   "back": "Tumors that have spread to the brain from another primary cancer site (e.g., lung, breast). These are much more common than primary brain tumors.",
+   "hint": "If a patient with known lung cancer develops new neurological symptoms, metastatic brain cancer should be highly suspected.",
+   "topic": "brain_cancer",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 7",
+    "sourceId": "29"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-030",
+   "front": "Blood-Brain Barrier",
+   "back": "A protective barrier that separates circulating blood from the brain's extracellular fluid. It poses a significant challenge for delivering chemotherapy to brain tumors.",
+   "topic": "brain_cancer",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 7",
+    "sourceId": "30"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-031",
+   "front": "Leukemia",
+   "back": "Malignant neoplasms of blood and blood-forming organs, characterized by an overproduction of abnormal white blood cells in the bone marrow.",
+   "hint": "Leukemia is 'liquid cancer' of the blood/marrow, while lymphoma is 'solid cancer' of the lymph nodes.",
+   "topic": "leukemia_lymphoma",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 7",
+    "sourceId": "31"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-032",
+   "front": "ALL (Acute Lymphocytic Leukemia)",
+   "back": "The most common type of childhood leukemia, involving a rapid proliferation of immature lymphocytes.",
+   "topic": "leukemia_lymphoma",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 7",
+    "sourceId": "32"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-033",
+   "front": "CLL (Chronic Lymphocytic Leukemia)",
+   "back": "The most common leukemia in adults in the Western world, characterized by a slow progression of mature-appearing but dysfunctional lymphocytes.",
+   "topic": "leukemia_lymphoma",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 7",
+    "sourceId": "33"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-034",
+   "front": "Philadelphia Chromosome",
+   "back": "A specific genetic abnormality (translocation) associated with Chronic Myelogenous Leukemia (CML), making it a target for specific drug therapies.",
+   "topic": "leukemia_lymphoma",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 7",
+    "sourceId": "34"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-035",
+   "front": "Hodgkin Lymphoma",
+   "back": "A type of lymphoma characterized by the presence of Reed-Sternberg cells, which typically spreads in an orderly, predictable fashion from one lymph node group to the next.",
+   "hint": "Hodgkin's has a predictable path. Non-Hodgkin's is more random and widespread.",
+   "topic": "leukemia_lymphoma",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 7",
+    "sourceId": "35"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-036",
+   "front": "Reed-Sternberg Cells",
+   "back": "The pathognomonic (diagnostically characteristic) finding for Hodgkin Lymphoma. They are large, abnormal lymphocytes that may contain more than one nucleus.",
+   "topic": "leukemia_lymphoma",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 7",
+    "sourceId": "36"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-037",
+   "front": "B Symptoms",
+   "back": "A classic triad of systemic symptoms associated with lymphoma, especially Hodgkin Lymphoma: low-grade fever, night sweats, and significant unexplained weight loss.",
+   "topic": "leukemia_lymphoma",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapter 7",
+    "sourceId": "37"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-038",
+   "front": "Proliferation",
+   "back": "The generation of new daughter cells from a progenitor (parent) cell. This process becomes unregulated and infinite in cancer.",
+   "hint": "Think 'pro-life-eration' - the creation of more life (cells). From Latin `proles` (offspring) + `ferre` (to bear). Cancer cells are hyper-proliferative.",
+   "topic": "cancer_fundamentals",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "1",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-039",
+   "front": "Differentiation",
+   "back": "The orderly process where a cell matures to achieve a specific function. Cancer cells lose this ability and become 'anaplastic'.",
+   "hint": "Differentiation is a cell getting its 'degree' for a specific job. From Latin 'dis-' (apart) + 'ferre' (to carry), meaning to carry apart into specific types. Cancer cells are high school dropouts.",
+   "topic": "cancer_fundamentals",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "2",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "4"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-040",
+   "front": "Stem Cells",
+   "back": "Highly undifferentiated units that can develop into various specialized cell types. Cancer stem cells are thought to drive tumor growth and recurrence.",
+   "hint": "Stem cells are the 'blank slate' rookies of the body. Cancer hijacks their potential for endless, chaotic growth.",
+   "topic": "cancer_fundamentals",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "3",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "5"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-041",
+   "front": "Neoplasm",
+   "back": "A new, abnormal growth of cells, also known as a tumor. Can be benign (non-cancerous) or malignant (cancerous).",
+   "hint": "'Neo' means new, 'plasm' means growth. It's simply a 'new growth'.",
+   "topic": "cancer_fundamentals",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "4",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "6"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-042",
+   "front": "Carcinogenesis",
+   "back": "The origin and development of cancerous neoplasms, following the initiation-promotion-progression theory.",
+   "hint": "'Carcino' = cancer, 'genesis' = beginning. It's the 'origin story' of a cancer.",
+   "topic": "cancer_fundamentals",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "5"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-043",
+   "front": "Autonomy (Cancer)",
+   "back": "The unregulated proliferation of cancer cells, meaning they are independent of normal growth signals and controls.",
+   "hint": "A cancer cell is an 'autonomous vehicle' on autopilot with the gas pedal stuck down. Word breakdown: 'auto' (self) + 'nomos' (law) = self-governing.",
+   "topic": "cancer_fundamentals",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "6",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "7"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-044",
+   "front": "Anaplasia",
+   "back": "The loss of cellular differentiation and function. Anaplastic cells are poorly differentiated and often indicate aggressive cancer.",
+   "hint": "'Ana' means backward. Anaplasia is a cell taking a 'step backward' in development, becoming primitive and chaotic.",
+   "topic": "cancer_fundamentals",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "7",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "8"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-045",
+   "front": "Metastasis",
+   "back": "The spread of cancer cells from a primary site to a distant location in the body, forming a secondary tumor.",
+   "hint": "Think 'metastasis' sounds like 'my new address is...' The cancer cell has moved. Word breakdown: 'meta' (beyond) + 'stasis' (standing) = a change of position.",
+   "topic": "cancer_fundamentals",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "8",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "9"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-046",
+   "front": "Tropism (Organ Tropism)",
+   "back": "The tendency of a specific cancer type to metastasize to a particular organ (e.g., colon cancer has a tropism for the liver).",
+   "hint": "Like a plant has 'phototropism' (growing towards light), a tumor has 'organotropism' (growing towards a preferred organ).",
+   "topic": "cancer_fundamentals",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "9",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "10"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-047",
+   "front": "Oncogenes",
+   "back": "Mutated genes that become overactive, promoting uncontrolled cell proliferation. They act like a 'stuck gas pedal'.",
+   "hint": "Oncogenes turn the cell cycle 'ON' and keep it on. From Greek 'onkos' (tumor) + 'genes' (born of).",
+   "topic": "cancer_fundamentals",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "10",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "11"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-048",
+   "front": "Proto-oncogenes",
+   "back": "Normal genes that code for proteins that help regulate cell growth. When mutated, they can become oncogenes.",
+   "hint": "A 'proto-oncogene' has the 'potential' to become a bad guy, but it's currently a normal, well-behaved gene.",
+   "topic": "cancer_fundamentals",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "11",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "12"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-049",
+   "front": "Tumor Suppressor Genes",
+   "back": "Genes that normally inhibit cell proliferation and regulate apoptosis. When inactivated, they act like 'failed brakes'. Example: p53.",
+   "hint": "These genes 'suppress' tumors. If they're broken, the tumor is free to grow.",
+   "topic": "cancer_fundamentals",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "12",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "13"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-050",
+   "front": "Mutator Genes",
+   "back": "Genes responsible for repairing DNA. When mutated, they can't fix replication errors, leading to an accumulation of mutations.",
+   "hint": "Mutator genes are the 'mechanics' of the DNA. If the mechanic is asleep, the cell's 'car' falls apart.",
+   "topic": "cancer_fundamentals",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "13",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "14"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-051",
+   "front": "Angiogenesis",
+   "back": "The formation of new blood vessels. Tumors induce angiogenesis to create their own blood supply to fuel their rapid growth.",
+   "hint": "'Angio' = vessel, 'genesis' = beginning. Tumors build their own 'highways' for nutrients and metastasis.",
+   "topic": "cancer_fundamentals",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "14",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "15"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-052",
+   "front": "Cachexia",
+   "back": "A severe wasting syndrome in advanced cancer, characterized by involuntary weight loss, muscle atrophy, and weakness due to metabolic changes.",
+   "hint": "The cancer is 'cashing in' all the body's resources for itself. From Greek 'kakos' (bad) + 'hexis' (condition).",
+   "topic": "cancer_fundamentals",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "15",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "16"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-053",
+   "front": "TNM Classification",
+   "back": "A staging system for cancer describing the Tumor size (T), lymph Node involvement (N), and presence of Metastasis (M).",
+   "hint": "Remember TNM: 'Tumor, Node, Metastasis'. The higher the numbers, the more advanced the cancer.",
+   "topic": "cancer_fundamentals",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "16",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "17"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-054",
+   "front": "Benign",
+   "back": "A non-cancerous tumor that is localized, encapsulated, and well-differentiated. Does not metastasize.",
+   "hint": "Benign is 'be-nice'. From Latin 'bene' (well). It stays put in its own neighborhood.",
+   "topic": "cancer_fundamentals",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "17",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "18"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-055",
+   "front": "Malignant",
+   "back": "A cancerous tumor that is invasive, anaplastic, and can metastasize.",
+   "hint": "Malignant is 'malicious'. From Latin 'malus' (bad). It invades other neighborhoods and spreads.",
+   "topic": "cancer_fundamentals",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "18",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "19"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-056",
+   "front": "Carcinoma in situ",
+   "back": "Malignant epithelial cells that are confined to the original layer, having not yet invaded the basement membrane.",
+   "hint": "'In situ' is Latin for 'in its original place'. The cancer is there, but it hasn't broken out of its 'house' yet.",
+   "topic": "cancer_fundamentals",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "19",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "20"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-057",
+   "front": "Tumor Markers",
+   "back": "Substances produced by cancer cells or the body in response to cancer, that can be detected in blood or urine. Used for monitoring.",
+   "hint": "These are 'breadcrumbs' left by the cancer. They can tell you if the cancer is active or coming back.",
+   "topic": "cancer_fundamentals",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "20",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "21"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-058",
+   "front": "Paraneoplastic Syndromes",
+   "back": "Disorders triggered by an altered immune response to a neoplasm, with signs and symptoms at sites distant from the tumor itself.",
+   "hint": "'Para' means 'beside' or 'beyond'. These are weird symptoms 'beyond' the tumor's location, like SIADH in lung cancer.",
+   "topic": "cancer_fundamentals",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "21",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "22"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-059",
+   "front": "Local Spread",
+   "back": "The proliferation of the neoplasm within the tissue of origin.",
+   "hint": "This is the first step: the tumor is getting bigger but hasn't left its original tissue yet.",
+   "topic": "cancer_fundamentals",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "22",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "23"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-060",
+   "front": "Direct Extension",
+   "back": "Process of tumor cells moving into adjacent tissues and organs.",
+   "hint": "The tumor is now breaking through its original 'walls' and invading the neighbors' property.",
+   "topic": "cancer_fundamentals",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "23",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "24"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-061",
+   "front": "Seeding",
+   "back": "A form of direct extension where neoplastic proliferation occurs within body cavities.",
+   "hint": "Imagine a plant dropping seeds. Cancer cells 'drop' into a body cavity (like the abdomen) and start new tumors.",
+   "topic": "cancer_fundamentals",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "24",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "25"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-062",
+   "front": "Grading (Tumors)",
+   "back": "The level of anaplasia depicted in the tumor. Grade I is well-differentiated, Grade IV is highly anaplastic and aggressive.",
+   "hint": "Grading is like a report card for how 'bad' the cancer cells look. Grade IV is an 'F' - very undifferentiated and dangerous.",
+   "topic": "cancer_fundamentals",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "25",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "26"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-063",
+   "front": "Staging (Tumors)",
+   "back": "Refers to the extent of disease spread. The TNM system is a common staging method.",
+   "hint": "Staging tells you 'where' the cancer is and how far it has traveled. It's the 'GPS' of the cancer's journey.",
+   "topic": "cancer_fundamentals",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "26",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "27"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-064",
+   "front": "Immunotherapy",
+   "back": "A cancer treatment that uses the body's own immune system to find and destroy cancer cells.",
+   "hint": "Immunotherapy is like training the body's 'police force' (immune system) to recognize and arrest the cancer 'criminals'.",
+   "topic": "cancer_fundamentals",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "27",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "28"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-065",
+   "front": "Palliative Care",
+   "back": "Holistic care focused on relieving symptoms and improving quality of life at any stage of a serious illness, not just end-of-life.",
+   "hint": "Palliative care is about making the 'pal' (patient) feel better throughout their journey.",
+   "topic": "cancer_fundamentals",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "28",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "29"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-066",
+   "front": "Leukemias",
+   "back": "Malignant neoplasms of blood and blood-forming organs, characterized by an overproduction of abnormal white blood cells (blasts).",
+   "hint": "Leads to 'lousy leukocytes' (blasts) that crowd out healthy cells. From Greek 'leukos' (white) + 'haima' (blood).",
+   "topic": "cancer_clinical",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "29",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-067",
+   "front": "Lymphomas",
+   "back": "Solid tumors derived from lymph tissues and white blood cells.",
+   "hint": "Lymphomas are 'lumps' in the lymph system. From 'lymph' + Greek '-oma' (tumor). The key difference is Hodgkin vs. Non-Hodgkin.",
+   "topic": "cancer_clinical",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "30",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "31"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-068",
+   "front": "Hodgkin Lymphoma (HL)",
+   "back": "A type of lymphoma characterized by the presence of Reed-Sternberg cells.",
+   "hint": "Hodgkin has the 'H-uge' Reed-Sternberg cells. You can 'Read' the diagnosis when you see their 'Stern' owl-eye appearance.",
+   "topic": "cancer_clinical",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "31",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-069",
+   "front": "Non-Hodgkin Lymphoma (NHL)",
+   "back": "A diverse group of lymphomas that are not Hodgkin lymphoma (i.e., they lack Reed-Sternberg cells).",
+   "hint": "If you look for Reed-Sternberg cells and find 'Non'e, it's 'Non-Hodgkin'.",
+   "topic": "cancer_clinical",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "32",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-070",
+   "front": "Philadelphia Chromosome",
+   "back": "An abnormal chromosome from a translocation between chromosomes 9 and 22, creating the BCR-ABL oncogene. Hallmark of CML.",
+   "hint": "Think of Philadelphia Cream Cheese being 'translocated' onto two crackers (chromosomes 9 & 22) to make a tasty, but abnormal, CML sandwich.",
+   "topic": "cancer_clinical",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "33",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "34"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-071",
+   "front": "Asterixis",
+   "back": "A flapping hand tremor seen in hepatic encephalopathy due to high ammonia levels or CO2 retention in respiratory acidosis.",
+   "hint": "Think 'Asterix' the Gaul flapping his arms after a fight! A key sign of high ammonia or high CO2 in the brain.",
+   "topic": "cancer_clinical",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "34",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "35"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-072",
+   "front": "Esophageal Varices",
+   "back": "Swollen, fragile veins in the esophagus caused by portal hypertension, which can lead to life-threatening bleeding.",
+   "hint": "Varices are dangerous 'detours' for blood that can't get through a scarred liver. These detours can burst easily.",
+   "topic": "cancer_clinical",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "35",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-073",
+   "front": "Splenomegaly",
+   "back": "Enlargement of the spleen due to blood being shunted into the splenic vein from portal hypertension, leading to anemia, leukopenia, and thrombocytopenia.",
+   "hint": "The spleen becomes a 'swollen' parking lot for blood cells that can't get through the liver. From Greek 'splen' (spleen) + 'megas' (great).",
+   "topic": "cancer_clinical",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "36",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "37"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-074",
+   "front": "Hyponatremia",
+   "back": "Serum sodium level < 135 mEq/L. Can cause nausea, malaise, headache, and in severe cases (<125 mEq/L), seizures and coma.",
+   "hint": "Hypo (low) + Natr (sodium) + emia (in the blood). Often caused by too much water (dilutional) or loss of sodium.",
+   "topic": "fluids_electrolytes",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "37",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "41"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-075",
+   "front": "Hypernatremia",
+   "back": "Serum sodium level > 145 mEq/L. Leads to thirst, altered mental status, seizures, and coma.",
+   "hint": "Hyper (high) + Natr (sodium) + emia (in the blood). Usually a water deficit problem, not a sodium excess problem.",
+   "topic": "fluids_electrolytes",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "38",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "42"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-076",
+   "front": "Hypokalemia",
+   "back": "Serum potassium level < 3.5 mEq/L. Can cause weakness, cramps, and arrhythmias. Look for U waves on ECG.",
+   "hint": "Hypo (low) + Kal (potassium) + emia (in the blood). 'Low and slow' symptoms. Remember bananas and potatoes are high in K+.",
+   "topic": "fluids_electrolytes",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "39",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "43"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-077",
+   "front": "Hyperkalemia",
+   "back": "Serum potassium level > 5.0 mEq/L. Can cause weakness, paralysis, and cardiac arrest. Look for peaked T waves on ECG.",
+   "hint": "Hyper (high) + Kal (potassium) + emia (in the blood). The most dangerous electrolyte abnormality! The heart can't handle it.",
+   "topic": "fluids_electrolytes",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "40",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "44"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-078",
+   "front": "Hypocalcemia",
+   "back": "Serum calcium level < 8.5 mg/dL. Leads to neuromuscular excitability: tetany, Chvostek's & Trousseau's signs.",
+   "hint": "Hypo (low) + Calc (calcium) + emia (in the blood). Calcium 'calms' nerves and muscles. Without it, they get hyper.",
+   "topic": "fluids_electrolytes",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "41",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "45"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-079",
+   "front": "Hypercalcemia",
+   "back": "Serum calcium level > 10.5 mg/dL. Clinical signs are 'stones, bones, groans, psychiatric moans'.",
+   "hint": "Hyper (high) + Calc (calcium) + emia (in the blood). Too much calcium makes everything 'slow and stoned'.",
+   "topic": "fluids_electrolytes",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "42",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "46"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-080",
+   "front": "Hypomagnesemia",
+   "back": "Serum magnesium level < 1.7 mg/dL. Presents similarly to hypocalcemia (tetany) and can cause refractory hypokalemia.",
+   "hint": "Magnesium is a 'gatekeeper' for potassium. If Mg is low, you can't fix low K+.",
+   "topic": "fluids_electrolytes",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "43",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "47"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-081",
+   "front": "Hypermagnesemia",
+   "back": "Serum magnesium level > 2.2 mg/dL. Causes weakness, hyporeflexia, and respiratory depression. The antidote is calcium gluconate.",
+   "hint": "Too much magnesium is like a system-wide sedative. Seen in renal failure with Mg intake (e.g., milk of magnesia).",
+   "topic": "fluids_electrolytes",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "44",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "48"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-082",
+   "front": "Hypophosphatemia",
+   "back": "Serum phosphate level < 2.5 mg/dL. Causes severe muscle weakness, including respiratory failure, and rhabdomyolysis.",
+   "hint": "Phosphate is key for ATP (energy). No phosphate = no energy = muscle failure.",
+   "topic": "fluids_electrolytes",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "45",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "49"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-083",
+   "front": "Hyperphosphatemia",
+   "back": "Serum phosphate level > 4.5 mg/dL. Often asymptomatic but causes hypocalcemia by binding calcium. Seen in renal failure and TLS.",
+   "hint": "Phosphate and calcium have an inverse relationship. If one is high, the other is often low.",
+   "topic": "fluids_electrolytes",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "46",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "50"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-084",
+   "front": "Chvostek's Sign",
+   "back": "Facial twitching when tapping the facial nerve. A classic sign of hypocalcemia.",
+   "hint": "Chvostek for 'Cheek'. Tapping the cheek causes a twitch.",
+   "topic": "fluids_electrolytes",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "47",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "51"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-085",
+   "front": "Trousseau's Sign",
+   "back": "Carpopedal spasm (hand clawing) when a blood pressure cuff is inflated above systolic pressure. Sign of hypocalcemia.",
+   "hint": "Trousseau's involves a 'tourniquet' (the BP cuff) causing a spasm.",
+   "topic": "fluids_electrolytes",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "48",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "52"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-086",
+   "front": "Respiratory Acidosis",
+   "back": "Primary disorder from CO₂ retention (hypoventilation). pH < 7.35, PaCO₂ > 45. Kidneys compensate by retaining HCO₃⁻.",
+   "hint": "Caused by not breathing enough (e.g., COPD, opioids). The body holds onto acidic CO₂.",
+   "topic": "acid_base",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "49"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-087",
+   "front": "Respiratory Alkalosis",
+   "back": "Primary disorder from CO₂ loss (hyperventilation). pH > 7.45, PaCO₂ < 35. Kidneys compensate by excreting HCO₃⁻.",
+   "hint": "Caused by breathing too fast (e.g., anxiety, pain). The body blows off too much acidic CO₂.",
+   "topic": "acid_base",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "50"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-088",
+   "front": "Metabolic Acidosis",
+   "back": "Primary disorder with HCO₃⁻ loss or acid gain. pH < 7.35, HCO₃⁻ < 22. Lungs compensate with Kussmaul respirations.",
+   "hint": "The problem is metabolic, so the lungs try to fix it. Use the anion gap to find the cause (MUDPILES vs. diarrhea).",
+   "topic": "acid_base",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "51"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-089",
+   "front": "Metabolic Alkalosis",
+   "back": "Primary disorder with HCO₃⁻ gain or acid loss. pH > 7.45, HCO₃⁻ > 26. Lungs compensate by hypoventilating.",
+   "hint": "Classic cause is vomiting or NG suction (losing stomach acid). The lungs slow down breathing to hold onto CO₂.",
+   "topic": "acid_base",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "52"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-090",
+   "front": "Kussmaul Respirations",
+   "back": "Deep, rapid breathing pattern seen as a compensatory mechanism for metabolic acidosis.",
+   "hint": "The body is desperately trying to blow off CO₂ (an acid) to raise the pH. Think 'Kussmaul's in DKA'.",
+   "topic": "acid_base",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "53",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "82"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-091",
+   "front": "Anion Exchange",
+   "back": "The transport of one negatively charged ion for another in the opposite direction across a cell membrane.",
+   "hint": "It's a simple trade: one negative out, one negative in, to keep the electrical balance.",
+   "topic": "fluids_electrolytes",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "54",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "53"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-092",
+   "front": "Anions",
+   "back": "Negatively charged ions. Major examples include Chloride (Cl-), Bicarbonate (HCO3-), and Phosphate (PO4 3-).",
+   "hint": "Remember AN-ion = A Negative Ion.",
+   "topic": "fluids_electrolytes",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "55",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "54"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-093",
+   "front": "Anuria",
+   "back": "The absence of urine production, defined as less than 100 mL of urine output in 24 hours.",
+   "hint": "'A' means 'without', 'uria' means 'urine'. 'Without urine' - a very serious sign of kidney failure.",
+   "topic": "fluids_electrolytes",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "56",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "55"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-094",
+   "front": "Aquaporins",
+   "back": "Protein channels in cell membranes that allow water to pass through.",
+   "hint": "'Aqua' = water, 'porin' = pore/channel. These are the 'water pores' of the cell.",
+   "topic": "fluids_electrolytes",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "57",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "56"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-095",
+   "front": "Ascites",
+   "back": "The abnormal accumulation of fluid in the peritoneal (abdominal) cavity, a common complication of cirrhosis.",
+   "hint": "Think of a 'sack' of fluid in the abdomen. A key sign of liver failure and portal hypertension.",
+   "topic": "fluids_electrolytes",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "58",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "57"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-096",
+   "front": "Cation Exchange",
+   "back": "The transport of one positively charged ion for another in the opposite direction across a cell membrane.",
+   "hint": "A trade of positives: for example, the kidney can trade a Potassium ion for a Hydrogen ion.",
+   "topic": "fluids_electrolytes",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "59",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "58"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-097",
+   "front": "Cations",
+   "back": "Positively charged ions. Major examples include Sodium (Na+), Potassium (K+), Calcium (Ca2+), and Magnesium (Mg2+).",
+   "hint": "Remember the 't' in caTion looks like a plus sign for 'positive'.",
+   "topic": "fluids_electrolytes",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "60",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "59"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-098",
+   "front": "Cirrhosis",
+   "back": "End-stage liver disease with scarring that impairs liver function and causes portal hypertension.",
+   "hint": "Cirrhosis 'scars' the liver, making it hard and lumpy, which blocks blood flow like a dam.",
+   "topic": "fluids_electrolytes",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "61",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "60"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-099",
+   "front": "Colloid Osmotic Pressure",
+   "back": "The 'pulling' force created by plasma proteins (especially albumin) that draws fluid INTO the capillary.",
+   "hint": "Think of albumin as a 'water magnet' or 'sponge' that keeps fluid inside the blood vessels.",
+   "topic": "fluids_electrolytes",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "62",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "61"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-100",
+   "front": "Dehydration",
+   "back": "A negative fluid balance in the body, which can be caused by decreased intake or increased output.",
+   "hint": "Dehydration leads to hypovolemia. Look for tachycardia, hypotension, and poor skin turgor.",
+   "topic": "fluids_electrolytes",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "63",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "62"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-101",
+   "front": "Diuretics",
+   "back": "Medications that increase urine output to remove excess fluid from the body.",
+   "hint": "Diuretics make you 'die-urese' (urinate a lot). Different types (loop, thiazide, potassium-sparing) work on different parts of the nephron.",
+   "topic": "fluids_electrolytes",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "64",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "63"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-102",
+   "front": "Edema",
+   "back": "The accumulation of excess fluid in the interstitial space, causing swelling.",
+   "hint": "Caused by either too much push (high hydrostatic pressure) or not enough pull (low osmotic pressure).",
+   "topic": "fluids_electrolytes",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "65",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "64"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-103",
+   "front": "Extracellular Compartment",
+   "back": "The fluid space outside the cells, including plasma and interstitial fluid. Comprises 1/3 of total body water.",
+   "hint": "'Extra' means outside. ECF is the fluid 'Extra' to the cells.",
+   "topic": "fluids_electrolytes",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "66"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-104",
+   "front": "Filtration",
+   "back": "The process of moving fluid from an area of high pressure to one of low pressure.",
+   "hint": "This is the 'push' that moves fluid out of the capillaries and into the tissues.",
+   "topic": "fluids_electrolytes",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "67",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "65"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-105",
+   "front": "Hydrostatic Pressure",
+   "back": "The 'pushing' force exerted by a fluid. In capillaries, it pushes fluid OUT of the vessel into the interstitial space.",
+   "hint": "Hydro = water, static = pressure. It's the water pressure pushing outwards, like water in a leaky hose.",
+   "topic": "fluids_electrolytes",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "68",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "66"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-106",
+   "front": "Hypertonic",
+   "back": "A solution with a higher solute concentration than the cell. Water moves out of the cell, causing it to shrink.",
+   "hint": "'Hyper' people are skinny (cells shrink). Water 'Exits' the cell.",
+   "topic": "fluids_electrolytes",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "69"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-107",
+   "front": "Hypotonic",
+   "back": "A solution with a lower solute concentration than the cell. Water moves into the cell, causing it to swell.",
+   "hint": "'Hypo' makes the cell go 'hippo' (get big and swell). Water moves 'Into' the cell.",
+   "topic": "fluids_electrolytes",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "70"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-108",
+   "front": "Intracellular Compartment",
+   "back": "The fluid space within the body's cells. Comprises 2/3 of total body water.",
+   "hint": "'Intra' means inside. ICF is the fluid 'Inside' the cells.",
+   "topic": "fluids_electrolytes",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "71"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-109",
+   "front": "Isotonic",
+   "back": "A solution with the same solute concentration as the cell. There is no net water movement.",
+   "hint": "'Iso' means same. 'I-so-perfect' - it stays where you put it in the vascular space (e.g., 0.9% NS).",
+   "topic": "fluids_electrolytes",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "72"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-110",
+   "front": "Lymphedema",
+   "back": "Swelling due to the accumulation of lymph fluid when the lymphatic system is damaged or blocked.",
+   "hint": "Lymphedema is a 'plumbing backup' in the lymphatic drainage system.",
+   "topic": "fluids_electrolytes",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "73",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "70"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-111",
+   "front": "Oliguria",
+   "back": "Decreased urine output, defined as less than 400 mL in 24 hours.",
+   "hint": "'Oligo' means 'few' or 'scanty'. 'Scanty urine' - often an early sign of kidney problems.",
+   "topic": "fluids_electrolytes",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "74",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "71"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-112",
+   "front": "Osmosis",
+   "back": "The movement of water across a semipermeable membrane from an area of lower solute concentration to an area of higher solute concentration.",
+   "hint": "Water always follows salt (or other solutes). Osmosis is water moving to dilute the more concentrated side.",
+   "topic": "fluids_electrolytes",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "75",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "72"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-113",
+   "front": "Paresthesia",
+   "back": "An abnormal sensation, typically tingling or pricking ('pins and needles'), caused by pressure on or damage to peripheral nerves.",
+   "hint": "A common symptom in electrolyte imbalances (Ca, K). From Greek 'para' (abnormal) + 'aisthesis' (sensation).",
+   "topic": "fluids_electrolytes",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "76",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "73"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-114",
+   "front": "Tonicity",
+   "back": "The effective osmotic pressure of a solution; its ability to cause water movement across a cell membrane.",
+   "hint": "It's the 'tone' of the solution. Isotonic has the same tone as the cell, hypotonic has less tone, hypertonic has more tone.",
+   "topic": "fluids_electrolytes",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "77"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-115",
+   "front": "Turgor",
+   "back": "The elasticity of the skin; a clinical sign used to assess for dehydration.",
+   "hint": "Poor turgor ('tenting') indicates significant fluid loss from the interstitial space.",
+   "topic": "fluids_electrolytes",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "78",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "75"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-116",
+   "front": "Acids",
+   "back": "Substances that donate hydrogen ions (H+). An increase in acid lowers the pH.",
+   "hint": "Acids are H+ 'donors'. The more donors, the more acidic the party (blood).",
+   "topic": "acid_base",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "79",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "83"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-117",
+   "front": "Bases",
+   "back": "Substances that accept hydrogen ions (H+). An increase in base raises the pH.",
+   "hint": "Bases are H+ 'acceptors' or 'takers'. They clean up the excess H+ to make the blood more alkaline.",
+   "topic": "acid_base",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "80",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "84"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-118",
+   "front": "pH",
+   "back": "A measure of the hydrogen ion (H+) concentration in the blood, indicating acidity or alkalinity. Normal range is 7.35-7.45.",
+   "hint": "pH is 'potential of Hydrogen'. Low pH = High H+ (Acidosis). High pH = Low H+ (Alkalosis).",
+   "topic": "acid_base",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "81"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-119",
+   "front": "Anion Gap",
+   "back": "A calculation of the difference between measured cations (Na⁺) and anions (Cl⁻ + HCO₃⁻). An elevated gap indicates the presence of unmeasured acids.",
+   "hint": "A high anion gap helps you remember the causes of metabolic acidosis with the mnemonic 'MUDPILES': Methanol, Uremia, DKA, Paraldehyde, Iron, Lactic acidosis, Ethylene glycol, Salicylates.",
+   "topic": "acid_base",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "82"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-120",
+   "front": "Buffer Systems",
+   "back": "Systems that resist pH change by converting strong acids or bases into weaker ones. The three main systems are plasma, respiratory, and renal.",
+   "hint": "Buffers are the body's 'peacekeepers', trying to keep the pH from swinging too wildly.",
+   "topic": "acid_base",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "83"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-121",
+   "front": "Plasma Buffer System",
+   "back": "The fastest-acting buffer system, using proteins and phosphates to immediately bind or release H+ ions.",
+   "hint": "This is the 'first responder' to a pH change, acting in seconds.",
+   "topic": "acid_base",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "84"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-122",
+   "front": "Respiratory Buffer System",
+   "back": "A rapid buffer system where the lungs regulate CO2 levels to change pH. Acts within minutes.",
+   "hint": "The lungs can quickly 'blow off' acid (CO2) by hyperventilating or 'hold onto' acid by hypoventilating.",
+   "topic": "acid_base",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "85"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-123",
+   "front": "Renal Buffer System",
+   "back": "The slowest but most powerful buffer system, where the kidneys excrete or retain H+ and HCO3- to adjust pH. Takes hours to days.",
+   "hint": "The kidneys are the 'long-term planners', making slow but permanent adjustments to fix the pH.",
+   "topic": "acid_base",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "86"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-124",
+   "front": "Volatile (Acid)",
+   "back": "An acid that can be excreted by the lungs. Carbonic acid (H2CO3), which breaks down into CO2 and H2O, is the body's only volatile acid.",
+   "hint": "Volatile means it can turn into a gas (from Latin 'volare' - to fly). CO2 is a gas, so the lungs can get rid of it.",
+   "topic": "acid_base",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "87"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-125",
+   "front": "Nonvolatile (Acid)",
+   "back": "Acids that cannot be excreted by the lungs and must be buffered and excreted by the kidneys. Examples include lactic acid and ketoacids.",
+   "hint": "Nonvolatile acids are 'stuck' in liquid form and can only be eliminated by the 'plumbing system' (kidneys). From 'non-' + Latin 'volare' (to fly).",
+   "topic": "acid_base",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "88",
+    "mergedFrom": [
+     {
+      "source": "pens/Pathophysiology/patho revised week 6 exam",
+      "sourceId": "100"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-126",
+   "front": "Hypocapnia",
+   "back": "A state of reduced carbon dioxide in the blood (PaCO2 < 35 mmHg), usually as a result of hyperventilation.",
+   "hint": "'Hypo' means low, 'capnia' refers to CO2. Low CO2 from blowing it all off.",
+   "topic": "acid_base",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "89"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-127",
+   "front": "Amphoteric",
+   "back": "A substance that can act as either an acid or a base. Proteins are amphoteric and can buffer pH by accepting or donating H+ ions.",
+   "hint": "Think 'amphibian' - lives in both water and land. Amphoteric substances can live in both acidic and basic worlds.",
+   "topic": "acid_base",
+   "origin": {
+    "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+    "sourceId": "90"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-128",
+   "front": "Carcinogens",
+   "back": "Agents that can cause cancer. Major types include radiation (UV, X-rays), hormones (e.g., estrogen), chemicals (e.g., asbestos, tobacco smoke), and microbes (e.g., HPV, H. pylori).",
+   "hint": "Carcinogens are 'cancer-generators'. Remember the main types: Radiation, Hormones, Chemicals, Viruses/Bacteria.",
+   "topic": "cancer_fundamentals",
+   "origin": {
+    "source": "pens/Pathophysiology/patho revised week 6 exam",
+    "sourceId": "1"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-129",
+   "front": "Carcinogenesis",
+   "back": "The origin and development of cancer. It can be inherited (5% of cancers, germline mutation from sperm/egg) or acquired (95% of cancers, somatic mutations from environmental exposures like smoking or UV light).",
+   "hint": "'Carcino' = cancer, 'genesis' = beginning. Differentiate between inherited (born with a faulty gene) vs. acquired (damage over a lifetime).",
+   "topic": "cancer_fundamentals",
+   "origin": {
+    "source": "pens/Pathophysiology/patho revised week 6 exam",
+    "sourceId": "2"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-130",
+   "front": "Extracellular Fluid (ECF)",
+   "back": "Fluid outside the cells, making up 1/3 of total body water (20% of body weight). Comprised of plasma (5%), interstitial fluid (14%), and transcellular fluid (1%). High in Sodium (Na⁺), Calcium (Ca²⁺), and moderate in Bicarbonate (HCO₃⁻).",
+   "hint": "'Extra' means outside. ECF is the 'ocean' our cells float in. Remember it's salty (high Na⁺).",
+   "topic": "fluids_electrolytes",
+   "origin": {
+    "source": "pens/Pathophysiology/patho revised week 6 exam",
+    "sourceId": "38"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-131",
+   "front": "Intracellular Fluid (ICF)",
+   "back": "Fluid inside the cells, making up 2/3 of total body water (40% of body weight). High in Potassium (K⁺), and moderate in Phosphate (PO₄³⁻) and Magnesium (Mg²⁺).",
+   "hint": "'Intra' means inside. ICF has a lot of 'P'otassium and 'P'hosphate.",
+   "topic": "fluids_electrolytes",
+   "origin": {
+    "source": "pens/Pathophysiology/patho revised week 6 exam",
+    "sourceId": "39"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-132",
+   "front": "Osmolality vs. Osmolarity",
+   "back": "Osmolality measures fluid solute concentration inside the body (per kg of water). Osmolarity is the concentration outside the body (per L of solution). In clinical practice, they are often used interchangeably.",
+   "hint": "Osmola'L'ity has an 'L' for 'in the 'L'iving body'. Osmola'R'ity has an 'R' for 'in the 'R'oom' (lab).",
+   "topic": "fluids_electrolytes",
+   "origin": {
+    "source": "pens/Pathophysiology/patho revised week 6 exam",
+    "sourceId": "40"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-133",
+   "front": "Isotonic",
+   "back": "A solution with the same solute concentration as the cell. There is no net water movement, and cell size is unchanged.",
+   "hint": "'Iso' means same. 'I-so-perfect' - it stays where you put it in the vascular space (e.g., 0.9% NS).",
+   "topic": "fluids_electrolytes",
+   "origin": {
+    "source": "pens/Pathophysiology/patho revised week 6 exam",
+    "sourceId": "67"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-134",
+   "front": "Hypotonic",
+   "back": "A solution with a lower solute concentration than the cell. Water moves into the cell, causing it to swell. Used for severe cellular dehydration.",
+   "hint": "'Hypo' makes the cell go 'hippo' (get big and swell). Water moves 'Into' the cell.",
+   "topic": "fluids_electrolytes",
+   "origin": {
+    "source": "pens/Pathophysiology/patho revised week 6 exam",
+    "sourceId": "68"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-135",
+   "front": "Hypertonic",
+   "back": "A solution with a higher solute concentration than the cell. Water moves out of the cell, causing it to shrink. Used for conditions like cerebral edema.",
+   "hint": "'Hyper' people are skinny (cells shrink). Water 'Exits' the cell.",
+   "topic": "fluids_electrolytes",
+   "origin": {
+    "source": "pens/Pathophysiology/patho revised week 6 exam",
+    "sourceId": "69"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-136",
+   "front": "Tonicity",
+   "back": "The effective osmotic pressure of a solution; its ability to cause water movement across a cell membrane, separated by a semipermeable membrane.",
+   "hint": "It's the 'tone' of the solution. Isotonic has the same tone as the cell, hypotonic has less tone, hypertonic has more tone.",
+   "topic": "fluids_electrolytes",
+   "origin": {
+    "source": "pens/Pathophysiology/patho revised week 6 exam",
+    "sourceId": "74"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-137",
+   "front": "Bartter Syndrome",
+   "back": "An inherited salt-losing tubulopathy affecting the thick ascending loop of Henle. It mimics the effect of a loop diuretic, causing hypokalemia, metabolic alkalosis, normal/low blood pressure, and high urinary sodium and chloride.",
+   "hint": "Bartter = 'B'others the 'L'oop of Henle. Acts like taking a 'L'oop diuretic (like furosemide) 24/7.",
+   "topic": "fluids_electrolytes",
+   "origin": {
+    "source": "pens/Pathophysiology/patho revised week 6 exam",
+    "sourceId": "76"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-138",
+   "front": "Gitelman Syndrome",
+   "back": "An inherited salt-losing tubulopathy affecting the distal convoluted tubule. It mimics the effect of a thiazide diuretic, causing hypokalemia, metabolic alkalosis, significant hypomagnesemia, and low urinary calcium (hypocalciuria).",
+   "hint": "Gitelman = 'G'ets the 'D'istal tubule. Acts like a 'Thiazi'd'e diuretic. The 'G' in Gitelman can remind you of Ma'g'nesium, as hypomagnesemia is a key feature.",
+   "topic": "fluids_electrolytes",
+   "origin": {
+    "source": "pens/Pathophysiology/patho revised week 6 exam",
+    "sourceId": "77"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-139",
+   "front": "Respiratory Acidosis",
+   "back": "Hypoventilation leads to CO₂ retention. Characterized by pH < 7.35 and PaCO₂ > 45. Causes include respiratory depression (opioids), airway obstruction (COPD), and neuromuscular disorders (ALS). Signs include hypoxia, hyperkalemia, drowsiness, and shallow respirations.",
+   "hint": "Too much CO₂ (acid) because of 'slow/shallow' breathing. The kidneys will compensate slowly by holding onto HCO₃⁻ (base).",
+   "topic": "acid_base",
+   "origin": {
+    "source": "pens/Pathophysiology/patho revised week 6 exam",
+    "sourceId": "78"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-140",
+   "front": "Respiratory Alkalosis",
+   "back": "Hyperventilation leads to blowing off too much CO₂. Characterized by pH > 7.45 and PaCO₂ < 35. Causes include anxiety, pain, and pregnancy. Signs include lightheadedness, tingling/paresthesia, tachycardia, and deep/rapid breathing (tachypnea).",
+   "hint": "Too little CO₂ (acid) because of 'fast/deep' breathing. The kidneys compensate by getting rid of HCO₃⁻ (base).",
+   "topic": "acid_base",
+   "origin": {
+    "source": "pens/Pathophysiology/patho revised week 6 exam",
+    "sourceId": "79"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-141",
+   "front": "Metabolic Acidosis",
+   "back": "Accumulation of acids or loss of bicarbonate. Characterized by pH < 7.35 and HCO₃⁻ < 22. Causes include DKA, sepsis (lactic acid), renal failure, and diarrhea. Signs include headache, decreased BP, hyperkalemia, and Kussmaul respirations (deep, rapid breaths).",
+   "hint": "The body has a 'metabolic' problem (too much acid or too little base). The 'respiratory' system compensates by breathing fast to blow off CO₂.",
+   "topic": "acid_base",
+   "origin": {
+    "source": "pens/Pathophysiology/patho revised week 6 exam",
+    "sourceId": "80"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-142",
+   "front": "Metabolic Alkalosis",
+   "back": "Loss of acid or gain of bicarbonate. Characterized by pH > 7.45 and HCO₃⁻ > 26. Causes include vomiting, GI suction, and excessive antacid (Tums) use. Signs include confusion, dysrhythmias (tachycardia from low K⁺), and compensatory hypoventilation.",
+   "hint": "The body has a 'metabolic' problem (too little acid or too much base). The 'respiratory' system compensates by breathing slowly to hold on to CO₂.",
+   "topic": "acid_base",
+   "origin": {
+    "source": "pens/Pathophysiology/patho revised week 6 exam",
+    "sourceId": "81"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-143",
+   "front": "pH",
+   "back": "Measures the concentration of hydrogen ions (H⁺). Normal range is 7.35-7.45. Low pH is acidic, high pH is alkaline.",
+   "hint": "pH is 'potential of Hydrogen'. Low pH = High H⁺ (Acidosis). High pH = Low H⁺ (Alkalosis).",
+   "topic": "acid_base",
+   "origin": {
+    "source": "pens/Pathophysiology/patho revised week 6 exam",
+    "sourceId": "85"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-144",
+   "front": "PaCO₂",
+   "back": "Partial pressure of carbon dioxide (35-45 mmHg). It is the acidic buffer associated with respiratory function.",
+   "hint": "Think C'O₂' = 'O'pposite. When CO₂ goes up, pH goes down (and vice-versa). It's the respiratory component.",
+   "topic": "acid_base",
+   "origin": {
+    "source": "pens/Pathophysiology/patho revised week 6 exam",
+    "sourceId": "86"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-145",
+   "front": "HCO₃⁻",
+   "back": "Bicarbonate (22-26 mEq/L). It is the alkaline buffer associated with the metabolic (renal) system.",
+   "hint": "Think Bi'c'arb = 'c'orrelates. When Bicarb goes up, pH goes up (and vice-versa). It's the metabolic component.",
+   "topic": "acid_base",
+   "origin": {
+    "source": "pens/Pathophysiology/patho revised week 6 exam",
+    "sourceId": "87"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-146",
+   "front": "PaO₂",
+   "back": "Partial pressure of oxygen dissolved in blood (80-100 mmHg). Measures the effectiveness of oxygenation.",
+   "hint": "This tells you how well the patient is oxygenating, but it's not a primary component of acid-base balance.",
+   "topic": "acid_base",
+   "origin": {
+    "source": "pens/Pathophysiology/patho revised week 6 exam",
+    "sourceId": "88"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-147",
+   "front": "SaO₂",
+   "back": "Oxygen saturation (>95%). Measures the percentage of hemoglobin that is bound with oxygen.",
+   "hint": "Often measured with a pulse oximeter (SpO₂). Like PaO₂, it indicates oxygenation status, not acid-base balance directly.",
+   "topic": "acid_base",
+   "origin": {
+    "source": "pens/Pathophysiology/patho revised week 6 exam",
+    "sourceId": "89"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-148",
+   "front": "Anion Gap",
+   "back": "A calculation of major cations (Na⁺) and anions (Cl⁻ + HCO₃⁻) in plasma. An elevated gap indicates the presence of unmeasured acids in metabolic acidosis.",
+   "hint": "A high anion gap helps you remember the causes of metabolic acidosis with the mnemonic 'MUDPILES': Methanol, Uremia, DKA, Paraldehyde, Iron, Lactic acidosis, Ethylene glycol, Salicylates.",
+   "topic": "acid_base",
+   "origin": {
+    "source": "pens/Pathophysiology/patho revised week 6 exam",
+    "sourceId": "90"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-149",
+   "front": "Plasma Buffer System",
+   "back": "The fastest-acting buffer system, using proteins and phosphates to immediately bind or release H+ ions. Reacts in seconds.",
+   "hint": "This is the 'first responder' to a pH change, acting in seconds.",
+   "topic": "acid_base",
+   "origin": {
+    "source": "pens/Pathophysiology/patho revised week 6 exam",
+    "sourceId": "91"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-150",
+   "front": "Respiratory Buffer System",
+   "back": "A rapid buffer system where the lungs regulate CO₂ levels to change pH by altering breathing rate. Reacts in minutes.",
+   "hint": "The lungs can quickly 'blow off' acid (CO₂) by hyperventilating or 'hold onto' acid by hypoventilating.",
+   "topic": "acid_base",
+   "origin": {
+    "source": "pens/Pathophysiology/patho revised week 6 exam",
+    "sourceId": "92"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-151",
+   "front": "Renal Buffer System",
+   "back": "The slowest but most powerful buffer system. The kidneys produce, absorb, and excrete acids, bases, and ions (H⁺ and HCO₃⁻). Reacts in hours to days.",
+   "hint": "The kidneys are the 'long-term planners', making slow but permanent adjustments to fix the pH.",
+   "topic": "acid_base",
+   "origin": {
+    "source": "pens/Pathophysiology/patho revised week 6 exam",
+    "sourceId": "93"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-152",
+   "front": "Henderson-Hasselbalch (20:1 Rule)",
+   "back": "A normal blood pH of ~7.4 reflects a ratio of approximately 20 parts bicarbonate (HCO₃⁻) to 1 part carbonic acid (H₂CO₃/PaCO₂). Significant shifts in this ratio alter the pH.",
+   "hint": "Think 20:1 = Base:Acid. The body keeps a large reserve of base (bicarbonate) to handle the acids produced by metabolism. It's like having 20 firefighters for every 1 fire.",
+   "topic": "acid_base",
+   "origin": {
+    "source": "pens/Pathophysiology/patho revised week 6 exam",
+    "sourceId": "94"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-153",
+   "front": "TPN-Associated Metabolic Acidosis",
+   "back": "Metabolic acidosis caused by Total Parenteral Nutrition (TPN), either from excessive chloride in the TPN formula (normal-anion-gap) or from sepsis-related lactate production (high-anion-gap).",
+   "hint": "TPN is a complex IV food. If the recipe has too much chloride (an acid-forming salt), it can tip the body's pH. Sepsis from a central line is also a major risk, causing lactic acidosis.",
+   "topic": "acid_base",
+   "origin": {
+    "source": "pens/Pathophysiology/patho revised week 6 exam",
+    "sourceId": "95"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-154",
+   "front": "NRTI-Associated Lactic Acidosis",
+   "back": "A serious complication caused by mitochondrial toxicity from Nucleoside Reverse Transcriptase Inhibitors (NRTIs), particularly older ones. This impairs cellular respiration and leads to lactic acid buildup.",
+   "hint": "NRTIs can poison the 'mitochondria' (the cell's powerhouse). A poisoned powerhouse can't use oxygen properly, so it resorts to anaerobic metabolism, producing lactic acid.",
+   "topic": "acid_base",
+   "origin": {
+    "source": "pens/Pathophysiology/patho revised week 6 exam",
+    "sourceId": "96"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-155",
+   "front": "D-lactic Acidosis",
+   "back": "A rare metabolic acidosis caused by overproduction of D-lactate by gut bacteria, typically in patients with short bowel syndrome after a high-carb meal. The body cannot easily metabolize D-lactate.",
+   "hint": "D-lactate is the 'evil twin' of the L-lactate our bodies make. Gut bacteria can produce it, but our enzymes can't break it down, causing it to build up. Think 'D' for 'Different' and 'Difficult to metabolize'.",
+   "topic": "acid_base",
+   "origin": {
+    "source": "pens/Pathophysiology/patho revised week 6 exam",
+    "sourceId": "97"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-156",
+   "front": "Mixed Acid-Base Disorder",
+   "back": "A condition where two or more primary acid-base disturbances occur simultaneously, like metabolic acidosis and respiratory alkalosis in sepsis. The pH may be deceptively close to normal.",
+   "hint": "It's a tug-of-war on pH. Look at all three values (pH, PaCO₂, HCO₃⁻) and use Winter's formula to see if the respiratory compensation is appropriate for the metabolic problem. If it's not, there's a mixed disorder.",
+   "topic": "acid_base",
+   "origin": {
+    "source": "pens/Pathophysiology/patho revised week 6 exam",
+    "sourceId": "98"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-157",
+   "front": "Volatile (Acid)",
+   "back": "An acid that can be excreted by the lungs. Carbonic acid (H₂CO₃), which breaks down into CO₂ and H₂O, is the body's only volatile acid.",
+   "hint": "Volatile means it can turn into a gas (from Latin 'volare' - to fly). CO₂ is a gas, so the lungs can get rid of it.",
+   "topic": "acid_base",
+   "origin": {
+    "source": "pens/Pathophysiology/patho revised week 6 exam",
+    "sourceId": "99"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-158",
+   "front": "Hypocapnia",
+   "back": "A state of reduced carbon dioxide in the blood (PaCO₂ < 35 mmHg), usually as a result of hyperventilation.",
+   "hint": "'Hypo' means low, 'capnia' refers to CO₂. Low CO₂ from blowing it all off.",
+   "topic": "acid_base",
+   "origin": {
+    "source": "pens/Pathophysiology/patho revised week 6 exam",
+    "sourceId": "101"
+   }
+  },
+  {
+   "id": "PATHO-CHAPTERS-7-9-FC-159",
+   "front": "Amphoteric",
+   "back": "A substance that can act as either an acid or a base. Proteins are amphoteric and can buffer pH by accepting or donating H⁺ ions.",
+   "hint": "Think 'amphibian' - lives in both water and land. Amphoteric substances can live in both acidic and basic worlds.",
+   "topic": "acid_base",
+   "origin": {
+    "source": "pens/Pathophysiology/patho revised week 6 exam",
+    "sourceId": "102"
+   }
+  }
+ ],
+ "quiz": {
+  "mcq": [],
+  "sata": []
+ }
+}

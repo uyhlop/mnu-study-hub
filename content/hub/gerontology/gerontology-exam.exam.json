@@ -1,0 +1,395 @@
+{
+ "schema": "mnu-hub/exam@1",
+ "id": "gerontology/gerontology-exam",
+ "class": "Gerontology",
+ "classSlug": "gerontology",
+ "examTitle": "Gerontology exam",
+ "examSlug": "gerontology-exam",
+ "title": "Gerontology Gerontology exam",
+ "status": "not-updated",
+ "disclaimer": "Built from this course's class materials. These questions have not been updated against current course objectives.",
+ "sources": [
+  "pens/Gerontology/gerontology exam"
+ ],
+ "exam": {
+  "mcq": [
+   {
+    "id": "GERO-GERONTOLOGY-EXAM-MCQ-001",
+    "type": "MCQ",
+    "topic": "nutrition_hydration",
+    "scenario": "An 80-year-old resident in a long-term care facility has a fever, diarrhea, dry mucous membranes, and dark, concentrated urine. The resident seems more confused than usual.",
+    "stem": "Based on these cues, the nurse should prioritize assessment for which geriatric syndrome?",
+    "options": [
+     {
+      "id": "GERO-GERONTOLOGY-EXAM-MCQ-001-O1",
+      "letter": "A",
+      "text": "Dehydration",
+      "correct": true
+     },
+     {
+      "id": "GERO-GERONTOLOGY-EXAM-MCQ-001-O2",
+      "letter": "B",
+      "text": "Malnutrition",
+      "correct": false
+     },
+     {
+      "id": "GERO-GERONTOLOGY-EXAM-MCQ-001-O3",
+      "letter": "C",
+      "text": "Polypharmacy",
+      "correct": false
+     },
+     {
+      "id": "GERO-GERONTOLOGY-EXAM-MCQ-001-O4",
+      "letter": "D",
+      "text": "Depression",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-GERONTOLOGY-EXAM-MCQ-001-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "The combination of fever, diarrhea (fluid loss), dry membranes, dark urine, and acute confusion are classic signs of dehydration in an older adult.",
+    "origin": {
+     "source": "pens/Gerontology/gerontology exam",
+     "sourceId": "1"
+    }
+   },
+   {
+    "id": "GERO-GERONTOLOGY-EXAM-MCQ-002",
+    "type": "MCQ",
+    "topic": "medication_use",
+    "scenario": "A nurse is reviewing the medication list for a new 85-year-old patient, which includes seven prescription drugs and three over-the-counter supplements.",
+    "stem": "The nurse recognizes that this patient is at significant risk for which medication-related problem?",
+    "options": [
+     {
+      "id": "GERO-GERONTOLOGY-EXAM-MCQ-002-O1",
+      "letter": "A",
+      "text": "Polypharmacy",
+      "correct": true
+     },
+     {
+      "id": "GERO-GERONTOLOGY-EXAM-MCQ-002-O2",
+      "letter": "B",
+      "text": "Underdosing",
+      "correct": false
+     },
+     {
+      "id": "GERO-GERONTOLOGY-EXAM-MCQ-002-O3",
+      "letter": "C",
+      "text": "Tachyphylaxis",
+      "correct": false
+     },
+     {
+      "id": "GERO-GERONTOLOGY-EXAM-MCQ-002-O4",
+      "letter": "D",
+      "text": "Pharmacokinetics",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-GERONTOLOGY-EXAM-MCQ-002-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Polypharmacy is defined as the use of five or more medications and significantly increases the risk of adverse drug reactions, drug-drug interactions, and nonadherence.",
+    "origin": {
+     "source": "pens/Gerontology/gerontology exam",
+     "sourceId": "2"
+    }
+   },
+   {
+    "id": "GERO-GERONTOLOGY-EXAM-MCQ-003",
+    "type": "MCQ",
+    "topic": "nutrition_hydration",
+    "scenario": "A 78-year-old patient who had a stroke is observed coughing and choking while trying to drink water.",
+    "stem": "What is the nurse's priority action?",
+    "options": [
+     {
+      "id": "GERO-GERONTOLOGY-EXAM-MCQ-003-O1",
+      "letter": "A",
+      "text": "Implement aspiration precautions immediately",
+      "correct": true
+     },
+     {
+      "id": "GERO-GERONTOLOGY-EXAM-MCQ-003-O2",
+      "letter": "B",
+      "text": "Offer the patient solid food instead",
+      "correct": false
+     },
+     {
+      "id": "GERO-GERONTOLOGY-EXAM-MCQ-003-O3",
+      "letter": "C",
+      "text": "Order a pureed diet",
+      "correct": false
+     },
+     {
+      "id": "GERO-GERONTOLOGY-EXAM-MCQ-003-O4",
+      "letter": "D",
+      "text": "Encourage the patient to drink faster",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-GERONTOLOGY-EXAM-MCQ-003-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Coughing and choking are signs of dysphagia (difficulty swallowing). The priority is to prevent aspiration, which involves making the patient NPO, notifying the provider, and initiating a formal swallowing evaluation.",
+    "origin": {
+     "source": "pens/Gerontology/gerontology exam",
+     "sourceId": "3"
+    }
+   },
+   {
+    "id": "GERO-GERONTOLOGY-EXAM-MCQ-004",
+    "type": "MCQ",
+    "topic": "economic_legal",
+    "scenario": "An 82-year-old patient with early-stage Alzheimer's disease is still able to verbalize their wishes. They want to appoint their daughter to make future healthcare decisions if they become unable to do so.",
+    "stem": "The nurse should provide the patient and family with information about which legal document?",
+    "options": [
+     {
+      "id": "GERO-GERONTOLOGY-EXAM-MCQ-004-O1",
+      "letter": "A",
+      "text": "Durable Power of Attorney for Health Care",
+      "correct": true
+     },
+     {
+      "id": "GERO-GERONTOLOGY-EXAM-MCQ-004-O2",
+      "letter": "B",
+      "text": "Living Will",
+      "correct": false
+     },
+     {
+      "id": "GERO-GERONTOLOGY-EXAM-MCQ-004-O3",
+      "letter": "C",
+      "text": "Guardianship",
+      "correct": false
+     },
+     {
+      "id": "GERO-GERONTOLOGY-EXAM-MCQ-004-O4",
+      "letter": "D",
+      "text": "Medicare Part A",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-GERONTOLOGY-EXAM-MCQ-004-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "A Durable Power of Attorney for Health Care is the appropriate legal document for appointing a specific person (a healthcare proxy) to make medical decisions on one's behalf when capacity is lost.",
+    "origin": {
+     "source": "pens/Gerontology/gerontology exam",
+     "sourceId": "4"
+    }
+   },
+   {
+    "id": "GERO-GERONTOLOGY-EXAM-MCQ-005",
+    "type": "MCQ",
+    "topic": "psychosocial_health",
+    "scenario": "An 88-year-old man tells the nurse, 'I've lived a good, long life. I wouldn't change much.' He appears content and at peace.",
+    "stem": "According to Erikson's stages of psychosocial development, this patient is demonstrating which outcome?",
+    "options": [
+     {
+      "id": "GERO-GERONTOLOGY-EXAM-MCQ-005-O1",
+      "letter": "A",
+      "text": "Ego Integrity",
+      "correct": true
+     },
+     {
+      "id": "GERO-GERONTOLOGY-EXAM-MCQ-005-O2",
+      "letter": "B",
+      "text": "Despair",
+      "correct": false
+     },
+     {
+      "id": "GERO-GERONTOLOGY-EXAM-MCQ-005-O3",
+      "letter": "C",
+      "text": "Gerotranscendence",
+      "correct": false
+     },
+     {
+      "id": "GERO-GERONTOLOGY-EXAM-MCQ-005-O4",
+      "letter": "D",
+      "text": "Generativity",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-GERONTOLOGY-EXAM-MCQ-005-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Ego Integrity vs. Despair is Erikson's final stage. Achieving ego integrity involves feeling a sense of satisfaction and wholeness with one's life, with few regrets.",
+    "origin": {
+     "source": "pens/Gerontology/gerontology exam",
+     "sourceId": "5"
+    }
+   },
+   {
+    "id": "GERO-GERONTOLOGY-EXAM-MCQ-006",
+    "type": "MCQ",
+    "topic": "continuum_of_care",
+    "scenario": "A patient is being discharged from the hospital to a sub-acute care unit for rehabilitation after a hip replacement. The discharging nurse calls the receiving facility with a detailed report.",
+    "stem": "This action is a key component of which model of care?",
+    "options": [
+     {
+      "id": "GERO-GERONTOLOGY-EXAM-MCQ-006-O1",
+      "letter": "A",
+      "text": "Transitional Care Model",
+      "correct": true
+     },
+     {
+      "id": "GERO-GERONTOLOGY-EXAM-MCQ-006-O2",
+      "letter": "B",
+      "text": "PACE program",
+      "correct": false
+     },
+     {
+      "id": "GERO-GERONTOLOGY-EXAM-MCQ-006-O3",
+      "letter": "C",
+      "text": "Acute Care Model",
+      "correct": false
+     },
+     {
+      "id": "GERO-GERONTOLOGY-EXAM-MCQ-006-O4",
+      "letter": "D",
+      "text": "Residential Care Model",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-GERONTOLOGY-EXAM-MCQ-006-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "The Transitional Care Model focuses on preventing poor outcomes during care transitions (e.g., from hospital to rehab). Clear communication between providers is a critical element.",
+    "origin": {
+     "source": "pens/Gerontology/gerontology exam",
+     "sourceId": "6"
+    }
+   },
+   {
+    "id": "GERO-GERONTOLOGY-EXAM-MCQ-007",
+    "type": "MCQ",
+    "topic": "biological_theories",
+    "scenario": "A nurse notes that an older adult patient has significantly reduced kidney function.",
+    "stem": "How will this physiological change most likely affect medication administration?",
+    "options": [
+     {
+      "id": "GERO-GERONTOLOGY-EXAM-MCQ-007-O1",
+      "letter": "A",
+      "text": "Drug excretion will be slowed, increasing the risk of toxicity",
+      "correct": true
+     },
+     {
+      "id": "GERO-GERONTOLOGY-EXAM-MCQ-007-O2",
+      "letter": "B",
+      "text": "Drugs will be absorbed more rapidly from the GI tract",
+      "correct": false
+     },
+     {
+      "id": "GERO-GERONTOLOGY-EXAM-MCQ-007-O3",
+      "letter": "C",
+      "text": "The liver will metabolize drugs more quickly",
+      "correct": false
+     },
+     {
+      "id": "GERO-GERONTOLOGY-EXAM-MCQ-007-O4",
+      "letter": "D",
+      "text": "The drug's half-life will be significantly shorter",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-GERONTOLOGY-EXAM-MCQ-007-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "The kidneys are the primary route of excretion for many drugs. Reduced renal function slows down this process, prolonging the drug's half-life and increasing the risk of accumulation and toxicity.",
+    "origin": {
+     "source": "pens/Gerontology/gerontology exam",
+     "sourceId": "7"
+    }
+   },
+   {
+    "id": "GERO-GERONTOLOGY-EXAM-MCQ-008",
+    "type": "MCQ",
+    "topic": "assessment",
+    "scenario": "A nurse is using the FANC-APES tool to assess a frail older adult. The patient reports feeling short of breath when walking to the bathroom.",
+    "stem": "Which component of the FANC-APES framework does this finding relate to?",
+    "options": [
+     {
+      "id": "GERO-GERONTOLOGY-EXAM-MCQ-008-O1",
+      "letter": "A",
+      "text": "Aeration",
+      "correct": true
+     },
+     {
+      "id": "GERO-GERONTOLOGY-EXAM-MCQ-008-O2",
+      "letter": "B",
+      "text": "Activity",
+      "correct": false
+     },
+     {
+      "id": "GERO-GERONTOLOGY-EXAM-MCQ-008-O3",
+      "letter": "C",
+      "text": "Fluids",
+      "correct": false
+     },
+     {
+      "id": "GERO-GERONTOLOGY-EXAM-MCQ-008-O4",
+      "letter": "D",
+      "text": "Elimination",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-GERONTOLOGY-EXAM-MCQ-008-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Aeration refers to the patient's respiratory status, including oxygenation and gas exchange. Shortness of breath directly relates to this component.",
+    "origin": {
+     "source": "pens/Gerontology/gerontology exam",
+     "sourceId": "8"
+    }
+   },
+   {
+    "id": "GERO-GERONTOLOGY-EXAM-MCQ-009",
+    "type": "MCQ",
+    "topic": "medication_use",
+    "scenario": "A 75-year-old patient taking an antipsychotic medication for several years begins to exhibit uncontrollable lip-smacking and tongue-protruding movements.",
+    "stem": "The nurse should suspect which serious adverse effect?",
+    "options": [
+     {
+      "id": "GERO-GERONTOLOGY-EXAM-MCQ-009-O1",
+      "letter": "A",
+      "text": "Tardive Dyskinesia",
+      "correct": true
+     },
+     {
+      "id": "GERO-GERONTOLOGY-EXAM-MCQ-009-O2",
+      "letter": "B",
+      "text": "Neuroleptic Malignant Syndrome",
+      "correct": false
+     },
+     {
+      "id": "GERO-GERONTOLOGY-EXAM-MCQ-009-O3",
+      "letter": "C",
+      "text": "Acute Dystonia",
+      "correct": false
+     },
+     {
+      "id": "GERO-GERONTOLOGY-EXAM-MCQ-009-O4",
+      "letter": "D",
+      "text": "Akathisia",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-GERONTOLOGY-EXAM-MCQ-009-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Tardive Dyskinesia is a potentially irreversible side effect of long-term antipsychotic use, characterized by involuntary movements of the face and mouth.",
+    "origin": {
+     "source": "pens/Gerontology/gerontology exam",
+     "sourceId": "9"
+    }
+   }
+  ],
+  "sata": [],
+  "bowtie": [],
+  "match": [],
+  "fill": [],
+  "numeric": []
+ },
+ "matching": {
+  "pairs": []
+ }
+}

@@ -1,0 +1,463 @@
+{
+  "year": 1,
+  "semester": "fall",
+  "course": "pharmacology",
+  "courseLabel": "Pharmacology",
+  "examId": "pharmacology-2-exam",
+  "examName": "Endocrine & Anti-Infective & Neurologic",
+  "subject": "Pharmacology",
+  "examDate": "",
+  "targetQuestions": 100,
+  "questions": [
+    {
+      "id": "PHARM2-001",
+      "category": "Endocrine",
+      "difficulty": "medium",
+      "stem": "A patient on methimazole calls the clinic reporting fever and sore throat. Which action is the priority?",
+      "options": [
+        "Continue methimazole and schedule a follow-up",
+        "Stop methimazole and obtain a CBC",
+        "Prescribe antibiotics",
+        "Switch to propylthiouracil"
+      ],
+      "correctIndex": 1,
+      "rationale": "==Fever and sore throat on methimazole are signs of agranulocytosis, a life-threatening adverse effect.== The drug must be stopped immediately and a CBC obtained.",
+      "source": "author-original"
+    },
+    {
+      "id": "PHARM2-002",
+      "category": "Endocrine",
+      "difficulty": "easy",
+      "stem": "Which instruction is correct for a patient starting levothyroxine?",
+      "options": [
+        "Take on an empty stomach 30-60 minutes before breakfast",
+        "Take with breakfast",
+        "Take at bedtime with a snack",
+        "Take with calcium supplements"
+      ],
+      "correctIndex": 0,
+      "rationale": "==Levothyroxine should be taken on an empty stomach 30-60 minutes before breakfast for optimal absorption.== Food, calcium, iron, and antacids reduce absorption.",
+      "source": "author-original"
+    },
+    {
+      "id": "PHARM2-003",
+      "category": "Endocrine",
+      "difficulty": "medium",
+      "stem": "A patient with type 1 diabetes has a fasting blood glucose of 280 mg/dL and ketones in the urine. Which insulin is most appropriate for basal coverage?",
+      "options": [
+        "Regular insulin",
+        "Glargine",
+        "Lispro",
+        "NPH"
+      ],
+      "correctIndex": 1,
+      "rationale": "==Glargine is a long-acting basal insulin that provides steady background coverage.== It does not peak and is used once daily. Rapid-acting insulin (lispro) covers meals; regular is short-acting.",
+      "source": "author-original"
+    },
+    {
+      "id": "PHARM2-004",
+      "category": "Endocrine",
+      "difficulty": "hard",
+      "stem": "A patient on metformin is scheduled for a CT scan with contrast dye. Which instruction is correct?",
+      "options": [
+        "Hold metformin 48 hours before and after the procedure",
+        "No special precautions needed",
+        "Switch to insulin for 1 week",
+        "Continue metformin through the procedure"
+      ],
+      "correctIndex": 0,
+      "rationale": "Metformin is contraindicated with iodinated contrast due to the risk of lactic acidosis from contrast-induced nephropathy. ==Hold 48 hours before and after, and verify renal function before restarting.==",
+      "source": "author-original"
+    },
+    {
+      "id": "PHARM2-005",
+      "category": "Neurologic",
+      "difficulty": "medium",
+      "stem": "A patient with epilepsy has breakthrough seizures despite medication. Which factor is most likely contributing to therapeutic failure?",
+      "options": [
+        "Taking phenytoin with food",
+        "Missing a single dose",
+        "Taking phenytoin at the same time daily",
+        "Non-adherence or subtherapeutic levels"
+      ],
+      "correctIndex": 3,
+      "rationale": "==Non-adherence and subtherapeutic drug levels are the most common causes of breakthrough seizures.== Phenytoin has a narrow therapeutic index and requires level monitoring.",
+      "source": "author-original"
+    },
+    {
+      "id": "PHARM2-006",
+      "category": "Neurologic",
+      "difficulty": "easy",
+      "stem": "Which drug class is first-line for acute migraine treatment?",
+      "options": [
+        "Anticonvulsants",
+        "Beta-blockers",
+        "Opioids",
+        "Triptans"
+      ],
+      "correctIndex": 3,
+      "rationale": "==Triptans (e.g., sumatriptan) are serotonin 5-HT1B/1D agonists and are first-line for acute migraine.== Beta-blockers and anticonvulsants are used for prophylaxis.",
+      "source": "author-original"
+    },
+    {
+      "id": "PHARM2-007",
+      "category": "Renal",
+      "difficulty": "medium",
+      "stem": "A patient on furosemide develops muscle weakness and an irregular heartbeat. Which electrolyte imbalance is most likely?",
+      "options": [
+        "Hypercalcemia",
+        "Hypermagnesemia",
+        "Hypokalemia",
+        "Hypernatremia"
+      ],
+      "correctIndex": 2,
+      "rationale": "Furosemide is a loop diuretic that causes potassium wasting. ==Hypokalemia causes muscle weakness, fatigue, and cardiac arrhythmias.==",
+      "source": "author-original"
+    },
+    {
+      "id": "PHARM2-008",
+      "category": "Renal",
+      "difficulty": "medium",
+      "stem": "Which diuretic is most appropriate for a patient with heart failure and severe hypokalemia?",
+      "options": [
+        "Furosemide",
+        "Mannitol",
+        "Hydrochlorothiazide",
+        "Spironolactone"
+      ],
+      "correctIndex": 3,
+      "rationale": "==Spironolactone is a potassium-sparing diuretic that antagonizes aldosterone.== It is used in heart failure and helps counteract potassium loss from loop or thiazide diuretics.",
+      "source": "author-original"
+    },
+    {
+      "id": "PHARM2-009",
+      "category": "Hematology",
+      "difficulty": "easy",
+      "stem": "Which drug is the specific reversal agent for dabigatran?",
+      "options": [
+        "Idarucizumab",
+        "Vitamin K",
+        "Andexanet alfa",
+        "Protamine sulfate"
+      ],
+      "correctIndex": 0,
+      "rationale": "==Idarucizumab is a monoclonal antibody fragment that specifically binds and neutralizes dabigatran.== Andexanet alfa reverses factor Xa inhibitors (rivaroxaban, apixaban).",
+      "source": "author-original"
+    },
+    {
+      "id": "PHARM2-010",
+      "category": "Hematology",
+      "difficulty": "medium",
+      "stem": "A patient on warfarin has an INR of 8.0 with minor gum bleeding. Which is the most appropriate intervention?",
+      "options": [
+        "Vitamin K 10 mg IV",
+        "Continue warfarin at a lower dose",
+        "Fresh frozen plasma",
+        "Hold warfarin and give low-dose oral vitamin K"
+      ],
+      "correctIndex": 3,
+      "rationale": "==For elevated INR with minor bleeding, hold warfarin and give low-dose oral vitamin K (1-2.5 mg).== High-dose vitamin K makes re-anticoagulation difficult. FFP is for major bleeding.",
+      "source": "author-original"
+    },
+    {
+      "id": "PHARM2-011",
+      "category": "Anti-Infective",
+      "difficulty": "medium",
+      "stem": "A patient receiving IV vancomycin develops flushing and hypotension during the infusion. Which nursing intervention is correct?",
+      "options": [
+        "Slow the infusion rate",
+        "Stop the infusion permanently",
+        "Switch to oral vancomycin",
+        "Give diphenhydramine and continue at the same rate"
+      ],
+      "correctIndex": 0,
+      "rationale": "Red man syndrome is caused by rapid vancomycin infusion. ==Slowing the infusion rate (over 1-2 hours) and pre-medicating with antihistamines prevents this reaction.==",
+      "source": "author-original"
+    },
+    {
+      "id": "PHARM2-012",
+      "category": "Anti-Infective",
+      "difficulty": "medium",
+      "stem": "Which adverse effect is most characteristic of aminoglycosides such as gentamicin?",
+      "options": [
+        "Cardiotoxicity",
+        "Nephrotoxicity and ototoxicity",
+        "Pulmonary fibrosis",
+        "Hepatotoxicity"
+      ],
+      "correctIndex": 1,
+      "rationale": "==Aminoglycosides are nephrotoxic and ototoxic.== Monitor renal function and hearing. Peak and trough levels are used to guide dosing.",
+      "source": "author-original"
+    },
+    {
+      "id": "PHARM2-013",
+      "category": "Anti-Infective",
+      "difficulty": "easy",
+      "stem": "A patient on metronidazole asks if they can have a glass of wine. Which instruction is correct?",
+      "options": [
+        "One glass is safe",
+        "Wine is safe; avoid hard liquor",
+        "Alcohol only reduces effectiveness",
+        "Avoid alcohol during treatment and for 48 hours after"
+      ],
+      "correctIndex": 3,
+      "rationale": "Metronidazole causes a disulfiram-like reaction with alcohol, leading to severe nausea, vomiting, flushing, and headache. ==Alcohol must be avoided during and for 48 hours after treatment.==",
+      "source": "author-original"
+    },
+    {
+      "id": "PHARM2-014",
+      "category": "Chemotherapy",
+      "difficulty": "medium",
+      "stem": "A patient receiving high-dose methotrexate is scheduled for leucovorin rescue. Which statement is correct?",
+      "options": [
+        "Leucovorin has no effect on methotrexate",
+        "Leucovorin enhances methotrexate's anti-tumor effect",
+        "Leucovorin is given to prevent methotrexate toxicity",
+        "Leucovorin is given before methotrexate"
+      ],
+      "correctIndex": 2,
+      "rationale": "==Leucovorin (folinic acid) is given after high-dose methotrexate to rescue normal cells from methotrexate toxicity.== It bypasses the blocked dihydrofolate reductase pathway.",
+      "source": "author-original"
+    },
+    {
+      "id": "PHARM2-015",
+      "category": "Immunosuppressant",
+      "difficulty": "medium",
+      "stem": "Which adverse effect is most concerning with long-term cyclosporine use?",
+      "options": [
+        "Nephrotoxicity",
+        "Hepatotoxicity",
+        "Pulmonary fibrosis",
+        "Hyperglycemia"
+      ],
+      "correctIndex": 0,
+      "rationale": "==Cyclosporine is nephrotoxic and causes hypertension.== Monitor renal function and blood pressure. Trough levels guide dosing.",
+      "source": "author-original"
+    },
+    {
+      "id": "PHARM2-016",
+      "category": "Musculoskeletal",
+      "difficulty": "easy",
+      "stem": "A patient with gout is started on allopurinol. Which instruction is correct?",
+      "options": [
+        "Increase fluid intake to 2-3 liters daily",
+        "Take with alcohol to improve absorption",
+        "Start during an acute gout attack",
+        "Stop if a gout attack occurs"
+      ],
+      "correctIndex": 0,
+      "rationale": "Allopurinol is started after acute gout resolves. ==Increased fluid intake prevents uric acid stone formation.== Do not start during an acute attack.",
+      "source": "author-original"
+    },
+    {
+      "id": "PHARM2-017",
+      "category": "Endocrine",
+      "difficulty": "hard",
+      "stem": "A patient with Cushing's syndrome is started on a corticosteroid taper. Which instruction is most important?",
+      "options": [
+        "Taper slowly to prevent adrenal insufficiency",
+        "Stop the drug immediately when symptoms improve",
+        "Take the drug at bedtime",
+        "Double the dose if stress occurs"
+      ],
+      "correctIndex": 0,
+      "rationale": "==Abrupt discontinuation of long-term corticosteroids causes adrenal insufficiency because the HPA axis is suppressed.== Taper slowly to allow recovery.",
+      "source": "author-original"
+    },
+    {
+      "id": "PHARM2-018",
+      "category": "Hematology",
+      "difficulty": "medium",
+      "stem": "Which statement about enoxaparin is correct?",
+      "options": [
+        "It primarily inhibits factor Xa",
+        "It is contraindicated in pregnancy",
+        "It requires routine aPTT monitoring",
+        "It is reversed with vitamin K"
+      ],
+      "correctIndex": 0,
+      "rationale": "==Enoxaparin is an LMWH that primarily inhibits factor Xa.== It does not require routine aPTT monitoring. Protamine partially reverses it. It is safe in pregnancy.",
+      "source": "author-original"
+    },
+    {
+      "id": "PHARM2-019",
+      "category": "Anti-Infective",
+      "difficulty": "medium",
+      "stem": "Which adverse effect is most characteristic of fluoroquinolones?",
+      "options": [
+        "Pulmonary fibrosis",
+        "Tendon rupture and QT prolongation",
+        "Ototoxicity",
+        "Nephrotoxicity"
+      ],
+      "correctIndex": 1,
+      "rationale": "==Fluoroquinolones carry a black box warning for tendon rupture and tendonitis.== They also prolong the QT interval. Avoid in pregnancy and children.",
+      "source": "author-original"
+    },
+    {
+      "id": "PHARM2-020",
+      "category": "Neurologic",
+      "difficulty": "medium",
+      "stem": "A patient with Alzheimer's disease is prescribed donepezil. Which adverse effect should the nurse monitor for?",
+      "options": [
+        "Hyperglycemia",
+        "Bradycardia and GI upset",
+        "Hepatotoxicity",
+        "Hypertension"
+      ],
+      "correctIndex": 1,
+      "rationale": "Donepezil is a cholinesterase inhibitor that increases acetylcholine. ==Side effects include bradycardia, GI upset, and urinary frequency.==",
+      "source": "author-original"
+    },
+    {
+      "id": "PHARM2-021",
+      "category": "Renal",
+      "difficulty": "hard",
+      "stem": "A patient on spironolactone develops muscle weakness and ECG changes showing peaked T waves. Which electrolyte imbalance is most likely?",
+      "options": [
+        "Hypocalcemia",
+        "Hyponatremia",
+        "Hyperkalemia",
+        "Hypokalemia"
+      ],
+      "correctIndex": 2,
+      "rationale": "Spironolactone is a potassium-sparing diuretic. ==Hyperkalemia causes peaked T waves, muscle weakness, and arrhythmias.==",
+      "source": "author-original"
+    },
+    {
+      "id": "PHARM2-022",
+      "category": "Anti-Infective",
+      "difficulty": "medium",
+      "stem": "Which drug combination inhibits two sequential steps in bacterial folate synthesis?",
+      "options": [
+        "Ceftriaxone",
+        "Trimethoprim-sulfamethoxazole",
+        "Piperacillin-tazobactam",
+        "Amoxicillin-clavulanate"
+      ],
+      "correctIndex": 1,
+      "rationale": "==TMP-SMX blocks two steps: sulfamethoxazole inhibits dihydropteroate synthase and trimethoprim inhibits dihydrofolate reductase.==",
+      "source": "author-original"
+    },
+    {
+      "id": "PHARM2-023",
+      "category": "Endocrine",
+      "difficulty": "medium",
+      "stem": "A patient with hypothyroidism is started on levothyroxine. When should therapeutic effects be evaluated?",
+      "options": [
+        "1 week",
+        "6 months",
+        "4-6 weeks",
+        "3 days"
+      ],
+      "correctIndex": 2,
+      "rationale": "Levothyroxine has a long half-life (7 days). ==TSH should be rechecked 4-6 weeks after starting or changing the dose.==",
+      "source": "author-original"
+    },
+    {
+      "id": "PHARM2-024",
+      "category": "Hematology",
+      "difficulty": "easy",
+      "stem": "Which laboratory value is monitored in patients on heparin therapy?",
+      "options": [
+        "INR",
+        "Bleeding time",
+        "Platelet count only",
+        "aPTT"
+      ],
+      "correctIndex": 3,
+      "rationale": "==Heparin therapy is monitored with aPTT.== INR monitors warfarin. Platelet count monitors for heparin-induced thrombocytopenia.",
+      "source": "author-original"
+    },
+    {
+      "id": "PHARM2-025",
+      "category": "Neurologic",
+      "difficulty": "medium",
+      "stem": "Which drug is contraindicated in patients with coronary artery disease?",
+      "options": [
+        "Amlodipine",
+        "Propranolol",
+        "Metoprolol",
+        "Sumatriptan"
+      ],
+      "correctIndex": 3,
+      "rationale": "==Sumatriptan causes vasoconstriction of cranial and coronary arteries.== It is contraindicated in coronary artery disease, Prinzmetal's angina, and uncontrolled hypertension.",
+      "source": "author-original"
+    },
+    {
+      "id": "PHARM2-026",
+      "category": "Anti-Infective",
+      "difficulty": "medium",
+      "stem": "Which adverse reaction is associated with sulfonamide antibiotics such as TMP-SMX?",
+      "options": [
+        "Ototoxicity",
+        "Tendon rupture",
+        "Stevens-Johnson syndrome",
+        "Red man syndrome"
+      ],
+      "correctIndex": 2,
+      "rationale": "==Sulfonamides can cause severe cutaneous adverse reactions including Stevens-Johnson syndrome and toxic epidermal necrolysis.==",
+      "source": "author-original"
+    },
+    {
+      "id": "PHARM2-027",
+      "category": "Chemotherapy",
+      "difficulty": "easy",
+      "stem": "Which drug is used as a rescue agent for high-dose methotrexate toxicity?",
+      "options": [
+        "Vitamin B12",
+        "Folinic acid (leucovorin)",
+        "Iron",
+        "Folic acid"
+      ],
+      "correctIndex": 1,
+      "rationale": "==Leucovorin (folinic acid) bypasses the inhibited dihydrofolate reductase and rescues normal cells from methotrexate toxicity.==",
+      "source": "author-original"
+    },
+    {
+      "id": "PHARM2-028",
+      "category": "Endocrine",
+      "difficulty": "hard",
+      "stem": "A patient on prednisone for 6 months is scheduled for major surgery. Which recommendation is correct?",
+      "options": [
+        "Give stress-dose steroids perioperatively",
+        "Continue the usual dose",
+        "Stop prednisone 1 week before surgery",
+        "Switch to hydrocortisone after surgery"
+      ],
+      "correctIndex": 0,
+      "rationale": "Long-term corticosteroid use suppresses the HPA axis. ==Patients require stress-dose steroids perioperatively to prevent adrenal crisis.==",
+      "source": "author-original"
+    },
+    {
+      "id": "PHARM2-029",
+      "category": "Musculoskeletal",
+      "difficulty": "medium",
+      "stem": "A patient with acute gout is prescribed colchicine. Which adverse effect is most common?",
+      "options": [
+        "Cardiotoxicity",
+        "Gastrointestinal upset",
+        "Nephrotoxicity",
+        "Hepatotoxicity"
+      ],
+      "correctIndex": 1,
+      "rationale": "==Colchicine commonly causes nausea, vomiting, and diarrhea.== Dose reduction is needed in renal impairment.",
+      "source": "author-original"
+    },
+    {
+      "id": "PHARM2-030",
+      "category": "Renal",
+      "difficulty": "medium",
+      "stem": "Which drug inhibits the Na-K-2Cl cotransporter in the thick ascending limb of the loop of Henle?",
+      "options": [
+        "Acetazolamide",
+        "Spironolactone",
+        "Furosemide",
+        "Hydrochlorothiazide"
+      ],
+      "correctIndex": 2,
+      "rationale": "==Furosemide is a loop diuretic that inhibits the Na-K-2Cl cotransporter.== HCTZ inhibits the Na-Cl cotransporter in the DCT. Spironolactone antagonizes aldosterone.",
+      "source": "author-original"
+    }
+  ]
+}

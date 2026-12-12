@@ -1,0 +1,1617 @@
+{
+  "examId": "import-harder-pharm-exam-1",
+  "examName": "Exam 1 — Hard Version (Pharmacology)",
+  "targetQuestions": 100,
+  "year": 1,
+  "semester": "fall",
+  "course": "pharmacology",
+  "courseLabel": "Pharmacology",
+  "subject": "Pharmacology",
+  "sourceUrl": "https://codepen.io/Ray-Kosgei/pen/qENmjzo",
+  "questions": [
+    {
+      "id": "harder-pharm-exam-1-q1",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A nurse is preparing to administer metoprolol (Lopressor) to a patient with hypertension. The patient asks why the medication bottle says 'metoprolol' but the discharge papers say 'Lopressor.' What is the nurse's best response?",
+      "options": [
+        "'These are actually two different medications with similar effects; I will contact the provider to clarify which one you should take.'",
+        "'Metoprolol is the generic (nonproprietary) name assigned by the US Adopted Names Council, while Lopressor is the trade name owned by the manufacturer.'",
+        "'Metoprolol is the chemical IUPAC name used by pharmacists, while Lopressor is the name used by insurance companies.'",
+        "'Metoprolol is the therapeutic class describing its clinical use, while Lopressor describes the pharmacologic mechanism.'"
+      ],
+      "rationale": "==The generic name is the official, nonproprietary name assigned by the USANC.== The trade name is the brand name owned by the specific pharmaceutical company.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "harder-pharm-exam-1-q2",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A nursing student is studying lisinopril and notes it is classified as both an 'ACE inhibitor' and an 'antihypertensive.' Which statement demonstrates the student's understanding of drug classification?",
+      "options": [
+        "'ACE inhibitor refers to the drug's schedule class, while antihypertensive refers to its pregnancy safety category.'",
+        "'ACE inhibitor is the therapeutic class because it describes how the drug lowers blood pressure, whereas antihypertensive is the chemical class.'",
+        "'ACE inhibitor is the pharmacologic class based on mechanism of action; antihypertensive is the therapeutic class based on clinical use.'",
+        "'ACE inhibitor describes the therapeutic effect on cardiac output, while antihypertensive describes the specific enzyme being blocked.'"
+      ],
+      "rationale": "==Pharmacologic classification is based on how the drug works (mechanism of action - ACE inhibitor).== Therapeutic classification is based on clinical use or indication (antihypertensive).",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "harder-pharm-exam-1-q3",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient is prescribed hydrocodone/acetaminophen (Norco) for post-surgical pain. The nurse understands this medication is classified as which controlled substance schedule?",
+      "options": [
+        "Schedule IV: Low potential for abuse relative to Schedule III drugs.",
+        "Schedule II: High abuse potential with severe dependence liability but accepted medical use.",
+        "Schedule III: Moderate to low potential for physical dependence but high psychological dependence.",
+        "Schedule I: High abuse potential with no accepted medical use."
+      ],
+      "rationale": "Hydrocodone is now classified as Schedule II when alone or in combinations. ==It has high abuse potential with accepted medical use and potential for severe physical or psychological dependence.==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "harder-pharm-exam-1-q4",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "During Phase 1 clinical trials, what is the primary objective of the drug testing?",
+      "options": [
+        "Establishing the preliminary efficacy of the drug in a small group of patients who have the specific disease being targeted.",
+        "Monitoring for long-term adverse effects and quality of life outcomes after the drug has been approved for market.",
+        "Comparing the new drug against the current standard of care and placebo in a large, multicenter patient population.",
+        "Determining the metabolic pharmacokinetics, safe dosage range, and toxicity profile in a small group of healthy volunteers."
+      ],
+      "rationale": "==Phase 1 involves testing on a small group of healthy individuals to assess safety, determine dosage range, and identify side effects (Pharmacokinetics/Safety).== Phase 2 looks at efficacy in patients.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "harder-pharm-exam-1-q5",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A nurse notices a black box warning on a newly prescribed medication. What action should the nurse take?",
+      "options": [
+        "Review the specific serious risks and ensure appropriate monitoring is in place before and during administration.",
+        "Contact the pharmacy to immediately substitute the medication with a generic alternative that lacks the warning.",
+        "Refuse to administer the medication, as black box warnings indicate the drug has been recalled by the FDA.",
+        "Require the patient to sign a legal waiver liability form before administering the first dose."
+      ],
+      "rationale": "Black box warnings indicate serious or life-threatening risks but don't prohibit use. ==The nurse must understand these risks and ensure appropriate monitoring and patient education.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "harder-pharm-exam-1-q6",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient asks why grapefruit juice should be avoided with certain medications. The nurse's response is based on understanding that grapefruit juice primarily affects which pharmacokinetic process?",
+      "options": [
+        "It displaces the drug from albumin protein binding sites, leading to higher free drug levels (Distribution).",
+        "It binds to the drug in the GI tract, preventing absorption through the intestinal wall (Chelation).",
+        "It acidifies the urine, accelerating the excretion of weak base drugs through the renal tubules.",
+        "It inhibits CYP3A4 enzymes in the liver, preventing metabolism and leading to toxic drug levels."
+      ],
+      "rationale": "==Grapefruit juice inhibits CYP3A4 enzymes in the liver/gut wall, reducing drug metabolism and leading to increased drug levels and potential toxicity.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "harder-pharm-exam-1-q7",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A medication has a half-life of 6 hours. The nurse understands that approximately how long will it take for the drug to be effectively eliminated from the body?",
+      "options": [
+        "30 hours (5 half-lives)",
+        "18 hours (3 half-lives)",
+        "42 hours (7 half-lives)",
+        "12 hours (2 half-lives)"
+      ],
+      "rationale": "==After approximately 5 half-lives, ~97% of a drug is eliminated, which is considered clinically cleared.== 6 hours × 5 = 30 hours.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "harder-pharm-exam-1-q8",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient with chronic kidney disease requires a medication adjustment. Which pharmacokinetic process is most directly affected by renal impairment?",
+      "options": [
+        "Distribution via plasma proteins",
+        "Excretion via glomerular filtration",
+        "Absorption across the gastric mucosa",
+        "Biotransformation by hepatic enzymes"
+      ],
+      "rationale": "==The kidneys are the primary organ for drug excretion.== Renal impairment can lead to drug accumulation and toxicity, requiring dosage adjustments.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "harder-pharm-exam-1-q9",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A nurse is teaching a patient about taking tetracycline. Which statement by the patient indicates understanding of food-drug interactions?",
+      "options": [
+        "'I should take this medication with a full glass of milk to coat my stomach.'",
+        "'I should avoid calcium-rich foods like dairy within 2 hours of the dose to prevent binding.'",
+        "'I should crush the pill and mix it with yogurt to help it digest faster.'",
+        "'I should take this with an iron supplement to boost absorption.'"
+      ],
+      "rationale": "==Calcium (in dairy) and iron bind to tetracycline (chelation), forming an insoluble complex that significantly reduces absorption.==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "harder-pharm-exam-1-q10",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "When comparing IV administration to oral administration of the same drug, the nurse understands that:",
+      "options": [
+        "IV administration requires the drug to be lipid-soluble to pass through the capillary walls effectively.",
+        "Oral administration provides 100% bioavailability because it utilizes the entire surface area of the small intestine.",
+        "IV administration allows the drug to be absorbed slowly over time, reducing the risk of sudden toxicity.",
+        "Oral dosing usually requires higher doses because a portion of the drug is metabolized by the liver before reaching circulation (First-Pass)."
+      ],
+      "rationale": "==Oral medications undergo first-pass metabolism in the liver before reaching systemic circulation, reducing bioavailability.== IV is 100% bioavailable.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "harder-pharm-exam-1-q11",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient is prescribed an enteric-coated aspirin tablet. The patient crushes the tablet to make it easier to swallow. What is the nurse's priority concern?",
+      "options": [
+        "The drug will be absorbed too slowly in the large intestine, leading to subtherapeutic levels.",
+        "The crushing will cause the drug to bind to oral enzymes, rendering it inactive.",
+        "The drug is designed for sublingual absorption and crushing causes it to be swallowed.",
+        "The protective coating prevents gastric irritation; crushing it exposes the stomach lining to the acid."
+      ],
+      "rationale": "==Enteric-coated tablets are designed to resist stomach acid and dissolve in the small intestine to prevent gastric irritation.== Crushing destroys this protective coating.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "harder-pharm-exam-1-q12",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A nurse is preparing to administer a sublingual medication. Which statement reflects correct understanding of this route?",
+      "options": [
+        "The medication is swallowed and absorbed slowly through the gastric mucosa.",
+        "The medication is placed between the cheek and gum to utilize buccal absorption.",
+        "The medication is placed under the tongue to be absorbed directly into the highly vascular capillary bed.",
+        "The medication bypasses the bloodstream and enters the lymphatic system directly."
+      ],
+      "rationale": "==Sublingual administration allows direct absorption into blood vessels under the tongue, bypassing the GI tract and first-pass metabolism, resulting in rapid onset.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "harder-pharm-exam-1-q13",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "Which patient identifier combination meets the 'Right Patient' requirement of safe medication administration?",
+      "options": [
+        "Patient's diagnosis and their bed assignment.",
+        "Patient's physical appearance and their verbal confirmation of 'Yes'.",
+        "Patient's room number and the attending physician's name.",
+        "Patient's full name and their unique medical record number (MRN)."
+      ],
+      "rationale": "==At least two patient identifiers must be used, typically name and date of birth or name and medical record number.== Room/bed numbers should never be used as identifiers.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "harder-pharm-exam-1-q14",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A prescriber writes an order that is illegible. What is the nurse's most appropriate action?",
+      "options": [
+        "Consult the unit pharmacist to decipher the handwriting based on the patient's diagnosis.",
+        "Compare the order to the patient's previous medication history to guess the intent.",
+        "Ask a senior nurse to interpret the order based on their experience with the provider.",
+        "Contact the prescriber directly for clarification and verification of the order."
+      ],
+      "rationale": "Illegible orders are a common cause of medication errors. ==The nurse must contact the prescriber directly for clarification rather than guessing or relying on others' interpretations.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "harder-pharm-exam-1-q15",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient is prescribed warfarin and begins taking high doses of vitamin E supplements. The nurse recognizes this as what type of interaction?",
+      "options": [
+        "Absorption interaction where the supplement alters the pH of the stomach.",
+        "Inhibitory interaction where the supplement slows the renal excretion of the drug.",
+        "Potentiation interaction where the supplement enhances the anticoagulant effect, increasing bleeding risk.",
+        "Antagonistic interaction where the supplement blocks the drug's receptor sites."
+      ],
+      "rationale": "==Vitamin E can enhance warfarin's anticoagulant effects (anti-clotting), increasing bleeding risk.== This is a potentiation interaction.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "harder-pharm-exam-1-q16",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "During medication administration, the nurse discovers the wrong dose was prepared. The error has not yet reached the patient. What should the nurse do?",
+      "options": [
+        "Document the error in the patient's medical record as a 'prevented adverse event'.",
+        "Discard the medication and prepare the correct dose without documentation, as no harm occurred.",
+        "Inform the patient of the mistake immediately to maintain total transparency.",
+        "Report the error through the institution's safety reporting system as a 'near miss' to improve system safety."
+      ],
+      "rationale": "==Even 'near misses' should be reported to identify system issues and prevent future errors.== This is part of a culture of safety.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "harder-pharm-exam-1-q17",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A medication is ordered to be given at 0900. Per facility policy, the acceptable time window for administration is:",
+      "options": [
+        "Strictly at 0900 with no deviation permitted.",
+        "Whenever the patient requests the medication. (a lower-priority consideration that does not address the client's immediate needs)",
+        "Within a standard window defined by facility policy (e.g., 30-60 minutes before or after).",
+        "Any time during the nurse's 12-hour shift as long as it is given."
+      ],
+      "rationale": "==While many facilities use a 30-60 minute window, the specific acceptable time window is determined by individual facility policy.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "harder-pharm-exam-1-q18",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "The nurse is preparing to administer digoxin 0.125 mg PO. Available tablets are 0.25 mg. Using the rights of medication administration, what should the nurse do?",
+      "options": [
+        "Administer two 0.25 mg tablets to ensure adequate loading dose.",
+        "Administer the full 0.25 mg tablet as the therapeutic index allows for rounding up.",
+        "Administer half of the 0.25 mg tablet if it is scored and can be split accurately.",
+        "Crush the 0.25 mg tablet and mix it in water, giving the patient half the water."
+      ],
+      "rationale": "The nurse must ensure the RIGHT DOSE. ==If 0.125 mg tablets aren't available and 0.25 mg tablets are scored, splitting is appropriate.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "harder-pharm-exam-1-q19",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A nurse is educating a patient with low health literacy about their new medications. Which teaching strategy is most effective?",
+      "options": [
+        "Explaining the pharmacology using precise medical terminology to ensure accuracy.",
+        "Providing comprehensive drug inserts and highlighting the adverse effects section.",
+        "Directing the patient to a reputable medical website for self-study.",
+        "Using the 'Teach-Back' method where the patient explains the instructions in their own words."
+      ],
+      "rationale": "==The teach-back method (having patients repeat information in their own words) verifies understanding.== Simple language and visual aids are essential for patients with low health literacy.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "harder-pharm-exam-1-q20",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "Computerized Prescriber Order Entry (CPOE) systems primarily help prevent medication errors by:",
+      "options": [
+        "Eliminating errors related to illegible handwriting and providing automatic safety alerts.",
+        "Replacing the nurse's responsibility to verify the 'Five Rights' of administration.",
+        "Preventing the administration of medications at the wrong time of day.",
+        "Automatically calculating the correct dose based on the patient's weight without provider input."
+      ],
+      "rationale": "==CPOE reduces errors related to illegible handwriting and can provide alerts for drug interactions, allergies, and dosing issues.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "harder-pharm-exam-1-q21",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient receiving an IV medication suddenly develops hives, difficulty breathing, and hypotension. What is the nurse's priority action?",
+      "options": [
+        "Document the reaction and notify the provider when they next round.",
+        "Administer a STAT dose of diphenhydramine (Benadryl) and monitor for improvement.",
+        "Immediately stop the infusion and call for emergency assistance (Rapid Response/Code).",
+        "Slow the infusion rate to KVO (Keep Vein Open) and assess vital signs."
+      ],
+      "rationale": "These are signs of anaphylaxis. ==The priority is to stop the antigen (drug) and get emergency help immediately.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "harder-pharm-exam-1-q22",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "When administering a high-alert medication such as insulin, which additional safety measure is standard practice?",
+      "options": [
+        "Verifying the dose with the patient's family member.",
+        "Documenting the administration in the chart before giving the drug.",
+        "Performing an independent double-check with a second licensed nurse.",
+        "Administering the drug only when a physician is present at the bedside."
+      ],
+      "rationale": "==High-alert medications like insulin should have independent double-checks to prevent errors that could cause significant patient harm.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "harder-pharm-exam-1-q23",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A nurse notices two medications with similar names on the medication cart: hydrOXYzine and hydrALAzine. This represents which type of medication safety concern?",
+      "options": [
+        "Schedule II controlled substances requiring a count.",
+        "Look-Alike Sound-Alike (LASA) drugs requiring 'Tall Man' lettering.",
+        "Black Box warning drugs requiring specific monitoring.",
+        "High-Alert medications that require a double-check."
+      ],
+      "rationale": "==These are LASA drugs that can easily be confused, requiring extra verification and 'Tall Man' lettering (e.g., hydrOXYzine vs hydrALAzine).==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "harder-pharm-exam-1-q24",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient states, 'I take the little white pill in the morning and the round one at night.' What is the nurse's priority action?",
+      "options": [
+        "Document the patient's compliance with their home regimen.",
+        "Call the pharmacy to verify the color of the pills dispensed.",
+        "Create a color-coded chart based on the pill appearance for the patient.",
+        "Ask the patient to identify the medications by name and purpose, not just appearance."
+      ],
+      "rationale": "==Patients should know medication names, doses, purposes, and timing - not just physical appearance.== Formulations change often.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "harder-pharm-exam-1-q25",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A medication error occurred and reached the patient, causing temporary harm requiring intervention. This should be reported to:",
+      "options": [
+        "The patient's insurance company for reimbursement purposes.",
+        "Only the direct nursing supervisor for disciplinary action.",
+        "The facility's incident reporting system and potentially external bodies like the FDA/ISMP.",
+        "No one, as long as the patient was stabilized and recovered. (a lower-priority consideration that does not address the client's immediate needs)"
+      ],
+      "rationale": "==All errors should be reported through the institutional system.== Serious events causing harm should also be reported to FDA MedWatch/ISMP.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "harder-pharm-exam-1-q26",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient asks why their oral pain medication takes 30-45 minutes to work while IV pain medication works within minutes. The nurse's explanation is based on which pharmacokinetic principle?",
+      "options": [
+        "Oral drugs are metabolized by the kidneys before becoming active, delaying onset.",
+        "Oral drugs must be digested and absorbed into the bloodstream before taking effect, whereas IV drugs enter circulation immediately.",
+        "IV drugs bypass the blood-brain barrier, whereas oral drugs must cross it.",
+        "IV drugs activate receptors in the peripheral nervous system, while oral drugs only work centrally."
+      ],
+      "rationale": "==Oral medications must be absorbed from the GI tract.== IV medications have 100% bioavailability and immediate access to circulation.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "harder-pharm-exam-1-q27",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient with liver cirrhosis is prescribed a medication that is extensively metabolized by P450 enzymes. What is the nurse's priority assessment?",
+      "options": [
+        "Monitoring for signs of drug toxicity due to decreased metabolic clearance.",
+        "Monitoring for therapeutic failure due to rapid drug elimination.",
+        "Assessing for hyperglycemia due to enzyme induction.",
+        "Assessing for renal failure due to increased drug excretion."
+      ],
+      "rationale": "==Liver disease impairs drug metabolism, leading to drug accumulation and toxicity.== The patient requires close monitoring and dose reductions.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "harder-pharm-exam-1-q28",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "Peak and trough levels are ordered for a patient receiving vancomycin. The nurse understands the trough level should be drawn:",
+      "options": [
+        "Immediately prior to administering the next scheduled dose.",
+        "One hour after the peak level has been drawn.",
+        "At the exact midpoint between the two scheduled doses.",
+        "30 minutes after the infusion is completely finished."
+      ],
+      "rationale": "==Trough levels represent the lowest blood concentration and are measured just before the next dose to ensure levels don't drop below therapeutic range.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "harder-pharm-exam-1-q29",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A highly protein-bound drug is administered to a patient with severe malnutrition and low albumin levels. What effect should the nurse anticipate?",
+      "options": [
+        "Delayed onset of action because the drug binds more tightly to the remaining protein.",
+        "No change, as protein binding does not affect drug potency.",
+        "Decreased therapeutic effect because the drug cannot be transported to the tissue.",
+        "Increased risk of toxicity because there is more 'free' (active) drug circulating."
+      ],
+      "rationale": "==With low albumin, less drug binds to protein, resulting in more free (active) drug in circulation, increasing risk of toxicity.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "harder-pharm-exam-1-q30",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient is prescribed a transdermal patch for pain management. Which statement by the patient indicates correct understanding?",
+      "options": [
+        "'I will rotate the application site to a clean, hairless area to prevent skin irritation.'",
+        "'I can cut the patch into smaller pieces if I feel the dose is too strong.'",
+        "'I must remove the patch every time I take a shower to keep it dry.'",
+        "'I should apply a heating pad over the patch to help the medicine soak in faster.'"
+      ],
+      "rationale": "==Rotating application sites prevents skin irritation.== Patches should never be cut (alters dosing) and heat increases absorption to toxic levels.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "harder-pharm-exam-1-q31",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A medication has an onset of 30 minutes, peak of 2 hours, and duration of 6 hours. A patient takes the medication at 0800. When should the nurse assess for maximum therapeutic effect?",
+      "options": [
+        "1200 (Midpoint)",
+        "1400 (Duration)",
+        "1000 (Peak)",
+        "0830 (Onset)"
+      ],
+      "rationale": "==Peak level (maximum therapeutic effect) occurs 2 hours after administration: 0800 + 2 hours = 1000.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "harder-pharm-exam-1-q32",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "An orally disintegrating tablet (ODT) is most appropriate for which patient?",
+      "options": [
+        "A patient who is NPO for surgery in 1 hour.",
+        "A patient who is unconscious and unresponsive.",
+        "A patient with a nasogastric tube requiring continuous feeding.",
+        "A patient with dysphagia (difficulty swallowing) who needs a rapid-acting oral med."
+      ],
+      "rationale": "==ODTs dissolve within 30 seconds without water, making them ideal for patients with swallowing difficulties.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "harder-pharm-exam-1-q33",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A nurse is preparing to administer medication through a nasogastric tube. The medication is available only as an extended-release (ER) tablet. What is the most appropriate action?",
+      "options": [
+        "Request a change in order to a liquid or immediate-release formulation.",
+        "Dissolve the tablet in warm water for 20 minutes before administering.",
+        "Administer the tablet whole if it fits through the tube.",
+        "Crush the tablet into a fine powder and mix with water."
+      ],
+      "rationale": "==Extended-release formulations should NEVER be crushed as this causes dose dumping.== An alternative formulation must be obtained.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "harder-pharm-exam-1-q34",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "When administering an intradermal injection for TB testing, the nurse should:",
+      "options": [
+        "Insert the needle at a 5-15 degree angle, bevel up, to create a bleb under the epidermis.",
+        "Insert the needle at a 45-degree angle into the subcutaneous tissue.",
+        "Use a Z-track method to prevent leakage of the medication.",
+        "Insert the needle at a 90-degree angle deeply into the muscle."
+      ],
+      "rationale": "==Intradermal injections are given at a 10-15 degree angle into the dermis layer of skin with the bevel up, creating a small wheal (bleb).==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "harder-pharm-exam-1-q35",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient is receiving a medication with a narrow therapeutic index. What does this mean for nursing care?",
+      "options": [
+        "There is a very small difference between the effective dose and the toxic dose, requiring strict monitoring.",
+        "The drug is only effective for a narrow range of diseases.",
+        "The drug has a short half-life and must be given frequently.",
+        "The drug is very safe and requires minimal monitoring."
+      ],
+      "rationale": "==A narrow therapeutic index means there's little difference between effective and toxic doses (e.g., Digoxin, Lithium, Phenytoin).==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "harder-pharm-exam-1-q36",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "Two medications are prescribed for a patient, both of which are highly protein-bound. What is the potential consequence?",
+      "options": [
+        "The drugs will compete for binding sites, displacing one another and increasing the level of active (free) drug.",
+        "The drugs will neutralize each other, leading to no therapeutic effect. (a lower-priority consideration that does not address the client's immediate needs)",
+        "The drugs will bind together to form an insoluble complex (precipitate).",
+        "The protein binding will increase, reducing the effectiveness of both drugs."
+      ],
+      "rationale": "==Drugs compete for protein binding sites.== When displaced, more free (active) drug circulates, potentially causing toxicity.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "harder-pharm-exam-1-q37",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient is prescribed a medication that is a substrate of CYP3A4 enzyme. Which statement indicates the patient understands teaching about drug interactions?",
+      "options": [
+        "'I can consume grapefruit as long as it is 2 hours apart from the dose.'",
+        "'Grapefruit juice only affects blood pressure medicines, not this one.'",
+        "'I should drink grapefruit juice to help the medication absorb faster.'",
+        "'I should avoid grapefruit juice as it blocks the enzyme that breaks down this drug, leading to toxicity.'"
+      ],
+      "rationale": "==Grapefruit juice inhibits CYP3A4, preventing drug metabolism and causing elevated drug levels and potential toxicity.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "harder-pharm-exam-1-q38",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "When administering a subcutaneous injection, the nurse selects which needle angle?",
+      "options": [
+        "5-15 degrees",
+        "90 degrees strictly for all patients",
+        "45-90 degrees depending on the amount of subcutaneous tissue",
+        "Z-track method at 90 degrees"
+      ],
+      "rationale": "==Subcutaneous injections are given at 45-90 degrees depending on the amount of adipose tissue (shorter needles/more fat = 90 degrees==; longer needles/thinner patients = 45 degrees).",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "harder-pharm-exam-1-q39",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient receiving IV medication develops infiltration (coolness, swelling). What is the nurse's first action?",
+      "options": [
+        "Slow the infusion rate and monitor for worsening.",
+        "Apply a warm compress to the site to increase absorption.",
+        "Immediately stop the infusion and remove the catheter.",
+        "Inject a steroid antidote into the IV line."
+      ],
+      "rationale": "==The priority is to stop the infusion immediately to prevent further tissue damage from the infiltrated fluid.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "harder-pharm-exam-1-q40",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "The nurse is teaching a patient about a vaginal suppository. Which statement by the patient requires correction?",
+      "options": [
+        "'I should remain lying down for 15-20 minutes after insertion.'",
+        "'I should use the applicator provided to place it high in the vagina.'",
+        "'I can swallow the suppository if I am unable to insert it.'",
+        "'I may want to wear a panty liner to protect my clothing.'"
+      ],
+      "rationale": "==Vaginal suppositories are designed for local effect via vaginal mucosa and cannot be substituted with oral administration.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "harder-pharm-exam-1-q41",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A medication is ordered to be given IM. The nurse has 3 mL of medication to inject. What is the most appropriate action?",
+      "options": [
+        "Inject the full 3 mL into the Ventrogluteal site.",
+        "Inject the full 3 mL into the Deltoid muscle.",
+        "Divide the dose into two separate injections at different sites.",
+        "Change the route to Subcutaneous to accommodate the volume."
+      ],
+      "rationale": "==While large muscles can technically hold 3mL, best practice for patient comfort and absorption is to divide doses >2-3mL or use deep ventrogluteal only== if appropriate. Splitting is the safest answer here.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "harder-pharm-exam-1-q42",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient's medication is available only in an enteric-coated formulation, but the patient has a feeding tube. What is the best course of action?",
+      "options": [
+        "Poke holes in the tablet gel cap and squeeze the liquid out.",
+        "Crush the tablet thoroughly and flush it down the tube.",
+        "Dissolve the tablet in vinegar to break the coating before administration.",
+        "Contact the pharmacist/provider to switch to a liquid or non-coated alternative."
+      ],
+      "rationale": "Enteric-coated medications should never be crushed. ==The provider must be contacted for an appropriate alternative formulation.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "harder-pharm-exam-1-q43",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "What is the primary advantage of using bar code medication administration (BCMA)?",
+      "options": [
+        "It automatically documents the administration before the nurse gives the drug.",
+        "It serves as an automated double-check of the 'Five Rights' at the bedside.",
+        "It prevents adverse drug reactions by analyzing the patient's DNA.",
+        "It allows the nurse to administer medications without checking the MAR."
+      ],
+      "rationale": "==BCMA provides an additional layer of safety by electronically verifying patient identity and medication.==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "harder-pharm-exam-1-q44",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient is prescribed a medication to be given 'sublingual PRN for chest pain.' The patient swallows the tablet. What should the nurse do?",
+      "options": [
+        "Document the administration as effective since the drug is in the body.",
+        "Immediately induce vomiting to retrieve the tablet.",
+        "Administer a second dose immediately under the tongue.",
+        "Monitor the patient for delayed effect, as first-pass metabolism will reduce potency."
+      ],
+      "rationale": "==Swallowing a sublingual medication results in first-pass metabolism, delayed onset, and reduced bioavailability.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "harder-pharm-exam-1-q45",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "The nurse is preparing to administer an ophthalmic medication. Which technique is correct?",
+      "options": [
+        "Touch the tip of the bottle to the eye to ensure the drop goes in.",
+        "Pull down the lower lid to create a sac and apply the drop there.",
+        "Have the patient squeeze their eyes shut tightly immediately after.",
+        "Apply the drop directly onto the cornea to ensure coverage."
+      ],
+      "rationale": "==The proper technique involves having the patient look up, pulling down the lower lid to create a pocket in the conjunctival sac, and instilling== the medication there.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "harder-pharm-exam-1-q46",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A medication is described as having 'high first-pass effect.' What route of administration would bypass this effect?",
+      "options": [
+        "Gastrostomy (G-Tube)",
+        "Sublingual (SL)",
+        "Nasogastric (NG)",
+        "Oral (PO)"
+      ],
+      "rationale": "==Sublingual administration allows direct absorption into systemic circulation, completely bypassing first-pass hepatic metabolism.== Oral/NG/G-tube all go to the liver.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "harder-pharm-exam-1-q47",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "When administering rectal suppositories for systemic effect, the nurse should position the patient:",
+      "options": [
+        "Prone position.",
+        "Supine with legs extended.",
+        "Standing bent over.",
+        "Left Lateral (Sims) position."
+      ],
+      "rationale": "==Left lateral Sims' position aligns the rectum for easier insertion and retention.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "harder-pharm-exam-1-q48",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A nurse is teaching a patient about proper storage of medications. Which statement by the patient indicates correct understanding?",
+      "options": [
+        "'I keep my medications in a cool, dry place away from children.'",
+        "'I leave them in the car so I have them when I travel.'",
+        "'I store my meds in the bathroom medicine cabinet where it's humid.'",
+        "'I keep my pills on the window sill so I remember to take them.'"
+      ],
+      "rationale": "==Medications should be stored in a cool, dry place.== Bathroom humidity and car heat degrade drugs.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "harder-pharm-exam-1-q49",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "The nurse receives an order for 'Morphine sulfate 10 mg IM STAT'. What does 'STAT' indicate?",
+      "options": [
+        "Administer as soon as convenient, within 2 hours.",
+        "Administer immediately, within 15-30 minutes.",
+        "Administer 'As Needed' for severe pain.",
+        "Administer continuously via pump."
+      ],
+      "rationale": "==STAT orders indicate the medication should be given immediately.==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "harder-pharm-exam-1-q50",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient with a BMI of 42 (Obese) requires an IM injection. Which site and needle length is most appropriate?",
+      "options": [
+        "Deltoid with a 1-inch needle.",
+        "Vastus Lateralis with a 5/8-inch needle.",
+        "Ventrogluteal with a 1.5-inch or longer needle.",
+        "Dorsogluteal with a 1-inch needle."
+      ],
+      "rationale": "==For obese patients, the ventrogluteal site with a longer needle (1.5 inch) is preferred to ensure the medication reaches muscle tissue rather than subcutaneous== fat.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "harder-pharm-exam-1-q51",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient receiving morphine sulfate develops a respiratory rate of 8 breaths per minute. What is the nurse's priority action?",
+      "options": [
+        "Increase the IV fluid rate to flush the drug out.",
+        "Administer Naloxone (Narcan) and support the airway.",
+        "Document the finding and re-check in 15 minutes.",
+        "Perform a sternal rub and encourage deep breathing."
+      ],
+      "rationale": "==Respiratory depression with rate <12/min is the most serious adverse effect of opioids and requires immediate intervention with Naloxone.==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "harder-pharm-exam-1-q52",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient on chronic opioid therapy suddenly stops taking their medication and develops sweating, agitation, muscle aches, and diarrhea. The nurse recognizes these as:",
+      "options": [
+        "Signs of psychological addiction.",
+        "Signs of an allergic reaction.",
+        "Signs of opioid toxicity.",
+        "Signs of physical withdrawal (abstinence syndrome)."
+      ],
+      "rationale": "==These are classic withdrawal symptoms occurring when a physically dependent patient abruptly stops opioid therapy.== This is NOT the same as addiction.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "harder-pharm-exam-1-q53",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A nurse is caring for a patient receiving fentanyl. Compared to morphine, what is a key pharmacological characteristic of fentanyl?",
+      "options": [
+        "It is a synthetic opioid estimated to be 50-100 times more potent than morphine with a rapid onset.",
+        "It has a longer half-life than morphine, providing sustained analgesia for up to 12 hours per IV dose.",
+        "It requires conversion by the liver into an active metabolite, resulting in a delayed onset.",
+        "It is primarily a kappa-receptor agonist, which eliminates the risk of respiratory depression."
+      ],
+      "rationale": "==Fentanyl is highly potent (microgram dosing) and lipid-soluble, leading to very rapid onset and high potency compared to morphine.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "harder-pharm-exam-1-q54",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient prescribed morphine states, 'I'm afraid to take this because I don't want to become addicted.' What is the nurse's best response?",
+      "options": [
+        "'Addiction only happens to people with a history of drug abuse.'",
+        "'Addiction is very rare when opioids are used properly for acute pain.'",
+        "'Don't worry, the hospital prevents addiction from happening.'",
+        "'You are right to be worried; let's switch you to Tylenol immediately.'"
+      ],
+      "rationale": "==When used appropriately for legitimate pain, addiction (psychological dependence) is rare.== Physical dependence is different and expected.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "harder-pharm-exam-1-q55",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient receiving morphine reports severe itching but has no rash or wheezing. What is the most likely cause?",
+      "options": [
+        "A sign of renal failure and uremia.",
+        "A common side effect due to histamine release, not a true allergy.",
+        "An anaphylactic reaction requiring Epinephrine.",
+        "A psychological reaction to the medication."
+      ],
+      "rationale": "==Opioid-induced pruritus is commonly caused by histamine release, not true allergy.== True allergy involves hives/airway issues.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "harder-pharm-exam-1-q56",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "When administering an opioid agonist-antagonist (buprenorphine) to a patient dependent on pure agonists (heroin/morphine), what outcome should the nurse anticipate?",
+      "options": [
+        "Immediate precipitation of withdrawal symptoms.",
+        "Deep sedation and respiratory arrest.",
+        "Enhanced pain relief due to synergistic effects.",
+        "No effect, as the drugs cancel each other out."
+      ],
+      "rationale": "==Partial agonists displace pure agonists from mu receptors, instantly stripping the 'high' and causing withdrawal in dependent patients.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "harder-pharm-exam-1-q57",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient receiving IV morphine requires naloxone for severe respiratory depression. After administration, the patient becomes fully alert and reports severe pain. What does the nurse understand?",
+      "options": [
+        "The morphine has been permanently neutralized.",
+        "The Naloxone dose was too high.",
+        "The patient is exaggerating the pain.",
+        "Naloxone reverses ALL opioid effects, including analgesia."
+      ],
+      "rationale": "==Naloxone is a pure antagonist.== It reverses respiratory depression AND pain relief.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "harder-pharm-exam-1-q58",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "Which assessment finding in a patient receiving oxycodone would the nurse report immediately?",
+      "options": [
+        "Pinpoint pupils (Miosis).",
+        "Drowsiness but easily arousable.",
+        "Constipation (last BM 2 days ago).",
+        "Respiratory rate of 8 breaths/minute."
+      ],
+      "rationale": "==Respiratory rate <12/min is the critical safety threshold for opioids.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "harder-pharm-exam-1-q59",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient taking methadone for chronic pain is found unresponsive. What characteristic of methadone contributes to high overdose risk?",
+      "options": [
+        "It has a short duration of action, leading to frequent re-dosing.",
+        "It interacts with all foods causing toxicity.",
+        "It causes immediate respiratory paralysis upon ingestion.",
+        "It has a long, unpredictable half-life that leads to accumulation."
+      ],
+      "rationale": "==Methadone's half-life (24-50+ hours) is longer than its analgesic duration, leading to silent accumulation and overdose.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "harder-pharm-exam-1-q60",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A nurse is educating a patient taking Percocet (Oxycodone/Acetaminophen). What is the critical safety teaching?",
+      "options": [
+        "'Crush the pills if they are too hard to swallow.'",
+        "'Do not take extra Tylenol (Acetaminophen), as this drug already contains it.'",
+        "'Do not drive while taking this medication.'",
+        "'Take this medication on an empty stomach.'"
+      ],
+      "rationale": "==Acetaminophen toxicity is a major risk with combination opioids.== Patients often double-dose unknowingly.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "harder-pharm-exam-1-q61",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "Which nursing intervention has the highest priority when caring for a patient receiving IV fentanyl?",
+      "options": [
+        "Continuous monitoring of respiratory status and oxygenation.",
+        "Assess skin for rash.",
+        "Monitor urine output for retention.",
+        "Monitor bowel sounds for constipation."
+      ],
+      "rationale": "==Respiratory depression is the life-threatening risk.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "harder-pharm-exam-1-q62",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient on long-term morphine therapy requires increasing doses to achieve the same pain relief. This describes:",
+      "options": [
+        "Addiction.",
+        "Pseudo-addiction.",
+        "Tolerance.",
+        "Physical Dependence."
+      ],
+      "rationale": "==Tolerance is the physiologic need for higher doses to maintain effect.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "harder-pharm-exam-1-q63",
+      "type": "sata",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "Prior to administering an opioid analgesic, the nurse assesses which of the following? (Select all that apply)",
+      "options": [
+        "Respiratory Rate",
+        "Blood Glucose",
+        "Pain Intensity (0-10)",
+        "Level of Sedation"
+      ],
+      "rationale": "==Pain (Need), Resp/Sedation (Safety).== Glucose is irrelevant.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "harder-pharm-exam-1-q64",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient prescribed hydrocodone/acetaminophen (Norco) asks if they can drink alcohol. What is the nurse's response?",
+      "options": [
+        "'One drink is okay if you eat food.'",
+        "'Alcohol increases the risk of liver damage and dangerous sedation.'",
+        "'Only avoid alcohol if you feel dizzy.'",
+        "'Alcohol will make the pain medication wear off faster.'"
+      ],
+      "rationale": "==Alcohol enhances CNS depression (opioid) and hepatotoxicity (acetaminophen).==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "harder-pharm-exam-1-q65",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "What is the priority nursing diagnosis for a patient receiving morphine sulfate IV?",
+      "options": [
+        "Risk for Falls",
+        "Risk for Constipation",
+        "Ineffective Breathing Pattern",
+        "Urinary Retention"
+      ],
+      "rationale": "==Respiratory depression is the priority ABC concern.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "harder-pharm-exam-1-q66",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient receiving buprenorphine for opioid use disorder asks why this medication is preferred over other opioids. Which response by the nurse best explains the pharmacological advantage?",
+      "options": [
+        "It acts as a full agonist that provides superior analgesia compared to methadone without causing sedation.",
+        "It rapidly accelerates the metabolism of other opioids, clearing the system of toxins within hours.",
+        "It acts as a partial agonist, creating a respiratory depression 'ceiling' that significantly lowers overdose risk.",
+        "It completely blocks all opioid receptors, ensuring the patient cannot experience any effects from illicit drug use."
+      ],
+      "rationale": "Buprenorphine is a partial mu-opioid agonist. ==Unlike full agonists (morphine/heroin), its effects plateau (ceiling effect), making fatal respiratory depression much less likely even at higher doses.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "harder-pharm-exam-1-q67",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient with chronic cancer pain has been taking morphine around-the-clock. The provider is planning to discontinue the morphine. What instruction should the nurse anticipate?",
+      "options": [
+        "Switch to a full antagonist like Naloxone.",
+        "Replace with Tylenol immediately.",
+        "Stop the drug immediately to prevent addiction.",
+        "Taper the dose gradually over time to prevent withdrawal."
+      ],
+      "rationale": "==Abrupt cessation causes withdrawal.== Tapering allows the receptors to normalize.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "harder-pharm-exam-1-q68",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "Which patient would be at highest risk for opioid-induced respiratory depression?",
+      "options": [
+        "A 30-year-old receiving a PCA pump for 3 days.",
+        "A 70-year-old opioid-naïve patient with sleep apnea.",
+        "A 40-year-old receiving ibuprofen.",
+        "A 25-year-old on chronic methadone maintenance."
+      ],
+      "rationale": "==Risk factors: Elderly, Opioid Naïve, Obstructive Sleep Apnea.==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "harder-pharm-exam-1-q69",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A nurse is teaching a patient about safe opioid storage. Which statement indicates correct understanding?",
+      "options": [
+        "'I hide them in my purse.'",
+        "'I keep them on the kitchen counter so I don't forget.'",
+        "'I lock them in a secure box away from children and visitors.'",
+        "'I share them with my spouse if he has pain.'"
+      ],
+      "rationale": "==Secure storage prevents theft, misuse, and pediatric poisoning.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "harder-pharm-exam-1-q70",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient receiving oxycodone reports constipation. What is the standard management?",
+      "options": [
+        "Increase fiber and fluids; administer a stimulant laxative if needed.",
+        "Tell the patient this will resolve on its own.",
+        "Stop the pain medication immediately.",
+        "Administer an anti-diarrheal medication."
+      ],
+      "rationale": "==Opioid constipation does not resolve with tolerance==; it requires proactive bowel regimen (Senna/Colace).",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "harder-pharm-exam-1-q71",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient with chronic hepatitis B is prescribed acetaminophen. What is the priority concern?",
+      "options": [
+        "Hepatotoxicity.",
+        "Respiratory Depression.",
+        "Renal Failure.",
+        "Gastric Ulcers."
+      ],
+      "rationale": "==The liver metabolizes acetaminophen.== Hepatitis + Acetaminophen = High risk of necrosis.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "harder-pharm-exam-1-q72",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "What is the specific antidote for Acetaminophen overdose?",
+      "options": [
+        "Flumazenil (Romazicon)",
+        "Acetylcysteine (Mucomyst)",
+        "Naloxone (Narcan)",
+        "Vitamin K"
+      ],
+      "rationale": "==Acetylcysteine replenishes glutathione, preventing liver damage.==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "harder-pharm-exam-1-q73",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient taking Ibuprofen 800mg TID reports black, tarry stools. What does this indicate?",
+      "options": [
+        "Normal side effect of iron supplements.",
+        "Constipation.",
+        "Liver failure.",
+        "Gastrointestinal Bleeding (Melena)."
+      ],
+      "rationale": "NSAIDs cause ulcers. ==Black tarry stool is digested blood from the upper GI tract.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "harder-pharm-exam-1-q74",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "Which assessment finding contraindicates the use of Ibuprofen?",
+      "options": [
+        "Joint pain.",
+        "History of Asthma/Nasal Polyps and Aspirin allergy.",
+        "Blood pressure of 120/80.",
+        "Mild headache."
+      ],
+      "rationale": "==Aspirin allergy often cross-reacts with NSAIDs, potentially causing bronchospasm (Asthma).==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "harder-pharm-exam-1-q75",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "Why is Celecoxib (Celebrex) sometimes preferred over Ibuprofen?",
+      "options": [
+        "It is stronger.",
+        "It is a COX-2 inhibitor, sparing the stomach lining.",
+        "It is cheaper.",
+        "It prevents heart attacks."
+      ],
+      "rationale": "==COX-2 inhibitors reduce inflammation without blocking the COX-1 enzyme that protects the stomach.==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "harder-pharm-exam-1-q76",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient asks if they can take Ibuprofen and Aspirin together. What is the nurse's response?",
+      "options": [
+        "'Aspirin is for heart, Ibuprofen is for pain, so it's fine.'",
+        "'No, taking both increases the risk of bleeding significantly.'",
+        "'Only if you take them with food.'",
+        "'Yes, they work better together.'"
+      ],
+      "rationale": "==Combining NSAIDs increases GI bleed risk and aspirin prevents ibuprofen from working properly.==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "harder-pharm-exam-1-q77",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "Which patient is at highest risk for NSAID-related renal impairment?",
+      "options": [
+        "A 40-year-old with migraines.",
+        "A 75-year-old with dehydration and heart failure.",
+        "A 30-year-old taking Tylenol.",
+        "A 20-year-old athlete."
+      ],
+      "rationale": "==NSAIDs reduce renal blood flow.== Elderly/dehydrated patients rely on that flow.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "harder-pharm-exam-1-q78",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "Which lab values should be monitored in long-term NSAID therapy?",
+      "options": [
+        "ALT and AST (Liver Function).",
+        "TSH (Thyroid).",
+        "Creatinine and BUN (Kidney Function).",
+        "Troponin."
+      ],
+      "rationale": "==Nephrotoxicity is a major long-term risk.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "harder-pharm-exam-1-q79",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient asks for a medication to 'stop' a migraine that has already started. The nurse expects an order for:",
+      "options": [
+        "Amitriptyline (TCA)",
+        "Topiramate",
+        "Sumatriptan (Imitrex)",
+        "Propranolol (Beta Blocker)"
+      ],
+      "rationale": "==Triptans are abortive therapy.== The others are preventative.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "harder-pharm-exam-1-q80",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "Prior to administering Sumatriptan, the nurse assesses for history of:",
+      "options": [
+        "Coronary Artery Disease / Angina.",
+        "Diabetes.",
+        "Asthma.",
+        "Peptic Ulcer Disease."
+      ],
+      "rationale": "Sumatriptan constricts blood vessels. ==Contraindicated in ischemic heart disease.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "harder-pharm-exam-1-q81",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient taking Sumatriptan reports 'chest heaviness'. What is the nurse's action?",
+      "options": [
+        "Ignore it, it's normal.",
+        "Assess for cardiac ischemia/MI; stop the drug.",
+        "Give another dose.",
+        "Teach relaxation techniques."
+      ],
+      "rationale": "==Chest symptoms can mimic or be angina.== Must rule out MI.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "harder-pharm-exam-1-q82",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "Does Acetaminophen reduce inflammation?",
+      "options": [
+        "Yes, but only in high doses.",
+        "Yes, effectively.",
+        "No, it is analgesic/antipyretic only.",
+        "Yes, it is an NSAID."
+      ],
+      "rationale": "==Acetaminophen works centrally on pain/fever but has negligible peripheral anti-inflammatory effect.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "harder-pharm-exam-1-q83",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "What is the maximum safe daily dose of Acetaminophen for a healthy adult?",
+      "options": [
+        "2000 mg",
+        "3000 mg",
+        "8000 mg",
+        "5000 mg"
+      ],
+      "rationale": "==Guidelines lowered to 3000mg to prevent liver injury.==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "harder-pharm-exam-1-q84",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "What is the unique property of Aspirin compared to other NSAIDs?",
+      "options": [
+        "It does not cause ulcers.",
+        "It causes irreversible platelet inhibition (blood thinning) for the life of the platelet.",
+        "It is reversible.",
+        "It is safe for children with viruses. (a lower-priority consideration that does not address the client's immediate needs)"
+      ],
+      "rationale": "==Aspirin permanently binds COX-1 on platelets.== Other NSAIDs simply block it temporarily.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "harder-pharm-exam-1-q85",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient is prescribed Propranolol for migraine prevention. Teaching includes:",
+      "options": [
+        "'Stop taking if you feel dizzy.'",
+        "'This will stop a headache immediately.'",
+        "'Take this daily to prevent headaches from occurring.'",
+        "'Take this only when you have a headache.'"
+      ],
+      "rationale": "==Preventative meds work by altering the threshold over time==; they don't treat acute pain.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "harder-pharm-exam-1-q86",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient is receiving a Neuromuscular Blocking Drug (NMBD) like Rocuronium. What is the critical safety concept?",
+      "options": [
+        "It treats anxiety.",
+        "It induces deep sleep.",
+        "It paralyzes the muscles but provides NO sedation or pain relief.",
+        "It causes amnesia."
+      ],
+      "rationale": "==NMBDs affect muscles only.== The patient is fully awake and feels pain unless sedated.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "harder-pharm-exam-1-q87",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "During surgery, a patient develops Malignant Hyperthermia (High fever, rigidity). What is the pathology?",
+      "options": [
+        "A neuroleptic malignant syndrome caused by dopamine blockade in the hypothalamus.",
+        "A hypermetabolic crisis involving massive calcium release from the sarcoplasmic reticulum.",
+        "A serotonin storm caused by interaction between anesthetics and antidepressants.",
+        "An acute anaphylactic reaction to the latex gloves used by the surgeon."
+      ],
+      "rationale": "==Triggered by succinylcholine/volatiles, causing uncontrolled muscle metabolism and heat.==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "harder-pharm-exam-1-q88",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient has a soy/egg allergy. Which anesthetic agent is contraindicated?",
+      "options": [
+        "Propofol (Diprivan)",
+        "Midazolam",
+        "Fentanyl",
+        "Lidocaine"
+      ],
+      "rationale": "==Propofol is an emulsion containing egg lecithin and soybean oil.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "harder-pharm-exam-1-q89",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "What is the primary effect of Midazolam (Versed)?",
+      "options": [
+        "Sedation and Amnesia (forgetfulness).",
+        "Muscle paralysis.",
+        "Anti-nausea.",
+        "Pain relief."
+      ],
+      "rationale": "==Benzodiazepines provide anxiety relief and anterograde amnesia.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "harder-pharm-exam-1-q90",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient is ready for discharge after conscious sedation when:",
+      "options": [
+        "They can walk. (a lower-priority consideration that does not address the client's immediate needs)",
+        "They are awake and their gag/swallow reflex has returned.",
+        "They remember the procedure.",
+        "They have urinated. (a lower-priority consideration that does not address the client's immediate needs)"
+      ],
+      "rationale": "==Must be able to protect own airway before discharge.==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "harder-pharm-exam-1-q91",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "Why is Epinephrine added to Lidocaine for local anesthesia?",
+      "options": [
+        "To prevent infection.",
+        "To cause vasoconstriction, prolonging the anesthesia and reducing bleeding.",
+        "To prevent pain.",
+        "To sedate the patient."
+      ],
+      "rationale": "==Epi clamps blood vessels, keeping lidocaine local.==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "harder-pharm-exam-1-q92",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A side effect of spinal anesthesia is hypotension. Why?",
+      "options": [
+        "Too much fluid.",
+        "Blood loss.",
+        "Allergic reaction.",
+        "Sympathetic blockade causing vasodilation."
+      ],
+      "rationale": "==The anesthetic blocks the nerves that keep blood vessels tight, causing pooling.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "harder-pharm-exam-1-q93",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "General Anesthesia implies:",
+      "options": [
+        "Sedation where the patient can still talk.",
+        "Numbing of a specific limb.",
+        "Complete loss of consciousness and loss of body reflexes (requires ventilation).",
+        "The patient is awake but numb. (a lower-priority consideration that does not address the client's immediate needs)"
+      ],
+      "rationale": "==General anesthesia requires airway management.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "harder-pharm-exam-1-q94",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "Systemic Lidocaine toxicity affects which systems?",
+      "options": [
+        "Liver and Kidneys.",
+        "Stomach and Intestines.",
+        "CNS (Seizures) and Cardiovascular (Arrhythmias).",
+        "Skin and Hair."
+      ],
+      "rationale": "==Sodium channel blockers affect excitable tissues (Brain/Heart).==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "harder-pharm-exam-1-q95",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "Monitored Anesthesia Care (MAC) differs from General because:",
+      "options": [
+        "Patients are paralyzed.",
+        "Patients remain responsive and breathe on their own.",
+        "Patients feel everything.",
+        "Patients are intubated."
+      ],
+      "rationale": "==MAC preserves airway reflexes.==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "harder-pharm-exam-1-q96",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "How does Baclofen work for spasticity?",
+      "options": [
+        "By reducing calcium.",
+        "Centrally in the CNS (GABA agonist).",
+        "Directly on the muscle.",
+        "By blocking nerve endings."
+      ],
+      "rationale": "==Baclofen suppresses hyperactive reflexes in the spinal cord.==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "harder-pharm-exam-1-q97",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "What is the danger of stopping Baclofen abruptly?",
+      "options": [
+        "Rash.",
+        "Sleepiness.",
+        "Seizures and Hallucinations (Withdrawal).",
+        "Diarrhea."
+      ],
+      "rationale": "==Intrathecal or oral withdrawal can be life-threatening.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "harder-pharm-exam-1-q98",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "Dantrolene is the only muscle relaxant used to treat malignant hyperthermia. Which mechanism explains its unique effectiveness?",
+      "options": [
+        "It acts centrally in the brainstem and spinal cord to inhibit polysynaptic reflexes, reducing muscle tone.",
+        "It enhances the inhibitory effects of gamma-aminobutyric acid (GABA) in the limbic system.",
+        "It acts directly on skeletal muscle fibers to inhibit the release of calcium from the sarcoplasmic reticulum.",
+        "It competitively binds to nicotinic acetylcholine receptors at the neuromuscular junction to block depolarization."
+      ],
+      "rationale": "==Unlike other relaxants that work on nerves (NMBDs) or the spine (Baclofen), Dantrolene goes straight to the muscle cell's calcium storage.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "harder-pharm-exam-1-q99",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "Dantrolene carries a Black Box warning for:",
+      "options": [
+        "Cardiac Arrest.",
+        "Respiratory Depression.",
+        "Hepatotoxicity.",
+        "Renal Failure."
+      ],
+      "rationale": "==Liver enzymes must be monitored.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "harder-pharm-exam-1-q100",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient taking Cyclobenzaprine (Flexeril) should be taught:",
+      "options": [
+        "Stop immediately if you feel better.",
+        "Avoid alcohol and driving due to sedation.",
+        "Take on an empty stomach.",
+        "It will cure the muscle injury."
+      ],
+      "rationale": "==Significant CNS depression and fall risk.==",
+      "source": "author-original",
+      "correctIndex": 1
+    }
+  ]
+}

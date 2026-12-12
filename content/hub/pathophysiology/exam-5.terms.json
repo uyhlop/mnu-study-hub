@@ -1,0 +1,2497 @@
+{
+ "schema": "mnu-hub/terms@1",
+ "id": "pathophysiology/exam-5",
+ "class": "Pathophysiology",
+ "classSlug": "pathophysiology",
+ "examTitle": "Exam 5",
+ "examSlug": "exam-5",
+ "title": "Pathophysiology Exam 5 terms",
+ "status": "not-updated",
+ "disclaimer": "Built from this course's class materials. These questions have not been updated against current course objectives.",
+ "sources": [
+  "pens/Pathophysiology/patho EX-5 key terms",
+  "pens/Pathophysiology/patho ex-5 quiz",
+  "pens/Pathophysiology/patho exam 5 clinical models"
+ ],
+ "flashcards": [
+  {
+   "id": "PATHO-EXAM-5-FC-001",
+   "front": "Insulin",
+   "back": "A hormone produced by pancreatic beta cells that lowers blood glucose by facilitating cellular glucose uptake and storage.",
+   "hint": "<b>Clinical Tie-in:</b> This hormone is deficient in **Type 1 DM** and ineffective in **Type 2 DM**. <b>Differentiate from:</b> **Glucagon**, which <i>raises</i> blood sugar.",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "db1"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-002",
+   "front": "Glucagon",
+   "back": "A hormone produced by pancreatic alpha cells that raises blood glucose by promoting glycogen breakdown and glucose production in the liver.",
+   "hint": "<b>Clinical Tie-in:</b> This hormone's action is opposite to insulin. Unopposed action contributes to **DKA**. <b>Differentiate from:</b> **Insulin**, which <i>lowers</i> blood sugar.",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "db2"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-003",
+   "front": "Alpha Cells",
+   "back": "Pancreatic cells located in the islets of Langerhans that produce and secrete glucagon to raise blood glucose levels.",
+   "hint": "<b>Clinical Tie-in:</b> These cells work opposite to **Beta Cells**. They release glucagon when glucose is low. **Differentiate from: Beta Cells** which secrete insulin.",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "db3"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-004",
+   "front": "Beta Cells",
+   "back": "Pancreatic cells in the islets of Langerhans that produce and secrete insulin to lower blood glucose levels.",
+   "hint": "<b>Clinical Tie-in:</b> These are destroyed in **Type 1 DM** and dysfunctional in **Type 2 DM**.",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "db4"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-005",
+   "front": "Delta Cells",
+   "back": "Pancreatic cells in the islets of Langerhans that produce somatostatin, which inhibits both insulin and glucagon secretion.",
+   "hint": "<b>Clinical Tie-in:</b> These cells help regulate the balance between alpha and beta cells. They essentially act as the 'off switch' for both primary hormones.",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "db5"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-006",
+   "front": "Endocrine Pancreas",
+   "back": "The portion of the pancreas containing the islets of Langerhans that secretes hormones directly into the bloodstream.",
+   "hint": "<b>Med Term:</b> `Endo-` (within) + `-crine` (to secrete). <b>Clinical Tie-in:</b> Dysfunction here causes **Diabetes Mellitus**. <b>Differentiate from:</b> **Exocrine Pancreas**, which secretes digestive enzymes into ducts.",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "db6"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-007",
+   "front": "Exocrine Pancreas",
+   "back": "The portion of the pancreas that produces digestive enzymes and bicarbonate, secreted through ducts into the small intestine.",
+   "hint": "<b>Med Term:</b> `Exo-` (outside) + `-crine` (to secrete). <b>Differentiate from:</b> **Endocrine Pancreas**, which secretes hormones for blood sugar.",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "db7"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-008",
+   "front": "Type 1 Diabetes Mellitus (T1DM)",
+   "back": "A chronic metabolic disorder characterized by absolute insulin deficiency.",
+   "hint": "<b>Clinical Tie-in:</b> Requires exogenous **Insulin**. Most prone to **Diabetic Ketoacidosis (DKA)**. <b>Differentiate from:</b> **Type 2 DM**, which is about <i>insulin resistance</i> (a relative deficiency).",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "db8"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-009",
+   "front": "Type 2 Diabetes Mellitus (T2DM)",
+   "back": "A chronic metabolic disorder characterized by insulin resistance and relative insulin deficiency, often associated with obesity.",
+   "hint": "<b>Clinical Tie-in:</b> Most prone to **Hyperglycemic Hyperosmolar Nonketotic Syndrome (HHNK)**. <b>Differentiate from:</b> **Type 1 DM**, which is about <i>beta cell destruction</i> (an absolute deficiency).",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "db9"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-010",
+   "front": "Gestational Diabetes Mellitus (GDM)",
+   "back": "Glucose intolerance that develops or is first recognized during pregnancy, typically in the second or third trimester.",
+   "hint": "<b>Clinical Tie-in:</b> Caused by placental hormones that induce **Insulin Resistance**. **Differentiate from: Type 1/2 DM** by the onset (during pregnancy) and potential resolution after birth.",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "db10"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-011",
+   "front": "Insulin Resistance",
+   "back": "A condition in which cells fail to respond normally to insulin, requiring higher insulin levels to achieve glucose uptake.",
+   "hint": "<b>Clinical Tie-in:</b> This is the primary defect in **Type 2 DM** and **Metabolic Syndrome**.",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "db11"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-012",
+   "front": "Hyperinsulinemia",
+   "back": "Abnormally high levels of insulin in the blood.",
+   "hint": "<b>Med Term:</b> `Hyper-` (high) + `insulin` + `-emia` (in the blood). <b>Clinical Tie-in:</b> This is the compensatory phase in early **Type 2 DM** as the **Beta Cells** try to overcome **Insulin Resistance**.",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "db12"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-013",
+   "front": "Metabolic Syndrome",
+   "back": "A cluster of conditions including insulin resistance, hypertension, dyslipidemia, and central obesity that increase cardiovascular disease risk.",
+   "hint": "<b>Clinical Tie-in:</b> This precursor syndrome often leads to **Type 2 DM**. Its components accelerate **Macrovascular Diseases**.",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "db13"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-014",
+   "front": "Polydipsia",
+   "back": "Excessive thirst and fluid intake.",
+   "hint": "<b>Med Term:</b> `Poly-` (many) + `-dipsia` (thirst). <b>Clinical Tie-in:</b> One of the classic '3 Ps' symptoms of **Hyperglycemia**; it results from dehydration caused by **Polyuria**.",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "db14"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-015",
+   "front": "Polyphagia",
+   "back": "Excessive hunger and food intake despite adequate caloric consumption.",
+   "hint": "<b>Med Term:</b> `Poly-` (many) + `-phagia` (to eat). <b>Clinical Tie-in:</b> One of the classic '3 Ps' symptoms of **Hyperglycemia**; it results from cellular starvation because glucose cannot enter the cells.",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "db15"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-016",
+   "front": "Polyuria",
+   "back": "Excessive production and passage of urine.",
+   "hint": "<b>Med Term:</b> `Poly-` (many) + `-uria` (urine). <b>Clinical Tie-in:</b> One of the classic '3 Ps' symptoms of **Hyperglycemia**; it is directly caused by **Osmotic Diuresis**.",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "db16"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-017",
+   "front": "Glycosylated Hemoglobin (HbA1c)",
+   "back": "A form of hemoglobin bound to glucose, reflecting average blood glucose levels over the previous 2-3 months.",
+   "hint": "<b>Clinical Tie-in:</b> This is the gold standard diagnostic test. <b>Differentiate from:</b> A fasting glucose, which is only a snapshot of glucose <i>right now</i>.",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "db17"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-018",
+   "front": "Glucose",
+   "back": "A simple sugar that serves as the primary energy source for cells.",
+   "hint": "<b>Clinical Tie-in:</b> This substance is pathologically high in **Hyperglycemia** and pathologically low in **Hypoglycemia**.",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "db18"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-019",
+   "front": "Glycemic Agents",
+   "back": "Medications used to lower blood glucose levels in the management of diabetes mellitus.",
+   "hint": "<b>Clinical Tie-in:</b> These are the non-insulin pharmaceutical treatments often used for **Type 2 DM**.",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "db19"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-020",
+   "front": "Insulin Pump",
+   "back": "A device worn externally that continuously delivers rapid-acting insulin through a catheter inserted under the skin.",
+   "hint": "<b>Clinical Tie-in:</b> A treatment device for intensive insulin management, often used for **Type 1 DM**.",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "db20"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-021",
+   "front": "Islets of Langerhans",
+   "back": "Clusters of endocrine cells in the pancreas containing alpha, beta, delta, and PP cells that regulate blood glucose.",
+   "hint": "<b>Clinical Tie-in:</b> This is the 'command center' for glucose regulation and the site of pathology in **Diabetes Mellitus**. Also called **Pancreatic Islets**.",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "db21"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-022",
+   "front": "Pancreatic Islets",
+   "back": "Clusters of endocrine cells in the pancreas containing alpha, beta, delta, and PP cells that regulate blood glucose.",
+   "hint": "<b>Clinical Tie-in:</b> This is the 'command center' for glucose regulation and the site of pathology in **Diabetes Mellitus**.",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "db22"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-023",
+   "front": "Pancreatic Polypeptide Cells (PP Cells)",
+   "back": "Cells in the pancreatic islets that secrete pancreatic polypeptide, which regulates digestive enzyme secretion.",
+   "hint": "<b>Clinical Tie-in:</b> This is the fourth cell type in the **Islets of Langerhans**; related to the **Exocrine Pancreas** function.",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "db23"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-024",
+   "front": "Gastrin",
+   "back": "A hormone secreted by G cells in the stomach that stimulates gastric acid secretion.",
+   "hint": "<b>Clinical Tie-in:</b> Not directly related to core DM pathophysiology; primarily aids in digestion.",
+   "topic": "diabetes_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "db24"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-025",
+   "front": "Acidosis",
+   "back": "A pathological condition in which body fluids contain too much acid, resulting in a blood pH below 7.35.",
+   "hint": "<b>Med Term:</b> `Acid-` (acid) + `-osis` (condition). <b>Clinical Tie-in:</b> This is the life-threatening result of **Diabetic Ketoacidosis (DKA)**.",
+   "topic": "diabetes_complications",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "dc1"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-026",
+   "front": "Adrenergic Symptoms",
+   "back": "Symptoms caused by the release of epinephrine and norepinephrine, including sweating, trembling, anxiety, and palpitations.",
+   "hint": "<b>Med Term:</b> `Adren-` (adrenal gland) + `-ergic` (activated by). <b>Clinical Tie-in:</b> These are the <i>early warning signs</i> of **Hypoglycemia**. <b>Differentiate from:</b> **Neuroglycopenia**, which is the <i>brain failure</i> that follows.",
+   "topic": "diabetes_complications",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "dc2"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-027",
+   "front": "Aldose Reductase",
+   "back": "An enzyme that converts excess intracellular glucose to **Sorbitol** in cells, contributing to cellular damage.",
+   "hint": "<b>Clinical Tie-in:</b> Key player in **Microvascular Complications**. It creates **Sorbitol**, which causes osmotic damage to nerves (**Neuropathy**) and eyes (**Retinopathy**).",
+   "topic": "diabetes_complications",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "dc3"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-028",
+   "front": "Diabetic Ketoacidosis (DKA)",
+   "back": "A life-threatening acute complication characterized by severe hyperglycemia, ketone production, and metabolic acidosis.",
+   "hint": "<b>Clinical Tie-in:</b> Medical emergency more common in **Type 1 DM**. Triad: Hyperglycemia, Ketones, and Acidosis. <b>Differentiate from:</b> **HHNK**, which has <i>no ketones or acidosis</i>.",
+   "topic": "diabetes_complications",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "dc4"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-029",
+   "front": "Free Radicals",
+   "back": "Unstable molecules with unpaired electrons that can damage cells, proteins, and DNA through oxidative stress.",
+   "hint": "<b>Clinical Tie-in:</b> Chronic **Hyperglycemia** increases these, accelerating both **Microvascular** and **Macrovascular Diseases**.",
+   "topic": "diabetes_complications",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "dc5"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-030",
+   "front": "Glycosylation",
+   "back": "The process by which glucose molecules attach to proteins or lipids without enzymatic control, damaging tissues when excessive.",
+   "hint": "<b>Clinical Tie-in:</b> This abnormal process (glucose sticking to proteins) causes many long-term diabetic complications, including stiffening of vessel walls and tissue damage.",
+   "topic": "diabetes_complications",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "dc6"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-031",
+   "front": "Hyperglycemia",
+   "back": "Abnormally high blood glucose levels.",
+   "hint": "<b>Clinical Tie-in:</b> The hallmark finding in all types of **Diabetes Mellitus**. **Differentiate from: Hypoglycemia** (abnormally low).",
+   "topic": "diabetes_complications",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "dc7"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-032",
+   "front": "Hyperglycemic Hyperosmolar Nonketotic Syndrome (HHNK)",
+   "back": "A life-threatening condition characterized by severe hyperglycemia, hyperosmolarity, and dehydration without significant ketoacidosis.",
+   "hint": "<b>Clinical Tie-in:</b> Medical emergency more common in **Type 2 DM**. <b>Differentiate from:</b> **DKA**, which has <i>ketones and acidosis</i>.",
+   "topic": "diabetes_complications",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "dc8"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-033",
+   "front": "Hyperketonemia",
+   "back": "Elevated levels of ketone bodies in the blood, resulting from excessive fat breakdown for energy.",
+   "hint": "<b>Med Term:</b> `Hyper-` (high) + `ketone` + `-emia` (in the blood). <b>Clinical Tie-in:</b> This is what <i>causes</i> the metabolic **Acidosis** in **DKA**.",
+   "topic": "diabetes_complications",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "dc9"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-034",
+   "front": "Hypoglycemia",
+   "back": "Abnormally low blood glucose levels, typically below 70 mg/dL, causing symptoms like shakiness, confusion, and sweating.",
+   "hint": "<b>Clinical Tie-in:</b> Common, life-threatening complication of diabetes <i>treatment</i>. Symptoms progress from **Adrenergic** to **Neuroglycopenia**.",
+   "topic": "diabetes_complications",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "dc10"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-035",
+   "front": "Intermittent Claudication",
+   "back": "Leg pain or cramping that occurs during exercise and is relieved by rest, caused by inadequate blood flow.",
+   "hint": "<b>Clinical Tie-in:</b> This is a key symptom of **Macrovascular Disease** (Peripheral Arterial Disease) in diabetic patients. <b>Differentiate from:</b> **Neuropathy**, which is chronic nerve pain, not related to exercise.",
+   "topic": "diabetes_complications",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "dc11"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-036",
+   "front": "Ketoacidosis",
+   "back": "A metabolic state characterized by high levels of ketone bodies in the blood, leading to acidosis.",
+   "hint": "<b>Clinical Tie-in:</b> This is the process central to **Diabetic Ketoacidosis (DKA)**, caused by severe insulin deficiency leading to unrestrained fat breakdown.",
+   "topic": "diabetes_complications",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "dc12"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-037",
+   "front": "Kussmaul Respirations",
+   "back": "Deep, rapid breathing pattern that occurs as the body attempts to eliminate excess acid through carbon dioxide expiration.",
+   "hint": "<b>Clinical Tie-in:</b> This is the **compensatory mechanism** for metabolic **Acidosis** in **DKA**. The body is trying to 'blow off' acid (CO2) to raise the pH.",
+   "topic": "diabetes_complications",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "dc13"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-038",
+   "front": "Macrovascular Diseases",
+   "back": "Diseases affecting large blood vessels, including coronary artery disease, stroke, and peripheral vascular disease.",
+   "hint": "<b>Med Term:</b> `Macro-` (large) + `vascular` (vessel). <b>Clinical Tie-in:</b> Accelerated by **Hyperglycemia** and **Metabolic Syndrome**. <b>Differentiate from:</b> **Microvascular Complications**.",
+   "topic": "diabetes_complications",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "dc14"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-039",
+   "front": "Microvascular Complications",
+   "back": "Damage to small blood vessels leading to retinopathy (eyes), nephropathy (kidneys), and neuropathy (nerves).",
+   "hint": "<b>Med Term:</b> `Micro-` (small) + `vascular` (vessel). <b>Clinical Tie-in:</b> Caused by chronic **Hyperglycemia** activating **Aldose Reductase** and **Glycosylation**. <b>Differentiate from:</b> **Macrovascular Diseases**.",
+   "topic": "diabetes_complications",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "dc15"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-040",
+   "front": "Nephropathy",
+   "back": "Kidney damage or disease, often manifesting as proteinuria and declining kidney function.",
+   "hint": "<b>Med Term:</b> `Nephro-` (kidney) + `-pathy` (disease). <b>Clinical Tie-in:</b> This is the kidney-specific **Microvascular Complication**.",
+   "topic": "diabetes_complications",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "dc16"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-041",
+   "front": "Neuroglycopenia",
+   "back": "Brain dysfunction resulting from inadequate glucose delivery to the brain, causing confusion, seizures, or loss of consciousness.",
+   "hint": "<b>Med Term:</b> `Neuro-` (brain) + `glyco-` (sugar) + `-penia` (lacking). <b>Clinical Tie-in:</b> This is the <i>severe</i> stage of **Hypoglycemia**. <b>Differentiate from:</b> **Adrenergic Symptoms**, which are the <i>early</i> warning signs.",
+   "topic": "diabetes_complications",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "dc17"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-042",
+   "front": "Neuropathy",
+   "back": "Nerve damage causing pain, numbness, tingling, or loss of sensation, commonly in the extremities.",
+   "hint": "<b>Med Term:</b> `Neuro-` (nerve) + `-pathy` (disease). <b>Clinical Tie-in:</b> This is the nerve-specific **Microvascular Complication**.",
+   "topic": "diabetes_complications",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "dc18"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-043",
+   "front": "Nocturia",
+   "back": "Excessive urination during the night, disrupting sleep.",
+   "hint": "<b>Med Term:</b> `Noct-` (night) + `-uria` (urine). <b>Clinical Tie-in:</b> A classic symptom of uncontrolled **Hyperglycemia** caused by **Osmotic Diuresis**.",
+   "topic": "diabetes_complications",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "dc19"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-044",
+   "front": "Osmotic Diuresis",
+   "back": "Increased urine production caused by excess glucose in the kidney tubules drawing water into the urine.",
+   "hint": "<b>Clinical Tie-in:</b> This is the underlying <i>mechanism</i> that causes **Polyuria** and **Nocturia** in uncontrolled **Diabetes Mellitus**.",
+   "topic": "diabetes_complications",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "dc20"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-045",
+   "front": "Retinopathy",
+   "back": "Damage to the blood vessels of the retina that can lead to vision loss and blindness.",
+   "hint": "<b>Med Term:</b> `Retino-` (retina) + `-pathy` (disease). <b>Clinical Tie-in:</b> This is the eye-specific **Microvascular Complication**.",
+   "topic": "diabetes_complications",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "dc21"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-046",
+   "front": "Somatostatin",
+   "back": "A hormone produced by **Delta Cells** that inhibits the release of both insulin and glucagon.",
+   "hint": "<b>Clinical Tie-in:</b> This is the 'regulator' hormone. It helps fine-tune the balance of **Insulin** and **Glucagon**.",
+   "topic": "diabetes_complications",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "dc22"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-047",
+   "front": "Somogyi Effect",
+   "back": "Morning **Hyperglycemia** resulting from a rebound response to unrecognized nocturnal **Hypoglycemia**.",
+   "hint": "<b>Clinical Tie-in:</b> A complication of insulin therapy. <b>Differentiate from:</b> **Dawn Phenomenon** (natural hormone rise). Somogyi is rebound from being <i>too low</i> at night.",
+   "topic": "diabetes_complications",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "dc23"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-048",
+   "front": "Sorbitol",
+   "back": "A sugar alcohol produced when **Aldose Reductase** converts glucose, accumulating in cells and causing osmotic damage.",
+   "hint": "<b>Clinical Tie-in:</b> This is the <i>toxic product</i> that causes damage in **Neuropathy** and **Retinopathy**.",
+   "topic": "diabetes_complications",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "dc24"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-049",
+   "front": "Dawn Phenomenon",
+   "back": "Early morning rise in blood glucose levels due to nighttime release of growth hormone and cortisol.",
+   "hint": "<b>Clinical Tie-in:</b> A natural hormonal surge. <b>Differentiate from:</b> **Somogyi Effect**. Dawn is a result of a natural hormone surge, not a rebound from low sugar.",
+   "topic": "diabetes_complications",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "dc25"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-050",
+   "front": "Ventilation",
+   "back": "The mechanical process of moving air in and out of the lungs.",
+   "hint": "<b>Clinical Tie-in:</b> Impaired in **COPD** (obstruction) and **Fibrosis** (restriction). <b>Differentiate from:</b> **Diffusion**, which is the <i>gas exchange</i>, not the movement.",
+   "topic": "ventilation_diffusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vd1"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-051",
+   "front": "Diffusion (Respiratory)",
+   "back": "The passive movement of gases across the alveolar-capillary membrane down concentration gradients.",
+   "hint": "<b>Clinical Tie-in:</b> Impaired in **Emphysema** (lost surface area) and **ARDS** (thickened membrane). <b>Differentiate from:</b> **Ventilation**, which is the <i>mechanical movement</i> of air.",
+   "topic": "ventilation_diffusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vd2"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-052",
+   "front": "Adventitious Breath Sounds",
+   "back": "Abnormal lung sounds heard during auscultation, including crackles, wheezes, and rhonchi.",
+   "hint": "<b>Clinical Tie-in:</b> **Crackles** suggest fluid (**Pneumonia**). **Wheezes** suggest narrowed airways (**Asthma**).",
+   "topic": "ventilation_diffusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vd3"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-053",
+   "front": "Air Trapping",
+   "back": "Retention of air in the lungs during expiration due to airway obstruction or loss of elastic recoil.",
+   "hint": "<b>Clinical Tie-in:</b> Hallmark finding in **Emphysema** (due to lost recoil) and **Asthma**. Leads to **Barrel Chest**.",
+   "topic": "ventilation_diffusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vd4"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-054",
+   "front": "Anoxia",
+   "back": "Complete absence of oxygen in body tissues, more severe than hypoxia.",
+   "hint": "<b>Med Term:</b> `An-` (without) + `oxia` (oxygen). <b>Clinical Tie-in:</b> The extreme, fatal endpoint of **Hypoxia**, causing rapid cellular death.",
+   "topic": "ventilation_diffusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vd5"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-055",
+   "front": "Auscultation",
+   "back": "Listening to internal body sounds using a stethoscope, particularly lung and heart sounds.",
+   "hint": "<b>Clinical Tie-in:</b> The assessment technique used to hear **Adventitious Breath Sounds**.",
+   "topic": "ventilation_diffusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vd6"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-056",
+   "front": "Capillary Refill",
+   "back": "Time for color to return to tissue after blanching pressure is applied; assesses peripheral perfusion.",
+   "hint": "<b>Clinical Tie-in:</b> Delayed refill (>2 sec) suggests poor perfusion as seen in **Shock**.",
+   "topic": "ventilation_diffusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vd7"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-057",
+   "front": "Chemoreceptors",
+   "back": "Sensory receptors that detect changes in blood pH, oxygen, and carbon dioxide levels to regulate breathing.",
+   "hint": "<b>Clinical Tie-in:</b> These are what trigger increased ventilation when **Hypercapnia** (high CO2) or **Hypoxemia** (low O2) is detected.",
+   "topic": "ventilation_diffusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vd8"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-058",
+   "front": "Clubbing",
+   "back": "Bulbous enlargement of the fingertips and loss of the nail angle, indicating chronic hypoxemia.",
+   "hint": "<b>Clinical Tie-in:</b> A <i>chronic</i> physical sign seen in long-term respiratory diseases like **COPD** or **Cystic Fibrosis**.",
+   "topic": "ventilation_diffusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vd9"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-059",
+   "front": "Compliance (Lung)",
+   "back": "The ability of the lungs and thorax to expand in response to changes in pressure; reflects lung distensibility.",
+   "hint": "<b>Clinical Tie-in:</b> Decreased (stiff lungs) in **Fibrosis** and **ARDS**. Increased (floppy lungs) in **Emphysema**.",
+   "topic": "ventilation_diffusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vd10"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-060",
+   "front": "Cyanosis",
+   "back": "Bluish discoloration of skin and mucous membranes due to increased deoxygenated hemoglobin in blood.",
+   "hint": "<b>Clinical Tie-in:</b> A <i>late</i> sign of **Hypoxemia**. **Central Cyanosis** (lips/tongue) is a medical emergency. <b>Differentiate from: Peripheral Cyanosis** (extremities only).",
+   "topic": "ventilation_diffusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vd11"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-061",
+   "front": "Diffusing Capacity",
+   "back": "The ability of gases to cross the alveolar-capillary membrane, measured by carbon monoxide transfer.",
+   "hint": "<b>Clinical Tie-in:</b> This test is <i>decreased</i> in **Emphysema** (less surface area) and **Fibrosis** (thicker membrane).",
+   "topic": "ventilation_diffusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vd12"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-062",
+   "front": "Dyspnea",
+   "back": "Subjective feeling of difficult or labored breathing, often described as shortness of breath.",
+   "hint": "<b>Med Term:</b> `Dys-` (difficult) + `-pnea` (breathing). <b>Clinical Tie-in:</b> The primary symptom in **Heart Failure** and all respiratory disorders. **Orthopnea** is a specific type.",
+   "topic": "ventilation_diffusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vd13"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-063",
+   "front": "Expectorate",
+   "back": "To cough up and spit out material from the respiratory tract.",
+   "hint": "<b>Clinical Tie-in:</b> The action of bringing up **Sputum**. A key action in **Chronic Bronchitis** and **Pneumonia**.",
+   "topic": "ventilation_diffusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vd14"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-064",
+   "front": "Expiration",
+   "back": "The process of breathing out air from the lungs, normally passive but can be active.",
+   "hint": "<b>Clinical Tie-in:</b> This phase becomes <i>active and prolonged</i> in obstructive diseases like **COPD** due to **Air Trapping**.",
+   "topic": "ventilation_diffusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vd15"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-065",
+   "front": "Forced Expiratory Volume in 1 Second (FEV1)",
+   "back": "The volume of air forcefully exhaled in the first second of expiration.",
+   "hint": "<b>Clinical Tie-in:</b> This value is <i>significantly decreased</i> in **COPD** and **Asthma** (obstructive diseases).",
+   "topic": "ventilation_diffusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vd16"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-066",
+   "front": "Forced Vital Capacity (FVC)",
+   "back": "The total volume of air that can be forcefully exhaled after maximal inspiration.",
+   "hint": "<b>Clinical Tie-in:</b> The FEV1/**FVC** ratio distinguishes obstructive (**COPD**) vs. restrictive (**Fibrosis**) disease patterns.",
+   "topic": "ventilation_diffusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vd17"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-067",
+   "front": "Hemoptysis",
+   "back": "Coughing up blood or blood-tinged sputum from the respiratory tract.",
+   "hint": "<b>Med Term:</b> `Hemo-` (blood) + `-ptysis` (spitting). <b>Clinical Tie-in:</b> An alarming symptom seen in **Bronchiectasis**, TB, and **Pulmonary Embolus**.",
+   "topic": "ventilation_diffusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vd18"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-068",
+   "front": "Hypercapnia",
+   "back": "Abnormally elevated levels of carbon dioxide in arterial blood (PaCO2 >45 mmHg).",
+   "hint": "<b>Med Term:</b> `Hyper-` (high) + `-capnia` (carbon dioxide). <b>Clinical Tie-in:</b> This defines **Type II Respiratory Failure**. It's a sign of severe <i>ventilation failure</i>, common in late-stage **COPD**.",
+   "topic": "ventilation_diffusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vd19"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-069",
+   "front": "Hypoxemia",
+   "back": "Abnormally low oxygen levels in arterial blood (PaO2 <80 mmHg or SaO2 <95%).",
+   "hint": "<b>Med Term:</b> `Hypo-` (low) + `ox-` (oxygen) + `-emia` (in the blood). <b>Clinical Tie-in:</b> This defines **Type I Respiratory Failure**. It's the primary problem in **Pneumonia**, **ARDS**, and **Pulmonary Embolus**.",
+   "topic": "ventilation_diffusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vd20"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-070",
+   "front": "Hypoxia",
+   "back": "Inadequate oxygen delivery to tissues, regardless of blood oxygen levels.",
+   "hint": "<b>Med Term:</b> `Hypo-` (low) + `ox-` (oxygen). <b>Clinical Tie-in:</b> The <i>cellular consequence</i> of **Hypoxemia** or **Shock**. **Differentiate from: Hypoxemia** (low O2 in blood), which is a <i>cause</i> of hypoxia.",
+   "topic": "ventilation_diffusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vd21"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-071",
+   "front": "Inspiration",
+   "back": "The active process of drawing air into the lungs through contraction of respiratory muscles.",
+   "hint": "<b>Clinical Tie-in:</b> This phase requires increased work in restrictive diseases (**Fibrosis**) due to low **Compliance**.",
+   "topic": "ventilation_diffusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vd22"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-072",
+   "front": "Mechanical Ventilation",
+   "back": "Use of a machine to assist or replace spontaneous breathing in patients with respiratory failure.",
+   "hint": "<b>Clinical Tie-in:</b> A life-support treatment required for **ARDS** and severe **Status Asthmaticus**.",
+   "topic": "ventilation_diffusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vd23"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-073",
+   "front": "Orthopnea",
+   "back": "Difficulty breathing when lying flat, relieved by sitting or standing upright.",
+   "hint": "<b>Med Term:</b> `Ortho-` (upright) + `-pnea` (breathing). <b>Clinical Tie-in:</b> Classic sign of fluid in the lungs, seen in **Left Heart Failure** and severe **COPD**.",
+   "topic": "ventilation_diffusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vd24"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-074",
+   "front": "Oxygen Saturation (SaO2)",
+   "back": "Percentage of hemoglobin binding sites occupied by oxygen; normal is 95-100%.",
+   "hint": "<b>Clinical Tie-in:</b> Measured by pulse oximetry. An estimate of **PaO2** used to quickly assess **Hypoxemia**.",
+   "topic": "ventilation_diffusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vd25"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-075",
+   "front": "Oxyhemoglobin (HbO2)",
+   "back": "Hemoglobin molecule bound to oxygen, the primary form of oxygen transport in blood.",
+   "hint": "<b>Clinical Tie-in:</b> The oxygen carrier. **Anemia** (low hemoglobin) reduces the delivery capacity of this molecule.",
+   "topic": "ventilation_diffusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vd26"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-076",
+   "front": "PaO2",
+   "back": "Partial pressure of oxygen dissolved in arterial blood; normal is 80-100 mmHg.",
+   "hint": "<b>Clinical Tie-in:</b> The most accurate measure of oxygenation, obtained from an ABG. A value <80 mmHg defines **Hypoxemia**.",
+   "topic": "ventilation_diffusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vd27"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-077",
+   "front": "PaCO2",
+   "back": "Partial pressure of carbon dioxide in arterial blood; normal is 35-45 mmHg.",
+   "hint": "<b>Clinical Tie-in:</b> The most accurate measure of **Ventilation**. A value >45 mmHg defines **Hypercapnia** (seen in **COPD**).",
+   "topic": "ventilation_diffusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vd28"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-078",
+   "front": "Partial Pressure",
+   "back": "The pressure exerted by a single gas in a mixture of gases, driving diffusion.",
+   "hint": "<b>Clinical Tie-in:</b> Gases move from high to low pressure. This principle governs **Diffusion** across the alveolar membrane.",
+   "topic": "ventilation_diffusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vd29"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-079",
+   "front": "Perfusion",
+   "back": "Blood flow delivery to tissues and organs, particularly through capillaries for gas and nutrient exchange.",
+   "hint": "<b>Clinical Tie-in:</b> This is the 'Q' in the **V/Q Ratio**. Impaired in **Pulmonary Embolus** (high V/Q) and **Shock**.",
+   "topic": "ventilation_diffusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vd30"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-080",
+   "front": "Phlegm",
+   "back": "Thick mucus secreted by the respiratory tract, especially during infection or inflammation.",
+   "hint": "<b>Clinical Tie-in:</b> Common term for **Sputum**. Productive cough with phlegm is the definition of **Chronic Bronchitis**.",
+   "topic": "ventilation_diffusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vd31"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-081",
+   "front": "Pleural Effusion",
+   "back": "Abnormal accumulation of fluid in the pleural space between the lung and chest wall.",
+   "hint": "<b>Clinical Tie-in:</b> This fluid compresses the lung, causing **Atelectasis** and is seen in **Heart Failure** or **Pneumonia**.",
+   "topic": "ventilation_diffusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vd32"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-082",
+   "front": "Pleural Friction Rub",
+   "back": "Grating or creaking sound heard on auscultation, caused by inflamed pleural surfaces rubbing together.",
+   "hint": "<b>Clinical Tie-in:</b> Indicates pleurisy. Can be a manifestation of **Pneumonia**.",
+   "topic": "ventilation_diffusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vd33"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-083",
+   "front": "Pneumothorax",
+   "back": "Presence of air in the pleural space causing partial or complete lung collapse.",
+   "hint": "<b>Clinical Tie-in:</b> A medical emergency that impairs **Ventilation** and can cause **Obstructive Shock**.",
+   "topic": "ventilation_diffusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vd34"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-084",
+   "front": "Pulmonary Edema",
+   "back": "Accumulation of fluid in the alveoli and interstitial spaces of the lungs, impairing gas exchange.",
+   "hint": "<b>Clinical Tie-in:</b> Causes severe **Dyspnea** and **Crackles**. <b>Differentiate from: Cardiogenic** (due to **Left Heart Failure**) vs. **Non-cardiogenic** (due to **ARDS**).",
+   "topic": "ventilation_diffusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vd35"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-085",
+   "front": "Pulmonary Embolus (PE)",
+   "back": "Blockage of a pulmonary artery by a blood clot, fat, air, or other material.",
+   "hint": "<b>Clinical Tie-in:</b> A life-threatening **Perfusion** problem. It causes a <i>high V/Q mismatch</i> (ventilation without perfusion).",
+   "topic": "ventilation_diffusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vd36"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-086",
+   "front": "Pulsus Paradoxus",
+   "back": "Abnormal decrease in systolic blood pressure (>10 mmHg) during inspiration.",
+   "hint": "<b>Clinical Tie-in:</b> A key sign of severe airway obstruction, often seen in **Status Asthmaticus**.",
+   "topic": "ventilation_diffusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vd37"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-087",
+   "front": "Pursed Lip Breathing",
+   "back": "Breathing technique where exhalation occurs through partially closed lips to maintain positive airway pressure.",
+   "hint": "<b>Clinical Tie-in:</b> Used by **COPD** patients to prevent airway collapse and **Air Trapping**.",
+   "topic": "ventilation_diffusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vd38"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-088",
+   "front": "Residual Volume (RV)",
+   "back": "Volume of air remaining in the lungs after maximal expiration.",
+   "hint": "<b>Clinical Tie-in:</b> This volume is <i>abnormally increased</i> in obstructive diseases (**COPD**) due to **Air Trapping**.",
+   "topic": "ventilation_diffusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vd39"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-089",
+   "front": "Resistance (Airway)",
+   "back": "Opposition to airflow in the respiratory tract, determined by airway diameter.",
+   "hint": "<b>Clinical Tie-in:</b> This is <i>significantly increased</i> in **Asthma** (bronchoconstriction) and **Chronic Bronchitis** (mucus).",
+   "topic": "ventilation_diffusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vd40"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-090",
+   "front": "Respiration",
+   "back": "The entire process of gas exchange, including ventilation, diffusion, and cellular metabolism.",
+   "hint": "<b>Clinical Tie-in:</b> The broad term encompassing all oxygen/CO2 exchange processes (Ch. 15).",
+   "topic": "ventilation_diffusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vd41"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-091",
+   "front": "Respiratory Failure",
+   "back": "Inability of the respiratory system to maintain adequate gas exchange, resulting in **Hypoxemia** and/or **Hypercapnia**.",
+   "hint": "<b>Differentiate Types:</b> **Type I (Hypoxemic)** = O2 is low (**ARDS**). **Type II (Hypercapnic)** = CO2 is high (**COPD**).",
+   "topic": "ventilation_diffusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vd42"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-092",
+   "front": "Retractions",
+   "back": "Visible pulling in of chest wall tissues during labored breathing, indicating increased respiratory effort.",
+   "hint": "<b>Clinical Tie-in:</b> A sign of severe **Dyspnea** and **Respiratory Distress** (e.g., severe **Asthma** attack).",
+   "topic": "ventilation_diffusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vd43"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-093",
+   "front": "Sepsis",
+   "back": "Life-threatening systemic inflammatory response to infection causing widespread tissue damage and organ dysfunction.",
+   "hint": "<b>Clinical Tie-in:</b> Severe **Pneumonia** can progress to sepsis. Sepsis is the most common cause of **ARDS** and **Septic Shock**.",
+   "topic": "ventilation_diffusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vd44"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-094",
+   "front": "Sputum",
+   "back": "Mucus and other material coughed up from the respiratory tract.",
+   "hint": "<b>Clinical Tie-in:</b> Purulent sputum is seen in **Pneumonia**. Copious, chronic sputum defines **Chronic Bronchitis**.",
+   "topic": "ventilation_diffusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vd45"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-095",
+   "front": "Surfactant",
+   "back": "Phospholipid substance produced by **Type II Alveolar Cells** that reduces surface tension and prevents alveolar collapse.",
+   "hint": "<b>Clinical Tie-in:</b> This substance is damaged in **ARDS**, leading to widespread **Atelectasis**.",
+   "topic": "ventilation_diffusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vd46"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-096",
+   "front": "Systemic Inflammatory Response Syndrome (SIRS)",
+   "back": "Widespread inflammatory response characterized by fever, tachycardia, tachypnea, and abnormal WBC count.",
+   "hint": "<b>Clinical Tie-in:</b> When caused by infection (**Pneumonia**), it is called **Sepsis**.",
+   "topic": "ventilation_diffusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vd47"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-097",
+   "front": "Tidal Volume (TV)",
+   "back": "Volume of air moved in and out of the lungs during normal, quiet breathing; approximately 500 mL.",
+   "hint": "<b>Clinical Tie-in:</b> Basic measure of **Ventilation**. Low tidal volume is used in **Mechanical Ventilation** for **ARDS** to prevent further injury.",
+   "topic": "ventilation_diffusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vd48"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-098",
+   "front": "Total Lung Capacity (TLC)",
+   "back": "Maximum volume of air the lungs can hold after maximal inspiration.",
+   "hint": "<b>Clinical Tie-in:</b> <i>Increased</i> in **Emphysema** (due to **Air Trapping**). <i>Decreased</i> in restrictive diseases like **Fibrosis**.",
+   "topic": "ventilation_diffusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vd49"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-099",
+   "front": "Type I Alveolar Cells",
+   "back": "Flat cells covering most of the alveolar surface, facilitating gas exchange.",
+   "hint": "<b>Clinical Tie-in:</b> These are the thin, delicate cells where **Diffusion** occurs. They are damaged in **Emphysema** and **ARDS**.",
+   "topic": "ventilation_diffusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vd50"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-100",
+   "front": "Type II Alveolar Cells",
+   "back": "Cuboidal cells that produce **Surfactant** and can differentiate into type I cells.",
+   "hint": "<b>Clinical Tie-in:</b> These are the surfactant-producing cells. Damage impairs the production of **Surfactant** in **ARDS**.",
+   "topic": "ventilation_diffusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vd51"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-101",
+   "front": "Ventilation-Perfusion (V/Q) Mismatching",
+   "back": "Imbalance between alveolar **Ventilation** (V) and capillary **Perfusion** (Q), causing impaired gas exchange.",
+   "hint": "<b>Clinical Tie-in:</b> The <i>main cause</i> of **Hypoxemia**. **Low V/Q** = **Pneumonia** (shunt). **High V/Q** = **Pulmonary Embolus** (dead space).",
+   "topic": "ventilation_diffusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vd52"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-102",
+   "front": "Vital Capacity (VC)",
+   "back": "Maximum volume of air that can be exhaled after maximal inspiration.",
+   "hint": "<b>Clinical Tie-in:</b> Reduced in both obstructive (**COPD**) and restrictive (**Fibrosis**) diseases.",
+   "topic": "ventilation_diffusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vd53"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-103",
+   "front": "Acute Respiratory Distress Syndrome (ARDS)",
+   "back": "A severe inflammatory lung condition causing diffuse alveolar damage, pulmonary edema, and hypoxemia refractory to oxygen therapy.",
+   "hint": "<b>Clinical Tie-in:</b> **Type I Respiratory Failure**. Often follows **Sepsis**. Causes non-cardiogenic **Pulmonary Edema** due to capillary leak.",
+   "topic": "ventilation_clinical_models",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vc1"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-104",
+   "front": "Aspiration Pneumonia",
+   "back": "Lung infection resulting from inhalation of oropharyngeal or gastric contents into the lower airways.",
+   "hint": "<b>Clinical Tie-in:</b> A type of **Pneumonia** common in **Stroke** patients. Can lead to **ARDS**.",
+   "topic": "ventilation_clinical_models",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vc2"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-105",
+   "front": "Asthma",
+   "back": "A chronic inflammatory airway disease characterized by **reversible** airflow obstruction, bronchial hyperresponsiveness, and **Airway Remodeling**.",
+   "hint": "<b>Clinical Tie-in:</b> Obstructive disease. Key features are <i>reversible</i> obstruction and **Wheezing**. <b>Status Asthmaticus** is the severe form.",
+   "topic": "ventilation_clinical_models",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vc3"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-106",
+   "front": "Atypical Pneumonia",
+   "back": "Pneumonia caused by organisms like Mycoplasma or viruses, with gradual onset and less consolidation.",
+   "hint": "<b>Clinical Tie-in:</b> Often called 'walking pneumonia.' <b>Differentiate from:</b> **Typical Pneumonia**, which has a sudden onset and high **Consolidation**.",
+   "topic": "ventilation_clinical_models",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vc4"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-107",
+   "front": "Bronchiectasis",
+   "back": "Permanent, abnormal dilation and destruction of bronchial walls caused by chronic infection and inflammation.",
+   "hint": "<b>Clinical Tie-in:</b> Often a severe complication of **Cystic Fibrosis** or recurrent **Pneumonia**.",
+   "topic": "ventilation_clinical_models",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vc5"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-108",
+   "front": "Centrilobular Emphysema",
+   "back": "Type of **Emphysema** affecting respiratory bronchioles in the central portion of lung lobules, strongly associated with smoking.",
+   "hint": "<b>Clinical Tie-in:</b> The <i>most common type</i> of **Emphysema** seen in **COPD**. <b>Differentiate from:</b> **Panacinar Emphysema** (genetic, AAT deficiency).",
+   "topic": "ventilation_clinical_models",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vc6"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-109",
+   "front": "Chronic Bronchitis",
+   "back": "Persistent inflammation of the bronchi causing productive cough for at least 3 months in 2 consecutive years.",
+   "hint": "<b>Clinical Tie-in:</b> The 'Blue Bloater' component of **COPD**. Defined by **Sputum** production (**Phlegm**). <b>Differentiate from:</b> **Emphysema** (alveolar destruction).",
+   "topic": "ventilation_clinical_models",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vc7"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-110",
+   "front": "Chronic Obstructive Pulmonary Disease (COPD)",
+   "back": "A progressive, irreversible disease characterized by airflow limitation, including **Chronic Bronchitis** and **Emphysema**.",
+   "hint": "<b>Clinical Tie-in:</b> Major obstructive lung disease. Causes **Air Trapping**, **Barrel Chest**, and chronic **Hypercapnia**.",
+   "topic": "ventilation_clinical_models",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vc8"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-111",
+   "front": "Cor Pulmonale",
+   "back": "Right-sided heart failure resulting from chronic lung disease and pulmonary hypertension.",
+   "hint": "<b>Clinical Tie-in:</b> Cardiac complication of chronic **COPD** or **Cystic Fibrosis** (**Right Heart Failure** caused by **Perfusion** problems in the lungs).",
+   "topic": "ventilation_clinical_models",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vc9"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-112",
+   "front": "Cystic Fibrosis (CF)",
+   "back": "An inherited disorder affecting chloride channels, causing thick, sticky **Mucus Plugs** in lungs and other organs.",
+   "hint": "<b>Clinical Tie-in:</b> Genetic disease causing obstructive lung disease and **Bronchiectasis**. Also affects the **Exocrine Pancreas**.",
+   "topic": "ventilation_clinical_models",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vc10"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-113",
+   "front": "Emphysema",
+   "back": "Permanent destruction of alveolar walls and enlargement of air spaces, reducing gas exchange surface area.",
+   "hint": "<b>Clinical Tie-in:</b> The 'Pink Puffer' component of **COPD**. A disease of **Diffusion** (lost surface area) and **Ventilation** (lost recoil).",
+   "topic": "ventilation_clinical_models",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vc11"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-114",
+   "front": "Empyema",
+   "back": "Collection of pus in the pleural cavity, often complicating **Pneumonia**.",
+   "hint": "<b>Clinical Tie-in:</b> A serious complication of bacterial **Pneumonia**. The infected **Pleural Effusion** must be drained.",
+   "topic": "ventilation_clinical_models",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vc12"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-115",
+   "front": "Exercise-Induced Asthma (EIA)",
+   "back": "Bronchospasm triggered by physical exertion, causing **Dyspnea** and **Wheezing** during or after exercise.",
+   "hint": "<b>Clinical Tie-in:</b> A specific trigger for the **Asthma** clinical model.",
+   "topic": "ventilation_clinical_models",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vc13"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-116",
+   "front": "Fibrosis (Pulmonary)",
+   "back": "Formation of excess fibrous connective tissue, leading to scarring and stiffening of lungs.",
+   "hint": "<b>Clinical Tie-in:</b> Causes restrictive lung disease. The lungs become stiff, <i>decreasing</i> **Compliance** and **Total Lung Capacity**. **ARDS** can lead to this.",
+   "topic": "ventilation_clinical_models",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vc14"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-117",
+   "front": "Hepatization",
+   "back": "Stage of **Pneumonia** where the lung tissue becomes firm and liver-like due to **Consolidation**.",
+   "hint": "<b>Clinical Tie-in:</b> Pathological finding describing solidified lung in **Typical Pneumonia**.",
+   "topic": "ventilation_clinical_models",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vc15"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-118",
+   "front": "Hyaline Membrane",
+   "back": "Protein-rich membrane lining alveoli in respiratory distress syndrome, impairing **Diffusion**.",
+   "hint": "<b>Clinical Tie-in:</b> Key pathological finding in **ARDS**. It coats the alveoli, worsening gas exchange.",
+   "topic": "ventilation_clinical_models",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vc16"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-119",
+   "front": "Nosocomial Pneumonia",
+   "back": "Hospital-acquired; refers to infections contracted in healthcare settings.",
+   "hint": "<b>Clinical Tie-in:</b> A type of **Pneumonia** acquired *after* 48 hours of hospital admission. Often caused by more resistant bacteria.",
+   "topic": "ventilation_clinical_models",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vc17"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-120",
+   "front": "Panacinar Emphysema",
+   "back": "Type of **Emphysema** uniformly affecting the entire acinus, associated with **Alpha-1 Antitrypsin (AAT) deficiency**.",
+   "hint": "<b>Clinical Tie-in:</b> The rare, genetic form of **Emphysema**. <b>Differentiate from:</b> **Centrilobular Emphysema** (smoking-related).",
+   "topic": "ventilation_clinical_models",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vc18"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-121",
+   "front": "Pneumonia",
+   "back": "Infection and inflammation of the lung parenchyma, causing **Consolidation** and impaired **Diffusion**.",
+   "hint": "<b>Clinical Tie-in:</b> Causes low **V/Q Mismatch** (shunt). Can be **Typical**, **Atypical**, or **Aspiration**.",
+   "topic": "ventilation_clinical_models",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vc19"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-122",
+   "front": "Status Asthmaticus",
+   "back": "Severe, prolonged **Asthma** attack unresponsive to standard treatment; medical emergency.",
+   "hint": "<b>Clinical Tie-in:</b> Life-threatening exacerbation that can lead to **Respiratory Failure** Type 2 (**Hypercapnia**) as the patient fatigues.",
+   "topic": "ventilation_clinical_models",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vc20"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-123",
+   "front": "Typical Pneumonia",
+   "back": "Bacterial **Pneumonia** with acute onset, high fever, productive cough, and **Consolidation**.",
+   "hint": "<b>Clinical Tie-in:</b> The 'classic' **Pneumonia** presentation. <b>Differentiate from:</b> **Atypical Pneumonia** ('walking pneumonia'), which is milder.",
+   "topic": "ventilation_clinical_models",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vc21"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-124",
+   "front": "Alpha-1 Antitrypsin (AAT)",
+   "back": "A protease inhibitor that protects lung tissue from damage by neutrophil elastase; deficiency leads to early-onset **Emphysema**.",
+   "hint": "<b>Clinical Tie-in:</b> Genetic cause of **Panacinar Emphysema**.",
+   "topic": "ventilation_clinical_models",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "vc22"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-125",
+   "front": "Aldosterone",
+   "back": "A mineralocorticoid hormone that increases sodium and water retention and potassium excretion in the kidneys.",
+   "hint": "<b>Clinical Tie-in:</b> End product of the **RAAS** system. Contributes to **Hypertension** and fluid overload in **Heart Failure**.",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p1"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-126",
+   "front": "Angiotensin I",
+   "back": "Inactive precursor converted to **Angiotensin II** by ACE (angiotensin-converting enzyme).",
+   "hint": "<b>Clinical Tie-in:</b> Intermediate step in the **RAAS** pathway. ACE Inhibitors block its conversion to Angiotensin II.",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p2"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-127",
+   "front": "Angiotensin II",
+   "back": "Potent vasoconstrictor that increases blood pressure, stimulates **Aldosterone** release, and promotes sodium retention.",
+   "hint": "<b>Clinical Tie-in:</b> Key effector of the **RAAS** system. Causes vasoconstriction and increases afterload in **Heart Failure**.",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p3"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-128",
+   "front": "Atherosclerosis",
+   "back": "Progressive plaque buildup in arterial walls, narrowing vessels and restricting blood flow.",
+   "hint": "<b>Med Term:</b> `Athero-` (plaque) + `sclerosis` (hardening). <b>Clinical Tie-in:</b> The underlying disease process for **MI**, **Stroke**, and **Intermittent Claudication**.",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p4"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-129",
+   "front": "Atrial Fibrillation",
+   "back": "Irregular, rapid atrial rhythm causing ineffective atrial contraction and risk of thrombus formation.",
+   "hint": "<b>Clinical Tie-in:</b> This **Cardiac Dysrhythmia** is the **number one cause** of **Embolic Stroke**.",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p5"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-130",
+   "front": "Atrioventricular (AV) Node",
+   "back": "Specialized cardiac tissue that delays electrical impulses between atria and ventricles.",
+   "hint": "<b>Clinical Tie-in:</b> A problem here causes **Heart Block** (a **Conduction Defect**). <b>Differentiate from:</b> **SA Node** (the pacemaker).",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p6"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-131",
+   "front": "Baroreceptors",
+   "back": "Pressure-sensitive receptors in blood vessel walls that detect blood pressure changes and regulate cardiovascular function.",
+   "hint": "<b>Clinical Tie-in:</b> Located in carotid sinus and aortic arch. In **Shock**, they trigger compensatory tachycardia and vasoconstriction.",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p7"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-132",
+   "front": "Blood Pressure (BP)",
+   "back": "Force exerted by blood against vessel walls, expressed as systolic over diastolic pressure.",
+   "hint": "<b>Clinical Tie-in:</b> Too high in **Hypertension**. Too low in **Shock**. BP = **Cardiac Output** x Systemic Vascular Resistance.",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p8"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-133",
+   "front": "C-Reactive Protein (CRP)",
+   "back": "Inflammatory marker elevated in cardiovascular disease, indicating increased risk.",
+   "hint": "<b>Clinical Tie-in:</b> High CRP suggests **Atherosclerosis** plaques are inflamed and at high risk of rupturing (**MI** or **Stroke**).",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p9"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-134",
+   "front": "Cardiac Cycle",
+   "back": "Complete sequence of events during one heartbeat, including **Systole** and **Diastole**.",
+   "hint": "<b>Clinical Tie-in:</b> One complete contraction and relaxation of the heart.",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p10"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-135",
+   "front": "Cardiac Dysrhythmias",
+   "back": "Abnormal heart rhythms that can compromise **Cardiac Output** and **Perfusion**.",
+   "hint": "<b>Clinical Tie-in:</b> Examples: **Atrial Fibrillation** (risk for **Stroke**) and **Ventricular Fibrillation** (causes cardiac arrest).",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p11"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-136",
+   "front": "Cardiac Output (CO)",
+   "back": "Volume of blood pumped by the heart per minute.",
+   "hint": "<b>Clinical Tie-in:</b> <i>Decreased</i> in **Heart Failure** and **Shock**. The best measure of overall **Perfusion** efficiency. CO = **Stroke Volume** x **Heart Rate**.",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p12"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-137",
+   "front": "Chordae Tendineae",
+   "back": "Fibrous cords connecting heart valve leaflets to papillary muscles, preventing valve prolapse.",
+   "hint": "<b>Clinical Tie-in:</b> Rupture (e.g., post-**MI**) causes acute severe **Regurgitation** and **Cardiogenic Shock**.",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p13"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-138",
+   "front": "Circulation",
+   "back": "Continuous movement of blood through the cardiovascular system, delivering oxygen and nutrients.",
+   "hint": "<b>Differentiate from:</b> **Perfusion**, which is the successful delivery at the capillary level. Circulation is the whole process.",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p14"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-139",
+   "front": "Collateral Circulation",
+   "back": "Alternative blood flow pathways that develop to bypass blocked vessels.",
+   "hint": "<b>Clinical Tie-in:</b> A natural compensation for **Coronary Heart Disease**. Can help prevent **Infarct** despite severe **Stenosis**.",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p15"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-140",
+   "front": "Conduction Defects",
+   "back": "Abnormalities in the electrical conduction system of the heart causing rhythm disturbances.",
+   "hint": "<b>Clinical Tie-in:</b> Includes **Heart Block** and bundle branch blocks. A common complication post-**MI**.",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p16"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-141",
+   "front": "Coronary Circulation",
+   "back": "Blood flow through coronary arteries supplying oxygen and nutrients to the **Myocardium**.",
+   "hint": "<b>Clinical Tie-in:</b> Blockage here causes **Coronary Heart Disease**, **Angina**, and **MI**.",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p17"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-142",
+   "front": "Depolarization",
+   "back": "Change in electrical charge across cardiac cell membrane, triggering **Contraction**.",
+   "hint": "<b>Clinical Tie-in:</b> This is the 'firing' of the cell. On an **ECG**, the **P Wave** and **QRS Complex** represent depolarization.",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p18"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-143",
+   "front": "Diastole",
+   "back": "Relaxation phase of the cardiac cycle when heart chambers fill with blood.",
+   "hint": "<b>Differentiate from:</b> **Systole** (contraction). <b>Clinical Tie-in:</b> Impaired relaxation causes **Diastolic Failure**.",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p19"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-144",
+   "front": "Diastolic Blood Pressure",
+   "back": "Pressure in arteries during ventricular relaxation; the lower number in BP reading.",
+   "hint": "<b>Clinical Tie-in:</b> Reflects systemic vascular **Resistance**. Used to diagnose **Isolated Diastolic Hypertension**.",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p20"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-145",
+   "front": "Ecchymoses",
+   "back": "Large bruises or areas of skin discoloration caused by **Hemorrhage** into tissues.",
+   "hint": "<b>Clinical Tie-in:</b> A sign of bleeding disorder or over-anticoagulation. <b>Differentiate from:</b> **Petechiae** (pinpoint dots).",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p21"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-146",
+   "front": "Electrocardiogram (ECG, EKG)",
+   "back": "Recording of the heart's electrical activity used to diagnose cardiac conditions.",
+   "hint": "<b>Clinical Tie-in:</b> Primary tool to diagnose **MI** (ST changes) and **Cardiac Dysrhythmias** (**Atrial Fibrillation**).",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p22"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-147",
+   "front": "Embolus",
+   "back": "A detached mass (clot, fat, air, or debris) that travels through the bloodstream and can lodge in vessels.",
+   "hint": "<b>Clinical Tie-in:</b> A clot from **Atrial Fibrillation** causes an **Embolic Stroke**. <b>Differentiate from:</b> **Thrombus** (clot that stays put).",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p23"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-148",
+   "front": "Endocardium",
+   "back": "Smooth inner lining of the heart chambers and valves.",
+   "hint": "<b>Med Term:</b> `Endo-` (within) + `cardium` (heart). <b>Clinical Tie-in:</b> The innermost layer; site of infection (endocarditis).",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p24"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-149",
+   "front": "Fibrinolysis",
+   "back": "Breakdown of fibrin clots; the body's natural mechanism for dissolving clots.",
+   "hint": "<b>Clinical Tie-in:</b> Basis for 'clot-buster' drugs (tPA) used to treat **Ischemic Stroke** and **MI**.",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p25"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-150",
+   "front": "Foam Cells",
+   "back": "Lipid-laden macrophages found in atherosclerotic plaques.",
+   "hint": "<b>Clinical Tie-in:</b> Key component of fatty streaks, the <i>earliest stage</i> of **Atherosclerosis**.",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p26"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-151",
+   "front": "Heart Block",
+   "back": "Impaired conduction of electrical impulses through the **AV Node** or bundle branches.",
+   "hint": "<b>Clinical Tie-in:</b> A **Conduction Defect** that can cause bradycardia and severely reduce **Cardiac Output**.",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p27"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-152",
+   "front": "Heart Rate (HR)",
+   "back": "Number of heartbeats per minute.",
+   "hint": "<b>Clinical Tie-in:</b> One component of **Cardiac Output** (CO = HR x SV). High HR (**Tachycardia**) can worsen **Myocardial Ischemia**.",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p28"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-153",
+   "front": "Hematoma",
+   "back": "Localized collection of blood outside blood vessels, usually in solid form.",
+   "hint": "<b>Clinical Tie-in:</b> An intracerebral hematoma is the mass of clotted blood that causes a **Hemorrhagic Stroke**.",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p29"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-154",
+   "front": "Hemorrhage",
+   "back": "Excessive bleeding from blood vessels.",
+   "hint": "<b>Clinical Tie-in:</b> This is the cause of **Hemorrhagic Stroke** and **Hypovolemic Shock**.",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p30"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-155",
+   "front": "Homocysteine",
+   "back": "Amino acid that, when elevated, increases risk of **Atherosclerosis** and cardiovascular disease.",
+   "hint": "<b>Clinical Tie-in:</b> An emerging, modifiable risk factor for **Coronary Heart Disease** and **Stroke**.",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p31"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-156",
+   "front": "Hypercholesterolemia",
+   "back": "Abnormally high cholesterol levels in the blood, major risk factor for **Atherosclerosis**.",
+   "hint": "<b>Med Term:</b> `Hyper-` (high) + `cholesterol` + `-emia` (in the blood). <b>Clinical Tie-in:</b> High LDL accelerates plaque formation in **CHD**.",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p32"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-157",
+   "front": "Hypotension",
+   "back": "Abnormally low blood pressure, potentially compromising tissue **Perfusion**.",
+   "hint": "<b>Clinical Tie-in:</b> The <i>defining characteristic</i> of all **Shock** states.",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p33"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-158",
+   "front": "Infarct",
+   "back": "Area of tissue death resulting from inadequate blood supply.",
+   "hint": "<b>Clinical Tie-in:</b> The dead tissue itself. **Myocardial Infarct** (heart) or Cerebral Infarct (**Stroke**). <b>Differentiate from:</b> **Ischemia** (injury, not death).",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p34"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-159",
+   "front": "Infarction",
+   "back": "Process of tissue death due to interrupted blood supply.",
+   "hint": "<b>Clinical Tie-in:</b> The <i>process</i> that occurs in **MI** and **Stroke**. <b>Differentiate from:</b> **Ischemia** (reversible injury).",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p35"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-160",
+   "front": "Intima",
+   "back": "Innermost layer of blood vessel walls, including endothelium.",
+   "hint": "<b>Clinical Tie-in:</b> This is the site where **Atherosclerosis** begins. Endothelial injury to the intima is the first step in plaque formation.",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p36"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-161",
+   "front": "Myocardial Ischemia",
+   "back": "Inadequate oxygen supply to heart muscle, causing chest pain but not yet tissue death.",
+   "hint": "<b>Clinical Tie-in:</b> This causes **Angina Pectoris**. If prolonged, it becomes a **Myocardial Infarction**.",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p37"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-162",
+   "front": "Myocardium",
+   "back": "Thick muscular middle layer of the heart wall responsible for contraction.",
+   "hint": "<b>Clinical Tie-in:</b> The tissue that dies during a **Myocardial Infarction** and is responsible for **Cardiac Output**.",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p38"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-163",
+   "front": "P Wave",
+   "back": "First deflection on **ECG** representing atrial **Depolarization**.",
+   "hint": "<b>Clinical Tie-in:</b> Absent or chaotic in **Atrial Fibrillation**. <b>Differentiate from:</b> **QRS Complex** (ventricular firing).",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p39"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-164",
+   "front": "P-Q Interval",
+   "back": "Time from start of atrial to start of ventricular depolarization on **ECG**.",
+   "hint": "<b>Clinical Tie-in:</b> Represents the delay at the **AV Node**. Prolonged in a first-degree **Heart Block**.",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p40"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-165",
+   "front": "Patent",
+   "back": "Open and unobstructed, referring to blood vessels or other tubular structures.",
+   "hint": "<b>Clinical Tie-in:</b> The goal of **PCI** or **Fibrinolysis** is to make the occluded artery <i>patent</i> again.",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p41"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-166",
+   "front": "Pericardium",
+   "back": "Double-layered sac surrounding and protecting the heart.",
+   "hint": "<b>Clinical Tie-in:</b> Fluid accumulation here (tamponade) can cause **Obstructive Shock**.",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p42"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-167",
+   "front": "Petechiae",
+   "back": "Small, pinpoint red or purple spots on skin caused by bleeding from capillaries.",
+   "hint": "<b>Clinical Tie-in:</b> A sign of low platelets or bleeding disorders. <b>Differentiate from:</b> **Ecchymoses** (large bruises).",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p43"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-168",
+   "front": "Plateau Phase",
+   "back": "Period in action potential where cardiac cell membrane remains depolarized.",
+   "hint": "<b>Clinical Tie-in:</b> Unique to cardiac muscle, this phase allows for a sustained **Contraction** (**Systole**) and prevents tetany.",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p44"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-169",
+   "front": "Pulmonary Circulation",
+   "back": "Blood flow from **Right Ventricle** through lungs and back to **Left Atrium** for gas exchange.",
+   "hint": "<b>Clinical Tie-in:</b> Low-pressure system. **Cor Pulmonale** is caused by high pressure in this circulation.",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p45"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-170",
+   "front": "Pulse Pressure",
+   "back": "Difference between systolic and diastolic blood pressure.",
+   "hint": "<b>Clinical Tie-in:</b> A <i>narrowed</i> pulse pressure (e.g., 80/60) is a sign of low **Stroke Volume**, seen in **Hypovolemic Shock**.",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p46"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-171",
+   "front": "Purpura",
+   "back": "Purple discoloration of skin caused by bleeding underneath, larger than **Petechiae**.",
+   "hint": "<b>Clinical Tie-in:</b> Intermediate size between **Petechiae** and **Ecchymoses**.",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p47"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-172",
+   "front": "QRS Complex",
+   "back": "ECG deflection representing ventricular **Depolarization**.",
+   "hint": "<b>Clinical Tie-in:</b> The 'main event' of the **ECG**. It should be narrow (<0.12 sec). Wide QRS suggests **Conduction Defects**.",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p48"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-173",
+   "front": "Regurgitation",
+   "back": "Backward flow of blood through an incompetent heart valve.",
+   "hint": "<b>Clinical Tie-in:</b> A type of valve disease that causes volume overload and eventually **Heart Failure**. <b>Differentiate from:</b> **Stenosis** (narrowing).",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p49"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-174",
+   "front": "Renin",
+   "back": "Enzyme released by kidneys that converts **Angiotensinogen** to **Angiotensin I**.",
+   "hint": "<b>Clinical Tie-in:</b> The <i>first step</i> in the **RAAS** pathway. Released in response to low **Perfusion** (e.g., in **Heart Failure** or **Shock**).",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p50"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-175",
+   "front": "Repolarization",
+   "back": "Return of cardiac cell membrane to resting electrical state after **Depolarization**.",
+   "hint": "<b>Clinical Tie-in:</b> On an **ECG**, the **T Wave** represents ventricular repolarization.",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p51"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-176",
+   "front": "Sinoatrial (SA) Node",
+   "back": "Heart's natural pacemaker located in right atrium, initiating electrical impulses.",
+   "hint": "<b>Clinical Tie-in:</b> The 'boss' of the heart's electrical system. Dysfunction causes slow **Heart Rate** (**Bradycardia**).",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p52"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-177",
+   "front": "Stenosis",
+   "back": "Narrowing or constriction of a blood vessel or valve opening.",
+   "hint": "<b>Clinical Tie-in:</b> A type of valve disease that forces the heart to pump harder, leading to hypertrophy and **Heart Failure**. <b>Differentiate from:</b> **Regurgitation** (leaky valve).",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p53"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-178",
+   "front": "Stroke Volume (SV)",
+   "back": "Volume of blood ejected by ventricle with each **Contraction**.",
+   "hint": "<b>Clinical Tie-in:</b> One component of **Cardiac Output** (CO = HR x SV). Reduced SV is key to **Systolic Failure** and **Cardiogenic Shock**.",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p54"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-179",
+   "front": "Systemic Circulation",
+   "back": "Blood flow from **Left Ventricle** through body and back to **Right Atrium**.",
+   "hint": "<b>Clinical Tie-in:</b> The high-pressure circuit. Problems here (**Atherosclerosis**, **Hypertension**) affect all body organs.",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p55"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-180",
+   "front": "Systole",
+   "back": "Contraction phase of cardiac cycle when ventricles eject blood.",
+   "hint": "<b>Differentiate from:</b> **Diastole** (relaxation). <b>Clinical Tie-in:</b> **Systolic Failure** is a problem with this phase (weak squeeze).",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p56"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-181",
+   "front": "Systolic Blood Pressure",
+   "back": "Maximum arterial pressure during ventricular **Contraction**; the upper number in BP reading.",
+   "hint": "<b>Clinical Tie-in:</b> Reflects **Cardiac Output** and arterial stiffness. Used to diagnose **Isolated Systolic Hypertension**.",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p57"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-182",
+   "front": "T Wave",
+   "back": "ECG deflection representing ventricular **Repolarization**.",
+   "hint": "<b>Clinical Tie-in:</b> Abnormalities indicate **Myocardial Ischemia** (inverted T waves) or electrolyte imbalances (hyperkalemia).",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p58"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-183",
+   "front": "Thrombocythemia",
+   "back": "Abnormally high platelet count, increasing risk of **Thrombosis**.",
+   "hint": "<b>Clinical Tie-in:</b> A **Hypercoagulable** state that is one component of **Virchow Triad**.",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p59"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-184",
+   "front": "Thromboembolus",
+   "back": "Blood clot that breaks free and travels through **Circulation** to lodge elsewhere.",
+   "hint": "<b>Differentiate from:</b> **Thrombus** (clot that stays). Common cause of **Embolic Stroke** and **Pulmonary Embolus**.",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p60"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-185",
+   "front": "Thrombosis",
+   "back": "Formation or presence of a blood clot within a blood vessel.",
+   "hint": "<b>Clinical Tie-in:</b> The <i>acute event</i> that causes **MI** and **Thrombotic Stroke**. Caused by **Virchow Triad**.",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p61"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-186",
+   "front": "U Wave",
+   "back": "Small **ECG** deflection following **T Wave**, possibly representing late ventricular repolarization.",
+   "hint": "<b>Clinical Tie-in:</b> Not always present. If prominent, it is a classic sign of hypokalemia (low potassium).",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p62"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-187",
+   "front": "Venous Stasis",
+   "back": "Slowing or pooling of blood in veins, promoting clot formation.",
+   "hint": "<b>Clinical Tie-in:</b> One component of **Virchow Triad**. Caused by immobility and leads to DVT/PE.",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p63"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-188",
+   "front": "Ventilation-Perfusion Ratio (V/Q Ratio)",
+   "back": "Relationship between alveolar **Ventilation** (V) and pulmonary capillary blood **Perfusion** (Q).",
+   "hint": "<b>Clinical Tie-in:</b> A mismatch is the main cause of **Hypoxemia**. High V/Q = **PE**. Low V/Q = **Pneumonia**.",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p64"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-189",
+   "front": "Ventricular Fibrillation (V-Fib)",
+   "back": "Chaotic, uncoordinated electrical activity in ventricles causing no effective contractions.",
+   "hint": "<b>Clinical Tie-in:</b> A lethal **Cardiac Dysrhythmia** (cardiac arrest). Requires immediate defibrillation. A common complication of **MI**.",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p65"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-190",
+   "front": "Virchow Triad",
+   "back": "Three factors promoting **Thrombosis**: vessel injury, **Venous Stasis**, and **Hypercoagulability**.",
+   "hint": "<b>Clinical Tie-in:</b> The classic framework for understanding clot risk in the **Perfusion** system.",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p66"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-191",
+   "front": "Angina Pectoris",
+   "back": "Chest pain or discomfort resulting from **Myocardial Ischemia** when oxygen demand exceeds supply.",
+   "hint": "<b>Clinical Tie-in:</b> The primary <i>symptom</i> of **Coronary Heart Disease**. **Differentiate from: Myocardial Infarction (MI)**. Angina is <i>temporary ischemia</i> (pain, no death).",
+   "topic": "perfusion_clinical_models",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "pc1"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-192",
+   "front": "Aphasia",
+   "back": "Impaired ability to produce or comprehend language due to brain damage.",
+   "hint": "<b>Med Term:</b> `A-` (without) + `-phasia` (speech). <b>Clinical Tie-in:</b> A key neurological deficit seen in **Stroke (CVA)**.",
+   "topic": "perfusion_clinical_models",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "pc2"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-193",
+   "front": "Ataxia",
+   "back": "Loss of coordination and balance due to neurological dysfunction.",
+   "hint": "<b>Clinical Tie-in:</b> A neurological deficit seen in **Stroke (CVA)** affecting the cerebellum.",
+   "topic": "perfusion_clinical_models",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "pc3"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-194",
+   "front": "Cerebrovascular Accident (CVA)",
+   "back": "Sudden interruption of blood flow to the brain causing neurological deficit; also called **Stroke**.",
+   "hint": "<b>Clinical Tie-in:</b> The clinical model for a **Stroke**. Can be **Ischemic** (clot) or **Hemorrhagic** (bleed).",
+   "topic": "perfusion_clinical_models",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "pc4"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-195",
+   "front": "Congestive Heart Failure",
+   "back": "Chronic condition where the heart cannot pump sufficient blood to meet body's needs, causing fluid backup.",
+   "hint": "<b>Clinical Tie-in:</b> The full clinical model of **Heart Failure**. 'Congestive' refers to the fluid backup (e.g., **Pulmonary Edema**).",
+   "topic": "perfusion_clinical_models",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "pc5"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-196",
+   "front": "Coronary Heart Disease (CHD)",
+   "back": "Disease of the coronary arteries, usually due to **Atherosclerosis**, causing reduced myocardial blood flow.",
+   "hint": "<b>Clinical Tie-in:</b> The <i>chronic disease</i> caused by **Atherosclerosis**. Leads to **Angina** and **Myocardial Infarction (MI)**.",
+   "topic": "perfusion_clinical_models",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "pc6"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-197",
+   "front": "Diastolic Failure",
+   "back": "Heart failure where the ventricle cannot relax and fill properly despite normal contractility.",
+   "hint": "<b>Differentiate from:</b> **Systolic Failure** (weak squeeze). <b>Clinical Tie-in:</b> Caused by stiff, **Noncompliant** ventricles due to chronic **Hypertension**.",
+   "topic": "perfusion_clinical_models",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "pc7"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-198",
+   "front": "Diplopia",
+   "back": "Double vision resulting from impaired eye muscle coordination.",
+   "hint": "<b>Clinical Tie-in:</b> A neurological deficit in a **Stroke (CVA)** that affects the brainstem or cranial nerves.",
+   "topic": "perfusion_clinical_models",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "pc8"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-199",
+   "front": "Embolic Stroke",
+   "back": "Stroke caused by an **Embolus** (usually blood clot) traveling from elsewhere and blocking a cerebral artery.",
+   "hint": "<b>Clinical Tie-in:</b> A type of **Ischemic Stroke**. The clot is an **Embolus** (it travels). Most common cause is **Atrial Fibrillation**.",
+   "topic": "perfusion_clinical_models",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "pc9"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-200",
+   "front": "Heart Failure",
+   "back": "Inability of the heart to pump sufficient blood to meet metabolic demands.",
+   "hint": "<b>Clinical Tie-in:</b> The clinical model of pump failure. Can be **Left** (lungs) or **Right** (body), and **Systolic** (weak pump) or **Diastolic** (stiff pump).",
+   "topic": "perfusion_clinical_models",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "pc10"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-201",
+   "front": "Hemiparesis",
+   "back": "Weakness on one side of the body.",
+   "hint": "<b>Med Term:</b> `Hemi-` (half) + `-paresis` (weakness). <b>Clinical Tie-in:</b> A key symptom of **Stroke (CVA)**. **Differentiate from: Hemiplegia** (full paralysis).",
+   "topic": "perfusion_clinical_models",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "pc11"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-202",
+   "front": "Hemiplegia",
+   "back": "Paralysis of one side of the body.",
+   "hint": "<b>Med Term:</b> `Hemi-` (half) + `-plegia` (paralysis). <b>Clinical Tie-in:</b> A severe sign of **Stroke (CVA)**. **Differentiate from: Hemiparesis** (weakness).",
+   "topic": "perfusion_clinical_models",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "pc12"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-203",
+   "front": "Hemorrhagic Stroke",
+   "back": "Stroke caused by rupture of a blood vessel in the brain causing bleeding.",
+   "hint": "<b>Clinical Tie-in:</b> A type of **Stroke (CVA)**. This is a 'bleed'. **Differentiate from: Ischemic Stroke** (a 'block').",
+   "topic": "perfusion_clinical_models",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "pc13"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-204",
+   "front": "Hypertension (HTN)",
+   "back": "Persistently elevated **Blood Pressure** (≥130/80 mmHg).",
+   "hint": "<b>Clinical Tie-in:</b> A clinical model itself, and the biggest risk factor for **Stroke**, **MI**, and **Heart Failure**.",
+   "topic": "perfusion_clinical_models",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "pc14"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-205",
+   "front": "Hypertensive Crisis",
+   "back": "Severe elevation in **Blood Pressure** (>180/120 mmHg) requiring immediate medical intervention.",
+   "hint": "<b>Clinical Tie-in:</b> An acute, life-threatening form of **Hypertension**. Can directly cause a **Hemorrhagic Stroke** or **MI**.",
+   "topic": "perfusion_clinical_models",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "pc15"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-206",
+   "front": "Isolated Diastolic Hypertension",
+   "back": "Elevated **Diastolic Blood Pressure** (≥80 mmHg) with normal systolic pressure.",
+   "hint": "<b>Clinical Tie-in:</b> A specific type of **Hypertension** associated with increased vascular **Resistance**.",
+   "topic": "perfusion_clinical_models",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "pc16"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-207",
+   "front": "Isolated Systolic Hypertension",
+   "back": "Elevated **Systolic Blood Pressure** (≥130 mmHg) with normal diastolic pressure.",
+   "hint": "<b>Clinical Tie-in:</b> A specific type of **Hypertension**, common in the elderly, caused by stiff, **Noncompliant** arteries.",
+   "topic": "perfusion_clinical_models",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "pc17"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-208",
+   "front": "Left Heart Failure",
+   "back": "Failure of the **Left Ventricle** to pump effectively, causing **Pulmonary Edema** and congestion.",
+   "hint": "<b>Clinical Tie-in:</b> <b>L</b>eft = <b>L</b>ungs. This causes **Dyspnea** and **Orthopnea**. <b>Differentiate from:</b> **Right Heart Failure** (systemic congestion).",
+   "topic": "perfusion_clinical_models",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "pc18"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-209",
+   "front": "Mean Arterial Pressure (MAP)",
+   "back": "Average arterial pressure during one cardiac cycle.",
+   "hint": "<b>Clinical Tie-in:</b> Must be ≥60 mmHg for adequate **Perfusion**. Low MAP is seen in **Shock**.",
+   "topic": "perfusion_clinical_models",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "pc19"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-210",
+   "front": "Mixed Systolic/Diastolic Hypertension",
+   "back": "Elevation of both **Systolic** and **Diastolic Blood Pressure**.",
+   "hint": "<b>Clinical Tie-in:</b> The most common type of **Hypertension**.",
+   "topic": "perfusion_clinical_models",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "pc20"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-211",
+   "front": "Myocardial Infarction (MI)",
+   "back": "Infarction of heart muscle tissue due to prolonged **Ischemia** from **Coronary Artery** occlusion.",
+   "hint": "<b>Clinical Tie-in:</b> The 'heart attack' clinical model. Requires reperfusion (**PCI** or **Fibrinolysis**). Can lead to **Cardiogenic Shock**.",
+   "topic": "perfusion_clinical_models",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "pc21"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-212",
+   "front": "Nephrosclerosis",
+   "back": "Hardening and narrowing of renal arterioles due to chronic **Hypertension**, causing kidney damage.",
+   "hint": "<b>Clinical Tie-in:</b> Hypertensive kidney disease. **Differentiate from: Nephropathy** (kidney disease from **Diabetes Mellitus**).",
+   "topic": "perfusion_clinical_models",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "pc22"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-213",
+   "front": "Noncompliant",
+   "back": "Describing vessels or heart chambers that are stiff and resist stretching.",
+   "hint": "<b>Clinical Tie-in:</b> Arteries become noncompliant in the elderly, causing **Isolated Systolic Hypertension**. A noncompliant ventricle causes **Diastolic Failure**.",
+   "topic": "perfusion_clinical_models",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "pc23"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-214",
+   "front": "Percutaneous Coronary Intervention (PCI)",
+   "back": "Minimally invasive procedure to open blocked **Coronary Arteries** using catheter-based techniques.",
+   "hint": "<b>Clinical Tie-in:</b> The <i>primary treatment</i> for acute **Myocardial Infarction (MI)**. Includes **PTCA** and stenting.",
+   "topic": "perfusion_clinical_models",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "pc24"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-215",
+   "front": "Percutaneous Transluminal Coronary Angioplasty (PTCA)",
+   "back": "Procedure using balloon catheter to compress plaque and open narrowed coronary arteries.",
+   "hint": "<b>Clinical Tie-in:</b> The 'balloon' part of a **PCI**, which is the treatment for **MI**.",
+   "topic": "perfusion_clinical_models",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "pc25"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-216",
+   "front": "Primary Hypertension",
+   "back": "High **Blood Pressure** with no identifiable cause; accounts for 90-95% of cases.",
+   "hint": "<b>Clinical Tie-in:</b> The most common **Hypertension** clinical model. <b>Differentiate from:</b> **Secondary Hypertension** (has a clear cause).",
+   "topic": "perfusion_clinical_models",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "pc26"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-217",
+   "front": "Right Heart Failure",
+   "back": "Failure of the **Right Ventricle** to pump effectively, causing systemic venous congestion.",
+   "hint": "<b>Clinical Tie-in:</b> <b>R</b>ight = <b>R</b>est of body. Causes peripheral edema and JVD. Can be caused by **Left Heart Failure** or **Cor Pulmonale**.",
+   "topic": "perfusion_clinical_models",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "pc27"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-218",
+   "front": "Secondary Hypertension",
+   "back": "High **Blood Pressure** with an identifiable underlying cause.",
+   "hint": "<b>Clinical Tie-in:</b> Caused by another problem (e.g., renal disease). **Differentiate from: Primary Hypertension** (no known cause).",
+   "topic": "perfusion_clinical_models",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "pc28"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-219",
+   "front": "Shock",
+   "back": "Life-threatening condition of inadequate tissue **Perfusion** and cellular oxygen delivery.",
+   "hint": "<b>Clinical Tie-in:</b> The ultimate state of **Altered Perfusion**. All types (**Cardiogenic**, **Hypovolemic**, **Septic**, **Neurogenic**) lead to **Hypotension** and organ failure.",
+   "topic": "perfusion_clinical_models",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "pc29"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-220",
+   "front": "Stroke",
+   "back": "Sudden interruption of blood flow to brain causing neurological damage; same as **CVA**.",
+   "hint": "<b>Clinical Tie-in:</b> The clinical model of acute brain **Altered Perfusion**. Can be **Ischemic** (clot) or **Hemorrhagic** (bleed).",
+   "topic": "perfusion_clinical_models",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "pc30"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-221",
+   "front": "Systolic Failure",
+   "back": "Heart failure where ventricle cannot contract forcefully enough to eject adequate blood.",
+   "hint": "<b>Differentiate from:</b> **Diastolic Failure** (stiff pump). <b>Clinical Tie-in:</b> The **Systole** (squeeze) is weak (HFrEF). The typical failure seen after an **MI**.",
+   "topic": "perfusion_clinical_models",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "pc31"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-222",
+   "front": "Thrombotic Strokes",
+   "back": "Ischemic stroke caused by **Thrombus** forming in cerebral artery, usually at **Atherosclerotic Plaque**.",
+   "hint": "<b>Clinical Tie-in:</b> A type of **Ischemic Stroke**. The clot is a **Thrombosis** (it forms locally). <b>Differentiate from:</b> **Embolic Stroke** (clot travels).",
+   "topic": "perfusion_clinical_models",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "pc32"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-223",
+   "front": "Transient Ischemic Attack (TIA)",
+   "back": "Temporary episode of neurological dysfunction caused by brief **Ischemia** without permanent damage.",
+   "hint": "<b>Clinical Tie-in:</b> A 'warning sign' for a **Thrombotic Stroke**. Symptoms resolve completely within 24 hours.",
+   "topic": "perfusion_clinical_models",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "pc33"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-224",
+   "front": "Cor Pulmonale",
+   "back": "Right ventricular enlargement and failure secondary to pulmonary hypertension from chronic lung disease.",
+   "hint": "<b>Clinical Tie-in:</b> The key link between **Ventilation** and **Perfusion**. Chronic lung disease (**COPD**) causes high pressure in the **Pulmonary Circulation**, which makes the right heart fail (**Right Heart Failure**).",
+   "topic": "perfusion_clinical_models",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p68"
+   }
+  },
+  {
+   "id": "PATHO-EXAM-5-FC-225",
+   "front": "Shunting (Pulmonary)",
+   "back": "Blood flow bypassing ventilated alveoli, causing severely inadequate oxygenation.",
+   "hint": "<b>Clinical Tie-in:</b> This is a <i>low V/Q mismatch</i>. It's the main cause of **Hypoxemia** in **Pneumonia** (**Consolidation**) and **Atelectasis**.",
+   "topic": "perfusion_basics",
+   "origin": {
+    "source": "pens/Pathophysiology/patho EX-5 key terms",
+    "sourceId": "p69"
+   }
+  }
+ ],
+ "quiz": {
+  "mcq": [],
+  "sata": []
+ }
+}

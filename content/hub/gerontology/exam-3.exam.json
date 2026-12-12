@@ -1,0 +1,4061 @@
+{
+ "schema": "mnu-hub/exam@1",
+ "id": "gerontology/exam-3",
+ "class": "Gerontology",
+ "classSlug": "gerontology",
+ "examTitle": "Exam 3",
+ "examSlug": "exam-3",
+ "title": "Gerontology Exam 3",
+ "status": "not-updated",
+ "disclaimer": "Built from this course's class materials. These questions have not been updated against current course objectives.",
+ "sources": [
+  "pens/Gerontology/gero exam 3"
+ ],
+ "exam": {
+  "mcq": [
+   {
+    "id": "GERO-EXAM-3-MCQ-001",
+    "type": "MCQ",
+    "stem": "A 72-year-old female client presents with localized tenderness in her mid-back. During the assessment, the nurse notes the client has lost 3 inches of height since her last physical exam two years ago. Based on these findings, which condition should the nurse suspect?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-001-O1",
+      "letter": "A",
+      "text": "Polymyalgia Rheumatica involving the spinal column.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-001-O2",
+      "letter": "B",
+      "text": "Osteoporosis with possible vertebral compression fractures.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-001-O3",
+      "letter": "C",
+      "text": "Generalized Osteoarthritis of the lumbosacral region.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-001-O4",
+      "letter": "D",
+      "text": "Gouty arthritis affecting the intervertebral discs.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-001-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "hint": "Think of the 'silent thief' stealing height. Loss >3 inches is a red flag.",
+    "rationale": "<strong>Correct:</strong> Osteoporosis is the 'silent thief.' Loss of >3 inches in height or kyphosis strongly suggests vertebral compression fractures caused by bone density loss.<br><br><strong>Incorrect Options:</strong><br>- <em>Polymyalgia Rheumatica</em> affects muscles (shoulder/pelvic girdles) and causes stiffness, not height loss.<br>- <em>Osteoarthritis</em> causes joint pain and crepitus but rarely results in significant height loss of this magnitude.<br>- <em>Gout</em> typically affects peripheral joints (like the big toe), not the spine.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q1"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-002",
+    "type": "MCQ",
+    "stem": "A 75-year-old male with a history of hypertension and high alcohol consumption wakes up with excruciating pain in his big toe, which is bright red and hot to the touch. Which intervention is most appropriate for the immediate management of this condition?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-002-O1",
+      "letter": "A",
+      "text": "Encourage vigorous active range of motion exercises to prevent stiffness.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-002-O2",
+      "letter": "B",
+      "text": "Administer high-dose steroids to treat suspected giant cell arteritis.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-002-O3",
+      "letter": "C",
+      "text": "Initiate pain management and bed rest to avoid trauma to the joint.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-002-O4",
+      "letter": "D",
+      "text": "Apply a heating pad for 20 minutes to increase circulation to the toe.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-002-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "hint": "Gout makes the joint 'too painful to touch.'",
+    "rationale": "<strong>Correct:</strong> This is Acute Gout. The priority is pain management and immobilizing the joint (bed rest) because even the weight of a sheet causes pain.<br><br><strong>Incorrect Options:</strong><br>- <em>Range of Motion</em> will increase inflammation and cause excruciating pain.<br>- <em>Steroids for Arteritis</em> is the wrong diagnosis (GCA affects temporal arteries/vision).<br>- <em>Heat</em> increases blood flow and inflammation, which exacerbates gout. Cold is preferred.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q3"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-003",
+    "type": "MCQ",
+    "stem": "A client reports severe pain and stiffness in the neck and upper arms that is worse at night and in the early morning. They also report low-grade fever and fatigue but have no apparent joint inflammation. What is the priority medical concern associated with this presentation?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-003-O1",
+      "letter": "A",
+      "text": "The development of Heberden's nodes on the fingers.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-003-O2",
+      "letter": "B",
+      "text": "Acute respiratory failure due to muscle weakness.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-003-O3",
+      "letter": "C",
+      "text": "Restricted blood flow causing stroke or vision changes.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-003-O4",
+      "letter": "D",
+      "text": "Uric acid crystal accumulation in the kidneys.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-003-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "hint": "Pain in the 'girdles' (neck/shoulders) + vision issues = Emergency.",
+    "rationale": "<strong>Correct:</strong> This presentation implies Polymyalgia Rheumatica, which is closely linked to Giant Cell Arteritis (Temporal Arteritis). Swelling of the temporal artery can cause blindness or stroke.<br><br><strong>Incorrect Options:</strong><br>- <em>Heberden's nodes</em> are signs of Osteoarthritis, not PMR.<br>- <em>Respiratory failure</em> is not a standard complication of PMR.<br>- <em>Uric acid</em> relates to Gout, not PMR.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q4"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-004",
+    "type": "MCQ",
+    "stem": "Which statement by an older adult indicates a need for further teaching regarding osteoporosis prevention and management?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-004-O1",
+      "letter": "A",
+      "text": "I will ask my doctor about a combination calcium and vitamin D supplement.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-004-O2",
+      "letter": "B",
+      "text": "I should stop smoking to help protect my bones.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-004-O3",
+      "letter": "C",
+      "text": "I will restrict my physical activity to avoid putting any weight on my bones.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-004-O4",
+      "letter": "D",
+      "text": "I need to remove throw rugs from my home to prevent falls.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-004-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "hint": "Bones need 'stress' (weight-bearing) to stay strong.",
+    "rationale": "<strong>Correct (Need for teaching):</strong> Bones require 'stress' (weight-bearing exercise) to stimulate osteoblasts and maintain density. Restricting activity worsens osteoporosis.<br><br><strong>Incorrect Options (These are true):</strong><br>- <em>Supplements</em> are standard treatment.<br>- <em>Smoking</em> causes vasoconstriction and bone loss.<br>- <em>Removing rugs</em> is a vital safety measure.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q5"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-005",
+    "type": "MCQ",
+    "stem": "Which diagnostic test is considered the gold standard for accurately diagnosing osteoporosis?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-005-O1",
+      "letter": "A",
+      "text": "Serum Calcium levels.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-005-O2",
+      "letter": "B",
+      "text": "Dual-energy x-ray absorptiometry (DEXA).",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-005-O3",
+      "letter": "C",
+      "text": "MRI of the spine.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-005-O4",
+      "letter": "D",
+      "text": "Rheumatoid Factor blood test.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-005-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "hint": "DEXA = Density.",
+    "rationale": "<strong>Correct:</strong> Osteoporosis is diagnosed by DEXA scan to measure bone density.<br><br><strong>Incorrect:</strong> Calcium levels reflect blood, not bone. MRI and RF test for other conditions.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q6"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-006",
+    "type": "MCQ",
+    "stem": "Which dietary recommendation is most appropriate for a client with Gout?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-006-O1",
+      "letter": "A",
+      "text": "Increase intake of red meat and shellfish to build muscle.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-006-O2",
+      "letter": "B",
+      "text": "Restrict fluid intake to 1000ml/day to prevent edema.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-006-O3",
+      "letter": "C",
+      "text": "Avoid foods high in purine and limit alcohol consumption.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-006-O4",
+      "letter": "D",
+      "text": "Increase caffeine consumption to stimulate renal function.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-006-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "hint": "'Rich man's disease' — caused by rich foods.",
+    "rationale": "<strong>Correct:</strong> Gout is caused by uric acid crystals. Purines (organ meats, shellfish, alcohol) break down into uric acid.<br><br><strong>Incorrect Options:</strong><br>- <em>Red meat/Shellfish</em> are high in purines and trigger attacks.<br>- <em>Restricting fluids</em> is dangerous; fluids are needed to flush uric acid out of the kidneys.<br>- <em>Caffeine</em> is a diuretic but does not solve the purine issue.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q7"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-007",
+    "type": "MCQ",
+    "stem": "A nurse is teaching a client newly diagnosed with Rheumatoid Arthritis. Which statement by the client indicates understanding of disease-modifying antirheumatic drugs (DMARDs)?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-007-O1",
+      "letter": "A",
+      "text": "'These medications will cure my arthritis.'",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-007-O2",
+      "letter": "B",
+      "text": "'I should expect immediate pain relief within 24 hours.'",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-007-O3",
+      "letter": "C",
+      "text": "'These drugs can slow the progression of joint damage.'",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-007-O4",
+      "letter": "D",
+      "text": "'I only need to take these when my joints hurt.'",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-007-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "hint": "DMARDs = Disease MODIFYING (change the course).",
+    "rationale": "<strong>Correct:</strong> DMARDs work to slow disease progression and prevent joint damage. They are not immediate pain relievers.<br><br><strong>Incorrect:</strong> RA has no cure. DMARDs take weeks to work.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q8"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-008",
+    "type": "MCQ",
+    "stem": "Which finding is consistent with a diagnosis of Osteoarthritis (OA)?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-008-O1",
+      "letter": "A",
+      "text": "Morning stiffness lasting 3 hours.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-008-O2",
+      "letter": "B",
+      "text": "Crepitus and joint instability.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-008-O3",
+      "letter": "C",
+      "text": "Systemic fever and malaise.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-008-O4",
+      "letter": "D",
+      "text": "Sudden onset of bright red, hot joints.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-008-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "hint": "Crunchy joints (Crepitus) = OA.",
+    "rationale": "<strong>Correct:</strong> OA is characterized by crepitus (grating sound) and joint instability. Fever is RA; hot/red is Gout/Infection.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q9"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-009",
+    "type": "MCQ",
+    "stem": "What is the primary mechanism of action for bisphosphonates (medications) used in osteoporosis?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-009-O1",
+      "letter": "A",
+      "text": "They actively build new bone tissue.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-009-O2",
+      "letter": "B",
+      "text": "They reduce pain by blocking nerve receptors.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-009-O3",
+      "letter": "C",
+      "text": "They increase bone mass or reduce bone turnover.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-009-O4",
+      "letter": "D",
+      "text": "They replace estrogen in the body.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-009-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "hint": "Stop the 'bone eaters.'",
+    "rationale": "<strong>Correct:</strong> Bisphosphonates inhibit osteoclasts (bone eaters) to reduce bone turnover and maintain density.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q10"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-010",
+    "type": "MCQ",
+    "stem": "A 70-year-old female client has been diagnosed with Polymyalgia Rheumatica. Which treatment should the nurse anticipate the provider will order?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-010-O1",
+      "letter": "A",
+      "text": "High-dose steroids.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-010-O2",
+      "letter": "B",
+      "text": "Long-term antibiotics.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-010-O3",
+      "letter": "C",
+      "text": "Surgical joint replacement.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-010-O4",
+      "letter": "D",
+      "text": "Vitamin D supplements only.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-010-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "hint": "'Poly' needs 'Prednisone.'",
+    "rationale": "<strong>Correct:</strong> It is treated with high-dose steroids (Prednisone) to reduce inflammation.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q11"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-011",
+    "type": "MCQ",
+    "stem": "The nurse is teaching a community group about preventing falls and fractures. Which definition of a 'nontraumatic fracture' is accurate?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-011-O1",
+      "letter": "A",
+      "text": "A fracture caused by a major car accident.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-011-O2",
+      "letter": "B",
+      "text": "A fracture resulting from an activity that would not normally cause one, such as coughing or bending.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-011-O3",
+      "letter": "C",
+      "text": "A fracture that does not break the skin.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-011-O4",
+      "letter": "D",
+      "text": "A fracture that heals without medical intervention.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-011-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "hint": "If a hug breaks a rib, that's nontraumatic.",
+    "rationale": "<strong>Correct:</strong> Nontraumatic fractures occur from minor stress (standing fall, coughing) due to weak bones.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q12"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-012",
+    "type": "MCQ",
+    "stem": "The nurse is teaching a client about modifiable risk factors for Osteoarthritis (OA). Which factor should be emphasized?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-012-O1",
+      "letter": "A",
+      "text": "Genetic history.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-012-O2",
+      "letter": "B",
+      "text": "Advanced age.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-012-O3",
+      "letter": "C",
+      "text": "Obesity.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-012-O4",
+      "letter": "D",
+      "text": "Female gender.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-012-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "hint": "You can't change your genes, but you can change your weight.",
+    "rationale": "<strong>Correct:</strong> Obesity is a key modifiable risk factor because excess weight puts stress on joints.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q13"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-013",
+    "type": "MCQ",
+    "stem": "An 82-year-old female presents to the clinic with complaints of insomnia, mild confusion, and a recent fall. Her lungs are clear, but she has 2+ pitting edema in her ankles. The nurse recognizes these as potential atypical signs of:",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-013-O1",
+      "letter": "A",
+      "text": "Uncontrolled Hypertension.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-013-O2",
+      "letter": "B",
+      "text": "Right-Sided Heart Failure.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-013-O3",
+      "letter": "C",
+      "text": "Chronic Obstructive Pulmonary Disease.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-013-O4",
+      "letter": "D",
+      "text": "Normal age-related decline.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-013-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "hint": "Heart fails -> Brain gets less oxygen (confusion) + Fluid backs up (edema).",
+    "rationale": "<strong>Correct:</strong> Heart failure in the elderly often presents atypically with confusion (hypoxia) and insomnia. Edema suggests right-sided failure (venous backup).<br><br><strong>Incorrect Options:</strong><br>- <em>Hypertension</em> is a risk factor but usually asymptomatic ('silent killer') unless in crisis.<br>- <em>COPD</em> would present with respiratory symptoms (wheezing, barrel chest), not primarily edema and confusion.<br>- <em>Normal aging</em> does not include pitting edema or confusion.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q14"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-014",
+    "type": "MCQ",
+    "stem": "A nurse is reviewing blood pressure logs for a 67-year-old African American male. The readings are 142/92, 144/94, and 138/90 over three separate visits. Which conclusion is accurate?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-014-O1",
+      "letter": "A",
+      "text": "The client has hypertension.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-014-O2",
+      "letter": "B",
+      "text": "The client is pre-hypertensive and requires lifestyle monitoring only.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-014-O3",
+      "letter": "C",
+      "text": "These readings are normal for his age group.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-014-O4",
+      "letter": "D",
+      "text": "A diagnosis cannot be made without a 24-hour monitoring device.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-014-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "hint": "The 'Rule of 3': 140/90+ on 3 visits.",
+    "rationale": "<strong>Correct:</strong> HTN is diagnosed when diastolic is ≥90 OR systolic is ≥140 on three separate occasions.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q15"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-015",
+    "type": "MCQ",
+    "stem": "The nurse is assessing the respiratory status of an 80-year-old. Which specific finding should lead the nurse to suspect a pathological condition (such as COPD) rather than the expected physiological decline of aging?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-015-O1",
+      "letter": "A",
+      "text": "Calcification of costal cartilages with decreased chest wall compliance.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-015-O2",
+      "letter": "B",
+      "text": "Decreased cough reflex and drier mucous membranes.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-015-O3",
+      "letter": "C",
+      "text": "Anterior-posterior chest diameter ratio approaching 1:1 (Barrel chest) with audible wheezing.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-015-O4",
+      "letter": "D",
+      "text": "A slight increase in residual lung volume due to alveolar elasticity loss.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-015-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "hint": "Barrel chest + Wheezing = Pathology, not Aging.",
+    "rationale": "<strong>Correct:</strong> Barrel chest (1:1 AP diameter) and wheezing are cardinal signs of COPD (air trapping and airway constriction). They are NOT normal aging.<br><br><strong>Incorrect Options:</strong><br>- <em>Calcification/Compliance</em>: Normal aging stiffens the chest wall.<br>- <em>Decreased cough/Dryness</em>: Normal aging changes.<br>- <em>Increased Residual Volume</em>: 'Senile emphysema' is normal aging, but usually mild compared to pathological COPD.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q16"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-016",
+    "type": "MCQ",
+    "stem": "The nurse is caring for an older adult with pneumonia. Which assessment finding is the most reliable indicator of respiratory infection in this population, considering their atypical presentation?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-016-O1",
+      "letter": "A",
+      "text": "A consistently high fever greater than 101°F (38.3°C).",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-016-O2",
+      "letter": "B",
+      "text": "Significant leukocytosis (WBC > 15,000).",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-016-O3",
+      "letter": "C",
+      "text": "Acute change in functional status, dyspnea, or confusion.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-016-O4",
+      "letter": "D",
+      "text": "A productive cough with thick green sputum.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-016-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "hint": "In the elderly, infection often looks like 'confusion.'",
+    "rationale": "<strong>Correct:</strong> The immune system of older adults often cannot mount a fever or high WBC response. The first sign is often 'acting different' (confusion, falling, not eating).<br><br><strong>Incorrect Options:</strong><br>- <em>Fever</em> is often absent due to lower basal metabolic rates.<br>- <em>Leukocytosis</em> may be blunted in the elderly.<br>- <em>Productive cough</em> may be absent due to a weakened cough reflex.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q17"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-017",
+    "type": "MCQ",
+    "stem": "A 78-year-old woman complains of mild indigestion, fatigue, and 'feeling off' but denies chest pain. Based on the nurse's knowledge of cardiovascular disease in women, what is the priority action?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-017-O1",
+      "letter": "A",
+      "text": "Recommend an antacid and rest for gastroesophageal reflux.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-017-O2",
+      "letter": "B",
+      "text": "Assess for myocardial infarction (MI) immediately.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-017-O3",
+      "letter": "C",
+      "text": "Document the findings as age-related gastrointestinal changes.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-017-O4",
+      "letter": "D",
+      "text": "Refer the client to a gastroenterologist for an ulcer workup.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-017-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "hint": "'Heartburn' in an older woman is an MI until proven otherwise.",
+    "rationale": "<strong>Correct:</strong> Older women often present with 'silent' MIs. Symptoms like fatigue, nausea, and indigestion are the equivalent of 'crushing chest pain' in men.<br><br><strong>Incorrect Options:</strong><br>- <em>Antacids/GI referral</em> delay life-saving cardiac treatment. Always rule out the heart first.<br>- <em>Documentation</em> without action is negligence.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q18"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-018",
+    "type": "MCQ",
+    "stem": "A patient with Atrial Fibrillation (Afib) is at significantly increased risk for which life-threatening complication?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-018-O1",
+      "letter": "A",
+      "text": "Pulmonary fibrosis.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-018-O2",
+      "letter": "B",
+      "text": "Stroke.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-018-O3",
+      "letter": "C",
+      "text": "Type 2 Diabetes.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-018-O4",
+      "letter": "D",
+      "text": "Osteoporosis.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-018-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "hint": "Quivering heart -> Stagnant blood -> Clots -> Stroke.",
+    "rationale": "<strong>Correct:</strong> Afib causes blood pooling in the atria, leading to clots that travel to the brain (stroke).",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q19"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-019",
+    "type": "MCQ",
+    "stem": "A nurse is caring for a patient with atrial fibrillation. Which assessment finding is most concerning and requires immediate intervention?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-019-O1",
+      "letter": "A",
+      "text": "Heart rate remaining between 100 and 110 bpm.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-019-O2",
+      "letter": "B",
+      "text": "Sudden onset of slurred speech and facial drooping.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-019-O3",
+      "letter": "C",
+      "text": "Mild shortness of breath with activity.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-019-O4",
+      "letter": "D",
+      "text": "Irregular heart rhythm observed on telemetry.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-019-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "hint": "Afib + Slurred speech = FAST (Stroke).",
+    "rationale": "<strong>Correct:</strong> Afib causes blood to pool in the atria, forming clots. If a clot travels to the brain, it causes a stroke (slurred speech, droop). This is an emergency.<br><br><strong>Incorrect Options:</strong><br>- <em>HR 100-110</em> is common in Afib (RVR) and needs management, but is not as immediate a threat as a stroke.<br>- <em>Mild SOB</em> is expected with the loss of 'atrial kick' in Afib.<br>- <em>Irregular rhythm</em> is the definition of Afib, not a complication.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q20"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-020",
+    "type": "MCQ",
+    "stem": "Which intervention is essential for a patient with Chronic Obstructive Pulmonary Disease (COPD) to prevent exacerbations?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-020-O1",
+      "letter": "A",
+      "text": "Annual influenza and pneumonia vaccinations.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-020-O2",
+      "letter": "B",
+      "text": "Restricting fluid intake to 1000 mL/day.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-020-O3",
+      "letter": "C",
+      "text": "Encouraging shallow breathing to spare energy.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-020-O4",
+      "letter": "D",
+      "text": "Taking antibiotics daily as a preventative measure.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-020-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "hint": "Infections light the COPD fire.",
+    "rationale": "<strong>Correct:</strong> Respiratory infections are the primary cause of COPD exacerbations; vaccines are critical prevention.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q21"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-021",
+    "type": "MCQ",
+    "stem": "A client with Heart Failure (HF) is being discharged. Which instruction is most important for monitoring their fluid status at home?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-021-O1",
+      "letter": "A",
+      "text": "'Check your blood pressure once a month.'",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-021-O2",
+      "letter": "B",
+      "text": "'Weigh yourself daily at the same time.'",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-021-O3",
+      "letter": "C",
+      "text": "'Limit your exercise to bed rest only.'",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-021-O4",
+      "letter": "D",
+      "text": "'Eat a high-sodium diet to maintain blood pressure.'",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-021-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "hint": "Water is heavy. Weight gain = Fluid buildup.",
+    "rationale": "<strong>Correct:</strong> Daily weights detect fluid retention (worsening HF) early.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q22"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-022",
+    "type": "MCQ",
+    "stem": "What is the most common chronic cardiovascular disease in older adults?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-022-O1",
+      "letter": "A",
+      "text": "Atrial Fibrillation.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-022-O2",
+      "letter": "B",
+      "text": "Myocardial Infarction.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-022-O3",
+      "letter": "C",
+      "text": "Hypertension.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-022-O4",
+      "letter": "D",
+      "text": "Endocarditis.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-022-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "hint": "'The Silent Killer' is everywhere.",
+    "rationale": "<strong>Correct:</strong> Hypertension (HTN) is the most prevalent.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q23"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-023",
+    "type": "MCQ",
+    "stem": "When educating a client about stroke prevention, which modifiable risk factor should the nurse prioritize?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-023-O1",
+      "letter": "A",
+      "text": "Age.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-023-O2",
+      "letter": "B",
+      "text": "Gender.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-023-O3",
+      "letter": "C",
+      "text": "Hypertension and smoking.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-023-O4",
+      "letter": "D",
+      "text": "Family history.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-023-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "hint": "You can't change your parents, but you can put down the cigarette.",
+    "rationale": "<strong>Correct:</strong> HTN and smoking are the biggest risk factors you can actually change (modifiable).",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q24"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-024",
+    "type": "MCQ",
+    "stem": "A 70-year-old smoker presents with shortness of breath. Which finding distinguishes emphysema from other types of COPD?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-024-O1",
+      "letter": "A",
+      "text": "Excessive mucus production.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-024-O2",
+      "letter": "B",
+      "text": "Alveolar destruction.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-024-O3",
+      "letter": "C",
+      "text": "Reversible airway constriction.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-024-O4",
+      "letter": "D",
+      "text": "Acute bacterial infection.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-024-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "hint": "Emphysema = Empty sacs (destroyed alveoli).",
+    "rationale": "<strong>Correct:</strong> Emphysema is defined by the destruction of alveoli (air sacs). Bronchitis is mucus; Asthma is constriction.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q25"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-025",
+    "type": "MCQ",
+    "stem": "What is a 'Key Cue' for recognizing pneumonia in an older adult?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-025-O1",
+      "letter": "A",
+      "text": "Respiratory rate of 12 breaths/min.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-025-O2",
+      "letter": "B",
+      "text": "Oxygen saturation of 98%.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-025-O3",
+      "letter": "C",
+      "text": "Increased subjective report of dyspnea or shortness of breath.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-025-O4",
+      "letter": "D",
+      "text": "Increased appetite.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-025-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "hint": "Listen to the patient.",
+    "rationale": "<strong>Correct:</strong> Subjective reports of 'I can't breathe' (dyspnea) are a major cue, even if other signs are subtle.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q26"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-026",
+    "type": "MCQ",
+    "stem": "Which intervention is best for a patient with 'dry mouth' (xerostomia) due to supplemental oxygen use?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-026-O1",
+      "letter": "A",
+      "text": "Reduce the oxygen flow rate.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-026-O2",
+      "letter": "B",
+      "text": "Provide mouth care.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-026-O3",
+      "letter": "C",
+      "text": "Offer hot coffee.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-026-O4",
+      "letter": "D",
+      "text": "Stop the oxygen for 1 hour.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-026-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "hint": "Oxygen dries; care moisturizes.",
+    "rationale": "<strong>Correct:</strong> Oxygen dries mucous membranes; frequent mouth care is the correct nursing intervention.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q27"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-027",
+    "type": "MCQ",
+    "stem": "A nurse is teaching a client about modifiable risk factors for hypertension (HTN). Which factor is not modifiable?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-027-O1",
+      "letter": "A",
+      "text": "Obesity.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-027-O2",
+      "letter": "B",
+      "text": "Smoking status.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-027-O3",
+      "letter": "C",
+      "text": "Ethnicity.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-027-O4",
+      "letter": "D",
+      "text": "Salt intake.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-027-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "hint": "You can change your diet, but not your DNA.",
+    "rationale": "<strong>Correct:</strong> Race/Ethnicity is a genetic/demographic factor you cannot change.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q28"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-028",
+    "type": "MCQ",
+    "stem": "A patient with Heart Failure reports needing to sleep in a recliner chair to breathe. The nurse documents this as:",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-028-O1",
+      "letter": "A",
+      "text": "Orthopnea.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-028-O2",
+      "letter": "B",
+      "text": "Dyspnea on exertion.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-028-O3",
+      "letter": "C",
+      "text": "Apnea.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-028-O4",
+      "letter": "D",
+      "text": "Bradycardia.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-028-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "hint": "Ortho = Straight/Upright. Pnea = Breathing.",
+    "rationale": "<strong>Correct:</strong> Orthopnea is the inability to breathe easily unless sitting upright.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q29"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-029",
+    "type": "MCQ",
+    "stem": "A home health nurse is teaching a client with COPD who is prescribed continuous oxygen at 2L/min via nasal cannula. Which statement by the client requires immediate correction?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-029-O1",
+      "letter": "A",
+      "text": "I will keep my oxygen on while I sleep to prevent drops in saturation.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-029-O2",
+      "letter": "B",
+      "text": "I can increase my oxygen to 6L/min when I feel short of breath.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-029-O3",
+      "letter": "C",
+      "text": "I should not smoke or be near open flames while using oxygen.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-029-O4",
+      "letter": "D",
+      "text": "I will clean my nasal cannula weekly with soap and water.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-029-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "hint": "In COPD, 'More O2 ≠ Better.'",
+    "rationale": "<strong>Correct (Needs correction):</strong> COPD patients rely on a 'hypoxic drive' (low oxygen) to breathe. High oxygen levels can trick the brain into stopping breathing (CO2 narcosis).<br><br><strong>Incorrect Options (These are true):</strong><br>- <em>Sleeping with O2</em> is usually prescribed.<br>- <em>No smoking</em> is a critical safety rule.<br>- <em>Cleaning equipment</em> prevents infection.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q30"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-030",
+    "type": "MCQ",
+    "stem": "Which age-related respiratory change increases an older adult's risk for aspiration pneumonia?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-030-O1",
+      "letter": "A",
+      "text": "Increased chest wall compliance",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-030-O2",
+      "letter": "B",
+      "text": "Decreased cough reflex and impaired swallowing",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-030-O3",
+      "letter": "C",
+      "text": "Increased vital capacity",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-030-O4",
+      "letter": "D",
+      "text": "Enhanced ciliary action in airways",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-030-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "hint": "Weak cough + Slow swallow = 'Down the wrong pipe.'",
+    "rationale": "<strong>Correct:</strong> Weak cough and slow swallowing allow food/fluid to enter the lungs.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q31"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-031",
+    "type": "MCQ",
+    "stem": "What is the main cause of Chronic Obstructive Pulmonary Disease (COPD) in older adults?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-031-O1",
+      "letter": "A",
+      "text": "Genetic deficiency of alpha-1 antitrypsin.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-031-O2",
+      "letter": "B",
+      "text": "Tobacco use or exposure to pollutants.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-031-O3",
+      "letter": "C",
+      "text": "Untreated asthma in childhood.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-031-O4",
+      "letter": "D",
+      "text": "Recurring pneumonia.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-031-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "hint": "COPD = Cigarettes Often Predict Disease.",
+    "rationale": "<strong>Correct:</strong> Smoking is the primary driver of COPD.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q32"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-032",
+    "type": "MCQ",
+    "stem": "A client experiences sudden arm weakness and slurred speech that resolves completely within 15 minutes. Why is it critical for the nurse to encourage this client to seek immediate medical attention?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-032-O1",
+      "letter": "A",
+      "text": "The symptoms will definitely return permanently within 24 hours.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-032-O2",
+      "letter": "B",
+      "text": "This is a TIA, indicating a high risk of a major stroke within 1 year.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-032-O3",
+      "letter": "C",
+      "text": "The client requires immediate thrombolytic therapy for a hemorrhagic stroke.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-032-O4",
+      "letter": "D",
+      "text": "The client likely has an electrolyte imbalance that requires IV correction.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-032-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "hint": "TIA is the 'tremor' before the 'earthquake' (Stroke).",
+    "rationale": "<strong>Correct:</strong> A Transient Ischemic Attack (TIA) is a 'warning shot.' Without intervention (antiplatelets/lifestyle change), 1/3 of patients will have a major stroke within a year.<br><br><strong>Incorrect Options:</strong><br>- <em>Definitely return</em> is too absolute; we can't predict the exact timing.<br>- <em>Thrombolytics</em> are for acute ischemic stroke, not a resolved TIA or hemorrhage.<br>- <em>Electrolytes</em> usually cause generalized weakness, not focal signs like slurred speech.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q33"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-033",
+    "type": "MCQ",
+    "stem": "A client with a history of stroke understands what is being said but speaks slowly, using minimal words, and struggles to write. The nurse documents this as:",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-033-O1",
+      "letter": "A",
+      "text": "Fluent aphasia (Wernicke's).",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-033-O2",
+      "letter": "B",
+      "text": "Dysarthria.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-033-O3",
+      "letter": "C",
+      "text": "Nonfluent aphasia (Broca's).",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-033-O4",
+      "letter": "D",
+      "text": "Verbal apraxia.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-033-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "hint": "Broca's = Broken speech.",
+    "rationale": "<strong>Correct:</strong> Nonfluent (Broca's) aphasia involves slow, broken speech but intact comprehension.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q35"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-034",
+    "type": "MCQ",
+    "stem": "Which intervention is most appropriate for a patient with dysarthria following a stroke?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-034-O1",
+      "letter": "A",
+      "text": "Speak louder than usual to ensure understanding.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-034-O2",
+      "letter": "B",
+      "text": "Finish the patient's sentences to reduce their anxiety.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-034-O3",
+      "letter": "C",
+      "text": "Conduct conversations in a quiet, private place to reduce distraction.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-034-O4",
+      "letter": "D",
+      "text": "Provide a tablet for the patient to write all communication.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-034-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "hint": "Dysarthria is a muscle problem, not a mind problem. Give them space.",
+    "rationale": "<strong>Correct:</strong> Dysarthria is muscle weakness affecting speech. Reducing distractions helps focus. Do not shout or rush them.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q36"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-035",
+    "type": "MCQ",
+    "stem": "A family asks why their father, who had a stroke, is receiving aspirin therapy. The best response by the nurse is:",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-035-O1",
+      "letter": "A",
+      "text": "'It thins the blood to prevent hemorrhagic strokes.'",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-035-O2",
+      "letter": "B",
+      "text": "'It helps break down the clot that is currently in his brain.'",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-035-O3",
+      "letter": "C",
+      "text": "'It reduces the risk of recurrent ischemic events by preventing clot formation.'",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-035-O4",
+      "letter": "D",
+      "text": "'It is used to treat the depression often associated with post-stroke recovery.'",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-035-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "hint": "Aspirin makes platelets 'slippery.'",
+    "rationale": "<strong>Correct:</strong> Aspirin is an antiplatelet that prevents new clots from forming.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q37"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-036",
+    "type": "MCQ",
+    "stem": "Which medication class is considered the first line of treatment for Parkinson's Disease?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-036-O1",
+      "letter": "A",
+      "text": "Carbidopa and levodopa.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-036-O2",
+      "letter": "B",
+      "text": "Antibiotics.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-036-O3",
+      "letter": "C",
+      "text": "Beta-blockers.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-036-O4",
+      "letter": "D",
+      "text": "Bisphosphonates.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-036-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "hint": "L-Dopa = Dopamine replacement.",
+    "rationale": "<strong>Correct:</strong> Levodopa/Carbidopa replaces or mimics dopamine, which is lacking in PD.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q38"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-037",
+    "type": "MCQ",
+    "stem": "A patient with a history of stroke has 'fluent aphasia.' The nurse expects the patient to:",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-037-O1",
+      "letter": "A",
+      "text": "Speak slowly with great effort and minimal words.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-037-O2",
+      "letter": "B",
+      "text": "Have paralysis of the vocal cords.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-037-O3",
+      "letter": "C",
+      "text": "Speak easily with many words, but the content does not make sense.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-037-O4",
+      "letter": "D",
+      "text": "Be unable to hear instructions.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-037-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "hint": "Fluent = Flows freely, but makes no sense.",
+    "rationale": "<strong>Correct:</strong> Fluent (Wernicke's) aphasia is 'word salad'—speech flows but lacks meaning.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q39"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-038",
+    "type": "MCQ",
+    "stem": "What is the primary side effect concern for a patient taking levodopa/carbidopa for Parkinson's Disease?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-038-O1",
+      "letter": "A",
+      "text": "Hypertension and tachycardia.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-038-O2",
+      "letter": "B",
+      "text": "Hypotension, hallucinations, and dyskinesias.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-038-O3",
+      "letter": "C",
+      "text": "Weight gain and fluid retention.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-038-O4",
+      "letter": "D",
+      "text": "Severe respiratory depression.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-038-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "hint": "Dopamine moves muscles but drops BP.",
+    "rationale": "<strong>Correct:</strong> Dopamine drugs cause low BP, involuntary movements (dyskinesias), and hallucinations.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q40"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-039",
+    "type": "MCQ",
+    "stem": "Which nursing intervention is crucial during the acute phase of a stroke to prevent complications?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-039-O1",
+      "letter": "A",
+      "text": "Keep the patient strictly flat in bed to improve cerebral perfusion.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-039-O2",
+      "letter": "B",
+      "text": "Implement measures to prevent aspiration and Deep Vein Thrombosis (DVT).",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-039-O3",
+      "letter": "C",
+      "text": "Encourage vigorous coughing and deep breathing every hour.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-039-O4",
+      "letter": "D",
+      "text": "Withhold all medications until the patient can swallow pills safely.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-039-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "hint": "Immobility kills stroke survivors before the brain damage does.",
+    "rationale": "<strong>Correct:</strong> Stroke patients have swallowing deficits (aspiration risk) and immobility (clot risk). Pneumonia and PE are major killers post-stroke.<br><br><strong>Incorrect Options:</strong><br>- <em>Strictly flat</em> increases Intracranial Pressure (ICP); head of bed should be elevated 30 degrees.<br>- <em>Vigorous coughing</em> increases ICP and is contraindicated in acute stroke.<br>- <em>Withholding meds</em> is dangerous; meds can be given IV, rectal, or via tube.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q41"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-040",
+    "type": "MCQ",
+    "stem": "An 80-year-old male recently lost his spouse. He presents with weight loss, complaints of chronic pain, poor grooming, and states, 'I just don't have the energy to do anything anymore.' The nurse suspects depression rather than normal grieving because:",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-040-O1",
+      "letter": "A",
+      "text": "Grieving never involves physical symptoms like weight loss.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-040-O2",
+      "letter": "B",
+      "text": "Poor grooming and somatic complaints are specific cues for depression in older adults.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-040-O3",
+      "letter": "C",
+      "text": "He is too old to experience true grief and must be clinically depressed.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-040-O4",
+      "letter": "D",
+      "text": "Chronic pain is unrelated to mental health and suggests a new physical disease.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-040-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "hint": "Depression in the elderly looks like body pain and neglect.",
+    "rationale": "<strong>Correct:</strong> While grief causes sadness, self-neglect (poor grooming) and somatic pain are hallmarks of clinical depression in the elderly.<br><br><strong>Incorrect Options:</strong><br>- <em>Grieving</em> can cause weight loss, but usually not total self-neglect.<br>- <em>Too old</em> is ageist; elderly people grieve deeply.<br>- <em>Chronic pain</em> is strongly linked to depression; physical and mental pain share neural pathways.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q42"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-041",
+    "type": "MCQ",
+    "stem": "Which statement regarding suicide in older adults is accurate?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-041-O1",
+      "letter": "A",
+      "text": "Older adults often use suicide threats as a cry for help.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-041-O2",
+      "letter": "B",
+      "text": "The highest rate of suicide is among women aged 45–50.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-041-O3",
+      "letter": "C",
+      "text": "Older men using firearms is the most lethal and common method.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-041-O4",
+      "letter": "D",
+      "text": "Suicide rates decrease significantly after age 85.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-041-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "hint": "Old men + Guns + Depression = Highest lethality risk.",
+    "rationale": "<strong>Correct:</strong> Older men have the highest completion rate, often using lethal means like firearms.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q43"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-042",
+    "type": "MCQ",
+    "stem": "A nurse is assessing a 68-year-old client for Posttraumatic Stress Disorder (PTSD). Which finding indicates the 'reexperiencing' cluster of symptoms?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-042-O1",
+      "letter": "A",
+      "text": "The client avoids driving near the site of a previous accident.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-042-O2",
+      "letter": "B",
+      "text": "The client feels numb and detached from family.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-042-O3",
+      "letter": "C",
+      "text": "The client has flashbacks to a combat experience during the Korean War.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-042-O4",
+      "letter": "D",
+      "text": "The client is hyper-vigilant and startles easily.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-042-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "hint": "Reexperiencing = Reliving it.",
+    "rationale": "<strong>Correct:</strong> Flashbacks and nightmares are 'reexperiencing' symptoms.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q44"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-043",
+    "type": "MCQ",
+    "stem": "Which older adult is statistically at the highest risk for alcohol abuse?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-043-O1",
+      "letter": "A",
+      "text": "A 75-year-old female living with her children.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-043-O2",
+      "letter": "B",
+      "text": "A 66-year-old male engaging in heavy drinking as a coping mechanism.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-043-O3",
+      "letter": "C",
+      "text": "A 90-year-old female in a nursing home.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-043-O4",
+      "letter": "D",
+      "text": "A 70-year-old male who drinks one glass of wine a week.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-043-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "hint": "Baby Boomer males have higher substance rates.",
+    "rationale": "<strong>Correct:</strong> Heavy drinking is the most common abuse pattern, often used to cope with loss or retirement, especially in men.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q45"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-044",
+    "type": "MCQ",
+    "stem": "An older adult client tells the nurse, 'My children are trying to steal my money and poisoning my food,' despite evidence to the contrary. The nurse recognizes this as:",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-044-O1",
+      "letter": "A",
+      "text": "An illusion.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-044-O2",
+      "letter": "B",
+      "text": "A hallucination.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-044-O3",
+      "letter": "C",
+      "text": "A delusion.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-044-O4",
+      "letter": "D",
+      "text": "A normal age-related change in cognition.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-044-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "hint": "Delusion = False Belief. Hallucination = False Sense.",
+    "rationale": "<strong>Correct:</strong> A delusion is a fixed false belief (e.g., being poisoned).",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q46"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-045",
+    "type": "MCQ",
+    "stem": "An 82-year-old veteran avoids fireworks displays and becomes agitated when he hears loud noises. His wife reports he has nightmares about his military service. Which intervention is most appropriate?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-045-O1",
+      "letter": "A",
+      "text": "Encourage him to attend fireworks shows to desensitize him.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-045-O2",
+      "letter": "B",
+      "text": "Refer for cognitive behavioral therapy (CBT) and possible PTSD treatment.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-045-O3",
+      "letter": "C",
+      "text": "Prescribe high-dose benzodiazepines for anxiety.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-045-O4",
+      "letter": "D",
+      "text": "Suggest he 'just needs to move on' from events that happened decades ago.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-045-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "hint": "Old trauma doesn't disappear; it needs therapy.",
+    "rationale": "<strong>Correct:</strong> PTSD can manifest late in life. CBT is the evidence-based treatment.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q47"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-046",
+    "type": "MCQ",
+    "stem": "An older adult is prescribed a benzodiazepine for anxiety. Which side effect is the nurse most concerned about in this population?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-046-O1",
+      "letter": "A",
+      "text": "Increased risk of falls and cognitive impairment",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-046-O2",
+      "letter": "B",
+      "text": "Hypertension",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-046-O3",
+      "letter": "C",
+      "text": "Hyperactivity and insomnia",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-046-O4",
+      "letter": "D",
+      "text": "Improved memory and alertness",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-046-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "hint": "Benzos = Broken Bones (Falls).",
+    "rationale": "<strong>Correct:</strong> Benzos cause sedation and balance issues, leading to falls and fractures in the elderly.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q48"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-047",
+    "type": "MCQ",
+    "stem": "An older client presents with flat affect, weight loss, and answers questions with 'I don't know.' The nurse suspects depression. Which additional factor would support a diagnosis of depression rather than dementia?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-047-O1",
+      "letter": "A",
+      "text": "The onset of symptoms was slow and insidious over several years.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-047-O2",
+      "letter": "B",
+      "text": "The client tries hard to conceal their memory deficits with humor.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-047-O3",
+      "letter": "C",
+      "text": "The onset was rapid and relates to a specific life change or loss.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-047-O4",
+      "letter": "D",
+      "text": "The client confabulates (makes up answers) to fill memory gaps.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-047-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "hint": "Depression says 'I don't know.' Dementia says 'It's on the tip of my tongue.'",
+    "rationale": "<strong>Correct:</strong> Depression often starts quickly (weeks/months) after a trigger (death of spouse). The patient is apathetic ('I don't know').<br><br><strong>Incorrect Options:</strong><br>- <em>Slow onset</em> points to Dementia.<br>- <em>Concealing deficits/Confabulating</em> are Dementia behaviors (trying to hide the problem). Depression patients don't care enough to hide it.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q49"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-048",
+    "type": "MCQ",
+    "stem": "When assessing an older adult for suicide risk, which action is most appropriate?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-048-O1",
+      "letter": "A",
+      "text": "Avoid asking direct questions to prevent planting ideas.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-048-O2",
+      "letter": "B",
+      "text": "Ask directly about recent life events and if they have thoughts of harming themselves.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-048-O3",
+      "letter": "C",
+      "text": "Assume that threats are just a cry for attention.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-048-O4",
+      "letter": "D",
+      "text": "Focus only on their physical health conditions.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-048-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "hint": "Direct questions save lives.",
+    "rationale": "<strong>Correct:</strong> You must ask directly. Asking does not cause suicide; it allows for intervention.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q50"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-049",
+    "type": "MCQ",
+    "stem": "A client with bipolar disorder is being treated with lithium. The nurse knows that in older adults:",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-049-O1",
+      "letter": "A",
+      "text": "The condition usually resolves on its own after age 65.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-049-O2",
+      "letter": "B",
+      "text": "Mania is less frequent than depression.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-049-O3",
+      "letter": "C",
+      "text": "Older adults tend to have longer depressive periods.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-049-O4",
+      "letter": "D",
+      "text": "Medications are rarely effective.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-049-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "hint": "Bipolar in the elderly looks more 'down' than 'up.'",
+    "rationale": "<strong>Correct:</strong> In elderly bipolar patients, the depressive phase often lasts longer than the manic phase.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q51"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-050",
+    "type": "MCQ",
+    "stem": "Which barrier most commonly prevents older adults from seeking mental health care?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-050-O1",
+      "letter": "A",
+      "text": "Lack of available medications.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-050-O2",
+      "letter": "B",
+      "text": "Pride of independence and fear of being 'put away.'",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-050-O3",
+      "letter": "C",
+      "text": "Over-availability of community resources.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-050-O4",
+      "letter": "D",
+      "text": "Mandatory reporting laws.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-050-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "hint": "'Stiff upper lip' mentality blocks care.",
+    "rationale": "<strong>Correct:</strong> The older generation often views mental health struggles as a weakness or fear institutionalization ('put away').",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q52"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-051",
+    "type": "MCQ",
+    "stem": "Which is a 'negative' symptom cluster of PTSD?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-051-O1",
+      "letter": "A",
+      "text": "Flashbacks.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-051-O2",
+      "letter": "B",
+      "text": "Persistent negative alterations in cognition and mood.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-051-O3",
+      "letter": "C",
+      "text": "Hyper-arousal.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-051-O4",
+      "letter": "D",
+      "text": "Nightmares.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-051-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "hint": "It's not just fear; it's a dark mood.",
+    "rationale": "<strong>Correct:</strong> Negative alterations include guilt, detachment, and inability to feel positive emotions. Flashbacks/Nightmares are re-experiencing.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q53"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-052",
+    "type": "MCQ",
+    "stem": "A nurse is assessing a patient using the Confusion Assessment Method (CAM). Which features are required to confirm a diagnosis of delirium?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-052-O1",
+      "letter": "A",
+      "text": "Acute onset AND fluctuating course AND (inattention OR disorganized thinking).",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-052-O2",
+      "letter": "B",
+      "text": "Chronic memory loss AND localized neurological deficits AND (aphasia OR apraxia).",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-052-O3",
+      "letter": "C",
+      "text": "Gradual decline in function AND personality changes AND (agitation OR withdrawal).",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-052-O4",
+      "letter": "D",
+      "text": "Visual hallucinations AND clear, coherent speech patterns.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-052-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "hint": "CAM = 1 & 2, plus 3 or 4.",
+    "rationale": "<strong>Correct:</strong> The CAM algorithm requires: 1. Acute Onset/Fluctuation + 2. Inattention + (3. Disorganized Thinking OR 4. Altered Consciousness).<br><br><strong>Incorrect Options:</strong><br>- <em>Chronic memory loss/aphasia</em> describes Dementia or Stroke.<br>- <em>Gradual decline</em> describes Dementia.<br>- <em>Coherent speech</em> rules out Delirium, which is characterized by disorganized thinking.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q54"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-053",
+    "type": "MCQ",
+    "stem": "How does the onset of delirium differ from dementia?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-053-O1",
+      "letter": "A",
+      "text": "Delirium onset is insidious and slow over years.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-053-O2",
+      "letter": "B",
+      "text": "Delirium onset is sudden and abrupt (hours to days).",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-053-O3",
+      "letter": "C",
+      "text": "Dementia onset is related to a specific life change or loss.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-053-O4",
+      "letter": "D",
+      "text": "Dementia onset is always reversible.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-053-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "hint": "Delirium = 'Dash' (fast). Dementia = 'Drift' (slow).",
+    "rationale": "<strong>Correct:</strong> Delirium is a medical emergency that happens fast (hours/days). Dementia is a slow decline (years).",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q55"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-054",
+    "type": "MCQ",
+    "stem": "An older adult with dementia is pacing, restless, and resisting care. Using the 'Need-driven dementia-compromised behavior' model, how should the nurse view this behavior?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-054-O1",
+      "letter": "A",
+      "text": "As a deliberate attempt to be difficult.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-054-O2",
+      "letter": "B",
+      "text": "As a meaningful communication of unmet needs.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-054-O3",
+      "letter": "C",
+      "text": "As a symptom that requires immediate antipsychotic medication.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-054-O4",
+      "letter": "D",
+      "text": "As a normal part of aging that should be ignored.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-054-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "hint": "Behavior = Communication.",
+    "rationale": "<strong>Correct:</strong> Behaviors are communication. The patient is telling you something is wrong (pain, hunger, toilet).",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q57"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-055",
+    "type": "MCQ",
+    "stem": "A nurse is attempting to bathe a client with neurocognitive disorder who is screaming and striking out. What is the most appropriate question for the nurse to ask themselves?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-055-O1",
+      "letter": "A",
+      "text": "'Which restraint should I use to ensure safety?'",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-055-O2",
+      "letter": "B",
+      "text": "'What is the easiest, most comfortable, least frightening way for me to clean the person right now?'",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-055-O3",
+      "letter": "C",
+      "text": "'Should I skip bathing this client forever?'",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-055-O4",
+      "letter": "D",
+      "text": "'Who can hold the client down while I wash them?'",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-055-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "hint": "Comfort > Cleanliness.",
+    "rationale": "<strong>Correct:</strong> Prioritize comfort and reducing fear. Screaming usually means they are terrified.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q58"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-056",
+    "type": "MCQ",
+    "stem": "A patient with dementia is pacing the hallways and trying to open exit doors. What is the priority nursing concern?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-056-O1",
+      "letter": "A",
+      "text": "Preventing the patient from interrupting other residents.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-056-O2",
+      "letter": "B",
+      "text": "Safety risks such as falls, injury, or leaving the facility unattended.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-056-O3",
+      "letter": "C",
+      "text": "Documenting the number of steps taken for exercise tracking.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-056-O4",
+      "letter": "D",
+      "text": "Redirecting the patient to a seated activity immediately.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-056-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "hint": "Maslow's Safety.",
+    "rationale": "<strong>Correct:</strong> Wandering leads to elopement and injury. Safety is always priority #1.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q59"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-057",
+    "type": "MCQ",
+    "stem": "Which intervention is most effective for a patient with dementia who is having difficulty eating due to attention deficits and apraxia?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-057-O1",
+      "letter": "A",
+      "text": "Syringe feed the patient to ensure adequate intake.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-057-O2",
+      "letter": "B",
+      "text": "Serve foods the person likes and establish a routine.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-057-O3",
+      "letter": "C",
+      "text": "Offer a large variety of new foods to stimulate appetite.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-057-O4",
+      "letter": "D",
+      "text": "Isolate the patient during meals to reduce noise.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-057-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "hint": "Routine = Comfort.",
+    "rationale": "<strong>Correct:</strong> Routine and familiar foods help muscle memory and comfort. New things confuse them.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q60"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-058",
+    "type": "MCQ",
+    "stem": "An 80-year-old woman with moderate Alzheimer's disease lives with her daughter. The daughter reports her mother recently turned on the stove and forgot about it, nearly causing a fire. What is the priority nursing intervention?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-058-O1",
+      "letter": "A",
+      "text": "Suggest the mother be placed in a nursing home immediately.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-058-O2",
+      "letter": "B",
+      "text": "Recommend installing stove safety knobs or disconnecting the stove.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-058-O3",
+      "letter": "C",
+      "text": "Teach the mother to set timers on her phone when cooking.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-058-O4",
+      "letter": "D",
+      "text": "Advise the daughter to verbally remind her mother to be careful.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-058-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "hint": "Modify the environment, not the patient.",
+    "rationale": "<strong>Correct:</strong> You cannot 'teach' safety to a dementia patient because they cannot retain the information. You must modify the environment to remove the hazard.<br><br><strong>Incorrect Options:</strong><br>- <em>Nursing home</em> is a last resort; try environmental modification first.<br>- <em>Timers/Reminders</em> rely on memory, which the patient does not have.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q61"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-059",
+    "type": "MCQ",
+    "stem": "The 'Progressively Lowered Stress Threshold' (PLST) model suggests that care for dementia patients should focus on:",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-059-O1",
+      "letter": "A",
+      "text": "Maximizing stimulation to keep the brain active.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-059-O2",
+      "letter": "B",
+      "text": "Frequent rotation of staff to prevent attachment.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-059-O3",
+      "letter": "C",
+      "text": "Decreasing stressors to provide a safe, predictable environment.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-059-O4",
+      "letter": "D",
+      "text": "Testing memory daily to track decline.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-059-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "hint": "Keep the bar low (low stress) to avoid behaviors.",
+    "rationale": "<strong>Correct:</strong> Dementia lowers the ability to handle stress. Keep the environment calm and predictable.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q62"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-060",
+    "type": "MCQ",
+    "stem": "A patient with dementia suddenly becomes agitated, pulling at IV lines and trying to climb out of bed. Vital signs show new-onset tachycardia and low-grade fever. What is the nurse's priority action?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-060-O1",
+      "letter": "A",
+      "text": "Administer PRN antipsychotic medication immediately.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-060-O2",
+      "letter": "B",
+      "text": "Apply restraints to prevent falls.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-060-O3",
+      "letter": "C",
+      "text": "Assess for underlying physiological causes (infection, pain, medication effects).",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-060-O4",
+      "letter": "D",
+      "text": "Dim the lights and play soft music to calm the patient.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-060-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "hint": "New behavior = Medical problem.",
+    "rationale": "<strong>Correct:</strong> Sudden behavior change usually means Delirium caused by a medical issue (UTI, pain). Find the cause!",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q63"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-061",
+    "type": "MCQ",
+    "stem": "A nurse observes a colleague administering an antipsychotic medication to a dementia patient solely to stop them from wandering the halls. This practice is:",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-061-O1",
+      "letter": "A",
+      "text": "Recommended by evidence-based practice (EBP) for safety.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-061-O2",
+      "letter": "B",
+      "text": "Appropriate if the unit is understaffed and safety is a concern.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-061-O3",
+      "letter": "C",
+      "text": "Inappropriate, as antipsychotics should not be used for chemical restraint.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-061-O4",
+      "letter": "D",
+      "text": "The standard first-line intervention for wandering behaviors.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-061-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "hint": "Drugs for convenience = Abuse.",
+    "rationale": "<strong>Correct:</strong> Using drugs to control behavior for staff convenience is 'chemical restraint.' It increases mortality and fall risk.<br><br><strong>Incorrect Options:</strong><br>- <em>EBP</em> recommends non-pharm interventions (walking, distraction) first.<br>- <em>Understaffing</em> is never a justification for unethical practice.<br>- <em>Standard first-line</em> is behavioral modification, not drugs.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q64"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-062",
+    "type": "MCQ",
+    "stem": "A patient in the ICU suddenly becomes disoriented, starts picking at the air, and cannot focus on the nurse's questions. This behavior developed over the last 4 hours. The nurse suspects:",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-062-O1",
+      "letter": "A",
+      "text": "Rapid onset Alzheimer's.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-062-O2",
+      "letter": "B",
+      "text": "Delirium.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-062-O3",
+      "letter": "C",
+      "text": "Major Depressive Disorder.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-062-O4",
+      "letter": "D",
+      "text": "Schizophrenia.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-062-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "hint": "Fast + Confused = Delirium.",
+    "rationale": "<strong>Correct:</strong> Rapid onset + inattention/picking at air = Delirium.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q65"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-063",
+    "type": "MCQ",
+    "stem": "A middle-aged woman is caring for her father with Alzheimer's disease while also raising her two teenagers. She reports feeling overwhelmed and having no time for herself. This dynamic is best described as:",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-063-O1",
+      "letter": "A",
+      "text": "The 'Sandwich Generation' effect contributing to caregiver stress.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-063-O2",
+      "letter": "B",
+      "text": "Situational low self-esteem.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-063-O3",
+      "letter": "C",
+      "text": "Normal family development with no risk of burnout.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-063-O4",
+      "letter": "D",
+      "text": "Long-distance caregiving.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-063-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "hint": "Sandwiched between generations.",
+    "rationale": "<strong>Correct:</strong> Caring for parents + raising kids = Sandwich generation = High stress.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q66"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-064",
+    "type": "MCQ",
+    "stem": "A nurse suspects an older female client is being financially exploited by her son. Which sign would support this suspicion?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-064-O1",
+      "letter": "A",
+      "text": "The son does the grocery shopping for the client.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-064-O2",
+      "letter": "B",
+      "text": "The client's bank statements and checkbook are missing.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-064-O3",
+      "letter": "C",
+      "text": "The client has bruises on her upper arms.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-064-O4",
+      "letter": "D",
+      "text": "The client is wearing mismatched clothes.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-064-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "hint": "Follow the money (or lack thereof).",
+    "rationale": "<strong>Correct:</strong> Missing financial documents or loss of control over funds is a key sign of exploitation.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q67"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-065",
+    "type": "MCQ",
+    "stem": "Which older adult is at the highest risk for elder mistreatment?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-065-O1",
+      "letter": "A",
+      "text": "An 82-year-old woman with Alzheimer's disease living with family.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-065-O2",
+      "letter": "B",
+      "text": "A 65-year-old male living independently in a senior apartment.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-065-O3",
+      "letter": "C",
+      "text": "A 70-year-old female who attends a daily knitting club.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-065-O4",
+      "letter": "D",
+      "text": "A 75-year-old male with well-controlled hypertension.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-065-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "hint": "Vulnerability + Dependency = Risk.",
+    "rationale": "<strong>Correct:</strong> The perfect storm for abuse: Female + 80+ + Cognitive Impairment + Dependency.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q68"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-066",
+    "type": "MCQ",
+    "stem": "The nurse is assessing a caregiver for potential burnout. Which factor makes a caregiver more likely to abuse or neglect the older adult?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-066-O1",
+      "letter": "A",
+      "text": "The caregiver has a strong support network.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-066-O2",
+      "letter": "B",
+      "text": "The caregiver has a history of substance abuse or mental illness.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-066-O3",
+      "letter": "C",
+      "text": "The caregiver is financially independent.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-066-O4",
+      "letter": "D",
+      "text": "The caregiver is a distant relative who visits monthly.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-066-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "hint": "Impaired caregiver = Unsafe patient.",
+    "rationale": "<strong>Correct:</strong> An impaired caregiver (drugs/mental health) cannot cope with stress and is statistically more likely to abuse.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q69"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-067",
+    "type": "MCQ",
+    "stem": "An older man is caring for his wife who has had a stroke. He admits he struggles with cooking and doing laundry, tasks his wife used to handle. This reflects:",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-067-O1",
+      "letter": "A",
+      "text": "A need for long-term institutionalization.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-067-O2",
+      "letter": "B",
+      "text": "A change in gender roles requiring him to learn new skills.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-067-O3",
+      "letter": "C",
+      "text": "A refusal to accept his wife's diagnosis.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-067-O4",
+      "letter": "D",
+      "text": "An early sign of his own cognitive decline.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-067-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "hint": "New roles, new skills.",
+    "rationale": "<strong>Correct:</strong> Spousal caregiving often forces a 'role reversal' where partners must learn tasks they never did before.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q70"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-068",
+    "type": "MCQ",
+    "stem": "A nurse visits an older adult's home and notices the client has poor hygiene, is malnourished, and has untreated pressure ulcers. The daughter, who is the caregiver, claims she 'just forgets' to buy food or help her mother wash. This scenario is best classified as:",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-068-O1",
+      "letter": "A",
+      "text": "Physical abuse.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-068-O2",
+      "letter": "B",
+      "text": "Financial exploitation.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-068-O3",
+      "letter": "C",
+      "text": "Neglect.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-068-O4",
+      "letter": "D",
+      "text": "Psychological abuse.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-068-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "hint": "Neglect = Failure to act.",
+    "rationale": "<strong>Correct:</strong> Neglect is a 'failure to do' (omission) what is necessary for care.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q71"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-069",
+    "type": "MCQ",
+    "stem": "Under mandatory reporting laws, a nurse is required to report suspected elder abuse:",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-069-O1",
+      "letter": "A",
+      "text": "Only if they have concrete proof like video evidence.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-069-O2",
+      "letter": "B",
+      "text": "Only if the victim gives permission.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-069-O3",
+      "letter": "C",
+      "text": "Promptly to the authorities identified by the jurisdiction if there is a reasonable belief of abuse.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-069-O4",
+      "letter": "D",
+      "text": "Only if the abuse occurred within a healthcare facility.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-069-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "hint": "If you suspect it, report it.",
+    "rationale": "<strong>Correct:</strong> Nurses are mandated reporters. You only need 'reasonable belief,' not proof.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q72"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-070",
+    "type": "MCQ",
+    "stem": "Which caregiver intervention is most likely to reduce the risk of burnout and subsequent mistreatment?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-070-O1",
+      "letter": "A",
+      "text": "Encouraging the caregiver to handle all tasks alone to ensure quality.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-070-O2",
+      "letter": "B",
+      "text": "Education about caregiving, stress management, and respite care.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-070-O3",
+      "letter": "C",
+      "text": "Increasing the dose of the patient's sedatives.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-070-O4",
+      "letter": "D",
+      "text": "Advising the caregiver to quit their job to focus on care.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-070-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "hint": "Care for the caregiver.",
+    "rationale": "<strong>Correct:</strong> Caregivers need 'Respite' (a break) and 'Education' (skills) to survive.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q73"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-071",
+    "type": "MCQ",
+    "stem": "Which factor is considered a risk factor for a caregiver becoming abusive?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-071-O1",
+      "letter": "A",
+      "text": "High level of patience and empathy.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-071-O2",
+      "letter": "B",
+      "text": "History of substance abuse or family violence.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-071-O3",
+      "letter": "C",
+      "text": "Living in a separate household from the elder.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-071-O4",
+      "letter": "D",
+      "text": "Having a strong social support system.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-071-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "hint": "History repeats itself.",
+    "rationale": "<strong>Correct:</strong> Past violence or current substance use lowers inhibitions and patience.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q74"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-072",
+    "type": "MCQ",
+    "stem": "An older adult is admitted with dehydration and malnutrition. They live alone and have no identified caregiver. They appear to have stopped eating and bathing because they 'don't care anymore.' This is an example of:",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-072-O1",
+      "letter": "A",
+      "text": "Abandonment.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-072-O2",
+      "letter": "B",
+      "text": "Self-neglect.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-072-O3",
+      "letter": "C",
+      "text": "Domestic violence.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-072-O4",
+      "letter": "D",
+      "text": "Institutional abuse.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-072-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "hint": "Self-neglect.",
+    "rationale": "<strong>Correct:</strong> When the victim and the perpetrator are the same person (failing to care for self).",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q75"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-073",
+    "type": "MCQ",
+    "stem": "'Grandparents raising grandchildren' is a growing trend. What is a common stressor for this group?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-073-O1",
+      "letter": "A",
+      "text": "Lack of love for the grandchildren.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-073-O2",
+      "letter": "B",
+      "text": "Legal and financial challenges.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-073-O3",
+      "letter": "C",
+      "text": "Boredom.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-073-O4",
+      "letter": "D",
+      "text": "Too much free time.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-073-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "hint": "Love is there; money and legal rights often aren't.",
+    "rationale": "<strong>Correct:</strong> They often lack legal custody (guardianship) and financial resources to raise children again.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q76"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-074",
+    "type": "MCQ",
+    "stem": "A 68-year-old grandmother has legal custody of her three grandchildren after her daughter lost custody due to substance abuse. She reports feeling overwhelmed and financially strained. What resource should the nurse recommend first?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-074-O1",
+      "letter": "A",
+      "text": "Immediate nursing home placement for the grandmother",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-074-O2",
+      "letter": "B",
+      "text": "Support groups for grandparents raising grandchildren and legal/financial assistance programs",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-074-O3",
+      "letter": "C",
+      "text": "Suggesting she return the children to foster care",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-074-O4",
+      "letter": "D",
+      "text": "Prescribing antidepressants",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-074-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "hint": "Connect them to the 'village'.",
+    "rationale": "<strong>Correct:</strong> Kinship caregivers need community/legal support to navigate the system and reduce burden.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q77"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-075",
+    "type": "MCQ",
+    "stem": "Which type of elder abuse is defined as 'nonconsensual sexual contact of any kind'?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-075-O1",
+      "letter": "A",
+      "text": "Physical abuse.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-075-O2",
+      "letter": "B",
+      "text": "Sexual abuse.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-075-O3",
+      "letter": "C",
+      "text": "Emotional abuse.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-075-O4",
+      "letter": "D",
+      "text": "Exploitation.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-075-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "hint": "Nonconsensual is the keyword.",
+    "rationale": "<strong>Correct:</strong> Explicit definition.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q78"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-076",
+    "type": "MCQ",
+    "stem": "A nurse is assessing the sexual health of a 72-year-old female client. The client mentions dryness and discomfort during intercourse. The nurse recognizes this is likely due to:",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-076-O1",
+      "letter": "A",
+      "text": "A complete and permanent loss of interest in sexual activity.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-076-O2",
+      "letter": "B",
+      "text": "Postmenopausal changes resulting from decreased estrogen levels.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-076-O3",
+      "letter": "C",
+      "text": "An undiagnosed sexually transmitted infection.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-076-O4",
+      "letter": "D",
+      "text": "An early sign of uterine prolapse requiring surgery.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-076-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "hint": "Estrogen is the maintenance fluid.",
+    "rationale": "<strong>Correct:</strong> Estrogen maintains vaginal lubrication and elasticity. Menopause drops estrogen, causing atrophy and dryness (dyspareunia).<br><br><strong>Incorrect Options:</strong><br>- <em>Loss of interest</em> is libido, not physical dryness.<br>- <em>STI</em> would present with discharge/odor/lesions, not just dryness.<br>- <em>Prolapse</em> involves a sensation of 'fullness' or tissue protruding, not just dryness.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q80"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-077",
+    "type": "MCQ",
+    "stem": "Which statement about HIV/AIDS in the older adult population is true?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-077-O1",
+      "letter": "A",
+      "text": "Older adults are naturally immune to HIV due to age-related antibody production.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-077-O2",
+      "letter": "B",
+      "text": "The number of older people infected with HIV is declining rapidly.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-077-O3",
+      "letter": "C",
+      "text": "A compromised immune system makes older adults more susceptible to HIV.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-077-O4",
+      "letter": "D",
+      "text": "Medicare does not cover HIV screening for adults over 65.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-077-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "hint": "Aging immunity is weaker -> Higher risk.",
+    "rationale": "<strong>Correct:</strong> Immunosenescence (aging immune system) makes them more susceptible, and numbers are rising.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q81"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-078",
+    "type": "MCQ",
+    "stem": "Following the death of a spouse, which 'secondary' loss is an older adult most likely to experience?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-078-O1",
+      "letter": "A",
+      "text": "Loss of citizenship.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-078-O2",
+      "letter": "B",
+      "text": "Loss of self associated with one's lifelong marriage.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-078-O3",
+      "letter": "C",
+      "text": "Loss of ability to drive immediately.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-078-O4",
+      "letter": "D",
+      "text": "Loss of eligibility for Medicare.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-078-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "hint": "Loss of identity.",
+    "rationale": "<strong>Correct:</strong> Losing a spouse is losing the identity of 'us.'",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q82"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-079",
+    "type": "MCQ",
+    "stem": "A nurse is conducting a sexual health assessment on an older male client. He reports difficulty sustaining an erection. The nurse understands that:",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-079-O1",
+      "letter": "A",
+      "text": "This is a normal, inevitable consequence of aging that cannot be treated.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-079-O2",
+      "letter": "B",
+      "text": "This is considered erectile dysfunction (ED) if it occurs in 50% or more of attempts.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-079-O3",
+      "letter": "C",
+      "text": "It is likely caused solely by a lack of attraction to his partner.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-079-O4",
+      "letter": "D",
+      "text": "Medications like phosphodiesterase inhibitors are no longer effective after age 70.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-079-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "hint": "50% is the magic number.",
+    "rationale": "<strong>Correct:</strong> ED is defined as inability to function in 50% of attempts. It is treatable.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q83"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-080",
+    "type": "MCQ",
+    "stem": "Which group of retirees is at the highest economic risk?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-080-O1",
+      "letter": "A",
+      "text": "Men who worked in manufacturing.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-080-O2",
+      "letter": "B",
+      "text": "Women, those with disabilities, and those who held low-paying jobs without benefits.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-080-O3",
+      "letter": "C",
+      "text": "Couples who retire at the same time.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-080-O4",
+      "letter": "D",
+      "text": "Individuals who retire voluntarily before age 65.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-080-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "hint": "Gaps in employment = Gaps in savings.",
+    "rationale": "<strong>Correct:</strong> Women and low-wage earners often have gaps in savings/social security.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q84"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-081",
+    "type": "MCQ",
+    "stem": "A nurse is advising a family about 'long-distance caregiving.' What is a major issue this group faces?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-081-O1",
+      "letter": "A",
+      "text": "The inability to communicate with the older adult.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-081-O2",
+      "letter": "B",
+      "text": "Identifying reliable local individuals and services to provide help.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-081-O3",
+      "letter": "C",
+      "text": "Legal inability to make decisions across state lines.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-081-O4",
+      "letter": "D",
+      "text": "Lack of travel options.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-081-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "hint": "Who can I trust over there?",
+    "rationale": "<strong>Correct:</strong> The hardest part is finding trustworthy help in a city where you don't live.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q85"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-082",
+    "type": "MCQ",
+    "stem": "According to the text, which sibling bond is typically the strongest in later life?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-082-O1",
+      "letter": "A",
+      "text": "Brother-Brother.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-082-O2",
+      "letter": "B",
+      "text": "Brother-Sister.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-082-O3",
+      "letter": "C",
+      "text": "Sister-Sister.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-082-O4",
+      "letter": "D",
+      "text": "Twins only.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-082-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "hint": "Sister-Sister.",
+    "rationale": "<strong>Correct:</strong> Sisters tend to maintain social networks and emotional bonds better.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q86"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-083",
+    "type": "MCQ",
+    "stem": "When discussing sexuality with an older adult, what is the best opening question?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-083-O1",
+      "letter": "A",
+      "text": "'You aren't sexually active at your age, are you?'",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-083-O2",
+      "letter": "B",
+      "text": "'Do you have any sexual concerns related to your being here?'",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-083-O3",
+      "letter": "C",
+      "text": "'How many partners have you had in the last year?'",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-083-O4",
+      "letter": "D",
+      "text": "'Can you describe your erectile dysfunction?'",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-083-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "hint": "Ask openly, don't assume.",
+    "rationale": "<strong>Correct:</strong> It is open-ended and non-judgmental. Never assume they aren't active.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q87"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-084",
+    "type": "MCQ",
+    "stem": "A terminally ill patient asks, 'What is the difference between palliative care and hospice?' The nurse explains:",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-084-O1",
+      "letter": "A",
+      "text": "Palliative care is only for the last 6 months of life, while hospice is for years.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-084-O2",
+      "letter": "B",
+      "text": "Hospice focuses on curing the disease, while palliative care focuses on comfort.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-084-O3",
+      "letter": "C",
+      "text": "Hospice is limited to those with a prognosis of <6 months; palliative care is comfort care at any stage.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-084-O4",
+      "letter": "D",
+      "text": "There is no difference; they are different names for the same service.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-084-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "hint": "Palliative (Anytime) vs Hospice (End).",
+    "rationale": "<strong>Correct:</strong> Palliative care can happen while receiving chemo/treatment at any stage. Hospice is a specific Medicare benefit for the final 6 months when curative treatment stops.<br><br><strong>Incorrect Options:</strong><br>- <em>Palliative</em> is not time-limited.<br>- <em>Hospice</em> never focuses on curing.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q88"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-085",
+    "type": "MCQ",
+    "stem": "Which behavior best describes 'anticipatory grief'?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-085-O1",
+      "letter": "A",
+      "text": "A widow grieving on her wedding anniversary 5 years after her husband's death.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-085-O2",
+      "letter": "B",
+      "text": "A wife selling the couple's home and moving to a smaller facility before her terminally ill husband passes away.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-085-O3",
+      "letter": "C",
+      "text": "A man refusing to acknowledge his diagnosis of cancer.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-085-O4",
+      "letter": "D",
+      "text": "A family member who cannot publicly acknowledge their loss.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-085-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "hint": "Grieving the 'future' now.",
+    "rationale": "<strong>Correct:</strong> Preparing for the loss (downsizing) before it happens.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q89"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-086",
+    "type": "MCQ",
+    "stem": "The American Nurses Association (ANA) position on euthanasia and assisted suicide states that:",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-086-O1",
+      "letter": "A",
+      "text": "Nurses should actively participate if the patient requests it.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-086-O2",
+      "letter": "B",
+      "text": "Nurses may administer the lethal dose if a physician is present.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-086-O3",
+      "letter": "C",
+      "text": "Participation in assisted suicide and euthanasia is a violation of the Code of Ethics for Nurses.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-086-O4",
+      "letter": "D",
+      "text": "Euthanasia is acceptable in states where it is legal.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-086-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "hint": "Comfort till death ≠ Causing death.",
+    "rationale": "<strong>Correct:</strong> Nurses promote life and comfort. Participating in ending life violates the ethical code.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q90"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-087",
+    "type": "MCQ",
+    "stem": "A dying patient's family is arguing loudly outside the room about money and past grievances. The nurse recognizes this as:",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-087-O1",
+      "letter": "A",
+      "text": "A normal part of the family dynamics being altered by stress and terminal illness.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-087-O2",
+      "letter": "B",
+      "text": "A reason to ban the family from visiting.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-087-O3",
+      "letter": "C",
+      "text": "Evidence that the patient was abusive.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-087-O4",
+      "letter": "D",
+      "text": "A sign that the family does not care about the patient.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-087-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "hint": "Death causes tension.",
+    "rationale": "<strong>Correct:</strong> Stress brings out the worst in family dynamics. It's a 'pressure cooker' situation.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q91"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-088",
+    "type": "MCQ",
+    "stem": "What is the primary purpose of an Advance Directive?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-088-O1",
+      "letter": "A",
+      "text": "To distribute the patient's financial assets after death.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-088-O2",
+      "letter": "B",
+      "text": "To allow the physician to make all decisions without consulting the family.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-088-O3",
+      "letter": "C",
+      "text": "To communicate the patient's wishes regarding end-of-life care and code status.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-088-O4",
+      "letter": "D",
+      "text": "To guarantee that the patient will be placed in hospice.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-088-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "hint": "The patient's 'Voice.'",
+    "rationale": "<strong>Correct:</strong> It allows the patient to speak for themselves regarding medical care (DNR, etc.) when they can no longer speak.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q92"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-089",
+    "type": "MCQ",
+    "stem": "A patient with end-stage heart failure asks, 'What does DNR mean? Will the doctors still treat me?' What is the nurse's best response?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-089-O1",
+      "letter": "A",
+      "text": "DNR means we will stop all medications and nutrition to allow natural death.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-089-O2",
+      "letter": "B",
+      "text": "DNR means do not resuscitate—no CPR if your heart stops, but other treatments continue.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-089-O3",
+      "letter": "C",
+      "text": "DNR indicates you have decided to give up on life and enter hospice.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-089-O4",
+      "letter": "D",
+      "text": "DNR is a legal order that suspends all medical interventions except for pain management.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-089-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "hint": "DNR ≠ Do Not Treat.",
+    "rationale": "<strong>Correct:</strong> DNR is specific to cardiac arrest. If the patient has an infection, pain, or fluid overload, they are still treated aggressively unless orders say otherwise.<br><br><strong>Incorrect Options:</strong><br>- <em>Stop all meds</em> is 'Comfort Measures Only,' not just DNR.<br>- <em>Give up</em> is judgmental and inaccurate.<br>- <em>Suspends all interventions</em> is false; a DNR patient can still go to the ICU for non-CPR treatment.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q93"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-090",
+    "type": "MCQ",
+    "stem": "The 'Loss Response Model' suggests that:",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-090-O1",
+      "letter": "A",
+      "text": "Grief follows a strict linear path of five stages.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-090-O2",
+      "letter": "B",
+      "text": "Loss results in disequilibrium, and the system strives to regain equilibrium.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-090-O3",
+      "letter": "C",
+      "text": "Grieving is a passive process that happens to a person.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-090-O4",
+      "letter": "D",
+      "text": "Loss is never truly accepted.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-090-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "hint": "Like a mobile swinging wildly until it settles.",
+    "rationale": "<strong>Correct:</strong> Loss knocks the system off balance (disequilibrium). The goal is to find a new balance.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q94"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-091",
+    "type": "MCQ",
+    "stem": "A nurse is caring for a grieving family. Which strategy is an effective form of 'countercoping' for the nurse?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-091-O1",
+      "letter": "A",
+      "text": "Detaching emotionally to avoid feeling sad.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-091-O2",
+      "letter": "B",
+      "text": "Clarification and control, collaboration, and cooling off.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-091-O3",
+      "letter": "C",
+      "text": "Telling the family 'everything happens for a reason.'",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-091-O4",
+      "letter": "D",
+      "text": "Requesting a transfer to a different unit immediately.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-091-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "hint": "Nurse's survival toolkit.",
+    "rationale": "<strong>Correct:</strong> Countercoping is the nurse's toolkit to stay stable while helping others (Control, Collaboration, Cooling off).",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q95"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-092",
+    "type": "MCQ",
+    "stem": "'Reframing memories' is a technique often necessary for families to:",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-092-O1",
+      "letter": "A",
+      "text": "Forget the deceased person completely.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-092-O2",
+      "letter": "B",
+      "text": "Tolerate the reality that a family member will die.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-092-O3",
+      "letter": "C",
+      "text": "Convince the patient to sign a DNR.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-092-O4",
+      "letter": "D",
+      "text": "Resolve financial disputes.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-092-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "hint": "Change the frame.",
+    "rationale": "<strong>Correct:</strong> They must change the picture (reframe) from 'Hope for Cure' to 'Hope for Peace' to accept reality.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q96"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-093",
+    "type": "MCQ",
+    "stem": "Palliative care affirms life and:",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-093-O1",
+      "letter": "A",
+      "text": "Hastens death to end suffering.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-093-O2",
+      "letter": "B",
+      "text": "Postpones death using life support.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-093-O3",
+      "letter": "C",
+      "text": "Neither hastens nor postpones death.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-093-O4",
+      "letter": "D",
+      "text": "Rejects all medical treatments.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-093-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "hint": "Quality > Quantity.",
+    "rationale": "<strong>Correct:</strong> Palliative care focuses on quality of life, letting nature take its course without speeding it up or slowing it down.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q97"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-094",
+    "type": "MCQ",
+    "stem": "A widower tells the nurse he feels fine most days but feels a heavy wave of grief on his late wife's birthday and their anniversary. The nurse identifies this as:",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-094-O1",
+      "letter": "A",
+      "text": "Pathological grief.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-094-O2",
+      "letter": "B",
+      "text": "Shadow grief.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-094-O3",
+      "letter": "C",
+      "text": "Major depression.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-094-O4",
+      "letter": "D",
+      "text": "Acute grief.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-094-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "hint": "Grief is a shadow.",
+    "rationale": "<strong>Correct:</strong> Shadow grief follows you—usually quiet, but intense when the 'light' (anniversaries) hits it.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q98"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-095",
+    "type": "MCQ",
+    "stem": "What is the 'Six C's' approach generally associated with?",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-095-O1",
+      "letter": "A",
+      "text": "The steps of CPR.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-095-O2",
+      "letter": "B",
+      "text": "A holistic approach to dying and palliative care.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-095-O3",
+      "letter": "C",
+      "text": "The stages of Alzheimer's disease.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-095-O4",
+      "letter": "D",
+      "text": "A protocol for treating stroke.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-095-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "hint": "C's = Comfort and Care at the end.",
+    "rationale": "<strong>Correct:</strong> The 6 C's (Care, Control, Composure, Communication, Continuity, Closure) are a framework for holistic end-of-life care.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q99"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-MCQ-096",
+    "type": "MCQ",
+    "stem": "A patient with esophageal cancer has a stent placed to allow swallowing, even though the cancer is inoperable. This is an example of:",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-MCQ-096-O1",
+      "letter": "A",
+      "text": "Curative care.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-096-O2",
+      "letter": "B",
+      "text": "Palliative care.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-096-O3",
+      "letter": "C",
+      "text": "Hospice care.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-MCQ-096-O4",
+      "letter": "D",
+      "text": "Euthanasia.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "GERO-EXAM-3-MCQ-096-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "hint": "Stent = Comfort (eating), not Cure.",
+    "rationale": "<strong>Correct:</strong> The stent fixes a symptom (swallowing) to improve quality of life, not to cure the cancer.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q100"
+    }
+   }
+  ],
+  "sata": [
+   {
+    "id": "GERO-EXAM-3-SATA-001",
+    "type": "SATA",
+    "stem": "The nurse is differentiating between osteoarthritis (OA) and rheumatoid arthritis (RA) in a 68-year-old client. Which findings would lead the nurse to suspect OA rather than RA? (Select All That Apply)",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-SATA-001-O1",
+      "letter": "A",
+      "text": "Crepitus is palpable upon joint movement.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-SATA-001-O2",
+      "letter": "B",
+      "text": "Stiffness lasts for more than 1 hour in the morning.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-SATA-001-O3",
+      "letter": "C",
+      "text": "Joint stiffness is relieved by activity.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-SATA-001-O4",
+      "letter": "D",
+      "text": "Heberden's nodes are visible on the distal interphalangeal joints.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-SATA-001-O5",
+      "letter": "E",
+      "text": "The client reports generalized fatigue and unexplained fevers.",
+      "correct": false
+     }
+    ],
+    "correctOptionIds": [
+     "GERO-EXAM-3-SATA-001-O1",
+     "GERO-EXAM-3-SATA-001-O3",
+     "GERO-EXAM-3-SATA-001-O4"
+    ],
+    "hint": "OA is 'wear and tear' (mechanical). RA is 'inflammatory' (systemic).",
+    "rationale": "<strong>Correct:</strong> OA is 'wear and tear' characterized by crepitus (grinding), stiffness that gets better with movement, and bony nodes (Heberden's) on finger tips.<br><br><strong>Incorrect Options:</strong><br>- <em>Stiffness >1 hour</em> is a classic sign of RA (inflammatory). OA stiffness usually resolves in <30 mins.<br>- <em>Fever/Fatigue</em> are systemic signs found in RA (autoimmune), not OA (mechanical).",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q2"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-SATA-002",
+    "type": "SATA",
+    "stem": "The nurse is assessing a client for Parkinson's Disease (PD). Which distinct cluster of symptoms would support this diagnosis? (Select All That Apply)",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-SATA-002-O1",
+      "letter": "A",
+      "text": "Resting tremor that disappears during sleep.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-SATA-002-O2",
+      "letter": "B",
+      "text": "Muscular rigidity and resistance to passive movement.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-SATA-002-O3",
+      "letter": "C",
+      "text": "Sudden, abrupt onset of confusion and memory loss.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-SATA-002-O4",
+      "letter": "D",
+      "text": "Bradykinesia (slow initiation of movement).",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-SATA-002-O5",
+      "letter": "E",
+      "text": "Symmetrical onset affecting both sides of the body equally.",
+      "correct": false
+     }
+    ],
+    "correctOptionIds": [
+     "GERO-EXAM-3-SATA-002-O1",
+     "GERO-EXAM-3-SATA-002-O2",
+     "GERO-EXAM-3-SATA-002-O4"
+    ],
+    "hint": "TRAP: Tremor, Rigidity, Akinesia, Postural instability.",
+    "rationale": "<strong>Correct:</strong> The triad of PD is Tremor (resting), Rigidity (muscle stiffness), and Bradykinesia (slow movement).<br><br><strong>Incorrect Options:</strong><br>- <em>Sudden onset</em> suggests Delirium or Stroke, not PD (which is slow/insidious).<br>- <em>Symmetrical onset</em> is rare; PD typically starts on one side and progresses to the other.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q34"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-SATA-003",
+    "type": "SATA",
+    "stem": "Which of the following are potential reversible causes of delirium? (Select All That Apply)",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-SATA-003-O1",
+      "letter": "A",
+      "text": "Adverse Medication reactions.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-SATA-003-O2",
+      "letter": "B",
+      "text": "Severe illness or Infection (UTI, Pneumonia).",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-SATA-003-O3",
+      "letter": "C",
+      "text": "Advanced Alzheimer's Disease progression.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-SATA-003-O4",
+      "letter": "D",
+      "text": "Dehydration and electrolyte imbalance.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-SATA-003-O5",
+      "letter": "E",
+      "text": "Sleep deprivation.",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "GERO-EXAM-3-SATA-003-O1",
+     "GERO-EXAM-3-SATA-003-O2",
+     "GERO-EXAM-3-SATA-003-O4",
+     "GERO-EXAM-3-SATA-003-O5"
+    ],
+    "hint": "Fix the body, clear the mind.",
+    "rationale": "<strong>Correct:</strong> Delirium is a physiological disturbance. Fix the body (drugs, bugs, fluids, sleep), and the brain clears.<br><br><strong>Incorrect Options:</strong><br>- <em>Alzheimer's</em> is a chronic, progressive neurodegenerative disease. It is NOT reversible, though a patient with Alzheimer's can *also* get Delirium.",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q56"
+    }
+   },
+   {
+    "id": "GERO-EXAM-3-SATA-004",
+    "type": "SATA",
+    "stem": "A 66-year-old client is considering retirement but is anxious about the transition. According to the text, which factors primarily influence the decision to retire? (Select All That Apply)",
+    "options": [
+     {
+      "id": "GERO-EXAM-3-SATA-004-O1",
+      "letter": "A",
+      "text": "Health status.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-SATA-004-O2",
+      "letter": "B",
+      "text": "Financial assets.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-SATA-004-O3",
+      "letter": "C",
+      "text": "The need to immediately enter a nursing home.",
+      "correct": false
+     },
+     {
+      "id": "GERO-EXAM-3-SATA-004-O4",
+      "letter": "D",
+      "text": "Job satisfaction.",
+      "correct": true
+     },
+     {
+      "id": "GERO-EXAM-3-SATA-004-O5",
+      "letter": "E",
+      "text": "Family roles.",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "GERO-EXAM-3-SATA-004-O1",
+     "GERO-EXAM-3-SATA-004-O2",
+     "GERO-EXAM-3-SATA-004-O4",
+     "GERO-EXAM-3-SATA-004-O5"
+    ],
+    "hint": "Money + Health + Attitude.",
+    "rationale": "<strong>Correct:</strong> Retirement depends on: Can I afford it? (Money), Can I do it? (Health), Do I want to? (Job/Family).",
+    "origin": {
+     "source": "pens/Gerontology/gero exam 3",
+     "sourceId": "gero_q79"
+    }
+   }
+  ],
+  "bowtie": [],
+  "match": [],
+  "fill": [],
+  "numeric": []
+ },
+ "matching": {
+  "pairs": []
+ }
+}

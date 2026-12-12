@@ -1,0 +1,4399 @@
+{
+ "schema": "mnu-hub/exam@1",
+ "id": "pathophysiology/chapter-13",
+ "class": "Pathophysiology",
+ "classSlug": "pathophysiology",
+ "examTitle": "Chapter 13",
+ "examSlug": "chapter-13",
+ "title": "Pathophysiology Chapter 13",
+ "status": "not-updated",
+ "disclaimer": "Built from this course's class materials. These questions have not been updated against current course objectives.",
+ "sources": [
+  "pens/Pathophysiology/patho chapter 13 quiz",
+  "pens/Pathophysiology/patho chapter 13 terms"
+ ],
+ "exam": {
+  "mcq": [
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-001",
+    "type": "MCQ",
+    "topic": "SECTION 1: KEY TERMS AND DEFINITIONS",
+    "stem": "What does the term \"ablation\" mean in the context of endocrine disorders?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-001-O1",
+      "letter": "A",
+      "text": "The enlargement of a gland due to hyperplasia",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-001-O2",
+      "letter": "B",
+      "text": "The removal or destruction of tissue, often referring to removal of an endocrine gland",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-001-O3",
+      "letter": "C",
+      "text": "A benign tumor that secretes hormones",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-001-O4",
+      "letter": "D",
+      "text": "The complete absence of gland development from birth",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-001-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Ablation refers to the removal or destruction of tissue. In endocrine disorders, this often involves surgical removal or destruction of an overactive gland (such as the thyroid) using surgery or radiation.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "1"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-002",
+    "type": "MCQ",
+    "topic": "SECTION 1: KEY TERMS AND DEFINITIONS",
+    "stem": "Which statement best describes acquired hypothyroidism?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-002-O1",
+      "letter": "A",
+      "text": "A condition present at birth due to absent or underdeveloped thyroid tissue",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-002-O2",
+      "letter": "B",
+      "text": "An autoimmune disorder that causes destruction of the adrenal cortex",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-002-O3",
+      "letter": "C",
+      "text": "Inadequate thyroid hormone production that develops after birth due to causes like autoimmune disease or iodine deficiency",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-002-O4",
+      "letter": "D",
+      "text": "A genetic mutation that increases production of growth hormone",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-002-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Acquired hypothyroidism develops after birth, usually from causes like autoimmune destruction (Hashimoto thyroiditis), iodine deficiency, or medications. It is distinct from congenital hypothyroidism, which is present at birth.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "2"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-003",
+    "type": "MCQ",
+    "topic": "SECTION 1: KEY TERMS AND DEFINITIONS",
+    "stem": "Addison disease is best defined as:",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-003-O1",
+      "letter": "A",
+      "text": "Overproduction of cortisol and aldosterone by the adrenal cortex",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-003-O2",
+      "letter": "B",
+      "text": "Chronic adrenal insufficiency with inadequate cortisol and aldosterone production",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-003-O3",
+      "letter": "C",
+      "text": "A benign tumor of the adrenal medulla that secretes catecholamines",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-003-O4",
+      "letter": "D",
+      "text": "Destruction of pancreatic beta cells leading to insulin deficiency",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-003-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Addison disease is a form of primary adrenal insufficiency. The adrenal glands do not produce enough cortisol and often not enough aldosterone, leading to fatigue, low blood pressure, and hyperpigmentation.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "3"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-004",
+    "type": "MCQ",
+    "topic": "SECTION 1: KEY TERMS AND DEFINITIONS",
+    "stem": "What does affinity describe in hormone-receptor interactions?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-004-O1",
+      "letter": "A",
+      "text": "The number of receptors available on the cell surface",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-004-O2",
+      "letter": "B",
+      "text": "The strength of attraction between a hormone and its receptor",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-004-O3",
+      "letter": "C",
+      "text": "The rate at which a hormone is metabolized",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-004-O4",
+      "letter": "D",
+      "text": "The ability of the hormone to change gene transcription",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-004-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Affinity refers to how strongly a hormone binds to its receptor. Higher affinity means the hormone binds more readily and for longer, increasing the likelihood of a cellular response.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "4"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-005",
+    "type": "MCQ",
+    "topic": "SECTION 1: KEY TERMS AND DEFINITIONS",
+    "stem": "Which of the following best describes the action of antidiuretic hormone (ADH)?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-005-O1",
+      "letter": "A",
+      "text": "It stimulates sodium excretion and water loss in the kidneys",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-005-O2",
+      "letter": "B",
+      "text": "It promotes water reabsorption in the kidneys, helping to concentrate urine and maintain blood volume",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-005-O3",
+      "letter": "C",
+      "text": "It increases insulin sensitivity in muscle cells",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-005-O4",
+      "letter": "D",
+      "text": "It suppresses the immune system during stress responses",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-005-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "ADH acts primarily on the kidneys to increase water reabsorption, which concentrates urine and helps maintain blood pressure and serum osmolality.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "5"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-006",
+    "type": "MCQ",
+    "topic": "SECTION 1: KEY TERMS AND DEFINITIONS",
+    "stem": "Autocrine signaling refers to:",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-006-O1",
+      "letter": "A",
+      "text": "Hormones traveling through the bloodstream to distant target organs",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-006-O2",
+      "letter": "B",
+      "text": "Hormones acting on neighboring cells in the same tissue",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-006-O3",
+      "letter": "C",
+      "text": "A cell releasing a chemical signal that binds to receptors on its own surface",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-006-O4",
+      "letter": "D",
+      "text": "Neurotransmitters released into a synapse between neurons",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-006-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Autocrine signaling occurs when a cell releases a chemical messenger that binds to receptors on the same cell, providing self-feedback regulation.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "6"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-007",
+    "type": "MCQ",
+    "topic": "SECTION 1: KEY TERMS AND DEFINITIONS",
+    "stem": "Catecholamines (such as epinephrine and norepinephrine) are produced mainly by which structure?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-007-O1",
+      "letter": "A",
+      "text": "Adrenal cortex",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-007-O2",
+      "letter": "B",
+      "text": "Adrenal medulla",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-007-O3",
+      "letter": "C",
+      "text": "Thyroid follicular cells",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-007-O4",
+      "letter": "D",
+      "text": "Pancreatic beta cells",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-007-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Catecholamines (epinephrine and norepinephrine) are produced by the chromaffin cells of the adrenal medulla and are released in response to stress.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "7"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-008",
+    "type": "MCQ",
+    "topic": "SECTION 1: KEY TERMS AND DEFINITIONS",
+    "stem": "What is congenital hypothyroidism?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-008-O1",
+      "letter": "A",
+      "text": "Hypothyroidism that develops in adulthood due to autoimmune causes",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-008-O2",
+      "letter": "B",
+      "text": "Inadequate thyroid hormone production present at birth due to absent, maldeveloped, or dysfunctional thyroid tissue",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-008-O3",
+      "letter": "C",
+      "text": "An overproduction of thyroid hormone associated with hyperthyroidism",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-008-O4",
+      "letter": "D",
+      "text": "Transient hypothyroidism caused by medication use",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-008-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Congenital hypothyroidism is present at birth and usually results from thyroid agenesis, dysgenesis, or dyshormonogenesis. Early detection and treatment are crucial for normal growth and development.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "8"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-009",
+    "type": "MCQ",
+    "topic": "SECTION 1: KEY TERMS AND DEFINITIONS",
+    "stem": "Diabetes insipidus is primarily caused by:",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-009-O1",
+      "letter": "A",
+      "text": "Excess production of insulin",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-009-O2",
+      "letter": "B",
+      "text": "Inadequate ADH production or renal insensitivity to ADH, leading to inability to concentrate urine",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-009-O3",
+      "letter": "C",
+      "text": "Autoimmune destruction of pancreatic beta cells",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-009-O4",
+      "letter": "D",
+      "text": "Increased secretion of cortisol from the adrenal cortex",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-009-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Diabetes insipidus involves either decreased production of ADH (central DI) or a reduced kidney response to ADH (nephrogenic DI). Both lead to large volumes of dilute urine and risk of dehydration.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "9"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-010",
+    "type": "MCQ",
+    "topic": "SECTION 1: KEY TERMS AND DEFINITIONS",
+    "stem": "Which of the following best describes the action of glucocorticoids such as cortisol?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-010-O1",
+      "letter": "A",
+      "text": "They primarily lower blood glucose by increasing insulin secretion",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-010-O2",
+      "letter": "B",
+      "text": "They suppress inflammation, increase blood glucose, and help the body respond to stress",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-010-O3",
+      "letter": "C",
+      "text": "They directly stimulate thyroid hormone production",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-010-O4",
+      "letter": "D",
+      "text": "They stimulate bone formation and calcium deposition",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-010-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Glucocorticoids such as cortisol increase blood glucose, suppress the immune and inflammatory responses, and are key hormones in the stress response.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "10"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-011",
+    "type": "MCQ",
+    "topic": "SECTION 1: KEY TERMS AND DEFINITIONS",
+    "stem": "Which description best fits glucagon?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-011-O1",
+      "letter": "A",
+      "text": "A hormone produced by beta cells that lowers blood glucose",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-011-O2",
+      "letter": "B",
+      "text": "A hormone produced by alpha cells that raises blood glucose by promoting glycogen breakdown and gluconeogenesis",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-011-O3",
+      "letter": "C",
+      "text": "A hormone produced by the adrenal medulla during stress",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-011-O4",
+      "letter": "D",
+      "text": "A hormone that promotes fat storage and weight gain",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-011-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Glucagon is produced by pancreatic alpha cells. It raises blood glucose by promoting glycogen breakdown (glycogenolysis) and gluconeogenesis in the liver, especially during fasting or hypoglycemia.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "11"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-012",
+    "type": "MCQ",
+    "topic": "SECTION 1: KEY TERMS AND DEFINITIONS",
+    "stem": "What is hemoglobin A1c (HbA1c) used to assess?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-012-O1",
+      "letter": "A",
+      "text": "Short-term response to insulin therapy over 24 hours",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-012-O2",
+      "letter": "B",
+      "text": "Average blood glucose control over the past 2-3 months",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-012-O3",
+      "letter": "C",
+      "text": "Fasting glucose levels only",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-012-O4",
+      "letter": "D",
+      "text": "Serum insulin levels in real time",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-012-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "HbA1c reflects the average blood glucose level over the past 2-3 months because glucose binds to hemoglobin in red blood cells, which have a lifespan of about 120 days.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "12"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-013",
+    "type": "MCQ",
+    "topic": "SECTION 1: KEY TERMS AND DEFINITIONS",
+    "stem": "Hyperglycemia is best defined as:",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-013-O1",
+      "letter": "A",
+      "text": "Blood glucose level lower than 70 mg/dL",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-013-O2",
+      "letter": "B",
+      "text": "Elevated blood glucose beyond the normal range",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-013-O3",
+      "letter": "C",
+      "text": "A fasting glucose of exactly 70 mg/dL",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-013-O4",
+      "letter": "D",
+      "text": "Complete absence of insulin production",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-013-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Hyperglycemia refers to higher-than-normal blood glucose levels. It is central to the diagnosis of diabetes and can cause both acute and chronic complications if persistent.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "13"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-014",
+    "type": "MCQ",
+    "topic": "SECTION 1: KEY TERMS AND DEFINITIONS",
+    "stem": "Hypoglycemia means:",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-014-O1",
+      "letter": "A",
+      "text": "Elevated blood glucose beyond the normal range",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-014-O2",
+      "letter": "B",
+      "text": "Blood glucose that is lower than the normal range, often less than 70 mg/dL",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-014-O3",
+      "letter": "C",
+      "text": "High levels of insulin resistance only",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-014-O4",
+      "letter": "D",
+      "text": "Permanent damage to beta cells with loss of insulin secretion",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-014-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Hypoglycemia is a low blood glucose level, typically under 70 mg/dL. Symptoms can include shakiness, confusion, sweating, and, if severe, seizures or coma.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "14"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-015",
+    "type": "MCQ",
+    "topic": "SECTION 1: KEY TERMS AND DEFINITIONS",
+    "stem": "Which of the following best describes hyperparathyroidism?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-015-O1",
+      "letter": "A",
+      "text": "Deficient parathyroid hormone secretion causing hypocalcemia",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-015-O2",
+      "letter": "B",
+      "text": "Excessive secretion of parathyroid hormone, often causing hypercalcemia",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-015-O3",
+      "letter": "C",
+      "text": "Overproduction of thyroid hormone due to antibodies",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-015-O4",
+      "letter": "D",
+      "text": "Deficient cortisol production by the adrenal glands",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-015-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Hyperparathyroidism is characterized by excessive secretion of PTH, leading to increased bone resorption, elevated serum calcium, and potentially kidney stones and bone pain.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "15"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-016",
+    "type": "MCQ",
+    "topic": "SECTION 1: KEY TERMS AND DEFINITIONS",
+    "stem": "What is hyperpituitarism?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-016-O1",
+      "letter": "A",
+      "text": "Underactivity of the pituitary gland leading to hormone deficiency",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-016-O2",
+      "letter": "B",
+      "text": "Overactivity of the pituitary gland resulting in excess hormone secretion",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-016-O3",
+      "letter": "C",
+      "text": "A congenital absence of pituitary tissue",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-016-O4",
+      "letter": "D",
+      "text": "An autoimmune attack against pituitary hormone receptors",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-016-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Hyperpituitarism refers to overproduction of one or more pituitary hormones, often due to pituitary adenomas. This can lead to conditions such as acromegaly or Cushing disease.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "16"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-017",
+    "type": "MCQ",
+    "topic": "SECTION 1: KEY TERMS AND DEFINITIONS",
+    "stem": "Which statement best describes hypopituitarism?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-017-O1",
+      "letter": "A",
+      "text": "Excessive release of all pituitary hormones",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-017-O2",
+      "letter": "B",
+      "text": "Undersecretion of one or more pituitary hormones due to pituitary or hypothalamic damage",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-017-O3",
+      "letter": "C",
+      "text": "A normal variant of pituitary function with no clinical consequences",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-017-O4",
+      "letter": "D",
+      "text": "Increased secretion of growth hormone only",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-017-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Hypopituitarism is partial or total failure of the pituitary to produce its hormones, often due to tumors, ischemia, surgery, or radiation, leading to various endocrine deficiencies.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "17"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-018",
+    "type": "MCQ",
+    "topic": "SECTION 1: KEY TERMS AND DEFINITIONS",
+    "stem": "Hypoparathyroidism is characterized by:",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-018-O1",
+      "letter": "A",
+      "text": "Excess secretion of PTH with hypercalcemia",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-018-O2",
+      "letter": "B",
+      "text": "Deficient secretion or action of PTH with resulting hypocalcemia",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-018-O3",
+      "letter": "C",
+      "text": "Normal serum calcium with low phosphate",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-018-O4",
+      "letter": "D",
+      "text": "Isolated elevation of thyroid hormone",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-018-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Hypoparathyroidism involves inadequate PTH secretion or activity, leading to decreased serum calcium and sometimes elevated phosphate. Symptoms can include tetany, muscle cramps, and paresthesias.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "18"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-019",
+    "type": "MCQ",
+    "topic": "SECTION 1: KEY TERMS AND DEFINITIONS",
+    "stem": "What is goiter?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-019-O1",
+      "letter": "A",
+      "text": "Shrinking of the thyroid gland due to atrophy",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-019-O2",
+      "letter": "B",
+      "text": "Any enlargement of the thyroid gland, regardless of cause",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-019-O3",
+      "letter": "C",
+      "text": "A malignant tumor of the thyroid gland",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-019-O4",
+      "letter": "D",
+      "text": "Complete absence of thyroid tissue from birth",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-019-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Goiter refers to an enlarged thyroid gland, which can occur in hyperthyroidism, hypothyroidism, or euthyroid states due to many different causes.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "19"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-020",
+    "type": "MCQ",
+    "topic": "SECTION 1: KEY TERMS AND DEFINITIONS",
+    "stem": "Which of the following best describes panhypopituitarism?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-020-O1",
+      "letter": "A",
+      "text": "Increased secretion of all anterior pituitary hormones",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-020-O2",
+      "letter": "B",
+      "text": "Complete or nearly complete deficiency of all anterior pituitary hormones",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-020-O3",
+      "letter": "C",
+      "text": "Isolated deficiency of ADH only",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-020-O4",
+      "letter": "D",
+      "text": "Isolated deficiency of growth hormone only",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-020-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Panhypopituitarism is failure of the anterior pituitary to produce most or all of its hormones, resulting in widespread endocrine deficits (e.g., cortisol, thyroid hormone, sex hormones, growth hormone).",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "20"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-021",
+    "type": "MCQ",
+    "topic": "SECTION 1: KEY TERMS AND DEFINITIONS",
+    "stem": "Which definition best describes primary endocrine disorders?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-021-O1",
+      "letter": "A",
+      "text": "Endocrine disorders arising from hypothalamic dysfunction",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-021-O2",
+      "letter": "B",
+      "text": "Endocrine disorders caused by excessive stimulation from the pituitary",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-021-O3",
+      "letter": "C",
+      "text": "Endocrine disorders due to intrinsic malfunction of the target gland itself",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-021-O4",
+      "letter": "D",
+      "text": "Endocrine disorders caused only by autoimmune processes",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-021-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Primary endocrine disorders originate in the target gland (thyroid, adrenal, etc.). The gland itself is not producing appropriate amounts of hormone, even if pituitary or hypothalamic input is normal.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "21"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-022",
+    "type": "MCQ",
+    "topic": "SECTION 1: KEY TERMS AND DEFINITIONS",
+    "stem": "Secondary endocrine disorders typically result from:",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-022-O1",
+      "letter": "A",
+      "text": "Dysfunction at the level of the pituitary gland",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-022-O2",
+      "letter": "B",
+      "text": "Malfunction of the hormone-producing target gland itself",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-022-O3",
+      "letter": "C",
+      "text": "Defects in the hormone receptor on target tissues",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-022-O4",
+      "letter": "D",
+      "text": "Inadequate dietary intake of the hormone",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-022-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Secondary endocrine disorders are caused by an abnormality in the pituitary gland, which alters the stimulation of the target gland and thus changes hormone production.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "22"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-023",
+    "type": "MCQ",
+    "topic": "SECTION 1: KEY TERMS AND DEFINITIONS",
+    "stem": "Tertiary endocrine disorders are caused by:",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-023-O1",
+      "letter": "A",
+      "text": "Malfunction of the target gland only",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-023-O2",
+      "letter": "B",
+      "text": "Malfunction of the pituitary gland only",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-023-O3",
+      "letter": "C",
+      "text": "Dysfunction of the hypothalamus leading to altered pituitary stimulation",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-023-O4",
+      "letter": "D",
+      "text": "Genetic mutations in hormone receptors",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-023-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Tertiary endocrine disorders result from hypothalamic dysfunction, altering release of releasing hormones that regulate pituitary hormone secretion.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "23"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-024",
+    "type": "MCQ",
+    "topic": "SECTION 1: KEY TERMS AND DEFINITIONS",
+    "stem": "Which statement best describes syndrome of inappropriate antidiuretic hormone secretion (SIADH)?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-024-O1",
+      "letter": "A",
+      "text": "Inadequate release of ADH leading to extreme polyuria and dehydration",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-024-O2",
+      "letter": "B",
+      "text": "Excessive release of ADH causing water retention and dilutional hyponatremia",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-024-O3",
+      "letter": "C",
+      "text": "Primary aldosterone deficiency causing salt wasting",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-024-O4",
+      "letter": "D",
+      "text": "Autoimmune destruction of the posterior pituitary",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-024-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "SIADH is characterized by excessive ADH, leading to water retention, concentrated urine, and dilutional hyponatremia with low serum osmolality.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "24"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-025",
+    "type": "MCQ",
+    "topic": "SECTION 1: KEY TERMS AND DEFINITIONS",
+    "stem": "Which term describes insulin resistance?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-025-O1",
+      "letter": "A",
+      "text": "Complete absence of insulin production by the pancreas",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-025-O2",
+      "letter": "B",
+      "text": "Reduced tissue responsiveness to normal or high levels of insulin",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-025-O3",
+      "letter": "C",
+      "text": "Rapid breakdown of insulin in the liver",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-025-O4",
+      "letter": "D",
+      "text": "Hypoglycemia due to excessive insulin sensitivity",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-025-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Insulin resistance means that muscle, fat, and liver cells do not respond appropriately to insulin, so glucose uptake is impaired even though insulin may be normal or elevated.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "25"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-026",
+    "type": "MCQ",
+    "topic": "SECTION 1: KEY TERMS AND DEFINITIONS",
+    "stem": "Which of the following best defines ketoacidosis?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-026-O1",
+      "letter": "A",
+      "text": "A mild increase in ketone production during fasting",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-026-O2",
+      "letter": "B",
+      "text": "A severe form of metabolic acidosis due to accumulation of ketone bodies from fat breakdown",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-026-O3",
+      "letter": "C",
+      "text": "A respiratory alkalosis due to hyperventilation",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-026-O4",
+      "letter": "D",
+      "text": "A condition caused only by lactic acid buildup",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-026-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Ketoacidosis occurs when there is uncontrolled breakdown of fats, producing ketone bodies that accumulate and lower blood pH, as seen in diabetic ketoacidosis.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "26"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-027",
+    "type": "MCQ",
+    "topic": "SECTION 1: KEY TERMS AND DEFINITIONS",
+    "stem": "Which description best fits the dawn phenomenon?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-027-O1",
+      "letter": "A",
+      "text": "Early morning hypoglycemia due to excessive insulin effect overnight",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-027-O2",
+      "letter": "B",
+      "text": "Early morning hyperglycemia due to normal circadian release of counterregulatory hormones (growth hormone, cortisol)",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-027-O3",
+      "letter": "C",
+      "text": "Postprandial hypoglycemia only",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-027-O4",
+      "letter": "D",
+      "text": "Nocturnal hypoglycemia caused by alcohol intake",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-027-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "The dawn phenomenon describes an early morning rise in blood glucose (hyperglycemia) due to the normal circadian increase in counterregulatory hormones like cortisol and growth hormone, which oppose insulin.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "27"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-028",
+    "type": "MCQ",
+    "topic": "SECTION 1: KEY TERMS AND DEFINITIONS",
+    "stem": "The Somogyi effect involves:",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-028-O1",
+      "letter": "A",
+      "text": "Nocturnal hypoglycemia followed by rebound morning hyperglycemia",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-028-O2",
+      "letter": "B",
+      "text": "Persistent hyperglycemia throughout the night",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-028-O3",
+      "letter": "C",
+      "text": "A normal variant of glucose levels during sleep",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-028-O4",
+      "letter": "D",
+      "text": "Insulin resistance due to obesity",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-028-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "The Somogyi effect is rebound hyperglycemia that occurs after an episode of undetected nocturnal hypoglycemia, often due to excessive evening insulin.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "28"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-029",
+    "type": "MCQ",
+    "topic": "SECTION 1: KEY TERMS AND DEFINITIONS",
+    "stem": "Which term describes polydipsia?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-029-O1",
+      "letter": "A",
+      "text": "Excessive urination",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-029-O2",
+      "letter": "B",
+      "text": "Excessive thirst and fluid intake",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-029-O3",
+      "letter": "C",
+      "text": "Excessive hunger",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-029-O4",
+      "letter": "D",
+      "text": "Peripheral nerve damage due to chronic hyperglycemia",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-029-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Polydipsia is excessive thirst and fluid intake, commonly seen in uncontrolled diabetes due to osmotic diuresis and dehydration.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "29"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-030",
+    "type": "MCQ",
+    "topic": "SECTION 1: KEY TERMS AND DEFINITIONS",
+    "stem": "Polyphagia refers to:",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-030-O1",
+      "letter": "A",
+      "text": "Excessive thirst",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-030-O2",
+      "letter": "B",
+      "text": "Excessive hunger and food intake",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-030-O3",
+      "letter": "C",
+      "text": "Excessive urination",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-030-O4",
+      "letter": "D",
+      "text": "Weight loss due to muscle wasting",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-030-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Polyphagia is increased hunger and food intake, seen in diabetes when cells are starved for glucose despite high blood glucose levels.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "30"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-031",
+    "type": "MCQ",
+    "topic": "SECTION 1: KEY TERMS AND DEFINITIONS",
+    "stem": "Polyuria is:",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-031-O1",
+      "letter": "A",
+      "text": "Decreased urine output",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-031-O2",
+      "letter": "B",
+      "text": "Excessive urine output, often associated with osmotic diuresis",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-031-O3",
+      "letter": "C",
+      "text": "Painful urination only",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-031-O4",
+      "letter": "D",
+      "text": "Hematuria associated with renal stones",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-031-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Polyuria is excessive urine production. In diabetes mellitus, osmotic diuresis from glucosuria draws water into the urine, causing large volumes of urine output.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "31"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-032",
+    "type": "MCQ",
+    "topic": "SECTION 1: KEY TERMS AND DEFINITIONS",
+    "stem": "Which best describes neuropathy in the context of diabetes?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-032-O1",
+      "letter": "A",
+      "text": "Damage to the nerves due to chronic hyperglycemia and microvascular injury",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-032-O2",
+      "letter": "B",
+      "text": "Acute inflammation of the spinal cord",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-032-O3",
+      "letter": "C",
+      "text": "Degeneration of motor neurons in the brainstem only",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-032-O4",
+      "letter": "D",
+      "text": "A reversible electrolyte imbalance",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-032-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Diabetic neuropathy is nerve damage caused by chronic hyperglycemia, oxidative stress, and microvascular disease. It often presents as numbness, tingling, or pain, especially in the feet.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "32"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-033",
+    "type": "MCQ",
+    "topic": "SECTION 1: KEY TERMS AND DEFINITIONS",
+    "stem": "Which definition best describes nephropathy?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-033-O1",
+      "letter": "A",
+      "text": "Liver damage from chronic inflammation",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-033-O2",
+      "letter": "B",
+      "text": "Lung damage due to chronic hyperglycemia",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-033-O3",
+      "letter": "C",
+      "text": "Kidney damage that can result from long-term diabetes and hypertension",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-033-O4",
+      "letter": "D",
+      "text": "Ischemic damage to the myocardium",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-033-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Nephropathy refers to chronic kidney damage. In diabetes, high glucose and hypertension injure the glomeruli, leading to proteinuria and, over time, chronic kidney disease.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "33"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-034",
+    "type": "MCQ",
+    "topic": "SECTION 1: KEY TERMS AND DEFINITIONS",
+    "stem": "Retinopathy in diabetes is:",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-034-O1",
+      "letter": "A",
+      "text": "Damage to the retinal blood vessels due to chronic hyperglycemia",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-034-O2",
+      "letter": "B",
+      "text": "Acute infection of the retina",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-034-O3",
+      "letter": "C",
+      "text": "A benign congenital condition",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-034-O4",
+      "letter": "D",
+      "text": "Unrelated to blood glucose control",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-034-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Diabetic retinopathy is microvascular damage to retinal vessels caused by chronic hyperglycemia, which can lead to vision loss or blindness if untreated.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "34"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-035",
+    "type": "MCQ",
+    "topic": "SECTION 1: KEY TERMS AND DEFINITIONS",
+    "stem": "Which statement best defines obesity in a clinical context?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-035-O1",
+      "letter": "A",
+      "text": "Any body weight that is above average for age",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-035-O2",
+      "letter": "B",
+      "text": "An excessive amount of body fat that increases the risk of health problems, often defined by BMI",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-035-O3",
+      "letter": "C",
+      "text": "A temporary increase in weight due to fluid retention",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-035-O4",
+      "letter": "D",
+      "text": "A normal variant with no health impact",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-035-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Obesity is excess body fat associated with a higher risk of health issues. Clinically, it is often defined using body mass index (BMI) thresholds.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "35"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-036",
+    "type": "MCQ",
+    "topic": "SECTION 1: KEY TERMS AND DEFINITIONS",
+    "stem": "What are the classic 3 Ps of hyperglycemia in diabetes?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-036-O1",
+      "letter": "A",
+      "text": "Polyuria, polydipsia, polyphagia",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-036-O2",
+      "letter": "B",
+      "text": "Polyuria, polycythemia, polydipsia",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-036-O3",
+      "letter": "C",
+      "text": "Polydipsia, polycythemia, paresthesia",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-036-O4",
+      "letter": "D",
+      "text": "Polyphagia, pallor, pruritus",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-036-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "The classic 3 Ps of hyperglycemia in diabetes are polyuria (excessive urination), polydipsia (excessive thirst), and polyphagia (excessive hunger).",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "36"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-037",
+    "type": "MCQ",
+    "topic": "SECTION 2: PANCREATIC ISLETS AND HORMONES",
+    "stem": "Which cell type in the Islets of Langerhans produces insulin?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-037-O1",
+      "letter": "A",
+      "text": "Alpha cells",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-037-O2",
+      "letter": "B",
+      "text": "Beta cells",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-037-O3",
+      "letter": "C",
+      "text": "Delta cells",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-037-O4",
+      "letter": "D",
+      "text": "PP (F) cells",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-037-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Beta cells in the Islets of Langerhans secrete insulin, which lowers blood glucose by promoting cellular glucose uptake and storage.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "37"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-038",
+    "type": "MCQ",
+    "topic": "SECTION 2: PANCREATIC ISLETS AND HORMONES",
+    "stem": "Alpha cells in the pancreatic islets primarily secrete:",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-038-O1",
+      "letter": "A",
+      "text": "Insulin",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-038-O2",
+      "letter": "B",
+      "text": "Glucagon",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-038-O3",
+      "letter": "C",
+      "text": "Somatostatin",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-038-O4",
+      "letter": "D",
+      "text": "Pancreatic polypeptide",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-038-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Alpha cells produce glucagon, which raises blood glucose by stimulating glycogen breakdown and gluconeogenesis in the liver.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "38"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-039",
+    "type": "MCQ",
+    "topic": "SECTION 2: PANCREATIC ISLETS AND HORMONES",
+    "stem": "Delta cells in the Islets of Langerhans primarily secrete:",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-039-O1",
+      "letter": "A",
+      "text": "Insulin",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-039-O2",
+      "letter": "B",
+      "text": "Glucagon",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-039-O3",
+      "letter": "C",
+      "text": "Somatostatin",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-039-O4",
+      "letter": "D",
+      "text": "Pancreatic polypeptide",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-039-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Delta cells produce somatostatin, which has a general inhibitory effect on many other hormones, including insulin and glucagon.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "39"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-040",
+    "type": "MCQ",
+    "topic": "SECTION 2: PANCREATIC ISLETS AND HORMONES",
+    "stem": "PP (F) cells in the pancreatic islets secrete pancreatic polypeptide, which:",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-040-O1",
+      "letter": "A",
+      "text": "Directly lowers blood glucose",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-040-O2",
+      "letter": "B",
+      "text": "Helps regulate exocrine pancreatic secretions and gastrointestinal motility",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-040-O3",
+      "letter": "C",
+      "text": "Stimulates insulin release after meals",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-040-O4",
+      "letter": "D",
+      "text": "Functions as the primary satiety hormone",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-040-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "PP (F) cells secrete pancreatic polypeptide, which helps regulate exocrine pancreatic function and gastrointestinal motility, especially after meals or fasting.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "40"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-041",
+    "type": "MCQ",
+    "topic": "SECTION 2: PANCREATIC ISLETS AND HORMONES",
+    "stem": "Which of the following correctly matches an islet cell type with its main hormone?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-041-O1",
+      "letter": "A",
+      "text": "Alpha cells – insulin",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-041-O2",
+      "letter": "B",
+      "text": "Beta cells – glucagon",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-041-O3",
+      "letter": "C",
+      "text": "Delta cells – somatostatin",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-041-O4",
+      "letter": "D",
+      "text": "PP cells – cortisol",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-041-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Delta cells produce somatostatin. Alpha cells produce glucagon, beta cells make insulin, and PP cells secrete pancreatic polypeptide.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "41"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-042",
+    "type": "MCQ",
+    "topic": "SECTION 2: PANCREATIC ISLETS AND HORMONES",
+    "stem": "Incretin hormones (GLP-1, GIP) primarily:",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-042-O1",
+      "letter": "A",
+      "text": "Decrease insulin release after meals",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-042-O2",
+      "letter": "B",
+      "text": "Increase insulin secretion in response to oral glucose and slow gastric emptying",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-042-O3",
+      "letter": "C",
+      "text": "Directly raise blood glucose levels",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-042-O4",
+      "letter": "D",
+      "text": "Suppress glucagon action only during fasting",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-042-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Incretins like GLP-1 and GIP enhance insulin secretion in response to oral glucose, slow gastric emptying, and can reduce appetite, helping control postprandial blood glucose.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "42"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-043",
+    "type": "MCQ",
+    "topic": "SECTION 2: PANCREATIC ISLETS AND HORMONES",
+    "stem": "Which drug class mimics incretin action or prolongs incretin activity?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-043-O1",
+      "letter": "A",
+      "text": "SGLT2 inhibitors",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-043-O2",
+      "letter": "B",
+      "text": "GLP-1 receptor agonists and DPP-4 inhibitors",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-043-O3",
+      "letter": "C",
+      "text": "Thiazolidinediones",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-043-O4",
+      "letter": "D",
+      "text": "Basal insulin analogs",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-043-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "GLP-1 receptor agonists directly mimic incretin action, while DPP-4 inhibitors block incretin breakdown, prolonging their glucose-lowering effect.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "43"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-044",
+    "type": "MCQ",
+    "topic": "SECTION 2: PANCREATIC ISLETS AND HORMONES",
+    "stem": "Incretin-based therapies are especially helpful for which type of diabetes?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-044-O1",
+      "letter": "A",
+      "text": "Type 1 diabetes mellitus",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-044-O2",
+      "letter": "B",
+      "text": "Type 2 diabetes mellitus with residual beta-cell function",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-044-O3",
+      "letter": "C",
+      "text": "Gestational diabetes only",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-044-O4",
+      "letter": "D",
+      "text": "Diabetes insipidus",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-044-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Incretin-based therapies depend on functioning beta cells to increase insulin secretion, so they are used in Type 2 diabetes rather than Type 1 diabetes (where beta cells are largely destroyed).",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "44"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-045",
+    "type": "MCQ",
+    "topic": "SECTION 2: PANCREATIC ISLETS AND HORMONES",
+    "stem": "Fasting insulin levels are used clinically to help assess:",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-045-O1",
+      "letter": "A",
+      "text": "Insulin resistance and beta-cell function",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-045-O2",
+      "letter": "B",
+      "text": "Acute hypoglycemic episodes",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-045-O3",
+      "letter": "C",
+      "text": "Pituitary tumor growth",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-045-O4",
+      "letter": "D",
+      "text": "Short-term insulin absorption at injection sites",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-045-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Measuring fasting insulin can help assess how much insulin the pancreas is producing and can be used, with glucose values, to estimate insulin resistance and beta-cell function.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "45"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-046",
+    "type": "MCQ",
+    "topic": "SECTION 2: PANCREATIC ISLETS AND HORMONES",
+    "stem": "Normal fasting blood glucose in a non-diabetic adult is typically:",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-046-O1",
+      "letter": "A",
+      "text": "30–60 mg/dL",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-046-O2",
+      "letter": "B",
+      "text": "70–99 mg/dL",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-046-O3",
+      "letter": "C",
+      "text": "120–160 mg/dL",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-046-O4",
+      "letter": "D",
+      "text": "200–250 mg/dL",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-046-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "A normal fasting blood glucose is generally in the range of 70–99 mg/dL. Levels consistently above this may indicate impaired fasting glucose or diabetes.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "46"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-047",
+    "type": "MCQ",
+    "topic": "SECTION 3: ENDOCRINE SIGNALING PATHWAYS",
+    "stem": "Endocrine signaling occurs when:",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-047-O1",
+      "letter": "A",
+      "text": "Neurons release neurotransmitters into synapses",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-047-O2",
+      "letter": "B",
+      "text": "Cells release hormones into the bloodstream to act on distant target cells",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-047-O3",
+      "letter": "C",
+      "text": "A cell signals itself through autocrine pathways",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-047-O4",
+      "letter": "D",
+      "text": "Cells signal adjacent cells through gap junctions only",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-047-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Endocrine signaling involves hormones traveling through the blood to distant targets, as opposed to paracrine (nearby) or autocrine (self) signaling.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "47"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-048",
+    "type": "MCQ",
+    "topic": "SECTION 3: ENDOCRINE SIGNALING PATHWAYS",
+    "stem": "Paracrine signaling refers to:",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-048-O1",
+      "letter": "A",
+      "text": "A cell releasing signaling molecules that act on nearby cells in the same tissue",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-048-O2",
+      "letter": "B",
+      "text": "Signaling molecules entering the systemic circulation to reach distant organs",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-048-O3",
+      "letter": "C",
+      "text": "Neurotransmitters acting only on muscle cells",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-048-O4",
+      "letter": "D",
+      "text": "Signals that act exclusively on the same cell that released them",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-048-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Paracrine signaling occurs when a cell releases a chemical messenger that affects neighboring cells within the same tissue or local area.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "48"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-049",
+    "type": "MCQ",
+    "topic": "SECTION 3: ENDOCRINE SIGNALING PATHWAYS",
+    "stem": "Autocrine signaling is best described as:",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-049-O1",
+      "letter": "A",
+      "text": "Signals that act on distant organs",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-049-O2",
+      "letter": "B",
+      "text": "Signals that act on neighboring cells only",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-049-O3",
+      "letter": "C",
+      "text": "Signals that act on the same cell that secreted them",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-049-O4",
+      "letter": "D",
+      "text": "Signals that act across synaptic clefts only",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-049-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "In autocrine signaling, the cell releases a hormone or chemical messenger that binds to receptors on the same cell, regulating its own function.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "49"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-050",
+    "type": "MCQ",
+    "topic": "SECTION 3: ENDOCRINE SIGNALING PATHWAYS",
+    "stem": "Synaptic signaling occurs when:",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-050-O1",
+      "letter": "A",
+      "text": "Hormones travel through blood to distant targets",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-050-O2",
+      "letter": "B",
+      "text": "Neurons release neurotransmitters across a small synaptic cleft to another neuron or effector cell",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-050-O3",
+      "letter": "C",
+      "text": "Cells secrete chemicals that act on neighboring cells",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-050-O4",
+      "letter": "D",
+      "text": "Cells release hormones into the GI tract",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-050-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Synaptic signaling is the communication between neurons (or neurons and muscle cells) via neurotransmitters that cross a synaptic cleft.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "50"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-051",
+    "type": "MCQ",
+    "topic": "SECTION 3: ENDOCRINE SIGNALING PATHWAYS",
+    "stem": "Neuroendocrine signaling involves:",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-051-O1",
+      "letter": "A",
+      "text": "Neurons releasing neurotransmitters only into synapses",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-051-O2",
+      "letter": "B",
+      "text": "Endocrine glands directly innervating muscle tissue",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-051-O3",
+      "letter": "C",
+      "text": "Neurons releasing hormones into the bloodstream to act on distant targets",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-051-O4",
+      "letter": "D",
+      "text": "Paracrine actions within the hypothalamus",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-051-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "In neuroendocrine signaling, specialized neurons (like those in the hypothalamus) release hormones into the bloodstream. An example is the release of ADH and oxytocin from the posterior pituitary.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "51"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-052",
+    "type": "MCQ",
+    "topic": "SECTION 4: THYROID AND PARATHYROID",
+    "stem": "Which of the following is a hallmark feature of Graves disease?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-052-O1",
+      "letter": "A",
+      "text": "Low T4 and high TSH",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-052-O2",
+      "letter": "B",
+      "text": "Autoantibodies that stimulate the TSH receptor, causing increased thyroid hormone production",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-052-O3",
+      "letter": "C",
+      "text": "Thyroid gland destruction leading to hypothyroidism",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-052-O4",
+      "letter": "D",
+      "text": "Severe hypercalcemia with bone pain",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-052-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Graves disease is an autoimmune hyperthyroidism where TSH receptor antibodies stimulate the thyroid to produce excess T3 and T4, often causing goiter and hyperthyroid symptoms.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "53"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-053",
+    "type": "MCQ",
+    "topic": "SECTION 4: THYROID AND PARATHYROID",
+    "stem": "Patients with hypothyroidism often present with which of the following symptoms?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-053-O1",
+      "letter": "A",
+      "text": "Weight loss, heat intolerance, and tachycardia",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-053-O2",
+      "letter": "B",
+      "text": "Fatigue, weight gain, cold intolerance, and bradycardia",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-053-O3",
+      "letter": "C",
+      "text": "Polyuria, polydipsia, and blurred vision",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-053-O4",
+      "letter": "D",
+      "text": "Episodic hypertension and palpitations",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-053-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Hypothyroidism slows metabolic processes, leading to fatigue, weight gain, cold intolerance, constipation, and often bradycardia.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "54"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-054",
+    "type": "MCQ",
+    "topic": "SECTION 4: THYROID AND PARATHYROID",
+    "stem": "Which laboratory pattern is most consistent with primary hypothyroidism?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-054-O1",
+      "letter": "A",
+      "text": "Low TSH, high free T4",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-054-O2",
+      "letter": "B",
+      "text": "High TSH, low free T4",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-054-O3",
+      "letter": "C",
+      "text": "Normal TSH, high free T4",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-054-O4",
+      "letter": "D",
+      "text": "High TSH, high free T4",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-054-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "In primary hypothyroidism, the thyroid gland fails, so T4 is low and the pituitary responds by increasing TSH in an attempt to stimulate the gland.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "55"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-055",
+    "type": "MCQ",
+    "topic": "SECTION 4: THYROID AND PARATHYROID",
+    "stem": "Which findings are most consistent with hyperthyroidism?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-055-O1",
+      "letter": "A",
+      "text": "Weight gain, cold intolerance, constipation, and bradycardia",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-055-O2",
+      "letter": "B",
+      "text": "Weight loss, heat intolerance, diarrhea, and tachycardia",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-055-O3",
+      "letter": "C",
+      "text": "Hypoglycemia, hypotension, and hyperpigmentation",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-055-O4",
+      "letter": "D",
+      "text": "Polyuria, polydipsia, and blurred vision",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-055-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Hyperthyroidism speeds up metabolism, causing weight loss, heat intolerance, tachycardia, palpitations, diarrhea, anxiety, and tremor.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "56"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-056",
+    "type": "MCQ",
+    "topic": "SECTION 4: THYROID AND PARATHYROID",
+    "stem": "Which of the following is a common cause of primary hyperparathyroidism?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-056-O1",
+      "letter": "A",
+      "text": "Parathyroid adenoma",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-056-O2",
+      "letter": "B",
+      "text": "Vitamin D deficiency",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-056-O3",
+      "letter": "C",
+      "text": "Surgical removal of the thyroid gland",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-056-O4",
+      "letter": "D",
+      "text": "Chronic kidney disease",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-056-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "A parathyroid adenoma (benign tumor) is a common cause of primary hyperparathyroidism and leads to excessive PTH secretion and hypercalcemia.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "57"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-057",
+    "type": "MCQ",
+    "topic": "SECTION 4: THYROID AND PARATHYROID",
+    "stem": "Typical laboratory findings in primary hyperparathyroidism include:",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-057-O1",
+      "letter": "A",
+      "text": "Elevated PTH and hypercalcemia",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-057-O2",
+      "letter": "B",
+      "text": "Low PTH and hypocalcemia",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-057-O3",
+      "letter": "C",
+      "text": "Elevated PTH and hypocalcemia",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-057-O4",
+      "letter": "D",
+      "text": "Low PTH and hypercalcemia",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-057-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Primary hyperparathyroidism features high PTH secretion, leading to increased bone resorption and elevated serum calcium.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "58"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-058",
+    "type": "MCQ",
+    "topic": "SECTION 4: THYROID AND PARATHYROID",
+    "stem": "Which symptoms are more typical of severe hypocalcemia due to hypoparathyroidism?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-058-O1",
+      "letter": "A",
+      "text": "Muscle cramps, tetany, and paresthesias",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-058-O2",
+      "letter": "B",
+      "text": "Polyuria, polydipsia, and weight loss",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-058-O3",
+      "letter": "C",
+      "text": "Bradycardia, constipation, and cold intolerance",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-058-O4",
+      "letter": "D",
+      "text": "Hyperreflexia, heat intolerance, and tachycardia",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-058-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Low calcium increases neuromuscular excitability, causing tetany, muscle cramps, paresthesias, and positive Chvostek and Trousseau signs.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "59"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-059",
+    "type": "MCQ",
+    "topic": "SECTION 4: THYROID AND PARATHYROID",
+    "stem": "A patient with long-standing hypothyroidism is at risk for which life-threatening complication if untreated or stressed (e.g., infection)?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-059-O1",
+      "letter": "A",
+      "text": "Myxedema coma",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-059-O2",
+      "letter": "B",
+      "text": "Thyroid storm",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-059-O3",
+      "letter": "C",
+      "text": "Adrenal crisis",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-059-O4",
+      "letter": "D",
+      "text": "Hyperosmolar hyperglycemic state",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-059-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Myxedema coma is a severe, life-threatening complication of long-standing, untreated hypothyroidism, often triggered by infection or other stressors.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "60"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-060",
+    "type": "MCQ",
+    "topic": "SECTION 4: THYROID AND PARATHYROID",
+    "stem": "Thyroid storm is best described as:",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-060-O1",
+      "letter": "A",
+      "text": "A slowly progressive form of hypothyroidism",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-060-O2",
+      "letter": "B",
+      "text": "An acute, life-threatening exacerbation of hyperthyroidism",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-060-O3",
+      "letter": "C",
+      "text": "A feature of adrenal crisis",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-060-O4",
+      "letter": "D",
+      "text": "A benign variant of thyroid function",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-060-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Thyroid storm is a severe hyperthyroid state with high fever, tachycardia, agitation, and possible cardiovascular collapse. It requires urgent treatment.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "61"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-061",
+    "type": "MCQ",
+    "topic": "SECTION 5: ADRENAL GLAND DISORDERS",
+    "stem": "Which hormone is primarily deficient in Addison disease?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-061-O1",
+      "letter": "A",
+      "text": "Cortisol and often aldosterone",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-061-O2",
+      "letter": "B",
+      "text": "Insulin only",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-061-O3",
+      "letter": "C",
+      "text": "Thyroxine (T4) only",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-061-O4",
+      "letter": "D",
+      "text": "Epinephrine only",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-061-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Addison disease involves primary adrenal insufficiency with decreased cortisol and often decreased aldosterone, leading to hypotension, hyponatremia, and hyperkalemia.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "62"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-062",
+    "type": "MCQ",
+    "topic": "SECTION 5: ADRENAL GLAND DISORDERS",
+    "stem": "Common signs and symptoms of Addison disease include:",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-062-O1",
+      "letter": "A",
+      "text": "Weight gain, hypertension, and hypokalemia",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-062-O2",
+      "letter": "B",
+      "text": "Fatigue, weight loss, hyperpigmentation, hypotension, and hyperkalemia",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-062-O3",
+      "letter": "C",
+      "text": "Bradycardia, cold intolerance, and constipation",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-062-O4",
+      "letter": "D",
+      "text": "Polyuria, polydipsia, and blurred vision",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-062-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Addison disease leads to cortisol and aldosterone deficiency, causing fatigue, weight loss, hypotension, salt craving, hyperkalemia, and characteristic hyperpigmentation.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "63"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-063",
+    "type": "MCQ",
+    "topic": "SECTION 5: ADRENAL GLAND DISORDERS",
+    "stem": "Cushing syndrome is associated with:",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-063-O1",
+      "letter": "A",
+      "text": "Deficiency of cortisol",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-063-O2",
+      "letter": "B",
+      "text": "Chronic excess of glucocorticoids (endogenous or exogenous)",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-063-O3",
+      "letter": "C",
+      "text": "Deficiency of aldosterone only",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-063-O4",
+      "letter": "D",
+      "text": "Hypoglycemia and weight loss",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-063-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Cushing syndrome is caused by chronic excess cortisol from any source (pituitary, adrenal, or exogenous steroids), resulting in central obesity, moon face, and other characteristic features.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "64"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-064",
+    "type": "MCQ",
+    "topic": "SECTION 5: ADRENAL GLAND DISORDERS",
+    "stem": "Which findings are typical of Cushing syndrome?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-064-O1",
+      "letter": "A",
+      "text": "Weight loss, hyperpigmentation, and hyperkalemia",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-064-O2",
+      "letter": "B",
+      "text": "Central obesity, thin skin, purple striae, and hypertension",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-064-O3",
+      "letter": "C",
+      "text": "Heat intolerance, weight loss, and tremor",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-064-O4",
+      "letter": "D",
+      "text": "Polyuria, polydipsia, and blurred vision",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-064-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Cushing syndrome is characterized by central obesity (truncal fat), facial rounding (moon face), thin skin, easy bruising, purple abdominal striae, and hypertension.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "65"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-065",
+    "type": "MCQ",
+    "topic": "SECTION 5: ADRENAL GLAND DISORDERS",
+    "stem": "Pheochromocytoma is:",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-065-O1",
+      "letter": "A",
+      "text": "A benign tumor of the adrenal cortex that secretes cortisol",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-065-O2",
+      "letter": "B",
+      "text": "A tumor of the adrenal medulla that secretes catecholamines",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-065-O3",
+      "letter": "C",
+      "text": "A congenital absence of adrenal tissue",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-065-O4",
+      "letter": "D",
+      "text": "A tumor that secretes aldosterone only",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-065-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Pheochromocytoma is a catecholamine-secreting tumor of the adrenal medulla, leading to episodic hypertension, headaches, palpitations, and sweating.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "66"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-066",
+    "type": "MCQ",
+    "topic": "SECTION 5: ADRENAL GLAND DISORDERS",
+    "stem": "Primary hyperaldosteronism (Conn syndrome) is commonly caused by:",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-066-O1",
+      "letter": "A",
+      "text": "Adrenal adenoma secreting aldosterone",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-066-O2",
+      "letter": "B",
+      "text": "Excess ACTH from the pituitary",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-066-O3",
+      "letter": "C",
+      "text": "Autoimmune destruction of the adrenal cortex",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-066-O4",
+      "letter": "D",
+      "text": "Congenital adrenal hyperplasia",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-066-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Conn syndrome usually results from an aldosterone-secreting adrenal adenoma, causing sodium retention, hypertension, and hypokalemia.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "67"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-067",
+    "type": "MCQ",
+    "topic": "SECTION 5: ADRENAL GLAND DISORDERS",
+    "stem": "In primary hyperaldosteronism, which laboratory findings are expected?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-067-O1",
+      "letter": "A",
+      "text": "Hyponatremia, hyperkalemia, and hypotension",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-067-O2",
+      "letter": "B",
+      "text": "Hypernatremia, hypokalemia, and hypertension",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-067-O3",
+      "letter": "C",
+      "text": "Normal sodium, hyperkalemia, and hypotension",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-067-O4",
+      "letter": "D",
+      "text": "Hypernatremia, hyperkalemia, and hypotension",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-067-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Excess aldosterone promotes sodium and water retention (leading to hypernatremia and hypertension) and increases potassium excretion (causing hypokalemia).",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "68"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-068",
+    "type": "MCQ",
+    "topic": "SECTION 5: ADRENAL GLAND DISORDERS",
+    "stem": "Adrenal crisis is a life-threatening emergency most often associated with:",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-068-O1",
+      "letter": "A",
+      "text": "Acute excess of cortisol",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-068-O2",
+      "letter": "B",
+      "text": "Acute deficiency of cortisol in a patient with known or undiagnosed adrenal insufficiency",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-068-O3",
+      "letter": "C",
+      "text": "Excess aldosterone secretion",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-068-O4",
+      "letter": "D",
+      "text": "Hyperthyroidism",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-068-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Adrenal crisis is sudden, severe cortisol deficiency often triggered by stress, infection, or abrupt steroid withdrawal in a patient with adrenal insufficiency. It causes hypotension, shock, and can be fatal if untreated.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "69"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-069",
+    "type": "MCQ",
+    "topic": "SECTION 5: ADRENAL GLAND DISORDERS",
+    "stem": "Which symptoms are more concerning for adrenal crisis?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-069-O1",
+      "letter": "A",
+      "text": "Mild fatigue and weight gain",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-069-O2",
+      "letter": "B",
+      "text": "Severe hypotension, weakness, confusion, and possible shock",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-069-O3",
+      "letter": "C",
+      "text": "Tachycardia and palpitations only",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-069-O4",
+      "letter": "D",
+      "text": "Weight loss with tachypnea but normal blood pressure",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-069-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Adrenal crisis presents with severe hypotension, dehydration, weakness, confusion, and can progress to shock. It is a medical emergency requiring prompt glucocorticoid replacement.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "70"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-070",
+    "type": "MCQ",
+    "topic": "SECTION 5: ADRENAL GLAND DISORDERS",
+    "stem": "Which of the following is a primary treatment consideration for Addison disease?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-070-O1",
+      "letter": "A",
+      "text": "Weaning off all steroids immediately",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-070-O2",
+      "letter": "B",
+      "text": "Long-term glucocorticoid ± mineralocorticoid replacement",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-070-O3",
+      "letter": "C",
+      "text": "High-dose insulin therapy",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-070-O4",
+      "letter": "D",
+      "text": "Thyroid hormone suppression",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-070-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Addison disease requires lifelong glucocorticoid replacement and often mineralocorticoid (aldosterone) replacement to maintain blood pressure and electrolyte balance.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "71"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-071",
+    "type": "MCQ",
+    "topic": "SECTION 6: RAAS AND BLOOD PRESSURE",
+    "stem": "The renin–angiotensin–aldosterone system (RAAS) is primarily activated in response to:",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-071-O1",
+      "letter": "A",
+      "text": "Hyperglycemia and obesity",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-071-O2",
+      "letter": "B",
+      "text": "Low blood pressure or decreased renal perfusion",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-071-O3",
+      "letter": "C",
+      "text": "High serum calcium levels",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-071-O4",
+      "letter": "D",
+      "text": "High TSH levels",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-071-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "RAAS is triggered when the kidneys sense reduced perfusion or low blood pressure, prompting renin release and downstream production of angiotensin II and aldosterone to raise blood pressure and volume.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "72"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-072",
+    "type": "MCQ",
+    "topic": "SECTION 6: RAAS AND BLOOD PRESSURE",
+    "stem": "Which enzyme converts angiotensin I to angiotensin II?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-072-O1",
+      "letter": "A",
+      "text": "Renin",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-072-O2",
+      "letter": "B",
+      "text": "Angiotensin-converting enzyme (ACE)",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-072-O3",
+      "letter": "C",
+      "text": "Aldosterone synthase",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-072-O4",
+      "letter": "D",
+      "text": "Thyroid peroxidase",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-072-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "ACE converts angiotensin I to angiotensin II, a potent vasoconstrictor that also stimulates aldosterone release from the adrenal cortex.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "73"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-073",
+    "type": "MCQ",
+    "topic": "SECTION 6: RAAS AND BLOOD PRESSURE",
+    "stem": "Angiotensin II exerts which primary effects?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-073-O1",
+      "letter": "A",
+      "text": "Vasodilation and sodium excretion",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-073-O2",
+      "letter": "B",
+      "text": "Vasoconstriction, stimulation of aldosterone secretion, and increased blood pressure",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-073-O3",
+      "letter": "C",
+      "text": "Increased insulin secretion and decreased blood pressure",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-073-O4",
+      "letter": "D",
+      "text": "Inhibition of aldosterone and vasodilation",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-073-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Angiotensin II causes vasoconstriction, stimulates aldosterone secretion, and promotes sodium and water retention, raising blood pressure and blood volume.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "74"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-074",
+    "type": "MCQ",
+    "topic": "SECTION 6: RAAS AND BLOOD PRESSURE",
+    "stem": "Aldosterone's main actions include:",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-074-O1",
+      "letter": "A",
+      "text": "Promoting sodium and water retention and potassium excretion in the kidneys",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-074-O2",
+      "letter": "B",
+      "text": "Directly increasing heart rate",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-074-O3",
+      "letter": "C",
+      "text": "Suppressing thyroid hormone production",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-074-O4",
+      "letter": "D",
+      "text": "Increasing insulin sensitivity",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-074-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Aldosterone acts on the distal nephron to increase sodium and water reabsorption and potassium excretion, helping regulate blood pressure and volume.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "75"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-075",
+    "type": "MCQ",
+    "topic": "SECTION 6: RAAS AND BLOOD PRESSURE",
+    "stem": "ACE inhibitors help lower blood pressure primarily by:",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-075-O1",
+      "letter": "A",
+      "text": "Blocking angiotensin II formation and reducing aldosterone secretion",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-075-O2",
+      "letter": "B",
+      "text": "Increasing renin release",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-075-O3",
+      "letter": "C",
+      "text": "Stimulating catecholamine release from the adrenal medulla",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-075-O4",
+      "letter": "D",
+      "text": "Directly blocking sodium channels in the kidney",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-075-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "ACE inhibitors reduce angiotensin II levels and aldosterone secretion, leading to vasodilation, decreased sodium and water retention, and lower blood pressure.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "76"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-076",
+    "type": "MCQ",
+    "topic": "SECTION 6: RAAS AND BLOOD PRESSURE",
+    "stem": "How can left-sided heart failure lead to breathing problems (dyspnea)?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-076-O1",
+      "letter": "A",
+      "text": "It causes increased venous return to the right atrium",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-076-O2",
+      "letter": "B",
+      "text": "It leads to fluid backup into the pulmonary circulation, causing pulmonary congestion and edema",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-076-O3",
+      "letter": "C",
+      "text": "It directly paralyzes the diaphragm",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-076-O4",
+      "letter": "D",
+      "text": "It decreases catecholamine production",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-076-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "In left-sided heart failure, the left ventricle cannot pump effectively, causing blood to back up into the lungs. This leads to increased pulmonary capillary pressure, congestion, and edema, resulting in shortness of breath.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "77"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-077",
+    "type": "MCQ",
+    "topic": "SECTION 6: RAAS AND BLOOD PRESSURE",
+    "stem": "Coronary artery disease (CAD) refers to:",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-077-O1",
+      "letter": "A",
+      "text": "Narrowing or blockage of the coronary arteries that supply blood to the heart muscle",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-077-O2",
+      "letter": "B",
+      "text": "Inflammation of the pericardial sac around the heart",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-077-O3",
+      "letter": "C",
+      "text": "Failure of the heart valves to close properly",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-077-O4",
+      "letter": "D",
+      "text": "An irregular heart rhythm only",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-077-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "CAD is the narrowing or blockage of coronary arteries due to atherosclerotic plaques, reducing blood flow to the myocardium and increasing the risk of angina and myocardial infarction.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "78"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-078",
+    "type": "MCQ",
+    "topic": "SECTION 6: RAAS AND BLOOD PRESSURE",
+    "stem": "Peripheral artery disease (PAD) is best described as:",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-078-O1",
+      "letter": "A",
+      "text": "Narrowing of arteries supplying blood to the limbs (usually legs), often due to atherosclerosis",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-078-O2",
+      "letter": "B",
+      "text": "A condition affecting only coronary arteries",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-078-O3",
+      "letter": "C",
+      "text": "Venous insufficiency with varicose veins",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-078-O4",
+      "letter": "D",
+      "text": "An acute infection of the peripheral nerves",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-078-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "PAD is caused by atherosclerotic plaque in peripheral arteries, especially in the legs, leading to pain with walking (claudication), poor wound healing, and increased risk of limb ischemia.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "79"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-079",
+    "type": "MCQ",
+    "topic": "SECTION 6: RAAS AND BLOOD PRESSURE",
+    "stem": "Which symptom is most characteristic of PAD?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-079-O1",
+      "letter": "A",
+      "text": "Sharp chest pain radiating to the arm",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-079-O2",
+      "letter": "B",
+      "text": "Intermittent claudication (leg pain with exertion that improves with rest)",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-079-O3",
+      "letter": "C",
+      "text": "Chronic cough and wheezing",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-079-O4",
+      "letter": "D",
+      "text": "Polydipsia and polyuria",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-079-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Intermittent claudication is classic for PAD, reflecting ischemia of leg muscles during exertion when demand exceeds arterial blood flow.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "80"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-080",
+    "type": "MCQ",
+    "topic": "SECTION 6: RAAS AND BLOOD PRESSURE",
+    "stem": "Shock is best defined as:",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-080-O1",
+      "letter": "A",
+      "text": "A state of elevated blood pressure and tachycardia",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-080-O2",
+      "letter": "B",
+      "text": "A state of inadequate tissue perfusion and oxygen delivery to meet metabolic needs",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-080-O3",
+      "letter": "C",
+      "text": "A temporary increase in heart rate after exercise",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-080-O4",
+      "letter": "D",
+      "text": "Mild hypoglycemia due to excess insulin",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-080-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Shock is a life-threatening state in which tissue perfusion and oxygen delivery are insufficient to support cellular metabolism, leading to organ dysfunction.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "81"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-081",
+    "type": "MCQ",
+    "topic": "SECTION 7: VENTILATION, DIFFUSION, AND PULMONARY MODELS",
+    "stem": "Obstructive lung diseases are primarily characterized by:",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-081-O1",
+      "letter": "A",
+      "text": "Difficulty getting air IN",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-081-O2",
+      "letter": "B",
+      "text": "Difficulty getting air OUT due to airway narrowing and air trapping",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-081-O3",
+      "letter": "C",
+      "text": "Normal airflow but reduced diffusion capacity",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-081-O4",
+      "letter": "D",
+      "text": "Fluid accumulation in the pleural space only",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-081-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Obstructive diseases like asthma and COPD involve narrowed airways and loss of elastic recoil, causing difficulty exhaling and air trapping in the lungs.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "83"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-082",
+    "type": "MCQ",
+    "topic": "SECTION 7: VENTILATION, DIFFUSION, AND PULMONARY MODELS",
+    "stem": "Air trapping refers to:",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-082-O1",
+      "letter": "A",
+      "text": "Air being trapped in the pleural space",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-082-O2",
+      "letter": "B",
+      "text": "Difficulty exhaling air fully, leaving extra air in the lungs at the end of expiration",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-082-O3",
+      "letter": "C",
+      "text": "Fluid accumulation in alveoli",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-082-O4",
+      "letter": "D",
+      "text": "Mucus plugging of only the upper airway",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-082-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Air trapping occurs when narrowed or collapsed airways prevent complete exhalation, leaving excess air in the lungs and increasing residual volume, as seen in emphysema and chronic bronchitis.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "84"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-083",
+    "type": "MCQ",
+    "topic": "SECTION 7: VENTILATION, DIFFUSION, AND PULMONARY MODELS",
+    "stem": "Hypercapnia is:",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-083-O1",
+      "letter": "A",
+      "text": "Low carbon dioxide levels in arterial blood",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-083-O2",
+      "letter": "B",
+      "text": "Elevated carbon dioxide (CO2) in arterial blood due to hypoventilation",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-083-O3",
+      "letter": "C",
+      "text": "Excess oxygen in arterial blood",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-083-O4",
+      "letter": "D",
+      "text": "Low oxygen tension in tissue",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-083-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Hypercapnia is an increase in arterial CO2, usually due to hypoventilation or severe V/Q mismatch, as seen in advanced COPD.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "85"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-084",
+    "type": "MCQ",
+    "topic": "SECTION 7: VENTILATION, DIFFUSION, AND PULMONARY MODELS",
+    "stem": "Which test finding is typically decreased in obstructive lung disease?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-084-O1",
+      "letter": "A",
+      "text": "Forced expiratory volume in 1 second (FEV1)",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-084-O2",
+      "letter": "B",
+      "text": "Total lung capacity (TLC)",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-084-O3",
+      "letter": "C",
+      "text": "Residual volume (RV)",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-084-O4",
+      "letter": "D",
+      "text": "Airway resistance (Raw)",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-084-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "In obstructive disease, the FEV1 is significantly decreased due to narrowed airways and increased resistance to airflow during exhalation.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "86"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-085",
+    "type": "MCQ",
+    "topic": "SECTION 7: VENTILATION, DIFFUSION, AND PULMONARY MODELS",
+    "stem": "Total lung capacity (TLC) in obstructive lung disease is often:",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-085-O1",
+      "letter": "A",
+      "text": "Normal or increased due to air trapping",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-085-O2",
+      "letter": "B",
+      "text": "Severely reduced in all cases",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-085-O3",
+      "letter": "C",
+      "text": "Always normal",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-085-O4",
+      "letter": "D",
+      "text": "Directly proportional to FEV1",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-085-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "In obstructive diseases like emphysema, air trapping can increase TLC and residual volume, even though airflow out is impaired.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "87"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-086",
+    "type": "MCQ",
+    "topic": "SECTION 7: VENTILATION, DIFFUSION, AND PULMONARY MODELS",
+    "stem": "A high V/Q ratio (ventilation-perfusion) indicates:",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-086-O1",
+      "letter": "A",
+      "text": "Good matching of ventilation and perfusion",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-086-O2",
+      "letter": "B",
+      "text": "Areas of the lung that are ventilated but not perfused (dead space)",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-086-O3",
+      "letter": "C",
+      "text": "Areas that are perfused but not ventilated (shunt)",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-086-O4",
+      "letter": "D",
+      "text": "Normal gas exchange",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-086-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "A high V/Q ratio means more ventilation than perfusion, as seen when a pulmonary embolus blocks blood flow to a well-ventilated region, creating dead space.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "89"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-087",
+    "type": "MCQ",
+    "topic": "SECTION 7: VENTILATION, DIFFUSION, AND PULMONARY MODELS",
+    "stem": "Which clinical model involves loss of elastic recoil as a hallmark feature?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-087-O1",
+      "letter": "A",
+      "text": "Asthma",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-087-O2",
+      "letter": "B",
+      "text": "Emphysema",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-087-O3",
+      "letter": "C",
+      "text": "Pneumonia",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-087-O4",
+      "letter": "D",
+      "text": "ARDS",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-087-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Emphysema involves destruction of alveolar walls and loss of elastic recoil, leading to air trapping and hyperinflation. ARDS leads to stiff lungs due to diffuse alveolar damage but not primarily loss of elastin structure.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "91"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-088",
+    "type": "MCQ",
+    "topic": "SECTION 7: VENTILATION, DIFFUSION, AND PULMONARY MODELS",
+    "stem": "Which disorder presents with consolidation on chest x-ray?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-088-O1",
+      "letter": "A",
+      "text": "Asthma",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-088-O2",
+      "letter": "B",
+      "text": "Emphysema",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-088-O3",
+      "letter": "C",
+      "text": "Chronic bronchitis",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-088-O4",
+      "letter": "D",
+      "text": "Pneumonia",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-088-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "Pneumonia causes consolidation, where alveoli are filled with fluid, pus, and cells instead of air. This appears as a dense (white) area on chest x-ray.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "92"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-089",
+    "type": "MCQ",
+    "topic": "SECTION 7: VENTILATION, DIFFUSION, AND PULMONARY MODELS",
+    "stem": "In the context of pneumonia, consolidation means:",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-089-O1",
+      "letter": "A",
+      "text": "Alveoli filled with fluid, inflammatory cells, and exudate, replacing normal air",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-089-O2",
+      "letter": "B",
+      "text": "Collapse of the entire lung",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-089-O3",
+      "letter": "C",
+      "text": "Air trapped in the pleural space",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-089-O4",
+      "letter": "D",
+      "text": "Excess surfactant coating the alveoli",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-089-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Consolidation describes alveoli filled with fluid, pus, and cells instead of air. Gas exchange is impaired and this looks dense on imaging.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "93"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-090",
+    "type": "MCQ",
+    "topic": "SECTION 7: VENTILATION, DIFFUSION, AND PULMONARY MODELS",
+    "stem": "Pleural effusion is best described as:",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-090-O1",
+      "letter": "A",
+      "text": "Fluid accumulation within the alveoli",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-090-O2",
+      "letter": "B",
+      "text": "Air within the pleural space",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-090-O3",
+      "letter": "C",
+      "text": "Fluid accumulation in the pleural space outside the lung",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-090-O4",
+      "letter": "D",
+      "text": "Mucus plugging of bronchi",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-090-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Pleural effusion is fluid in the pleural space (between the lung and chest wall), which can restrict lung expansion and cause dyspnea and decreased breath sounds.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "94"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-091",
+    "type": "MCQ",
+    "topic": "SECTION 7: VENTILATION, DIFFUSION, AND PULMONARY MODELS",
+    "stem": "ARDS (acute respiratory distress syndrome) is characterized by:",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-091-O1",
+      "letter": "A",
+      "text": "Gradual onset of mild dyspnea with normal chest x-ray",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-091-O2",
+      "letter": "B",
+      "text": "Diffuse alveolar damage causing noncardiogenic pulmonary edema and severe hypoxemia",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-091-O3",
+      "letter": "C",
+      "text": "Mucus hypersecretion and chronic productive cough",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-091-O4",
+      "letter": "D",
+      "text": "Airway hyperresponsiveness and reversible bronchoconstriction",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-091-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "ARDS involves diffuse injury to the alveolar–capillary membrane, leading to leaky capillaries, fluid-filled alveoli, stiff lungs, and refractory hypoxemia.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "95"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-092",
+    "type": "MCQ",
+    "topic": "SECTION 7: VENTILATION, DIFFUSION, AND PULMONARY MODELS",
+    "stem": "Which statement about surfactant is correct?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-092-O1",
+      "letter": "A",
+      "text": "Surfactant increases surface tension, causing alveolar collapse",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-092-O2",
+      "letter": "B",
+      "text": "Surfactant reduces surface tension, helping keep alveoli open",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-092-O3",
+      "letter": "C",
+      "text": "Surfactant has no role in lung compliance",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-092-O4",
+      "letter": "D",
+      "text": "Surfactant is produced only in adulthood",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-092-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Surfactant, produced by type II pneumocytes, reduces surface tension in the alveoli, preventing collapse (atelectasis) and improving lung compliance.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "96"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-093",
+    "type": "MCQ",
+    "topic": "SECTION 8: DIABETES CLINICAL MODELS",
+    "stem": "Type 1 diabetes mellitus is primarily caused by:",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-093-O1",
+      "letter": "A",
+      "text": "Insulin resistance with obesity",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-093-O2",
+      "letter": "B",
+      "text": "Autoimmune destruction of pancreatic beta cells leading to absolute insulin deficiency",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-093-O3",
+      "letter": "C",
+      "text": "Gestational changes in hormone levels",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-093-O4",
+      "letter": "D",
+      "text": "Increased secretion of glucagon only",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-093-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Type 1 diabetes is an autoimmune disease in which the immune system destroys pancreatic beta cells, resulting in minimal or no insulin production.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "97"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-094",
+    "type": "MCQ",
+    "topic": "SECTION 8: DIABETES CLINICAL MODELS",
+    "stem": "Type 2 diabetes mellitus is best characterized by:",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-094-O1",
+      "letter": "A",
+      "text": "Absolute lack of insulin from birth",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-094-O2",
+      "letter": "B",
+      "text": "Insulin resistance with a relative insulin deficiency",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-094-O3",
+      "letter": "C",
+      "text": "Primary destruction of alpha cells",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-094-O4",
+      "letter": "D",
+      "text": "Temporary hyperglycemia during pregnancy only",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-094-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Type 2 diabetes involves insulin resistance in peripheral tissues and a progressive decline in beta-cell function, leading to relative, not absolute, insulin deficiency.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "98"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-095",
+    "type": "MCQ",
+    "topic": "SECTION 8: DIABETES CLINICAL MODELS",
+    "stem": "Which findings are more characteristic of diabetic ketoacidosis (DKA)?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-095-O1",
+      "letter": "A",
+      "text": "Marked hyperglycemia, ketosis, metabolic acidosis, and rapid onset",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-095-O2",
+      "letter": "B",
+      "text": "Very high blood glucose without ketosis, very high serum osmolality, and gradual onset",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-095-O3",
+      "letter": "C",
+      "text": "Mild hyperglycemia with no acidosis",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-095-O4",
+      "letter": "D",
+      "text": "Hypoglycemia with low ketone levels",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-095-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "DKA presents with hyperglycemia, ketone production, metabolic acidosis, and dehydration. It has rapid onset and is more typical of Type 1 diabetes.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "99"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-096",
+    "type": "MCQ",
+    "topic": "SECTION 8: DIABETES CLINICAL MODELS",
+    "stem": "Hyperosmolar hyperglycemic state (HHS/HHNK) features:",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-096-O1",
+      "letter": "A",
+      "text": "Moderate hyperglycemia with mild ketones",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-096-O2",
+      "letter": "B",
+      "text": "Severe hyperglycemia, very high serum osmolality, minimal or no ketones, and often altered mental status",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-096-O3",
+      "letter": "C",
+      "text": "Hypoglycemia and severe ketosis",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-096-O4",
+      "letter": "D",
+      "text": "Normal blood glucose with lactic acidosis",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-096-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "HHS (HHNK) is a complication of Type 2 diabetes with extreme hyperglycemia and hyperosmolarity, but little or no ketosis. It leads to profound dehydration and altered mental status.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "100"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-097",
+    "type": "MCQ",
+    "topic": "SECTION 8: DIABETES CLINICAL MODELS",
+    "stem": "Which symptoms are more consistent with hypoglycemia?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-097-O1",
+      "letter": "A",
+      "text": "Polyuria, polydipsia, weight loss",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-097-O2",
+      "letter": "B",
+      "text": "Shakiness, sweating, confusion, irritability, and possible seizures",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-097-O3",
+      "letter": "C",
+      "text": "Slow-onset fatigue and blurred vision only",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-097-O4",
+      "letter": "D",
+      "text": "Nausea, vomiting, abdominal pain, and fruity breath",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-097-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Hypoglycemia activates the sympathetic nervous system (causing shakiness, sweating, tachycardia) and can impair brain function (confusion, seizures).",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "103"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-098",
+    "type": "MCQ",
+    "topic": "SECTION 8: DIABETES CLINICAL MODELS",
+    "stem": "Neuroglycopenia refers to:",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-098-O1",
+      "letter": "A",
+      "text": "Excess insulin in the brain only",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-098-O2",
+      "letter": "B",
+      "text": "Low glucose supply to the brain, causing neurologic symptoms",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-098-O3",
+      "letter": "C",
+      "text": "Excessive ketone production in the brain",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-098-O4",
+      "letter": "D",
+      "text": "High lactate levels in the brain",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-098-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Neuroglycopenia is decreased glucose supply to the brain, causing confusion, behavioral changes, seizures, or coma in severe hypoglycemia.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "104"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-099",
+    "type": "MCQ",
+    "topic": "SECTION 8: DIABETES CLINICAL MODELS",
+    "stem": "Which statement about shock and oxygen delivery is accurate?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-099-O1",
+      "letter": "A",
+      "text": "Shock always occurs with high blood pressure",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-099-O2",
+      "letter": "B",
+      "text": "Shock is a state of inadequate tissue perfusion and oxygen delivery",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-099-O3",
+      "letter": "C",
+      "text": "Shock only occurs with severe hypoglycemia",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-099-O4",
+      "letter": "D",
+      "text": "Shock is defined by an irregular heart rhythm alone",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-099-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Shock is defined by inadequate tissue perfusion and oxygen delivery to meet cellular metabolic needs, regardless of the underlying cause (septic, cardiogenic, hypovolemic, etc.).",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "105"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-100",
+    "type": "MCQ",
+    "topic": "SECTION 8: DIABETES CLINICAL MODELS",
+    "stem": "Ischemia is best defined as:",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-100-O1",
+      "letter": "A",
+      "text": "Complete absence of blood in the body",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-100-O2",
+      "letter": "B",
+      "text": "Reduced blood flow to tissues, causing insufficient oxygen delivery",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-100-O3",
+      "letter": "C",
+      "text": "Excessive oxygen supply to tissues",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-100-O4",
+      "letter": "D",
+      "text": "Any infection that lowers blood pressure",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-100-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Ischemia is reduced blood flow to tissues, which compromises oxygen and nutrient delivery and can lead to cell injury or infarction if prolonged.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "106"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-MCQ-101",
+    "type": "MCQ",
+    "topic": "SECTION 8: DIABETES CLINICAL MODELS",
+    "stem": "Which part of the ECG typically represents ventricular depolarization?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-101-O1",
+      "letter": "A",
+      "text": "P wave",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-101-O2",
+      "letter": "B",
+      "text": "QRS complex",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-101-O3",
+      "letter": "C",
+      "text": "T wave",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-MCQ-101-O4",
+      "letter": "D",
+      "text": "U wave",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTER-13-MCQ-101-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "The QRS complex represents depolarization of the ventricles, which precedes ventricular contraction.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "107"
+    }
+   }
+  ],
+  "sata": [
+   {
+    "id": "PATHO-CHAPTER-13-SATA-001",
+    "type": "SATA",
+    "topic": "SECTION 4: THYROID AND PARATHYROID",
+    "scenario": "A 68-year-old female with a recent history of viral thyroiditis presents with severe thyroid pain, fever, and thyrotoxic symptoms including tachycardia, tremor, and heat intolerance. Laboratory studies show elevated free T4 and T3, suppressed TSH, and decreased thyroid uptake of radioactive iodine.",
+    "stem": "Which of the following accurately describe the pathophysiology, clinical features, and distinction between this patient's condition and Graves disease? (Select all that apply)",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-SATA-001-O1",
+      "letter": "A",
+      "text": "Thyroiditis is typically self-limited and resolves as stored hormone is depleted and the gland recovers",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-SATA-001-O2",
+      "letter": "B",
+      "text": "In thyroiditis, preformed thyroid hormones are released from damaged thyroid follicles without new hormone synthesis",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-SATA-001-O3",
+      "letter": "C",
+      "text": "In Graves disease, IgG antibodies continuously stimulate new thyroid hormone synthesis and secretion",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-SATA-001-O4",
+      "letter": "D",
+      "text": "Both thyroiditis and Graves disease present with identical symptoms and laboratory findings",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-SATA-001-O5",
+      "letter": "E",
+      "text": "The pathophysiologic distinction is critical because treatment differs: thyroiditis is often managed supportively, while Graves may require antithyroid drugs or definitive therapy",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "PATHO-CHAPTER-13-SATA-001-O1",
+     "PATHO-CHAPTER-13-SATA-001-O2",
+     "PATHO-CHAPTER-13-SATA-001-O3",
+     "PATHO-CHAPTER-13-SATA-001-O5"
+    ],
+    "rationale": "Subacute thyroiditis causes release of preformed hormone due to follicular damage, leading to a transient hyperthyroid phase followed by recovery. In Graves disease, autoantibodies stimulate NEW hormone synthesis. Both can present with hyperthyroid symptoms, but radioactive iodine uptake is low in thyroiditis and high in Graves. Treatment differs, so recognizing this distinction is important.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "52"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-SATA-002",
+    "type": "SATA",
+    "topic": "SECTION 7: VENTILATION, DIFFUSION, AND PULMONARY MODELS",
+    "stem": "Which of the following conditions are considered restrictive lung diseases? (Select all that apply)",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-SATA-002-O1",
+      "letter": "A",
+      "text": "Sarcoidosis",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-SATA-002-O2",
+      "letter": "B",
+      "text": "Pulmonary fibrosis",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-SATA-002-O3",
+      "letter": "C",
+      "text": "Pleural effusion",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-SATA-002-O4",
+      "letter": "D",
+      "text": "Asthma",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-SATA-002-O5",
+      "letter": "E",
+      "text": "Emphysema",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-SATA-002-O6",
+      "letter": "F",
+      "text": "Pneumonia",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-SATA-002-O7",
+      "letter": "G",
+      "text": "ARDS",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "PATHO-CHAPTER-13-SATA-002-O1",
+     "PATHO-CHAPTER-13-SATA-002-O2",
+     "PATHO-CHAPTER-13-SATA-002-O3",
+     "PATHO-CHAPTER-13-SATA-002-O6",
+     "PATHO-CHAPTER-13-SATA-002-O7"
+    ],
+    "rationale": "Restrictive lung disease is characterized by difficulty getting air IN due to stiff lungs or external restriction. Sarcoidosis, pulmonary fibrosis, and ARDS cause stiff lungs; pleural effusion and pneumonia restrict expansion. Asthma and emphysema are obstructive (difficulty getting air OUT).",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "82"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-SATA-003",
+    "type": "SATA",
+    "topic": "SECTION 7: VENTILATION, DIFFUSION, AND PULMONARY MODELS",
+    "stem": "Which set of findings suggests a pulmonary embolus (PE)? (Select all that apply)",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-SATA-003-O1",
+      "letter": "A",
+      "text": "Tachycardia",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-SATA-003-O2",
+      "letter": "B",
+      "text": "Sharp pleuritic chest pain",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-SATA-003-O3",
+      "letter": "C",
+      "text": "Crackles throughout all lung fields",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-SATA-003-O4",
+      "letter": "D",
+      "text": "Sudden dyspnea",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-SATA-003-O5",
+      "letter": "E",
+      "text": "Low V/Q in affected area",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-SATA-003-O6",
+      "letter": "F",
+      "text": "Productive cough with large amounts of sputum",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-SATA-003-O7",
+      "letter": "G",
+      "text": "High V/Q in affected area",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "PATHO-CHAPTER-13-SATA-003-O1",
+     "PATHO-CHAPTER-13-SATA-003-O2",
+     "PATHO-CHAPTER-13-SATA-003-O4",
+     "PATHO-CHAPTER-13-SATA-003-O7"
+    ],
+    "rationale": "PE often presents with sudden dyspnea, tachycardia, and pleuritic chest pain. Because blood flow is blocked but ventilation is preserved, the affected area has a high V/Q ratio. Crackles and large sputum production are more typical of pneumonia.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "88"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-SATA-004",
+    "type": "SATA",
+    "topic": "SECTION 7: VENTILATION, DIFFUSION, AND PULMONARY MODELS",
+    "stem": "Which of the following findings belong to chronic bronchitis? (Select all that apply)",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-SATA-004-O1",
+      "letter": "A",
+      "text": "Barrel chest",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-SATA-004-O2",
+      "letter": "B",
+      "text": "Wheezing",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-SATA-004-O3",
+      "letter": "C",
+      "text": "Blue-tinged (cyanotic) skin",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-SATA-004-O4",
+      "letter": "D",
+      "text": "Productive cough",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-SATA-004-O5",
+      "letter": "E",
+      "text": "Low diffusion capacity",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-SATA-004-O6",
+      "letter": "F",
+      "text": "Air trapping",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-SATA-004-O7",
+      "letter": "G",
+      "text": "Purulent sputum",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "PATHO-CHAPTER-13-SATA-004-O2",
+     "PATHO-CHAPTER-13-SATA-004-O3",
+     "PATHO-CHAPTER-13-SATA-004-O4",
+     "PATHO-CHAPTER-13-SATA-004-O6",
+     "PATHO-CHAPTER-13-SATA-004-O7"
+    ],
+    "rationale": "Chronic bronchitis (blue bloaters) is characterized by chronic productive cough, mucus hypersecretion, wheezing, air trapping, and hypoxemia leading to cyanosis. Low diffusion capacity is more characteristic of emphysema due to alveolar destruction.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "90"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-SATA-005",
+    "type": "SATA",
+    "topic": "SECTION 8: DIABETES CLINICAL MODELS",
+    "stem": "Which chronic complications of diabetes are microvascular? (Select all that apply)",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-SATA-005-O1",
+      "letter": "A",
+      "text": "Retinopathy",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-SATA-005-O2",
+      "letter": "B",
+      "text": "Nephropathy",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-SATA-005-O3",
+      "letter": "C",
+      "text": "Neuropathy",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-SATA-005-O4",
+      "letter": "D",
+      "text": "Coronary artery disease",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-SATA-005-O5",
+      "letter": "E",
+      "text": "Peripheral artery disease",
+      "correct": false
+     }
+    ],
+    "correctOptionIds": [
+     "PATHO-CHAPTER-13-SATA-005-O1",
+     "PATHO-CHAPTER-13-SATA-005-O2",
+     "PATHO-CHAPTER-13-SATA-005-O3"
+    ],
+    "rationale": "Microvascular complications of diabetes include retinopathy, nephropathy, and neuropathy. Macrovascular complications include coronary artery disease and peripheral artery disease.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "101"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTER-13-SATA-006",
+    "type": "SATA",
+    "topic": "SECTION 8: DIABETES CLINICAL MODELS",
+    "stem": "Which clinical features are consistent with diabetic microvascular complications? (Select all that apply)",
+    "options": [
+     {
+      "id": "PATHO-CHAPTER-13-SATA-006-O1",
+      "letter": "A",
+      "text": "Blurred vision from retinal damage",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-SATA-006-O2",
+      "letter": "B",
+      "text": "Proteinuria from glomerular damage",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-SATA-006-O3",
+      "letter": "C",
+      "text": "Peripheral numbness and tingling in the feet",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTER-13-SATA-006-O4",
+      "letter": "D",
+      "text": "Acute myocardial infarction",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTER-13-SATA-006-O5",
+      "letter": "E",
+      "text": "Intermittent claudication",
+      "correct": false
+     }
+    ],
+    "correctOptionIds": [
+     "PATHO-CHAPTER-13-SATA-006-O1",
+     "PATHO-CHAPTER-13-SATA-006-O2",
+     "PATHO-CHAPTER-13-SATA-006-O3"
+    ],
+    "rationale": "Blurred vision (retinopathy), proteinuria (nephropathy), and peripheral neuropathy are classic microvascular complications of diabetes. MI and claudication are macrovascular.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 13 quiz",
+     "sourceId": "102"
+    }
+   }
+  ],
+  "bowtie": [],
+  "match": [],
+  "fill": [],
+  "numeric": []
+ },
+ "matching": {
+  "pairs": []
+ }
+}

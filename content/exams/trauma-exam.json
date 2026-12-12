@@ -1,0 +1,238 @@
+{
+  "examId": "trauma-exam",
+  "examName": "Trauma & Dissociation",
+  "subject": "Mental Health Nursing",
+  "examDate": "",
+  "targetQuestions": 100,
+  "year": 1,
+  "semester": "spring",
+  "course": "mental-health-nursing",
+  "courseLabel": "Mental Health Nursing",
+  "questions": [
+    {
+      "id": "TRAU-001",
+      "category": "Trauma",
+      "difficulty": "easy",
+      "stem": "A patient presents with flashbacks, nightmares, and hypervigilance 6 weeks after a car accident. These symptoms have lasted for 3 weeks. What is the most likely diagnosis?",
+      "options": [
+        "Adjustment disorder",
+        "Generalized anxiety disorder",
+        "Acute stress disorder",
+        "Post-traumatic stress disorder"
+      ],
+      "correctIndex": 2,
+      "rationale": "==Acute stress disorder (ASD) lasts 3 days to 1 month after trauma.== PTSD requires symptoms persisting >1 month. At 6 weeks post-trauma with 3 weeks of symptoms, this falls within the ASD window. Early intervention during this period can prevent PTSD development.",
+      "source": "author-original"
+    },
+    {
+      "id": "TRAU-002",
+      "category": "Trauma",
+      "difficulty": "medium",
+      "stem": "A veteran with PTSD becomes agitated when fireworks are heard in the neighborhood. The nurse recognizes this as:",
+      "options": [
+        "A flashback requiring immediate medication",
+        "A trauma trigger activating the sympathetic nervous system",
+        "A symptom of emerging psychosis",
+        "A sign of medication non-adherence"
+      ],
+      "correctIndex": 1,
+      "rationale": "Loud noises (fireworks, gunshots) are common PTSD triggers that activate the fight-or-flight response. ==This is a conditioned trauma response, not psychosis or medication non-adherence.== The nurse should help the patient use grounding techniques, not automatically medicate.",
+      "source": "author-original"
+    },
+    {
+      "id": "TRAU-003",
+      "category": "Trauma",
+      "difficulty": "medium",
+      "stem": "Which symptom cluster is NOT part of the diagnostic criteria for PTSD?",
+      "options": [
+        "Positive symptoms of psychosis (hallucinations, delusions)",
+        "Negative alterations in cognition and mood",
+        "Avoidance of trauma-related stimuli",
+        "Intrusion symptoms (flashbacks, nightmares)"
+      ],
+      "correctIndex": 0,
+      "rationale": "PTSD includes four symptom clusters: intrusion (B), avoidance (C), negative alterations in cognition/mood (D), and marked alterations in arousal/reactivity (E). ==Positive psychotic symptoms (hallucinations, delusions) are not part of PTSD criteria and would suggest a different or comorbid diagnosis.==",
+      "source": "author-original"
+    },
+    {
+      "id": "TRAU-004",
+      "category": "Trauma",
+      "difficulty": "hard",
+      "stem": "A patient with complex PTSD (C-PTSD) from childhood abuse presents with difficulty regulating emotions, negative self-concept, and troubled relationships in addition to standard PTSD symptoms. What is the priority treatment approach?",
+      "options": [
+        "Cognitive behavioral therapy targeting only the intrusion symptoms",
+        "Stabilization and safety-focused therapy before trauma processing",
+        "Pharmacological treatment only until symptoms resolve",
+        "Immediate prolonged exposure therapy to process the trauma"
+      ],
+      "correctIndex": 1,
+      "rationale": "==C-PTSD from chronic childhood trauma requires a phased approach: Stage 1 (safety and stabilization) must precede Stage 2 (trauma processing).== Attempting exposure therapy before establishing safety and coping skills can cause retraumatization and worsening symptoms.",
+      "source": "author-original"
+    },
+    {
+      "id": "TRAU-005",
+      "category": "Dissociation",
+      "difficulty": "medium",
+      "stem": "A patient reports feeling detached from their body during stressful situations, as if watching themselves from outside. They describe this as 'like being in a movie.' What is this experience called?",
+      "options": [
+        "Depersonalization",
+        "Conversion disorder",
+        "Derealization",
+        "Dissociative amnesia"
+      ],
+      "correctIndex": 0,
+      "rationale": "==Depersonalization is the feeling of being detached from one's self or body — an 'out of body' experience.== Derealization is feeling that the external world is unreal. Both are dissociative symptoms where reality testing remains intact.",
+      "source": "author-original"
+    },
+    {
+      "id": "TRAU-006",
+      "category": "Treatment",
+      "difficulty": "medium",
+      "stem": "Which medication is FDA-approved for treating PTSD and also has the strongest evidence for reducing intrusive symptoms and avoidance?",
+      "options": [
+        "Lorazepam",
+        "Sertraline",
+        "Propranolol",
+        "Risperidone"
+      ],
+      "correctIndex": 1,
+      "rationale": "==SSRIs (sertraline, paroxetine, fluoxetine) are FDA-approved first-line treatments for PTSD.== They reduce all symptom clusters. Benzodiazepines (lorazepam) are contraindicated — they worsen long-term outcomes. Antipsychotics are adjuncts only. Propranolol is experimental for preventing PTSD after trauma.",
+      "source": "author-original"
+    },
+    {
+      "id": "TRAU-007",
+      "category": "Trauma",
+      "difficulty": "medium",
+      "stem": "A patient with PTSD is prescribed prazosin. What symptom is this medication specifically targeting?",
+      "options": [
+        "Social avoidance",
+        "Daytime flashbacks",
+        "Nightmares and sleep disturbance",
+        "Hypervigilance during the day"
+      ],
+      "correctIndex": 2,
+      "rationale": "==Prazosin is an alpha-1 adrenergic antagonist that reduces nightmares and improves sleep quality in PTSD by blocking noradrenergic overactivity during REM sleep.== It does not address daytime symptoms directly. It is the most effective pharmacologic treatment for PTSD-related nightmares.",
+      "source": "author-original"
+    },
+    {
+      "id": "TRAU-008",
+      "category": "Dissociation",
+      "difficulty": "hard",
+      "stem": "A patient with dissociative identity disorder (DID) switches between personality states during a therapy session. The nurse notes that one personality knows about the others but another does not. What is this phenomenon called?",
+      "options": [
+        "Compartmentalization",
+        "Interpersonality amnesia",
+        "Fusion",
+        "Integration"
+      ],
+      "correctIndex": 1,
+      "rationale": "==Interpersonality amnesia is the hallmark of DID — different alters have varying degrees of awareness of each other and of events experienced by other== alters. This is not 'integration' (the therapeutic goal) or 'fusion' (merging of alters). Compartmentalization describes the broader defense mechanism.",
+      "source": "author-original"
+    },
+    {
+      "id": "TRAU-009",
+      "category": "Safety",
+      "difficulty": "medium",
+      "stem": "A patient experiencing a flashback becomes combative when the nurse approaches. What is the nurse's priority action?",
+      "options": [
+        "Restrain the patient to prevent injury",
+        "Use grounding techniques while maintaining a safe distance",
+        "Administer PRN antipsychotic medication immediately",
+        "Leave the room and return when the patient is calm"
+      ],
+      "correctIndex": 1,
+      "rationale": "During flashbacks, patients are not fully present in reality. ==Grounding techniques (naming objects, feeling textures, describing surroundings) help reconnect to the present.== Restraint and medication can retraumatize. Leaving the room abandons the patient. Safety for both patient and staff is achieved through calm, non-threatening grounding.",
+      "source": "author-original"
+    },
+    {
+      "id": "TRAU-010",
+      "category": "Trauma",
+      "difficulty": "medium",
+      "stem": "A nurse is implementing trauma-informed care on a psychiatric unit. Which principle is foundational to this approach?",
+      "options": [
+        "Patients who deny trauma history should be confronted with evidence",
+        "All patients with mental illness have experienced trauma",
+        "Trauma should be processed as quickly as possible after admission",
+        "Safety, trustworthiness, choice, collaboration, and empowerment"
+      ],
+      "correctIndex": 3,
+      "rationale": "The 6 principles of trauma-informed care are: ==safety, trustworthiness/transparency, peer support, collaboration, empowerment, and cultural/historical/gender issues.== It does NOT assume all patients have trauma, rush processing, or confront patients. It asks 'What happened to you?' not 'What's wrong with you?'",
+      "source": "author-original"
+    },
+    {
+      "id": "TRAU-011",
+      "category": "Trauma",
+      "difficulty": "hard",
+      "stem": "A patient with childhood sexual abuse history develops chronic pelvic pain, irritable bowel syndrome, and fibromyalgia as an adult. The nurse understands these symptoms as:",
+      "options": [
+        "Malingering for secondary gain",
+        "Side effects of psychotropic medications",
+        "Unrelated medical conditions requiring separate specialists only",
+        "Somatic expressions of unprocessed trauma stored in the body"
+      ],
+      "correctIndex": 3,
+      "rationale": "==Trauma is stored in the body, not just the mind.== The ACE study demonstrates strong links between childhood adversity and adult chronic pain, autoimmune conditions, and functional disorders. A biopsychosocial approach addressing both the trauma and the symptoms is needed. These are not malingering or medication side effects.",
+      "source": "author-original"
+    },
+    {
+      "id": "TRAU-012",
+      "category": "Treatment",
+      "difficulty": "medium",
+      "stem": "What is the mechanism of action of EMDR (eye movement desensitization and reprocessing) therapy?",
+      "options": [
+        "It replaces traumatic memories with positive ones",
+        "It suppresses traumatic memories through hypnosis",
+        "It induces dissociation to separate the patient from trauma",
+        "Bilateral stimulation facilitates adaptive processing of traumatic memories"
+      ],
+      "correctIndex": 3,
+      "rationale": "==EMDR uses bilateral stimulation (eye movements, taps, tones) while the patient holds traumatic memories in mind.== The mechanism is thought to involve memory reconsolidation — the trauma memory is reprocessed with reduced emotional intensity. It does not suppress, replace, or dissociate from memories.",
+      "source": "author-original"
+    },
+    {
+      "id": "TRAU-013",
+      "category": "Neurobiology",
+      "difficulty": "hard",
+      "stem": "A patient with PTSD has an MRI showing reduced hippocampal volume. What is the clinical significance of this finding?",
+      "options": [
+        "It is an incidental finding with no clinical relevance",
+        "It causes the flashbacks and hypervigilance",
+        "It impairs the ability to distinguish between past trauma and present safety",
+        "It indicates early dementia requiring cholinesterase inhibitors"
+      ],
+      "correctIndex": 2,
+      "rationale": "The hippocampus is critical for memory contextualization and distinguishing past from present. ==Reduced hippocampal volume in PTSD impairs the brain's ability to place memories in proper context, contributing to flashbacks (feeling the trauma is happening now)== and generalization of fear responses.",
+      "source": "author-original"
+    },
+    {
+      "id": "TRAU-014",
+      "category": "Trauma",
+      "difficulty": "medium",
+      "stem": "A patient with PTSD reports using alcohol daily to 'numb the nightmares.' What is the nurse's priority concern?",
+      "options": [
+        "Alcohol suppresses REM sleep, causing REM rebound and worsening nightmares when sober",
+        "The patient is using alcohol as a coping mechanism instead of prescribed medication",
+        "Alcohol will interact with SSRIs causing serotonin syndrome",
+        "The patient will develop liver disease"
+      ],
+      "correctIndex": 0,
+      "rationale": "==Alcohol suppresses REM sleep, and when blood alcohol levels drop, REM rebound occurs with more intense and frequent nightmares.== This creates a vicious cycle of drinking to avoid nightmares that actually worsen them. The priority is addressing both the PTSD and the substance use concurrently.",
+      "source": "author-original"
+    },
+    {
+      "id": "TRAU-015",
+      "category": "Trauma-Informed Care",
+      "difficulty": "medium",
+      "stem": "Which nursing action demonstrates a trauma-informed approach to physical care?",
+      "options": [
+        "Using restraints preventively for all patients with trauma histories",
+        "Performing procedures quickly to minimize discomfort",
+        "Avoiding discussion of trauma to prevent triggering the patient",
+        "Explaining each step, obtaining consent, and offering choice before touching the patient"
+      ],
+      "correctIndex": 3,
+      "rationale": "Trauma-informed physical care emphasizes transparency, choice, and collaboration. ==Explaining procedures, asking permission, and offering options restores autonomy that trauma stripped away.== Quick procedures without explanation, preventive restraints, and avoidance of trauma topics are NOT trauma-informed practices.",
+      "source": "author-original"
+    }
+  ]
+}

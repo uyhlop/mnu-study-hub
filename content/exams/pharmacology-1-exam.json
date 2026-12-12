@@ -1,0 +1,463 @@
+{
+  "year": 1,
+  "semester": "fall",
+  "course": "pharmacology",
+  "courseLabel": "Pharmacology",
+  "examId": "pharmacology-1-exam",
+  "examName": "Cardiovascular & Autonomic & Principles",
+  "subject": "Pharmacology",
+  "examDate": "",
+  "targetQuestions": 100,
+  "questions": [
+    {
+      "id": "PHARM1-001",
+      "category": "Principles",
+      "difficulty": "easy",
+      "stem": "Which term describes the time required for a drug's plasma concentration to decrease by 50%?",
+      "options": [
+        "Half-life",
+        "Duration",
+        "Onset",
+        "Steady state"
+      ],
+      "correctIndex": 0,
+      "rationale": "==Half-life is the time required for plasma concentration to decrease by 50%.== Steady state is reached after approximately 5 half-lives of regular dosing.",
+      "source": "author-original"
+    },
+    {
+      "id": "PHARM1-002",
+      "category": "Pharmacokinetics",
+      "difficulty": "medium",
+      "stem": "A drug is extensively metabolized by the liver before reaching systemic circulation. Which term describes this?",
+      "options": [
+        "Bioavailability",
+        "Distribution",
+        "First-pass effect",
+        "Excretion"
+      ],
+      "correctIndex": 2,
+      "rationale": "==The first-pass effect is the metabolism of a drug by the liver before it reaches systemic circulation.== Drugs with high first-pass metabolism have low oral bioavailability.",
+      "source": "author-original"
+    },
+    {
+      "id": "PHARM1-003",
+      "category": "Pharmacodynamics",
+      "difficulty": "easy",
+      "stem": "A drug binds to a receptor and produces a biologic response. Which term describes this drug?",
+      "options": [
+        "Antagonist",
+        "Partial antagonist",
+        "Inverse agonist",
+        "Agonist"
+      ],
+      "correctIndex": 3,
+      "rationale": "==An agonist binds to a receptor and activates it, producing a response.== An antagonist binds but does not activate.",
+      "source": "author-original"
+    },
+    {
+      "id": "PHARM1-004",
+      "category": "Autonomic",
+      "difficulty": "medium",
+      "stem": "A patient receives atropine before surgery. Which effect is expected?",
+      "options": [
+        "Miosis",
+        "Decreased secretions",
+        "Increased salivation",
+        "Bradycardia"
+      ],
+      "correctIndex": 1,
+      "rationale": "==Atropine is a muscarinic antagonist (anticholinergic) that decreases secretions, increases heart rate, and dilates pupils.== It is given preoperatively to reduce secretions.",
+      "source": "author-original"
+    },
+    {
+      "id": "PHARM1-005",
+      "category": "Autonomic",
+      "difficulty": "easy",
+      "stem": "Which receptor is primarily responsible for increasing heart rate and contractility?",
+      "options": [
+        "Beta-2",
+        "Beta-1",
+        "Alpha-1",
+        "Muscarinic"
+      ],
+      "correctIndex": 1,
+      "rationale": "==Beta-1 receptors are primarily located in the heart.== Stimulation increases heart rate, contractility, and conduction velocity.",
+      "source": "author-original"
+    },
+    {
+      "id": "PHARM1-006",
+      "category": "Autonomic",
+      "difficulty": "easy",
+      "stem": "Which receptor stimulation causes bronchodilation?",
+      "options": [
+        "Beta-1",
+        "Alpha-1",
+        "Muscarinic",
+        "Beta-2"
+      ],
+      "correctIndex": 3,
+      "rationale": "==Beta-2 receptor stimulation causes bronchodilation, vasodilation, and uterine relaxation.== Albuterol is a selective beta-2 agonist used for asthma.",
+      "source": "author-original"
+    },
+    {
+      "id": "PHARM1-007",
+      "category": "Cardiovascular",
+      "difficulty": "medium",
+      "stem": "A patient on lisinopril develops a persistent dry cough. Which alternative drug class is most appropriate?",
+      "options": [
+        "Angiotensin receptor blocker",
+        "Loop diuretic",
+        "Calcium channel blocker",
+        "Beta-blocker"
+      ],
+      "correctIndex": 0,
+      "rationale": "ACE inhibitors like lisinopril commonly cause a dry cough due to bradykinin accumulation. ==ARBs (e.g., losartan) block angiotensin II without affecting bradykinin and do not cause cough.==",
+      "source": "author-original"
+    },
+    {
+      "id": "PHARM1-008",
+      "category": "Cardiovascular",
+      "difficulty": "medium",
+      "stem": "A patient on warfarin has an INR of 6.5 with no bleeding. Which is the appropriate management?",
+      "options": [
+        "Vitamin K 10 mg IV",
+        "Hold warfarin and give low-dose vitamin K",
+        "Protamine sulfate",
+        "Fresh frozen plasma"
+      ],
+      "correctIndex": 1,
+      "rationale": "==For elevated INR without bleeding, hold warfarin and consider low-dose oral vitamin K (1-2.5 mg).== High-dose vitamin K or FFP is reserved for serious bleeding. Protamine reverses heparin, not warfarin.",
+      "source": "author-original"
+    },
+    {
+      "id": "PHARM1-009",
+      "category": "Cardiovascular",
+      "difficulty": "hard",
+      "stem": "A patient on digoxin develops nausea, vomiting, and sees yellow halos around lights. Which electrolyte imbalance increases the risk of this toxicity?",
+      "options": [
+        "Hyponatremia",
+        "Hyperkalemia",
+        "Hypernatremia",
+        "Hypokalemia"
+      ],
+      "correctIndex": 3,
+      "rationale": "==Hypokalemia increases the risk of digoxin toxicity because potassium and digoxin compete for binding to the Na+/K+ ATPase pump.== Low potassium allows more digoxin to bind.",
+      "source": "author-original"
+    },
+    {
+      "id": "PHARM1-010",
+      "category": "Cardiovascular",
+      "difficulty": "medium",
+      "stem": "A patient receives nitroglycerin for angina. Which adverse effect is most common?",
+      "options": [
+        "Hyperglycemia",
+        "Bradycardia",
+        "Constipation",
+        "Headache"
+      ],
+      "correctIndex": 3,
+      "rationale": "==Nitroglycerin causes vasodilation, which commonly produces headaches due to cerebral vasodilation.== Hypotension and reflex tachycardia are also common.",
+      "source": "author-original"
+    },
+    {
+      "id": "PHARM1-011",
+      "category": "Cardiovascular",
+      "difficulty": "easy",
+      "stem": "Which drug is the antidote for heparin overdose?",
+      "options": [
+        "Vitamin K",
+        "Flumazenil",
+        "Naloxone",
+        "Protamine sulfate"
+      ],
+      "correctIndex": 3,
+      "rationale": "==Protamine sulfate binds to heparin and neutralizes its anticoagulant effect.== It is given IV slowly to reverse heparin overdose.",
+      "source": "author-original"
+    },
+    {
+      "id": "PHARM1-012",
+      "category": "Cardiovascular",
+      "difficulty": "medium",
+      "stem": "A patient with atrial fibrillation is started on metoprolol. Which effect is expected?",
+      "options": [
+        "Increased contractility",
+        "Decreased AV node conduction",
+        "Bronchodilation",
+        "Increased heart rate"
+      ],
+      "correctIndex": 1,
+      "rationale": "==Metoprolol is a beta-1 selective blocker that slows AV node conduction and reduces heart rate.== It is used for rate control in atrial fibrillation.",
+      "source": "author-original"
+    },
+    {
+      "id": "PHARM1-013",
+      "category": "GI",
+      "difficulty": "easy",
+      "stem": "Which drug class irreversibly inhibits the H+/K+ ATPase pump in gastric parietal cells?",
+      "options": [
+        "Proton pump inhibitors",
+        "Antacids",
+        "Prokinetics",
+        "H2 receptor antagonists"
+      ],
+      "correctIndex": 0,
+      "rationale": "==Proton pump inhibitors (e.g., omeprazole, pantoprazole) irreversibly inhibit the H+/K+ ATPase pump, blocking the final step of acid production.==",
+      "source": "author-original"
+    },
+    {
+      "id": "PHARM1-014",
+      "category": "GI",
+      "difficulty": "medium",
+      "stem": "A patient with chemotherapy-induced nausea is prescribed ondansetron. Which receptor does this drug block?",
+      "options": [
+        "Serotonin 5-HT3",
+        "Dopamine D2",
+        "Histamine H1",
+        "Muscarinic"
+      ],
+      "correctIndex": 0,
+      "rationale": "==Ondansetron is a 5-HT3 receptor antagonist that blocks serotonin receptors in the chemoreceptor trigger zone and GI tract, preventing nausea and vomiting.==",
+      "source": "author-original"
+    },
+    {
+      "id": "PHARM1-015",
+      "category": "GI",
+      "difficulty": "medium",
+      "stem": "Which adverse effect is most concerning with long-term use of metoclopramide?",
+      "options": [
+        "Hypotension",
+        "Tardive dyskinesia",
+        "Diarrhea",
+        "Hyperglycemia"
+      ],
+      "correctIndex": 1,
+      "rationale": "==Metoclopramide is a dopamine antagonist that can cause extrapyramidal symptoms and tardive dyskinesia with long-term use.== It should be used for short periods.",
+      "source": "author-original"
+    },
+    {
+      "id": "PHARM1-016",
+      "category": "Principles",
+      "difficulty": "medium",
+      "stem": "A patient accidentally ingests 15 grams of acetaminophen. Which antidote should be administered?",
+      "options": [
+        "Vitamin K",
+        "N-acetylcysteine",
+        "Naloxone",
+        "Flumazenil"
+      ],
+      "correctIndex": 1,
+      "rationale": "==N-acetylcysteine (NAC) is the antidote for acetaminophen overdose.== It replenishes glutathione and prevents hepatotoxicity. Most effective within 8 hours.",
+      "source": "author-original"
+    },
+    {
+      "id": "PHARM1-017",
+      "category": "Principles",
+      "difficulty": "easy",
+      "stem": "A patient with opioid overdose presents with respiratory depression and pinpoint pupils. Which antidote is indicated?",
+      "options": [
+        "Naloxone",
+        "Flumazenil",
+        "N-acetylcysteine",
+        "Atropine"
+      ],
+      "correctIndex": 0,
+      "rationale": "==Naloxone is an opioid antagonist that reverses respiratory depression and sedation.== It can be given IV, IM, or intranasally.",
+      "source": "author-original"
+    },
+    {
+      "id": "PHARM1-018",
+      "category": "Autonomic",
+      "difficulty": "medium",
+      "stem": "A patient with anaphylaxis is given epinephrine. Which route is preferred for administration?",
+      "options": [
+        "Intramuscular in the thigh",
+        "Oral",
+        "Intravenous bolus",
+        "Subcutaneous"
+      ],
+      "correctIndex": 0,
+      "rationale": "==IM epinephrine in the anterolateral thigh is the preferred route for anaphylaxis.== It provides rapid absorption and is safer than IV.",
+      "source": "author-original"
+    },
+    {
+      "id": "PHARM1-019",
+      "category": "Autonomic",
+      "difficulty": "medium",
+      "stem": "Which effect is expected from alpha-1 receptor stimulation?",
+      "options": [
+        "Decreased heart rate",
+        "Vasoconstriction",
+        "Bronchodilation",
+        "Increased insulin secretion"
+      ],
+      "correctIndex": 1,
+      "rationale": "==Alpha-1 receptor stimulation causes vasoconstriction of smooth muscle in blood vessels and the iris.== Phenylephrine is a pure alpha-1 agonist.",
+      "source": "author-original"
+    },
+    {
+      "id": "PHARM1-020",
+      "category": "Respiratory",
+      "difficulty": "easy",
+      "stem": "Which drug is a short-acting beta-2 agonist used for acute asthma exacerbations?",
+      "options": [
+        "Salmeterol",
+        "Albuterol",
+        "Tiotropium",
+        "Montelukast"
+      ],
+      "correctIndex": 1,
+      "rationale": "==Albuterol is a short-acting beta-2 agonist (SABA) used as a rescue inhaler for acute asthma.== Salmeterol is long-acting. Tiotropium is an anticholinergic. Montelukast is a leukotriene receptor antagonist.",
+      "source": "author-original"
+    },
+    {
+      "id": "PHARM1-021",
+      "category": "Cardiovascular",
+      "difficulty": "hard",
+      "stem": "A patient on verapamil develops constipation and bradycardia. Which drug interaction should the nurse be most concerned about?",
+      "options": [
+        "Metformin",
+        "Digoxin",
+        "Aspirin",
+        "Acetaminophen"
+      ],
+      "correctIndex": 1,
+      "rationale": "Verapamil is a calcium channel blocker that slows AV node conduction. ==Combined with digoxin, it increases the risk of bradycardia and heart block.==",
+      "source": "author-original"
+    },
+    {
+      "id": "PHARM1-022",
+      "category": "Principles",
+      "difficulty": "medium",
+      "stem": "Which factor is most important in determining the dosing interval of a drug?",
+      "options": [
+        "Half-life",
+        "Bioavailability",
+        "Protein binding",
+        "Volume of distribution"
+      ],
+      "correctIndex": 0,
+      "rationale": "==Half-life determines how long a drug remains in the body and guides the dosing interval.== Drugs with short half-lives need more frequent dosing.",
+      "source": "author-original"
+    },
+    {
+      "id": "PHARM1-023",
+      "category": "GI",
+      "difficulty": "medium",
+      "stem": "Which drug should be avoided in a patient with bloody diarrhea suspected to be caused by C. difficile?",
+      "options": [
+        "Omeprazole",
+        "Loperamide",
+        "Metoclopramide",
+        "Ondansetron"
+      ],
+      "correctIndex": 1,
+      "rationale": "==Loperamide slows intestinal motility and should be avoided in infectious or bloody diarrhea because it can worsen toxin retention and ileus.==",
+      "source": "author-original"
+    },
+    {
+      "id": "PHARM1-024",
+      "category": "Autonomic",
+      "difficulty": "hard",
+      "stem": "A patient with bradycardia and hypotension after spinal anesthesia receives ephedrine. Which mechanism explains its effect?",
+      "options": [
+        "Pure alpha-1 agonist",
+        "Direct beta-1 agonist only",
+        "Indirect sympathomimetic with alpha and beta activity",
+        "Pure muscarinic antagonist"
+      ],
+      "correctIndex": 2,
+      "rationale": "==Ephedrine is an indirect sympathomimetic that releases norepinephrine and has both alpha and beta activity.== It increases BP and HR.",
+      "source": "author-original"
+    },
+    {
+      "id": "PHARM1-025",
+      "category": "Cardiovascular",
+      "difficulty": "medium",
+      "stem": "Which adverse effect is most characteristic of calcium channel blockers like amlodipine?",
+      "options": [
+        "Hyperkalemia",
+        "Bronchospasm",
+        "Peripheral edema",
+        "Dry cough"
+      ],
+      "correctIndex": 2,
+      "rationale": "==Peripheral edema is a common side effect of dihydropyridine calcium channel blockers (amlodipine) due to preferential arteriolar dilation without venous dilation.==",
+      "source": "author-original"
+    },
+    {
+      "id": "PHARM1-026",
+      "category": "Principles",
+      "difficulty": "medium",
+      "stem": "A patient takes a drug with a narrow therapeutic index. Which action is most important for the nurse?",
+      "options": [
+        "Double the dose if a dose is missed",
+        "Monitor drug levels and watch for toxicity",
+        "Give the drug with food",
+        "Administer at bedtime"
+      ],
+      "correctIndex": 1,
+      "rationale": "==Drugs with a narrow therapeutic index (e.g., digoxin, warfarin, lithium, phenytoin) require close monitoring of blood levels and vigilant assessment for signs of toxicity.==",
+      "source": "author-original"
+    },
+    {
+      "id": "PHARM1-027",
+      "category": "GI",
+      "difficulty": "easy",
+      "stem": "Which instruction is correct for a patient starting omeprazole?",
+      "options": [
+        "Take 30-60 minutes before meals",
+        "Take at bedtime",
+        "Take with antacids",
+        "Take with meals"
+      ],
+      "correctIndex": 0,
+      "rationale": "==PPIs like omeprazole should be taken 30-60 minutes before meals to maximize effectiveness.== The proton pumps are most active after eating.",
+      "source": "author-original"
+    },
+    {
+      "id": "PHARM1-028",
+      "category": "Autonomic",
+      "difficulty": "medium",
+      "stem": "Which drug would be contraindicated in a patient with severe asthma?",
+      "options": [
+        "Epinephrine",
+        "Ipratropium",
+        "Albuterol",
+        "Propranolol"
+      ],
+      "correctIndex": 3,
+      "rationale": "==Propranolol is a non-selective beta-blocker that blocks beta-2 receptors, causing bronchoconstriction.== It is contraindicated in asthma and COPD.",
+      "source": "author-original"
+    },
+    {
+      "id": "PHARM1-029",
+      "category": "Cardiovascular",
+      "difficulty": "medium",
+      "stem": "A patient on digoxin has a serum potassium of 3.0 mEq/L. Which action is the priority?",
+      "options": [
+        "Increase the digoxin dose",
+        "Administer potassium supplements",
+        "Check the magnesium level",
+        "Hold the digoxin and notify the provider"
+      ],
+      "correctIndex": 1,
+      "rationale": "Hypokalemia increases the risk of digoxin toxicity. ==The priority is to correct the potassium level.== The provider should also be notified.",
+      "source": "author-original"
+    },
+    {
+      "id": "PHARM1-030",
+      "category": "Principles",
+      "difficulty": "easy",
+      "stem": "Which term describes the proportion of an administered drug that reaches systemic circulation?",
+      "options": [
+        "Bioavailability",
+        "Half-life",
+        "Clearance",
+        "Distribution"
+      ],
+      "correctIndex": 0,
+      "rationale": "==Bioavailability is the fraction of an administered drug that reaches systemic circulation.== IV drugs have 100% bioavailability.",
+      "source": "author-original"
+    }
+  ]
+}

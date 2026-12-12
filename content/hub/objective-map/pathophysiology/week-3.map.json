@@ -1,0 +1,1258 @@
+{
+ "schema": "mnu-hub-objective-map/1",
+ "classSlug": "pathophysiology",
+ "examSlug": "week-3",
+ "course": "Pathophysiology",
+ "exam": "Week 3",
+ "status": "not-updated",
+ "method": "none",
+ "methodNote": "No current course objectives (not-updated course). All items are unmapped by design.",
+ "generated": "2026-11-23",
+ "objectives": [],
+ "uncoveredObjectives": [],
+ "files": {
+  "exam": {
+   "items": 15,
+   "mapped": 0,
+   "unmapped": 15,
+   "unmappedIds": [
+    "PATHO-WEEK-3-MCQ-001",
+    "PATHO-WEEK-3-MCQ-002",
+    "PATHO-WEEK-3-MCQ-003",
+    "PATHO-WEEK-3-MCQ-004",
+    "PATHO-WEEK-3-MCQ-005",
+    "PATHO-WEEK-3-MCQ-006",
+    "PATHO-WEEK-3-MCQ-007",
+    "PATHO-WEEK-3-MCQ-008",
+    "PATHO-WEEK-3-MCQ-009",
+    "PATHO-WEEK-3-MCQ-010",
+    "PATHO-WEEK-3-MCQ-011",
+    "PATHO-WEEK-3-MCQ-012",
+    "PATHO-WEEK-3-MCQ-013",
+    "PATHO-WEEK-3-MCQ-014",
+    "PATHO-WEEK-3-MCQ-015"
+   ],
+   "map": [
+    {
+     "id": "PATHO-WEEK-3-MCQ-001",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-MCQ-002",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-MCQ-003",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-MCQ-004",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-MCQ-005",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-MCQ-006",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-MCQ-007",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-MCQ-008",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-MCQ-009",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-MCQ-010",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-MCQ-011",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-MCQ-012",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-MCQ-013",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-MCQ-014",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-MCQ-015",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    }
+   ]
+  },
+  "terms": {
+   "items": 160,
+   "mapped": 0,
+   "unmapped": 160,
+   "unmappedIds": [
+    "PATHO-WEEK-3-FC-001",
+    "PATHO-WEEK-3-FC-002",
+    "PATHO-WEEK-3-FC-003",
+    "PATHO-WEEK-3-FC-004",
+    "PATHO-WEEK-3-FC-005",
+    "PATHO-WEEK-3-FC-006",
+    "PATHO-WEEK-3-FC-007",
+    "PATHO-WEEK-3-FC-008",
+    "PATHO-WEEK-3-FC-009",
+    "PATHO-WEEK-3-FC-010",
+    "PATHO-WEEK-3-FC-011",
+    "PATHO-WEEK-3-FC-012",
+    "PATHO-WEEK-3-FC-013",
+    "PATHO-WEEK-3-FC-014",
+    "PATHO-WEEK-3-FC-015",
+    "PATHO-WEEK-3-FC-016",
+    "PATHO-WEEK-3-FC-017",
+    "PATHO-WEEK-3-FC-018",
+    "PATHO-WEEK-3-FC-019",
+    "PATHO-WEEK-3-FC-020",
+    "PATHO-WEEK-3-FC-021",
+    "PATHO-WEEK-3-FC-022",
+    "PATHO-WEEK-3-FC-023",
+    "PATHO-WEEK-3-FC-024",
+    "PATHO-WEEK-3-FC-025",
+    "PATHO-WEEK-3-FC-026",
+    "PATHO-WEEK-3-FC-027",
+    "PATHO-WEEK-3-FC-028",
+    "PATHO-WEEK-3-FC-029",
+    "PATHO-WEEK-3-FC-030",
+    "PATHO-WEEK-3-FC-031",
+    "PATHO-WEEK-3-FC-032",
+    "PATHO-WEEK-3-FC-033",
+    "PATHO-WEEK-3-FC-034",
+    "PATHO-WEEK-3-FC-035",
+    "PATHO-WEEK-3-FC-036",
+    "PATHO-WEEK-3-FC-037",
+    "PATHO-WEEK-3-FC-038",
+    "PATHO-WEEK-3-FC-039",
+    "PATHO-WEEK-3-FC-040",
+    "PATHO-WEEK-3-FC-041",
+    "PATHO-WEEK-3-FC-042",
+    "PATHO-WEEK-3-FC-043",
+    "PATHO-WEEK-3-FC-044",
+    "PATHO-WEEK-3-FC-045",
+    "PATHO-WEEK-3-FC-046",
+    "PATHO-WEEK-3-FC-047",
+    "PATHO-WEEK-3-FC-048",
+    "PATHO-WEEK-3-FC-049",
+    "PATHO-WEEK-3-FC-050",
+    "PATHO-WEEK-3-FC-051",
+    "PATHO-WEEK-3-FC-052",
+    "PATHO-WEEK-3-FC-053",
+    "PATHO-WEEK-3-FC-054",
+    "PATHO-WEEK-3-FC-055",
+    "PATHO-WEEK-3-FC-056",
+    "PATHO-WEEK-3-FC-057",
+    "PATHO-WEEK-3-FC-058",
+    "PATHO-WEEK-3-FC-059",
+    "PATHO-WEEK-3-FC-060",
+    "PATHO-WEEK-3-FC-061",
+    "PATHO-WEEK-3-FC-062",
+    "PATHO-WEEK-3-FC-063",
+    "PATHO-WEEK-3-FC-064",
+    "PATHO-WEEK-3-FC-065",
+    "PATHO-WEEK-3-FC-066",
+    "PATHO-WEEK-3-FC-067",
+    "PATHO-WEEK-3-FC-068",
+    "PATHO-WEEK-3-FC-069",
+    "PATHO-WEEK-3-FC-070",
+    "PATHO-WEEK-3-FC-071",
+    "PATHO-WEEK-3-FC-072",
+    "PATHO-WEEK-3-FC-073",
+    "PATHO-WEEK-3-FC-074",
+    "PATHO-WEEK-3-FC-075",
+    "PATHO-WEEK-3-FC-076",
+    "PATHO-WEEK-3-FC-077",
+    "PATHO-WEEK-3-FC-078",
+    "PATHO-WEEK-3-FC-079",
+    "PATHO-WEEK-3-FC-080",
+    "PATHO-WEEK-3-FC-081",
+    "PATHO-WEEK-3-FC-082",
+    "PATHO-WEEK-3-FC-083",
+    "PATHO-WEEK-3-FC-084",
+    "PATHO-WEEK-3-FC-085",
+    "PATHO-WEEK-3-FC-086",
+    "PATHO-WEEK-3-FC-087",
+    "PATHO-WEEK-3-FC-088",
+    "PATHO-WEEK-3-FC-089",
+    "PATHO-WEEK-3-FC-090",
+    "PATHO-WEEK-3-FC-091",
+    "PATHO-WEEK-3-FC-092",
+    "PATHO-WEEK-3-FC-093",
+    "PATHO-WEEK-3-FC-094",
+    "PATHO-WEEK-3-FC-095",
+    "PATHO-WEEK-3-FC-096",
+    "PATHO-WEEK-3-FC-097",
+    "PATHO-WEEK-3-FC-098",
+    "PATHO-WEEK-3-FC-099",
+    "PATHO-WEEK-3-FC-100",
+    "PATHO-WEEK-3-FC-101",
+    "PATHO-WEEK-3-FC-102",
+    "PATHO-WEEK-3-FC-103",
+    "PATHO-WEEK-3-FC-104",
+    "PATHO-WEEK-3-FC-105",
+    "PATHO-WEEK-3-FC-106",
+    "PATHO-WEEK-3-FC-107",
+    "PATHO-WEEK-3-FC-108",
+    "PATHO-WEEK-3-FC-109",
+    "PATHO-WEEK-3-FC-110",
+    "PATHO-WEEK-3-FC-111",
+    "PATHO-WEEK-3-FC-112",
+    "PATHO-WEEK-3-FC-113",
+    "PATHO-WEEK-3-FC-114",
+    "PATHO-WEEK-3-FC-115",
+    "PATHO-WEEK-3-FC-116",
+    "PATHO-WEEK-3-FC-117",
+    "PATHO-WEEK-3-FC-118",
+    "PATHO-WEEK-3-FC-119",
+    "PATHO-WEEK-3-FC-120",
+    "PATHO-WEEK-3-FC-121",
+    "PATHO-WEEK-3-FC-122",
+    "PATHO-WEEK-3-FC-123",
+    "PATHO-WEEK-3-FC-124",
+    "PATHO-WEEK-3-FC-125",
+    "PATHO-WEEK-3-FC-126",
+    "PATHO-WEEK-3-FC-127",
+    "PATHO-WEEK-3-FC-128",
+    "PATHO-WEEK-3-FC-129",
+    "PATHO-WEEK-3-FC-130",
+    "PATHO-WEEK-3-FC-131",
+    "PATHO-WEEK-3-FC-132",
+    "PATHO-WEEK-3-FC-133",
+    "PATHO-WEEK-3-FC-134",
+    "PATHO-WEEK-3-FC-135",
+    "PATHO-WEEK-3-FC-136",
+    "PATHO-WEEK-3-FC-137",
+    "PATHO-WEEK-3-FC-138",
+    "PATHO-WEEK-3-FC-139",
+    "PATHO-WEEK-3-FC-140",
+    "PATHO-WEEK-3-FC-141",
+    "PATHO-WEEK-3-FC-142",
+    "PATHO-WEEK-3-FC-143",
+    "PATHO-WEEK-3-FC-144",
+    "PATHO-WEEK-3-FC-145",
+    "PATHO-WEEK-3-FC-146",
+    "PATHO-WEEK-3-FC-147",
+    "PATHO-WEEK-3-FC-148",
+    "PATHO-WEEK-3-FC-149",
+    "PATHO-WEEK-3-FC-150",
+    "PATHO-WEEK-3-FC-151",
+    "PATHO-WEEK-3-FC-152",
+    "PATHO-WEEK-3-FC-153",
+    "PATHO-WEEK-3-FC-154",
+    "PATHO-WEEK-3-FC-155",
+    "PATHO-WEEK-3-FC-156",
+    "PATHO-WEEK-3-FC-157",
+    "PATHO-WEEK-3-FC-158",
+    "PATHO-WEEK-3-FC-159",
+    "PATHO-WEEK-3-FC-160"
+   ],
+   "map": [
+    {
+     "id": "PATHO-WEEK-3-FC-001",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-002",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-003",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-004",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-005",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-006",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-007",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-008",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-009",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-010",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-011",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-012",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-013",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-014",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-015",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-016",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-017",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-018",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-019",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-020",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-021",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-022",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-023",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-024",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-025",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-026",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-027",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-028",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-029",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-030",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-031",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-032",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-033",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-034",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-035",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-036",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-037",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-038",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-039",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-040",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-041",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-042",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-043",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-044",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-045",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-046",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-047",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-048",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-049",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-050",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-051",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-052",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-053",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-054",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-055",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-056",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-057",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-058",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-059",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-060",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-061",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-062",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-063",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-064",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-065",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-066",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-067",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-068",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-069",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-070",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-071",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-072",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-073",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-074",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-075",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-076",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-077",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-078",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-079",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-080",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-081",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-082",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-083",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-084",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-085",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-086",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-087",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-088",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-089",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-090",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-091",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-092",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-093",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-094",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-095",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-096",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-097",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-098",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-099",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-100",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-101",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-102",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-103",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-104",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-105",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-106",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-107",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-108",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-109",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-110",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-111",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-112",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-113",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-114",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-115",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-116",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-117",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-118",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-119",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-120",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-121",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-122",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-123",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-124",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-125",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-126",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-127",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-128",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-129",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-130",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-131",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-132",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-133",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-134",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-135",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-136",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-137",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-138",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-139",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-140",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-141",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-142",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-143",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-144",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-145",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-146",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-147",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-148",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-149",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-150",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-151",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-152",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-153",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-154",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-155",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-156",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-157",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-158",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-159",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "PATHO-WEEK-3-FC-160",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    }
+   ]
+  }
+ }
+}

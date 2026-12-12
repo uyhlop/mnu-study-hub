@@ -1,0 +1,8034 @@
+{
+ "schema": "mnu-hub-objective-map/1",
+ "classSlug": "maternal-health",
+ "examSlug": "exam-1",
+ "course": "Maternal Health",
+ "exam": "Exam 1",
+ "status": "aligned-pending",
+ "method": "automated-lexical",
+ "methodNote": "Automated lexical match (TF-IDF cosine with nursing abbreviation expansion) against the course objective text. Primary objective is the best match scoring 0.18 or higher; up to 2 more are listed when within 75% of the best. Confidence: high 0.45 or more, medium 0.30 to 0.44, low under 0.30. Not human verified. legacyTags shows older provisional tags already in the bank.",
+ "generated": "2026-11-23",
+ "objectives": [
+  {
+   "code": "MAT-E1-O01",
+   "text": "Recognize racial disparities and the nurses role in reducing those disparities.",
+   "source": "NURS-4113-22340-202720 - Maternal & Women's Health Nsg/Exam 1 - Reproduction and Pregnancy/Objectives/objectives.txt",
+   "itemCount": 6
+  },
+  {
+   "code": "MAT-E1-O02",
+   "text": "Evaluate the Health People 2030 goals and their role in maternal and fetal health.",
+   "source": "NURS-4113-22340-202720 - Maternal & Women's Health Nsg/Exam 1 - Reproduction and Pregnancy/Objectives/objectives.txt",
+   "itemCount": 9
+  },
+  {
+   "code": "MAT-E1-O03",
+   "text": "Compare the different substances used and their effect on maternal and fetal outcomes.",
+   "source": "NURS-4113-22340-202720 - Maternal & Women's Health Nsg/Exam 1 - Reproduction and Pregnancy/Objectives/objectives.txt",
+   "itemCount": 15
+  },
+  {
+   "code": "MAT-E1-O04",
+   "text": "Understand the reality of interpersonal violence during pregnancy and the importance of screening for this.",
+   "source": "NURS-4113-22340-202720 - Maternal & Women's Health Nsg/Exam 1 - Reproduction and Pregnancy/Objectives/objectives.txt",
+   "itemCount": 15
+  },
+  {
+   "code": "MAT-E1-O05",
+   "text": "Evaluate the manifestations of menstrual concerns including dysmenorrhea, amenorrhea, PMS, PMDD, perimenopause, and menopause.",
+   "source": "NURS-4113-22340-202720 - Maternal & Women's Health Nsg/Exam 1 - Reproduction and Pregnancy/Objectives/objectives.txt",
+   "itemCount": 43
+  },
+  {
+   "code": "MAT-E1-O06",
+   "text": "Analyze health risks to maternal and fetal clients.",
+   "source": "NURS-4113-22340-202720 - Maternal & Women's Health Nsg/Exam 1 - Reproduction and Pregnancy/Objectives/objectives.txt",
+   "itemCount": 44
+  },
+  {
+   "code": "MAT-E1-O07",
+   "text": "Understand the importance of health promotion and recommendations for care.",
+   "source": "NURS-4113-22340-202720 - Maternal & Women's Health Nsg/Exam 1 - Reproduction and Pregnancy/Objectives/objectives.txt",
+   "itemCount": 24
+  },
+  {
+   "code": "MAT-E1-O08",
+   "text": "Compare and contrast the various contraceptive methods available and their overall effectiveness.",
+   "source": "NURS-4113-22340-202720 - Maternal & Women's Health Nsg/Exam 1 - Reproduction and Pregnancy/Objectives/objectives.txt",
+   "itemCount": 13
+  },
+  {
+   "code": "MAT-E1-O09",
+   "text": "Describe how contraceptives can play a role in the prevention of STI’s.",
+   "source": "NURS-4113-22340-202720 - Maternal & Women's Health Nsg/Exam 1 - Reproduction and Pregnancy/Objectives/objectives.txt",
+   "itemCount": 41
+  },
+  {
+   "code": "MAT-E1-O10",
+   "text": "Examine common gynecological concerns in terms of symptoms, diagnostic tests, and appropriate interventions.",
+   "source": "NURS-4113-22340-202720 - Maternal & Women's Health Nsg/Exam 1 - Reproduction and Pregnancy/Objectives/objectives.txt",
+   "itemCount": 223
+  },
+  {
+   "code": "MAT-E1-O11",
+   "text": "Evaluate risk factors and delineate nursing management needed in common gynecological disorders.",
+   "source": "NURS-4113-22340-202720 - Maternal & Women's Health Nsg/Exam 1 - Reproduction and Pregnancy/Objectives/objectives.txt",
+   "itemCount": 3
+  },
+  {
+   "code": "MAT-E1-O12",
+   "text": "Analyze the physiologic and psychological aspects of menopausal transition.",
+   "source": "NURS-4113-22340-202720 - Maternal & Women's Health Nsg/Exam 1 - Reproduction and Pregnancy/Objectives/objectives.txt",
+   "itemCount": 6
+  },
+  {
+   "code": "MAT-E1-O13",
+   "text": "Evaluate the spread and control of sexually transmitted infections.",
+   "source": "NURS-4113-22340-202720 - Maternal & Women's Health Nsg/Exam 1 - Reproduction and Pregnancy/Objectives/objectives.txt",
+   "itemCount": 14
+  },
+  {
+   "code": "MAT-E1-O14",
+   "text": "Identify risk factors and outline appropriate client education needed in common sexually transmitted infections.",
+   "source": "NURS-4113-22340-202720 - Maternal & Women's Health Nsg/Exam 1 - Reproduction and Pregnancy/Objectives/objectives.txt",
+   "itemCount": 11
+  },
+  {
+   "code": "MAT-E1-O15",
+   "text": "Outline nursing management needed for patients with STI’s and reproductive infections.",
+   "source": "NURS-4113-22340-202720 - Maternal & Women's Health Nsg/Exam 1 - Reproduction and Pregnancy/Objectives/objectives.txt",
+   "itemCount": 54
+  },
+  {
+   "code": "MAT-E1-O16",
+   "text": "Understand risk factors, causes, and management of infertility.",
+   "source": "NURS-4113-22340-202720 - Maternal & Women's Health Nsg/Exam 1 - Reproduction and Pregnancy/Objectives/objectives.txt",
+   "itemCount": 70
+  },
+  {
+   "code": "MAT-E1-O17",
+   "text": "Understand the different ways pregnancy loss can occur.",
+   "source": "NURS-4113-22340-202720 - Maternal & Women's Health Nsg/Exam 1 - Reproduction and Pregnancy/Objectives/objectives.txt",
+   "itemCount": 46
+  },
+  {
+   "code": "MAT-E1-O18",
+   "text": "Examine the manifestations and care for clients experiencing pregnancy loss.",
+   "source": "NURS-4113-22340-202720 - Maternal & Women's Health Nsg/Exam 1 - Reproduction and Pregnancy/Objectives/objectives.txt",
+   "itemCount": 60
+  },
+  {
+   "code": "MAT-E1-O19",
+   "text": "Define subjective (presumptive), objective (probable) and diagnostic (positive) signs of pregnancy.",
+   "source": "NURS-4113-22340-202720 - Maternal & Women's Health Nsg/Exam 1 - Reproduction and Pregnancy/Objectives/objectives.txt",
+   "itemCount": 10
+  },
+  {
+   "code": "MAT-E1-O20",
+   "text": "Outline maternal physiological changes that occur during pregnancy.",
+   "source": "NURS-4113-22340-202720 - Maternal & Women's Health Nsg/Exam 1 - Reproduction and Pregnancy/Objectives/objectives.txt",
+   "itemCount": 20
+  },
+  {
+   "code": "MAT-E1-O21",
+   "text": "Characterize the emotional and psychological changes that occur during pregnancy.",
+   "source": "NURS-4113-22340-202720 - Maternal & Women's Health Nsg/Exam 1 - Reproduction and Pregnancy/Objectives/objectives.txt",
+   "itemCount": 9
+  },
+  {
+   "code": "MAT-E1-O22",
+   "text": "Outline the initial prenatal visits and subsequent prenatal visits.",
+   "source": "NURS-4113-22340-202720 - Maternal & Women's Health Nsg/Exam 1 - Reproduction and Pregnancy/Objectives/objectives.txt",
+   "itemCount": 31
+  },
+  {
+   "code": "MAT-E1-O23",
+   "text": "Understand gravity and parity and how to calculate EDD using Naegele’s rule.",
+   "source": "NURS-4113-22340-202720 - Maternal & Women's Health Nsg/Exam 1 - Reproduction and Pregnancy/Objectives/objectives.txt",
+   "itemCount": 7
+  },
+  {
+   "code": "MAT-E1-O24",
+   "text": "Outline the tests used to assess maternal and fetal well-being, nursing management, and perinatal education during the prenatal period.",
+   "source": "NURS-4113-22340-202720 - Maternal & Women's Health Nsg/Exam 1 - Reproduction and Pregnancy/Objectives/objectives.txt",
+   "itemCount": 55
+  },
+  {
+   "code": "MAT-E1-O25",
+   "text": "Compare and contrast a normal pregnancy to a high risk one.",
+   "source": "NURS-4113-22340-202720 - Maternal & Women's Health Nsg/Exam 1 - Reproduction and Pregnancy/Objectives/objectives.txt",
+   "itemCount": 60
+  },
+  {
+   "code": "MAT-E1-O26",
+   "text": "Outline teaching plan for pregnant women experiencing a high-risk pregnancy.",
+   "source": "NURS-4113-22340-202720 - Maternal & Women's Health Nsg/Exam 1 - Reproduction and Pregnancy/Objectives/objectives.txt",
+   "itemCount": 15
+  },
+  {
+   "code": "MAT-E1-O27",
+   "text": "Evaluate conditions prior to pregnancy that can affect the woman physiologically and psychologically when she becomes pregnant.",
+   "source": "NURS-4113-22340-202720 - Maternal & Women's Health Nsg/Exam 1 - Reproduction and Pregnancy/Objectives/objectives.txt",
+   "itemCount": 7
+  },
+  {
+   "code": "MAT-E1-O28",
+   "text": "Analyze the different laboratory and diagnostic tests used to monitor a high-risk pregnancy.",
+   "source": "NURS-4113-22340-202720 - Maternal & Women's Health Nsg/Exam 1 - Reproduction and Pregnancy/Objectives/objectives.txt",
+   "itemCount": 25
+  },
+  {
+   "code": "MAT-E1-O29",
+   "text": "Describe the pathophysiology of hydramnios and management.",
+   "source": "NURS-4113-22340-202720 - Maternal & Women's Health Nsg/Exam 1 - Reproduction and Pregnancy/Objectives/objectives.txt",
+   "itemCount": 2
+  },
+  {
+   "code": "MAT-E1-O30",
+   "text": "Evaluate racial disparities in maternal care. · Outline the causes of vaginal bleeding in early and late pregnancy, nursing assessment and management. · Recognize the clinical manifestations of hemorrhagic disorders in pregnancy. · Evaluate interventions when caring for maternal clients experiencing hemorrhagic disorders.",
+   "source": "NURS-4113-22340-202720 - Maternal & Women's Health Nsg/Exam 1 - Reproduction and Pregnancy/Objectives/objectives.txt",
+   "itemCount": 13
+  },
+  {
+   "code": "MAT-E1-O31",
+   "text": "Define preeclampsia, eclampsia, and HELLP syndrome. · Understand risk factors and complications of hypertensive disorders. · Analyze the nurses role and interventions in caring for a maternal client with a hypertensive disorder.",
+   "source": "NURS-4113-22340-202720 - Maternal & Women's Health Nsg/Exam 1 - Reproduction and Pregnancy/Objectives/objectives.txt",
+   "itemCount": 32
+  },
+  {
+   "code": "MAT-E1-O32",
+   "text": "Recognize how endocrine disorders can affect pregnancy. · Identify risk factors for developing endocrine disorders and what complications can occur during pregnancy. · Outline nursing management when caring for pregnant clients experiencing endocrine disorders.",
+   "source": "NURS-4113-22340-202720 - Maternal & Women's Health Nsg/Exam 1 - Reproduction and Pregnancy/Objectives/objectives.txt",
+   "itemCount": 80
+  }
+ ],
+ "uncoveredObjectives": [],
+ "files": {
+  "exam": {
+   "items": 180,
+   "mapped": 180,
+   "unmapped": 0,
+   "unmappedIds": [],
+   "map": [
+    {
+     "id": "MAT-EXAM-1-MCQ-001",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O01",
+      "MAT-E1-O31"
+     ],
+     "method": "human-reviewed",
+     "score": 0.285,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O22",
+       "MAT-E1-O03"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-002",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O22",
+      "MAT-E1-O02"
+     ],
+     "method": "automated-lexical",
+     "score": 0.396,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-003",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O02"
+     ],
+     "method": "automated-lexical",
+     "score": 0.433,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-004",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O03",
+      "MAT-E1-O09"
+     ],
+     "method": "automated-lexical",
+     "score": 0.308,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-005",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O03",
+      "MAT-E1-O27",
+      "MAT-E1-O06"
+     ],
+     "method": "automated-lexical",
+     "score": 0.405,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-006",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O03",
+      "MAT-E1-O10",
+      "MAT-E1-O09"
+     ],
+     "method": "automated-lexical",
+     "score": 0.283,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-007",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O03",
+      "MAT-E1-O09"
+     ],
+     "method": "automated-lexical",
+     "score": 0.353,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-008",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O04"
+     ],
+     "method": "automated-lexical",
+     "score": 0.519,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-009",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O04",
+      "MAT-E1-O22"
+     ],
+     "method": "automated-lexical",
+     "score": 0.461,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-010",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O03",
+      "MAT-E1-O04",
+      "MAT-E1-O09"
+     ],
+     "method": "automated-lexical",
+     "score": 0.324,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-011",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O22"
+     ],
+     "method": "automated-lexical",
+     "score": 0.611,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-012",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O05"
+     ],
+     "method": "human-reviewed",
+     "score": 0.252,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O06",
+       "MAT-E1-O01",
+       "MAT-E1-O02"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-013",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O24"
+     ],
+     "method": "automated-lexical",
+     "score": 0.384,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-014",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O05",
+      "MAT-E1-O16"
+     ],
+     "method": "automated-lexical",
+     "score": 0.375,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-015",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.328,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-016",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O05",
+      "MAT-E1-O07"
+     ],
+     "method": "automated-lexical",
+     "score": 0.431,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-017",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O05"
+     ],
+     "method": "automated-lexical",
+     "score": 0.475,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-018",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O05"
+     ],
+     "method": "automated-lexical",
+     "score": 0.234,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-019",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O15",
+      "MAT-E1-O09"
+     ],
+     "method": "automated-lexical",
+     "score": 0.569,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-020",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O25",
+      "MAT-E1-O05"
+     ],
+     "method": "automated-lexical",
+     "score": 0.364,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-021",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O05"
+     ],
+     "method": "automated-lexical",
+     "score": 0.399,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-022",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O06"
+     ],
+     "method": "automated-lexical",
+     "score": 0.333,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-023",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O08",
+      "MAT-E1-O07"
+     ],
+     "method": "automated-lexical",
+     "score": 0.473,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-024",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O07",
+      "MAT-E1-O15"
+     ],
+     "method": "automated-lexical",
+     "score": 0.593,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-025",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O07"
+     ],
+     "method": "automated-lexical",
+     "score": 0.326,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-026",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O07"
+     ],
+     "method": "automated-lexical",
+     "score": 0.503,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-027",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O07"
+     ],
+     "method": "automated-lexical",
+     "score": 0.453,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-028",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O15",
+      "MAT-E1-O09",
+      "MAT-E1-O14"
+     ],
+     "method": "automated-lexical",
+     "score": 0.557,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-029",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O07"
+     ],
+     "method": "automated-lexical",
+     "score": 0.525,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-030",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O04",
+      "MAT-E1-O25",
+      "MAT-E1-O07"
+     ],
+     "method": "automated-lexical",
+     "score": 0.326,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-031",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O07"
+     ],
+     "method": "automated-lexical",
+     "score": 0.699,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-032",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O15",
+      "MAT-E1-O16"
+     ],
+     "method": "automated-lexical",
+     "score": 0.504,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-033",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O16",
+      "MAT-E1-O15",
+      "MAT-E1-O07"
+     ],
+     "method": "automated-lexical",
+     "score": 0.308,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-034",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O16"
+     ],
+     "method": "automated-lexical",
+     "score": 0.484,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-035",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O16",
+      "MAT-E1-O15"
+     ],
+     "method": "automated-lexical",
+     "score": 0.456,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-036",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O16"
+     ],
+     "method": "automated-lexical",
+     "score": 0.44,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-037",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O10",
+      "MAT-E1-O16"
+     ],
+     "method": "automated-lexical",
+     "score": 0.326,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-038",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O16"
+     ],
+     "method": "automated-lexical",
+     "score": 0.393,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-039",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O16"
+     ],
+     "method": "automated-lexical",
+     "score": 0.434,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-040",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O16"
+     ],
+     "method": "automated-lexical",
+     "score": 0.464,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-041",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O25",
+      "MAT-E1-O16",
+      "MAT-E1-O15"
+     ],
+     "method": "automated-lexical",
+     "score": 0.344,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-042",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O16",
+      "MAT-E1-O09"
+     ],
+     "method": "automated-lexical",
+     "score": 0.365,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-043",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O22"
+     ],
+     "method": "automated-lexical",
+     "score": 0.559,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-044",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O16"
+     ],
+     "method": "automated-lexical",
+     "score": 0.452,
+     "confidence": "high",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "high-sha256-50",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-045",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O16"
+     ],
+     "method": "automated-lexical",
+     "score": 0.35,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-046",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O16"
+     ],
+     "method": "automated-lexical",
+     "score": 0.586,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-047",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O28",
+      "MAT-E1-O16"
+     ],
+     "method": "automated-lexical",
+     "score": 0.391,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-048",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O16",
+      "MAT-E1-O15"
+     ],
+     "method": "automated-lexical",
+     "score": 0.449,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-049",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O18",
+      "MAT-E1-O17"
+     ],
+     "method": "automated-lexical",
+     "score": 0.38,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-050",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O25",
+      "MAT-E1-O10",
+      "MAT-E1-O18"
+     ],
+     "method": "automated-lexical",
+     "score": 0.372,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-051",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O18",
+      "MAT-E1-O17"
+     ],
+     "method": "automated-lexical",
+     "score": 0.428,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-052",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O18",
+      "MAT-E1-O17"
+     ],
+     "method": "automated-lexical",
+     "score": 0.564,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-053",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O18",
+      "MAT-E1-O17"
+     ],
+     "method": "automated-lexical",
+     "score": 0.659,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-054",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O18",
+      "MAT-E1-O17"
+     ],
+     "method": "automated-lexical",
+     "score": 0.525,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-055",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O25"
+     ],
+     "method": "automated-lexical",
+     "score": 0.576,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-056",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O18",
+      "MAT-E1-O17"
+     ],
+     "method": "automated-lexical",
+     "score": 0.551,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-057",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O06",
+      "MAT-E1-O24"
+     ],
+     "method": "automated-lexical",
+     "score": 0.385,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-058",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O19"
+     ],
+     "method": "automated-lexical",
+     "score": 0.566,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-059",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O20"
+     ],
+     "method": "human-reviewed",
+     "score": 0.239,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O12",
+       "MAT-E1-O30",
+       "MAT-E1-O22"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-060",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O22",
+      "MAT-E1-O27"
+     ],
+     "method": "automated-lexical",
+     "score": 0.331,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-061",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O22"
+     ],
+     "method": "automated-lexical",
+     "score": 0.652,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-062",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O22",
+      "MAT-E1-O24",
+      "MAT-E1-O06"
+     ],
+     "method": "automated-lexical",
+     "score": 0.514,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-063",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O22",
+      "MAT-E1-O26"
+     ],
+     "method": "automated-lexical",
+     "score": 0.362,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-064",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O23"
+     ],
+     "method": "human-reviewed",
+     "score": 0.287,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O10",
+       "MAT-E1-O24",
+       "MAT-E1-O22"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-065",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O23",
+      "MAT-E1-O24"
+     ],
+     "method": "automated-lexical",
+     "score": 0.373,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-066",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O24",
+      "MAT-E1-O23"
+     ],
+     "method": "automated-lexical",
+     "score": 0.312,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-067",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O07",
+      "MAT-E1-O22"
+     ],
+     "method": "automated-lexical",
+     "score": 0.396,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-068",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O24"
+     ],
+     "method": "human-reviewed",
+     "score": 0.292,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O20",
+       "MAT-E1-O04",
+       "MAT-E1-O19"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-069",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O22"
+     ],
+     "method": "automated-lexical",
+     "score": 0.555,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-070",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O24"
+     ],
+     "method": "automated-lexical",
+     "score": 0.401,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-071",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O24",
+      "MAT-E1-O28"
+     ],
+     "method": "human-reviewed",
+     "score": 0.334,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "medium-random-100",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O04",
+       "MAT-E1-O28"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-072",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O19",
+      "MAT-E1-O24",
+      "MAT-E1-O28"
+     ],
+     "method": "automated-lexical",
+     "score": 0.317,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-073",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O27",
+      "MAT-E1-O26"
+     ],
+     "method": "automated-lexical",
+     "score": 0.438,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-074",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O25"
+     ],
+     "method": "automated-lexical",
+     "score": 0.543,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-075",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O32"
+     ],
+     "method": "human-reviewed",
+     "score": 0.54,
+     "confidence": "high",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "high-sha256-50",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O06"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-076",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O06",
+      "MAT-E1-O25",
+      "MAT-E1-O07"
+     ],
+     "method": "automated-lexical",
+     "score": 0.332,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-077",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O25"
+     ],
+     "method": "automated-lexical",
+     "score": 0.566,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-078",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O28",
+      "MAT-E1-O06",
+      "MAT-E1-O30"
+     ],
+     "method": "automated-lexical",
+     "score": 0.406,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-079",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O25"
+     ],
+     "method": "automated-lexical",
+     "score": 0.55,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-080",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O25",
+      "MAT-E1-O26"
+     ],
+     "method": "automated-lexical",
+     "score": 0.484,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-081",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O26",
+      "MAT-E1-O25"
+     ],
+     "method": "automated-lexical",
+     "score": 0.422,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-082",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O31"
+     ],
+     "method": "automated-lexical",
+     "score": 0.689,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-083",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O31"
+     ],
+     "method": "automated-lexical",
+     "score": 0.567,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-084",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O31"
+     ],
+     "method": "automated-lexical",
+     "score": 0.485,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-085",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O32",
+      "MAT-E1-O31"
+     ],
+     "method": "automated-lexical",
+     "score": 0.467,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-086",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O31",
+      "MAT-E1-O32"
+     ],
+     "method": "automated-lexical",
+     "score": 0.463,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-087",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O32"
+     ],
+     "method": "automated-lexical",
+     "score": 0.58,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-088",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O32",
+      "MAT-E1-O31"
+     ],
+     "method": "automated-lexical",
+     "score": 0.467,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-089",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O31",
+      "MAT-E1-O32"
+     ],
+     "method": "automated-lexical",
+     "score": 0.541,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-090",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O32",
+      "MAT-E1-O31"
+     ],
+     "method": "automated-lexical",
+     "score": 0.511,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-091",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O32",
+      "MAT-E1-O31"
+     ],
+     "method": "automated-lexical",
+     "score": 0.576,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-092",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O32",
+      "MAT-E1-O04",
+      "MAT-E1-O31"
+     ],
+     "method": "automated-lexical",
+     "score": 0.305,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-093",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O32"
+     ],
+     "method": "human-reviewed",
+     "score": 0.438,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "medium-random-100",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O32",
+       "MAT-E1-O31"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-094",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O32"
+     ],
+     "method": "automated-lexical",
+     "score": 0.417,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-095",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O32"
+     ],
+     "method": "automated-lexical",
+     "score": 0.481,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-096",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O32"
+     ],
+     "method": "automated-lexical",
+     "score": 0.499,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-097",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O32",
+      "MAT-E1-O31"
+     ],
+     "method": "automated-lexical",
+     "score": 0.395,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-098",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O32"
+     ],
+     "method": "automated-lexical",
+     "score": 0.589,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-099",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O32",
+      "MAT-E1-O18",
+      "MAT-E1-O25"
+     ],
+     "method": "automated-lexical",
+     "score": 0.441,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-100",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O30",
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.332,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-101",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O30"
+     ],
+     "method": "automated-lexical",
+     "score": 0.403,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-102",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O07"
+     ],
+     "method": "automated-lexical",
+     "score": 0.322,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-103",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "human-reviewed",
+     "score": 0.229,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O28",
+       "MAT-E1-O10",
+       "MAT-E1-O24"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-104",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.474,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-105",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O12"
+     ],
+     "method": "human-reviewed",
+     "score": 0.248,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O25",
+       "MAT-E1-O05",
+       "MAT-E1-O26"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-106",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O30"
+     ],
+     "method": "automated-lexical",
+     "score": 0.292,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-107",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O06",
+      "MAT-E1-O25"
+     ],
+     "method": "automated-lexical",
+     "score": 0.348,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-108",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O30"
+     ],
+     "method": "automated-lexical",
+     "score": 0.386,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-109",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O27",
+      "MAT-E1-O07"
+     ],
+     "method": "automated-lexical",
+     "score": 0.262,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-110",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O05"
+     ],
+     "method": "human-reviewed",
+     "score": 0.275,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O07",
+       "MAT-E1-O10"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-111",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O31"
+     ],
+     "method": "automated-lexical",
+     "score": 0.32,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-MCQ-112",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MAT-E1-O29"
+     ],
+     "method": "human-reviewed",
+     "score": 0.247,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O06"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-001",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O01"
+     ],
+     "method": "automated-lexical",
+     "score": 0.411,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-002",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O03",
+      "MAT-E1-O02"
+     ],
+     "method": "automated-lexical",
+     "score": 0.468,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-003",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O03"
+     ],
+     "method": "automated-lexical",
+     "score": 0.523,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-004",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O03",
+      "MAT-E1-O06"
+     ],
+     "method": "automated-lexical",
+     "score": 0.493,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-005",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O03",
+      "MAT-E1-O22",
+      "MAT-E1-O09"
+     ],
+     "method": "automated-lexical",
+     "score": 0.313,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-006",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O04"
+     ],
+     "method": "human-reviewed",
+     "score": 0.299,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O03",
+       "MAT-E1-O04",
+       "MAT-E1-O09"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-007",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O03",
+      "MAT-E1-O04",
+      "MAT-E1-O09"
+     ],
+     "method": "automated-lexical",
+     "score": 0.319,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-008",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O05",
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.417,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-009",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O05",
+      "MAT-E1-O32",
+      "MAT-E1-O18"
+     ],
+     "method": "automated-lexical",
+     "score": 0.308,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-010",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O10",
+      "MAT-E1-O05"
+     ],
+     "method": "automated-lexical",
+     "score": 0.451,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-011",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "human-reviewed",
+     "score": 0.298,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O10",
+       "MAT-E1-O06",
+       "MAT-E1-O02"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-012",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O10",
+      "MAT-E1-O11"
+     ],
+     "method": "human-reviewed",
+     "score": 0.287,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O06",
+       "MAT-E1-O02",
+       "MAT-E1-O05"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-013",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O16",
+      "MAT-E1-O10"
+     ],
+     "method": "human-reviewed",
+     "score": 0.411,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "medium-random-100",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O02",
+       "MAT-E1-O16"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-014",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O12",
+      "MAT-E1-O05"
+     ],
+     "method": "human-reviewed",
+     "score": 0.347,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "medium-random-100",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O05",
+       "MAT-E1-O06",
+       "MAT-E1-O25"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-015",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O08",
+      "MAT-E1-O07"
+     ],
+     "method": "automated-lexical",
+     "score": 0.426,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-016",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O02",
+      "MAT-E1-O07"
+     ],
+     "method": "automated-lexical",
+     "score": 0.471,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-017",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O07",
+      "MAT-E1-O15",
+      "MAT-E1-O14"
+     ],
+     "method": "automated-lexical",
+     "score": 0.376,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-018",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O10",
+      "MAT-E1-O07"
+     ],
+     "method": "automated-lexical",
+     "score": 0.372,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-019",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O07",
+      "MAT-E1-O05"
+     ],
+     "method": "automated-lexical",
+     "score": 0.362,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-020",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O16"
+     ],
+     "method": "automated-lexical",
+     "score": 0.368,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-021",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O13",
+      "MAT-E1-O15"
+     ],
+     "method": "automated-lexical",
+     "score": 0.676,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-022",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O16"
+     ],
+     "method": "automated-lexical",
+     "score": 0.365,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-023",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O16"
+     ],
+     "method": "automated-lexical",
+     "score": 0.588,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-024",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O15",
+      "MAT-E1-O14",
+      "MAT-E1-O09"
+     ],
+     "method": "automated-lexical",
+     "score": 0.441,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-025",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O09",
+      "MAT-E1-O16",
+      "MAT-E1-O15"
+     ],
+     "method": "automated-lexical",
+     "score": 0.354,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-026",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O15",
+      "MAT-E1-O09",
+      "MAT-E1-O16"
+     ],
+     "method": "automated-lexical",
+     "score": 0.477,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-027",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O16"
+     ],
+     "method": "automated-lexical",
+     "score": 0.72,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-028",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O16"
+     ],
+     "method": "automated-lexical",
+     "score": 0.448,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-029",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O18",
+      "MAT-E1-O17"
+     ],
+     "method": "automated-lexical",
+     "score": 0.47,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-030",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O17",
+      "MAT-E1-O18",
+      "MAT-E1-O30"
+     ],
+     "method": "automated-lexical",
+     "score": 0.403,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-031",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O18",
+      "MAT-E1-O17",
+      "MAT-E1-O30"
+     ],
+     "method": "automated-lexical",
+     "score": 0.412,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-032",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O28",
+      "MAT-E1-O18"
+     ],
+     "method": "automated-lexical",
+     "score": 0.336,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-033",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O19"
+     ],
+     "method": "automated-lexical",
+     "score": 0.488,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-034",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O20"
+     ],
+     "method": "human-reviewed",
+     "score": 0.328,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "medium-random-100",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O30",
+       "MAT-E1-O16",
+       "MAT-E1-O22"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-035",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O20"
+     ],
+     "method": "human-reviewed",
+     "score": 0.267,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O12",
+       "MAT-E1-O01",
+       "MAT-E1-O22"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-036",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O20",
+      "MAT-E1-O22",
+      "MAT-E1-O21"
+     ],
+     "method": "automated-lexical",
+     "score": 0.387,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-037",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O20",
+      "MAT-E1-O18",
+      "MAT-E1-O21"
+     ],
+     "method": "automated-lexical",
+     "score": 0.387,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-038",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O22"
+     ],
+     "method": "automated-lexical",
+     "score": 0.65,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-039",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O18",
+      "MAT-E1-O23",
+      "MAT-E1-O17"
+     ],
+     "method": "automated-lexical",
+     "score": 0.322,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-040",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O22"
+     ],
+     "method": "automated-lexical",
+     "score": 0.41,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-041",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O04"
+     ],
+     "method": "automated-lexical",
+     "score": 0.386,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-042",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O24",
+      "MAT-E1-O06"
+     ],
+     "method": "automated-lexical",
+     "score": 0.528,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-043",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O24"
+     ],
+     "method": "automated-lexical",
+     "score": 0.396,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "medium-random-100",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-044",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O22"
+     ],
+     "method": "automated-lexical",
+     "score": 0.624,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-045",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O25",
+      "MAT-E1-O26"
+     ],
+     "method": "automated-lexical",
+     "score": 0.518,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-046",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O27",
+      "MAT-E1-O25"
+     ],
+     "method": "automated-lexical",
+     "score": 0.364,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-047",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O06",
+      "MAT-E1-O25"
+     ],
+     "method": "automated-lexical",
+     "score": 0.448,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-048",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O06",
+      "MAT-E1-O25"
+     ],
+     "method": "automated-lexical",
+     "score": 0.584,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-049",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O25",
+      "MAT-E1-O26"
+     ],
+     "method": "automated-lexical",
+     "score": 0.65,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-050",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O28"
+     ],
+     "method": "automated-lexical",
+     "score": 0.496,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-051",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O26",
+      "MAT-E1-O25"
+     ],
+     "method": "automated-lexical",
+     "score": 0.505,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-052",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O31"
+     ],
+     "method": "automated-lexical",
+     "score": 0.44,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-053",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O31",
+      "MAT-E1-O32"
+     ],
+     "method": "automated-lexical",
+     "score": 0.402,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-054",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O32"
+     ],
+     "method": "automated-lexical",
+     "score": 0.58,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-055",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O31",
+      "MAT-E1-O32"
+     ],
+     "method": "automated-lexical",
+     "score": 0.513,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-056",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O31",
+      "MAT-E1-O32",
+      "MAT-E1-O25"
+     ],
+     "method": "automated-lexical",
+     "score": 0.367,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-057",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O32",
+      "MAT-E1-O31"
+     ],
+     "method": "automated-lexical",
+     "score": 0.601,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-058",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O32",
+      "MAT-E1-O31"
+     ],
+     "method": "automated-lexical",
+     "score": 0.556,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-059",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O32",
+      "MAT-E1-O31"
+     ],
+     "method": "automated-lexical",
+     "score": 0.487,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-060",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O32"
+     ],
+     "method": "automated-lexical",
+     "score": 0.587,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-061",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O32",
+      "MAT-E1-O31"
+     ],
+     "method": "automated-lexical",
+     "score": 0.426,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-062",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O18"
+     ],
+     "method": "automated-lexical",
+     "score": 0.567,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-063",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.349,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-064",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O06",
+      "MAT-E1-O30"
+     ],
+     "method": "automated-lexical",
+     "score": 0.346,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-065",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O25"
+     ],
+     "method": "automated-lexical",
+     "score": 0.404,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-066",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O31"
+     ],
+     "method": "human-reviewed",
+     "score": 0.27,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O28",
+       "MAT-E1-O31"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-067",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O30",
+      "MAT-E1-O17",
+      "MAT-E1-O18"
+     ],
+     "method": "automated-lexical",
+     "score": 0.353,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-SATA-068",
+     "kind": "exam-sata",
+     "objectives": [
+      "MAT-E1-O21"
+     ],
+     "method": "human-reviewed",
+     "score": 0.334,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "medium-random-100",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O14"
+      ]
+     }
+    }
+   ]
+  },
+  "terms": {
+   "items": 470,
+   "mapped": 460,
+   "unmapped": 10,
+   "unmappedIds": [
+    "MAT-EXAM-1-FC-178",
+    "MAT-EXAM-1-FC-319",
+    "MAT-EXAM-1-FC-415",
+    "MAT-EXAM-1-FC-417",
+    "MAT-EXAM-1-FC-429",
+    "MAT-EXAM-1-FC-441",
+    "MAT-EXAM-1-FC-449",
+    "MAT-EXAM-1-FC-456",
+    "MAT-EXAM-1-FC-458",
+    "MAT-EXAM-1-FC-462"
+   ],
+   "map": [
+    {
+     "id": "MAT-EXAM-1-FC-001",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10",
+      "MAT-E1-O20"
+     ],
+     "method": "automated-lexical",
+     "score": 0.335,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-002",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.344,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-003",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.408,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-004",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.474,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-005",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O06",
+      "MAT-E1-O02"
+     ],
+     "method": "automated-lexical",
+     "score": 0.427,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-006",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O06",
+      "MAT-E1-O02"
+     ],
+     "method": "automated-lexical",
+     "score": 0.443,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-007",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.364,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-008",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.474,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-009",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O06",
+      "MAT-E1-O02"
+     ],
+     "method": "automated-lexical",
+     "score": 0.377,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-010",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O02"
+     ],
+     "method": "automated-lexical",
+     "score": 0.534,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-011",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O22"
+     ],
+     "method": "automated-lexical",
+     "score": 0.51,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-012",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.474,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-013",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O13",
+      "MAT-E1-O10",
+      "MAT-E1-O02"
+     ],
+     "method": "automated-lexical",
+     "score": 0.3,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-014",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O04"
+     ],
+     "method": "automated-lexical",
+     "score": 0.464,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-015",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O13",
+      "MAT-E1-O04",
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.315,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-016",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O04"
+     ],
+     "method": "automated-lexical",
+     "score": 0.38,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-017",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O15"
+     ],
+     "method": "automated-lexical",
+     "score": 0.361,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-018",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10",
+      "MAT-E1-O04"
+     ],
+     "method": "automated-lexical",
+     "score": 0.335,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-019",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.474,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-020",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.474,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-021",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O09"
+     ],
+     "method": "automated-lexical",
+     "score": 0.318,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-022",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O09",
+      "MAT-E1-O15"
+     ],
+     "method": "automated-lexical",
+     "score": 0.5,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-023",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10",
+      "MAT-E1-O09"
+     ],
+     "method": "automated-lexical",
+     "score": 0.305,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-024",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O24"
+     ],
+     "method": "automated-lexical",
+     "score": 0.466,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-025",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O24",
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.347,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-026",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10",
+      "MAT-E1-O16",
+      "MAT-E1-O30"
+     ],
+     "method": "automated-lexical",
+     "score": 0.326,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-027",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O03"
+     ],
+     "method": "human-reviewed",
+     "score": 0.298,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O10",
+       "MAT-E1-O24",
+       "MAT-E1-O22"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-028",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O03"
+     ],
+     "method": "human-reviewed",
+     "score": 0.269,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O10",
+       "MAT-E1-O20",
+       "MAT-E1-O06"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-029",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O06"
+     ],
+     "method": "automated-lexical",
+     "score": 0.659,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-030",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O07",
+      "MAT-E1-O06",
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.303,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-031",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.52,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-032",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O31"
+     ],
+     "method": "automated-lexical",
+     "score": 0.406,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-033",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O11",
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.361,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-034",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O03"
+     ],
+     "method": "human-reviewed",
+     "score": 0.292,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O03",
+       "MAT-E1-O10",
+       "MAT-E1-O22"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-035",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O03"
+     ],
+     "method": "human-reviewed",
+     "score": 0.289,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O10",
+       "MAT-E1-O22"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-036",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10",
+      "MAT-E1-O16"
+     ],
+     "method": "automated-lexical",
+     "score": 0.364,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-037",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.335,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-038",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.373,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-039",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10",
+      "MAT-E1-O05"
+     ],
+     "method": "automated-lexical",
+     "score": 0.335,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-040",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O20",
+      "MAT-E1-O21"
+     ],
+     "method": "automated-lexical",
+     "score": 0.316,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-041",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10",
+      "MAT-E1-O05"
+     ],
+     "method": "automated-lexical",
+     "score": 0.335,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-042",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10",
+      "MAT-E1-O05"
+     ],
+     "method": "automated-lexical",
+     "score": 0.335,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-043",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10",
+      "MAT-E1-O05"
+     ],
+     "method": "automated-lexical",
+     "score": 0.335,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-044",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10",
+      "MAT-E1-O05"
+     ],
+     "method": "automated-lexical",
+     "score": 0.335,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-045",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.386,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-046",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10",
+      "MAT-E1-O05"
+     ],
+     "method": "automated-lexical",
+     "score": 0.335,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-047",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10",
+      "MAT-E1-O05"
+     ],
+     "method": "automated-lexical",
+     "score": 0.335,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-048",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10",
+      "MAT-E1-O05"
+     ],
+     "method": "automated-lexical",
+     "score": 0.274,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-049",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10",
+      "MAT-E1-O16",
+      "MAT-E1-O05"
+     ],
+     "method": "automated-lexical",
+     "score": 0.289,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-050",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.548,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-051",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10",
+      "MAT-E1-O05"
+     ],
+     "method": "automated-lexical",
+     "score": 0.335,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-052",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "human-reviewed",
+     "score": 0.276,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O31",
+       "MAT-E1-O10"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-053",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10",
+      "MAT-E1-O05"
+     ],
+     "method": "automated-lexical",
+     "score": 0.284,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-054",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O13",
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.32,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-055",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O05"
+     ],
+     "method": "automated-lexical",
+     "score": 0.494,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-056",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O05"
+     ],
+     "method": "automated-lexical",
+     "score": 0.499,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-057",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O05"
+     ],
+     "method": "automated-lexical",
+     "score": 0.343,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-058",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O05"
+     ],
+     "method": "automated-lexical",
+     "score": 0.43,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-059",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O05"
+     ],
+     "method": "automated-lexical",
+     "score": 0.531,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-060",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O05"
+     ],
+     "method": "automated-lexical",
+     "score": 0.494,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-061",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O05"
+     ],
+     "method": "automated-lexical",
+     "score": 0.43,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-062",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O25"
+     ],
+     "method": "automated-lexical",
+     "score": 0.3,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-063",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10",
+      "MAT-E1-O05"
+     ],
+     "method": "automated-lexical",
+     "score": 0.274,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-064",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10",
+      "MAT-E1-O05"
+     ],
+     "method": "automated-lexical",
+     "score": 0.243,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-065",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O16"
+     ],
+     "method": "automated-lexical",
+     "score": 0.39,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-066",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10",
+      "MAT-E1-O05"
+     ],
+     "method": "automated-lexical",
+     "score": 0.335,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-067",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.387,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-068",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10",
+      "MAT-E1-O05"
+     ],
+     "method": "automated-lexical",
+     "score": 0.416,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-069",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O05",
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.382,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-070",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O05",
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.32,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-071",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.402,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-072",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.438,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-073",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O12"
+     ],
+     "method": "human-reviewed",
+     "score": 0.246,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O05",
+       "MAT-E1-O10"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-074",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O12"
+     ],
+     "method": "human-reviewed",
+     "score": 0.263,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O05",
+       "MAT-E1-O18",
+       "MAT-E1-O10"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-075",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10",
+      "MAT-E1-O12"
+     ],
+     "method": "automated-lexical",
+     "score": 0.392,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-076",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.362,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "medium-random-100",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-077",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O05",
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.32,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-078",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10",
+      "MAT-E1-O05"
+     ],
+     "method": "automated-lexical",
+     "score": 0.335,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-079",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.455,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-080",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O05",
+      "MAT-E1-O16"
+     ],
+     "method": "automated-lexical",
+     "score": 0.372,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-081",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O08"
+     ],
+     "method": "human-reviewed",
+     "score": 0.257,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O24",
+       "MAT-E1-O10",
+       "MAT-E1-O09"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-082",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O08"
+     ],
+     "method": "human-reviewed",
+     "score": 0.237,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O10",
+       "MAT-E1-O09",
+       "MAT-E1-O08"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-083",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O09"
+     ],
+     "method": "automated-lexical",
+     "score": 0.328,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-084",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10",
+      "MAT-E1-O09"
+     ],
+     "method": "automated-lexical",
+     "score": 0.335,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-085",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O08"
+     ],
+     "method": "human-reviewed",
+     "score": 0.247,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O10",
+       "MAT-E1-O09",
+       "MAT-E1-O08"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-086",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O09",
+      "MAT-E1-O15"
+     ],
+     "method": "automated-lexical",
+     "score": 0.557,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-087",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O09",
+      "MAT-E1-O15"
+     ],
+     "method": "automated-lexical",
+     "score": 0.557,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-088",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O09",
+      "MAT-E1-O15"
+     ],
+     "method": "automated-lexical",
+     "score": 0.515,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-089",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10",
+      "MAT-E1-O09"
+     ],
+     "method": "automated-lexical",
+     "score": 0.335,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-090",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O08"
+     ],
+     "method": "human-reviewed",
+     "score": 0.274,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O10",
+       "MAT-E1-O09",
+       "MAT-E1-O08"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-091",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O08"
+     ],
+     "method": "automated-lexical",
+     "score": 0.377,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-092",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O08"
+     ],
+     "method": "automated-lexical",
+     "score": 0.249,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-093",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O08"
+     ],
+     "method": "human-reviewed",
+     "score": 0.274,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O10",
+       "MAT-E1-O09",
+       "MAT-E1-O08"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-094",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O08"
+     ],
+     "method": "human-reviewed",
+     "score": 0.269,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O10",
+       "MAT-E1-O09",
+       "MAT-E1-O08"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-095",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O08"
+     ],
+     "method": "human-reviewed",
+     "score": 0.212,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O10",
+       "MAT-E1-O01",
+       "MAT-E1-O09"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-096",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10",
+      "MAT-E1-O09"
+     ],
+     "method": "automated-lexical",
+     "score": 0.335,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-097",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10",
+      "MAT-E1-O09"
+     ],
+     "method": "automated-lexical",
+     "score": 0.335,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-098",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O08"
+     ],
+     "method": "human-reviewed",
+     "score": 0.263,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O10",
+       "MAT-E1-O09",
+       "MAT-E1-O08"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-099",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10",
+      "MAT-E1-O09"
+     ],
+     "method": "automated-lexical",
+     "score": 0.335,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-100",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10",
+      "MAT-E1-O09"
+     ],
+     "method": "automated-lexical",
+     "score": 0.335,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-101",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.36,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-102",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10",
+      "MAT-E1-O09"
+     ],
+     "method": "automated-lexical",
+     "score": 0.327,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-103",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O08"
+     ],
+     "method": "human-reviewed",
+     "score": 0.274,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O10",
+       "MAT-E1-O09",
+       "MAT-E1-O08"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-104",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.403,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-105",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10",
+      "MAT-E1-O28"
+     ],
+     "method": "automated-lexical",
+     "score": 0.438,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-106",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O14"
+     ],
+     "method": "human-reviewed",
+     "score": 0.393,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "medium-random-100",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O09",
+       "MAT-E1-O10"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-107",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O22",
+      "MAT-E1-O07"
+     ],
+     "method": "human-reviewed",
+     "score": 0.293,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O07",
+       "MAT-E1-O10",
+       "MAT-E1-O09"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-108",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O06",
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.357,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-109",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O13",
+      "MAT-E1-O15",
+      "MAT-E1-O14"
+     ],
+     "method": "automated-lexical",
+     "score": 0.643,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-110",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O15",
+      "MAT-E1-O09"
+     ],
+     "method": "automated-lexical",
+     "score": 0.672,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-111",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O15"
+     ],
+     "method": "automated-lexical",
+     "score": 0.555,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-112",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O15"
+     ],
+     "method": "automated-lexical",
+     "score": 0.566,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-113",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O15"
+     ],
+     "method": "automated-lexical",
+     "score": 0.634,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-114",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O15",
+      "MAT-E1-O10",
+      "MAT-E1-O16"
+     ],
+     "method": "automated-lexical",
+     "score": 0.333,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-115",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O15",
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.382,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-116",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.61,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-117",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.539,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-118",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.305,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-119",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.35,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-120",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O13"
+     ],
+     "method": "human-reviewed",
+     "score": 0.243,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O10",
+       "MAT-E1-O16",
+       "MAT-E1-O30"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-121",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O15",
+      "MAT-E1-O06",
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.301,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-122",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O15"
+     ],
+     "method": "automated-lexical",
+     "score": 0.582,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-123",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.48,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-124",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.326,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-125",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O16",
+      "MAT-E1-O15"
+     ],
+     "method": "automated-lexical",
+     "score": 0.378,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-126",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O15",
+      "MAT-E1-O14",
+      "MAT-E1-O13"
+     ],
+     "method": "automated-lexical",
+     "score": 0.479,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-127",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O15",
+      "MAT-E1-O14",
+      "MAT-E1-O13"
+     ],
+     "method": "automated-lexical",
+     "score": 0.425,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-128",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.475,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-129",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.399,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-130",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O13"
+     ],
+     "method": "human-reviewed",
+     "score": 0.257,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O10",
+       "MAT-E1-O01",
+       "MAT-E1-O24"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-131",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.399,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-132",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O15",
+      "MAT-E1-O14"
+     ],
+     "method": "human-reviewed",
+     "score": 0.305,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "medium-random-100",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O10",
+       "MAT-E1-O24"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-133",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O15"
+     ],
+     "method": "automated-lexical",
+     "score": 0.52,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-134",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.399,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-135",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.399,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-136",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O15",
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.382,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-137",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.399,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-138",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O16"
+     ],
+     "method": "automated-lexical",
+     "score": 0.431,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-139",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O16",
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.384,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-140",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O13"
+     ],
+     "method": "automated-lexical",
+     "score": 0.462,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-141",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O13"
+     ],
+     "method": "automated-lexical",
+     "score": 0.531,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-142",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O15",
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.316,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-143",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.399,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-144",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O15",
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.382,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-145",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O15",
+      "MAT-E1-O14"
+     ],
+     "method": "automated-lexical",
+     "score": 0.405,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-146",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O15"
+     ],
+     "method": "automated-lexical",
+     "score": 0.353,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-147",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.349,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-148",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O15",
+      "MAT-E1-O10",
+      "MAT-E1-O16"
+     ],
+     "method": "automated-lexical",
+     "score": 0.32,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-149",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O15",
+      "MAT-E1-O10",
+      "MAT-E1-O14"
+     ],
+     "method": "automated-lexical",
+     "score": 0.354,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-150",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.399,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-151",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O15",
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.307,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-152",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O15",
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.316,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-153",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O15"
+     ],
+     "method": "automated-lexical",
+     "score": 0.389,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-154",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O18",
+      "MAT-E1-O15",
+      "MAT-E1-O17"
+     ],
+     "method": "automated-lexical",
+     "score": 0.349,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-155",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.525,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-156",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.305,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-157",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O13"
+     ],
+     "method": "automated-lexical",
+     "score": 0.505,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-158",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.41,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-159",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O16"
+     ],
+     "method": "automated-lexical",
+     "score": 0.616,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-160",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O16"
+     ],
+     "method": "automated-lexical",
+     "score": 0.37,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-161",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O16"
+     ],
+     "method": "automated-lexical",
+     "score": 0.668,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-162",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O16"
+     ],
+     "method": "automated-lexical",
+     "score": 0.477,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-163",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O16"
+     ],
+     "method": "automated-lexical",
+     "score": 0.411,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-164",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10",
+      "MAT-E1-O16"
+     ],
+     "method": "automated-lexical",
+     "score": 0.455,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-165",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O16"
+     ],
+     "method": "automated-lexical",
+     "score": 0.545,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-166",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O16"
+     ],
+     "method": "automated-lexical",
+     "score": 0.477,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-167",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O16"
+     ],
+     "method": "automated-lexical",
+     "score": 0.609,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-168",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O16"
+     ],
+     "method": "automated-lexical",
+     "score": 0.596,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-169",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O16"
+     ],
+     "method": "automated-lexical",
+     "score": 0.477,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-170",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O16"
+     ],
+     "method": "automated-lexical",
+     "score": 0.442,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-171",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O16"
+     ],
+     "method": "automated-lexical",
+     "score": 0.477,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-172",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O16"
+     ],
+     "method": "automated-lexical",
+     "score": 0.456,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-173",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O16"
+     ],
+     "method": "automated-lexical",
+     "score": 0.477,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-174",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O16"
+     ],
+     "method": "automated-lexical",
+     "score": 0.39,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-175",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O16"
+     ],
+     "method": "automated-lexical",
+     "score": 0.39,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-176",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O16"
+     ],
+     "method": "automated-lexical",
+     "score": 0.442,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-177",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O16"
+     ],
+     "method": "automated-lexical",
+     "score": 0.477,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-178",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.292,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "unmapped",
+      "previous": [
+       "MAT-E1-O24",
+       "MAT-E1-O10",
+       "MAT-E1-O32"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-179",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.327,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-180",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O06",
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.402,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-181",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.452,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-182",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.452,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-183",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.314,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-184",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.387,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-185",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.442,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-186",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.387,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-187",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O06"
+     ],
+     "method": "automated-lexical",
+     "score": 0.467,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-188",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O25",
+      "MAT-E1-O20"
+     ],
+     "method": "automated-lexical",
+     "score": 0.479,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-189",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10",
+      "MAT-E1-O12"
+     ],
+     "method": "automated-lexical",
+     "score": 0.314,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-190",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.396,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-191",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10",
+      "MAT-E1-O23"
+     ],
+     "method": "automated-lexical",
+     "score": 0.314,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-192",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.452,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-193",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.442,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-194",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.419,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-195",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.419,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-196",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.452,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-197",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10",
+      "MAT-E1-O26"
+     ],
+     "method": "automated-lexical",
+     "score": 0.372,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-198",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10",
+      "MAT-E1-O26"
+     ],
+     "method": "automated-lexical",
+     "score": 0.372,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-199",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10",
+      "MAT-E1-O26"
+     ],
+     "method": "automated-lexical",
+     "score": 0.352,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-200",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.419,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-201",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.419,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-202",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.419,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-203",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O25",
+      "MAT-E1-O24"
+     ],
+     "method": "automated-lexical",
+     "score": 0.308,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-204",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10",
+      "MAT-E1-O23"
+     ],
+     "method": "automated-lexical",
+     "score": 0.327,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-205",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O23"
+     ],
+     "method": "automated-lexical",
+     "score": 0.605,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-206",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.419,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-207",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.419,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-208",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.419,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-209",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.419,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-210",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.431,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-211",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O19"
+     ],
+     "method": "automated-lexical",
+     "score": 0.533,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-212",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O06",
+      "MAT-E1-O19",
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.327,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-213",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.373,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-214",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.452,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-215",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O19"
+     ],
+     "method": "human-reviewed",
+     "score": 0.293,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O10"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-216",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10",
+      "MAT-E1-O19"
+     ],
+     "method": "automated-lexical",
+     "score": 0.327,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-217",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10",
+      "MAT-E1-O26",
+      "MAT-E1-O06"
+     ],
+     "method": "automated-lexical",
+     "score": 0.332,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-218",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10",
+      "MAT-E1-O06"
+     ],
+     "method": "automated-lexical",
+     "score": 0.385,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-219",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10",
+      "MAT-E1-O06"
+     ],
+     "method": "automated-lexical",
+     "score": 0.385,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-220",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O06",
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.402,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-221",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.452,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-222",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.452,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-223",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.452,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-224",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.452,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-225",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.452,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-226",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O20"
+     ],
+     "method": "human-reviewed",
+     "score": 0.249,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O10",
+       "MAT-E1-O01",
+       "MAT-E1-O26"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-227",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O20"
+     ],
+     "method": "human-reviewed",
+     "score": 0.275,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O10",
+       "MAT-E1-O16",
+       "MAT-E1-O12"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-228",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.394,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-229",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.373,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-230",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.373,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-231",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O20"
+     ],
+     "method": "human-reviewed",
+     "score": 0.419,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "medium-random-100",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O10"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-232",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O20",
+      "MAT-E1-O10",
+      "MAT-E1-O21"
+     ],
+     "method": "automated-lexical",
+     "score": 0.374,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-233",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10",
+      "MAT-E1-O16"
+     ],
+     "method": "automated-lexical",
+     "score": 0.354,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-234",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10",
+      "MAT-E1-O26"
+     ],
+     "method": "automated-lexical",
+     "score": 0.372,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-235",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.452,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-236",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.314,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-237",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O20"
+     ],
+     "method": "human-reviewed",
+     "score": 0.419,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "medium-random-100",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O10"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-238",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10",
+      "MAT-E1-O16"
+     ],
+     "method": "automated-lexical",
+     "score": 0.337,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-239",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.419,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-240",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O19",
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.306,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-241",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O21"
+     ],
+     "method": "human-reviewed",
+     "score": 0.289,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O06",
+       "MAT-E1-O21",
+       "MAT-E1-O10"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-242",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O24"
+     ],
+     "method": "human-reviewed",
+     "score": 0.293,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O10"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-243",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.452,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-244",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.452,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-245",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O24"
+     ],
+     "method": "automated-lexical",
+     "score": 0.359,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-246",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O24",
+      "MAT-E1-O22",
+      "MAT-E1-O09"
+     ],
+     "method": "automated-lexical",
+     "score": 0.263,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-247",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O24",
+      "MAT-E1-O06"
+     ],
+     "method": "automated-lexical",
+     "score": 0.377,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-248",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O24"
+     ],
+     "method": "automated-lexical",
+     "score": 0.35,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-249",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O24"
+     ],
+     "method": "automated-lexical",
+     "score": 0.359,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-250",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O24",
+      "MAT-E1-O09"
+     ],
+     "method": "automated-lexical",
+     "score": 0.338,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-251",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O09",
+      "MAT-E1-O24"
+     ],
+     "method": "automated-lexical",
+     "score": 0.376,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-252",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O24"
+     ],
+     "method": "human-reviewed",
+     "score": 0.281,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O30",
+       "MAT-E1-O24",
+       "MAT-E1-O22"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-253",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O24"
+     ],
+     "method": "automated-lexical",
+     "score": 0.409,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-254",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O24"
+     ],
+     "method": "automated-lexical",
+     "score": 0.409,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-255",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O24",
+      "MAT-E1-O06"
+     ],
+     "method": "automated-lexical",
+     "score": 0.422,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-256",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O24"
+     ],
+     "method": "human-reviewed",
+     "score": 0.276,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O04",
+       "MAT-E1-O24"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-257",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O24",
+      "MAT-E1-O06"
+     ],
+     "method": "automated-lexical",
+     "score": 0.397,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-258",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O24",
+      "MAT-E1-O06"
+     ],
+     "method": "automated-lexical",
+     "score": 0.435,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-259",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O04",
+      "MAT-E1-O24"
+     ],
+     "method": "automated-lexical",
+     "score": 0.324,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-260",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O28",
+      "MAT-E1-O10",
+      "MAT-E1-O24"
+     ],
+     "method": "automated-lexical",
+     "score": 0.351,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-261",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O24",
+      "MAT-E1-O28",
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.399,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-262",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O24",
+      "MAT-E1-O28"
+     ],
+     "method": "human-reviewed",
+     "score": 0.272,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O28",
+       "MAT-E1-O04",
+       "MAT-E1-O10"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-263",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O24",
+      "MAT-E1-O22",
+      "MAT-E1-O09"
+     ],
+     "method": "automated-lexical",
+     "score": 0.241,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-264",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O24",
+      "MAT-E1-O16",
+      "MAT-E1-O22"
+     ],
+     "method": "automated-lexical",
+     "score": 0.223,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-265",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O24",
+      "MAT-E1-O22",
+      "MAT-E1-O09"
+     ],
+     "method": "automated-lexical",
+     "score": 0.241,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-266",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O24",
+      "MAT-E1-O32",
+      "MAT-E1-O22"
+     ],
+     "method": "automated-lexical",
+     "score": 0.271,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-267",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O24",
+      "MAT-E1-O22",
+      "MAT-E1-O09"
+     ],
+     "method": "automated-lexical",
+     "score": 0.276,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-268",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O28",
+      "MAT-E1-O24"
+     ],
+     "method": "automated-lexical",
+     "score": 0.421,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-269",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O24",
+      "MAT-E1-O22",
+      "MAT-E1-O09"
+     ],
+     "method": "automated-lexical",
+     "score": 0.332,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-270",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O24",
+      "MAT-E1-O22",
+      "MAT-E1-O09"
+     ],
+     "method": "automated-lexical",
+     "score": 0.332,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-271",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O24"
+     ],
+     "method": "automated-lexical",
+     "score": 0.409,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-272",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O24",
+      "MAT-E1-O22",
+      "MAT-E1-O09"
+     ],
+     "method": "automated-lexical",
+     "score": 0.332,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-273",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O24"
+     ],
+     "method": "automated-lexical",
+     "score": 0.427,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-274",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O24",
+      "MAT-E1-O22",
+      "MAT-E1-O09"
+     ],
+     "method": "automated-lexical",
+     "score": 0.276,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-275",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O24"
+     ],
+     "method": "automated-lexical",
+     "score": 0.331,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-276",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O24"
+     ],
+     "method": "automated-lexical",
+     "score": 0.409,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-277",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O24",
+      "MAT-E1-O22",
+      "MAT-E1-O09"
+     ],
+     "method": "automated-lexical",
+     "score": 0.332,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-278",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O24"
+     ],
+     "method": "automated-lexical",
+     "score": 0.33,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-279",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O24",
+      "MAT-E1-O22",
+      "MAT-E1-O09"
+     ],
+     "method": "automated-lexical",
+     "score": 0.332,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-280",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O24"
+     ],
+     "method": "automated-lexical",
+     "score": 0.411,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-281",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O24",
+      "MAT-E1-O06",
+      "MAT-E1-O22"
+     ],
+     "method": "automated-lexical",
+     "score": 0.299,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-282",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O24"
+     ],
+     "method": "automated-lexical",
+     "score": 0.409,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-283",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O24",
+      "MAT-E1-O28"
+     ],
+     "method": "automated-lexical",
+     "score": 0.373,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-284",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O24",
+      "MAT-E1-O01",
+      "MAT-E1-O22"
+     ],
+     "method": "automated-lexical",
+     "score": 0.276,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-285",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O18",
+      "MAT-E1-O17"
+     ],
+     "method": "automated-lexical",
+     "score": 0.551,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-286",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O18",
+      "MAT-E1-O17"
+     ],
+     "method": "automated-lexical",
+     "score": 0.479,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-287",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O18",
+      "MAT-E1-O17"
+     ],
+     "method": "automated-lexical",
+     "score": 0.551,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-288",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O18",
+      "MAT-E1-O17"
+     ],
+     "method": "automated-lexical",
+     "score": 0.551,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-289",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O18",
+      "MAT-E1-O17"
+     ],
+     "method": "automated-lexical",
+     "score": 0.551,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-290",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.567,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-291",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O18",
+      "MAT-E1-O17"
+     ],
+     "method": "automated-lexical",
+     "score": 0.517,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-292",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O18",
+      "MAT-E1-O10",
+      "MAT-E1-O17"
+     ],
+     "method": "automated-lexical",
+     "score": 0.364,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-293",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O18",
+      "MAT-E1-O17",
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.406,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-294",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O18",
+      "MAT-E1-O10",
+      "MAT-E1-O17"
+     ],
+     "method": "automated-lexical",
+     "score": 0.406,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-295",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O18",
+      "MAT-E1-O17"
+     ],
+     "method": "automated-lexical",
+     "score": 0.551,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-296",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O18",
+      "MAT-E1-O17",
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.45,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-297",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O18",
+      "MAT-E1-O17"
+     ],
+     "method": "automated-lexical",
+     "score": 0.521,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-298",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O18",
+      "MAT-E1-O30",
+      "MAT-E1-O17"
+     ],
+     "method": "automated-lexical",
+     "score": 0.32,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-299",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O18",
+      "MAT-E1-O17",
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.406,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-300",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O18",
+      "MAT-E1-O28",
+      "MAT-E1-O17"
+     ],
+     "method": "automated-lexical",
+     "score": 0.31,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-301",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O18",
+      "MAT-E1-O17"
+     ],
+     "method": "automated-lexical",
+     "score": 0.448,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-302",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O18",
+      "MAT-E1-O17",
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.45,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-303",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O18",
+      "MAT-E1-O17",
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.45,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-304",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O30"
+     ],
+     "method": "human-reviewed",
+     "score": 0.45,
+     "confidence": "high",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "high-sha256-50",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O18",
+       "MAT-E1-O17",
+       "MAT-E1-O10"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-305",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O18",
+      "MAT-E1-O17"
+     ],
+     "method": "automated-lexical",
+     "score": 0.38,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-306",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O18",
+      "MAT-E1-O17",
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.45,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-307",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O18",
+      "MAT-E1-O17",
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.361,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-308",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O18",
+      "MAT-E1-O10",
+      "MAT-E1-O17"
+     ],
+     "method": "automated-lexical",
+     "score": 0.406,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-309",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O18",
+      "MAT-E1-O10",
+      "MAT-E1-O16"
+     ],
+     "method": "automated-lexical",
+     "score": 0.315,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-310",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O18",
+      "MAT-E1-O17"
+     ],
+     "method": "automated-lexical",
+     "score": 0.4,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-311",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O18",
+      "MAT-E1-O10",
+      "MAT-E1-O16"
+     ],
+     "method": "automated-lexical",
+     "score": 0.32,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-312",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O18",
+      "MAT-E1-O10",
+      "MAT-E1-O17"
+     ],
+     "method": "automated-lexical",
+     "score": 0.322,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-313",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O18",
+      "MAT-E1-O10",
+      "MAT-E1-O16"
+     ],
+     "method": "automated-lexical",
+     "score": 0.342,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-314",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O18",
+      "MAT-E1-O10",
+      "MAT-E1-O17"
+     ],
+     "method": "automated-lexical",
+     "score": 0.304,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-315",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O18",
+      "MAT-E1-O10",
+      "MAT-E1-O17"
+     ],
+     "method": "automated-lexical",
+     "score": 0.364,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-316",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O18",
+      "MAT-E1-O10",
+      "MAT-E1-O17"
+     ],
+     "method": "automated-lexical",
+     "score": 0.292,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-317",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O18",
+      "MAT-E1-O17"
+     ],
+     "method": "automated-lexical",
+     "score": 0.37,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-318",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O18",
+      "MAT-E1-O10",
+      "MAT-E1-O17"
+     ],
+     "method": "automated-lexical",
+     "score": 0.406,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-319",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.406,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "medium-random-100",
+      "result": "unmapped",
+      "previous": [
+       "MAT-E1-O18",
+       "MAT-E1-O10",
+       "MAT-E1-O17"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-320",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O18",
+      "MAT-E1-O10",
+      "MAT-E1-O16"
+     ],
+     "method": "automated-lexical",
+     "score": 0.342,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-321",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O18",
+      "MAT-E1-O10",
+      "MAT-E1-O17"
+     ],
+     "method": "automated-lexical",
+     "score": 0.406,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-322",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O18",
+      "MAT-E1-O16",
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.315,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-323",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O18",
+      "MAT-E1-O17"
+     ],
+     "method": "automated-lexical",
+     "score": 0.425,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-324",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O18",
+      "MAT-E1-O17",
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.382,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-325",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.452,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-326",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.335,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-327",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O31"
+     ],
+     "method": "human-reviewed",
+     "score": 0.274,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O10"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-328",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O31",
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.258,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-329",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O31",
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.258,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-330",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O31",
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.23,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-331",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.452,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-332",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O31",
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.346,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-333",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O31"
+     ],
+     "method": "automated-lexical",
+     "score": 0.366,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-334",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.335,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-335",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.403,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-336",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10",
+      "MAT-E1-O01"
+     ],
+     "method": "automated-lexical",
+     "score": 0.335,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-337",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.335,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-338",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.335,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-339",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.474,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-340",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O31",
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.346,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-341",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10",
+      "MAT-E1-O16"
+     ],
+     "method": "automated-lexical",
+     "score": 0.364,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-342",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10",
+      "MAT-E1-O01"
+     ],
+     "method": "automated-lexical",
+     "score": 0.335,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-343",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.335,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-344",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.335,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-345",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.474,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-346",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.335,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-347",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.335,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-348",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.452,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-349",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.41,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-350",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.586,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-351",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.455,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-352",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O18",
+      "MAT-E1-O10",
+      "MAT-E1-O16"
+     ],
+     "method": "automated-lexical",
+     "score": 0.342,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-353",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O28",
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.338,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-354",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O25",
+      "MAT-E1-O10",
+      "MAT-E1-O26"
+     ],
+     "method": "automated-lexical",
+     "score": 0.397,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-355",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O06",
+      "MAT-E1-O32",
+      "MAT-E1-O25"
+     ],
+     "method": "automated-lexical",
+     "score": 0.366,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-356",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O32"
+     ],
+     "method": "automated-lexical",
+     "score": 0.421,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-357",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O32",
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.412,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-358",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O32",
+      "MAT-E1-O25"
+     ],
+     "method": "automated-lexical",
+     "score": 0.357,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-359",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O25",
+      "MAT-E1-O32",
+      "MAT-E1-O06"
+     ],
+     "method": "automated-lexical",
+     "score": 0.422,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-360",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O32"
+     ],
+     "method": "automated-lexical",
+     "score": 0.442,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-361",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O32"
+     ],
+     "method": "automated-lexical",
+     "score": 0.442,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-362",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O32",
+      "MAT-E1-O25"
+     ],
+     "method": "automated-lexical",
+     "score": 0.432,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-363",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O32",
+      "MAT-E1-O25"
+     ],
+     "method": "automated-lexical",
+     "score": 0.385,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-364",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O32",
+      "MAT-E1-O31"
+     ],
+     "method": "automated-lexical",
+     "score": 0.474,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-365",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O32",
+      "MAT-E1-O25"
+     ],
+     "method": "automated-lexical",
+     "score": 0.423,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-366",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O32",
+      "MAT-E1-O16",
+      "MAT-E1-O25"
+     ],
+     "method": "automated-lexical",
+     "score": 0.357,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-367",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O32",
+      "MAT-E1-O25"
+     ],
+     "method": "automated-lexical",
+     "score": 0.401,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-368",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O32",
+      "MAT-E1-O25"
+     ],
+     "method": "automated-lexical",
+     "score": 0.423,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-369",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O32",
+      "MAT-E1-O16",
+      "MAT-E1-O25"
+     ],
+     "method": "automated-lexical",
+     "score": 0.314,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-370",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O32",
+      "MAT-E1-O06"
+     ],
+     "method": "automated-lexical",
+     "score": 0.447,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-371",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O32",
+      "MAT-E1-O25"
+     ],
+     "method": "automated-lexical",
+     "score": 0.401,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-372",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O25",
+      "MAT-E1-O32",
+      "MAT-E1-O26"
+     ],
+     "method": "automated-lexical",
+     "score": 0.399,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-373",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O32",
+      "MAT-E1-O25",
+      "MAT-E1-O06"
+     ],
+     "method": "automated-lexical",
+     "score": 0.373,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-374",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O32",
+      "MAT-E1-O25"
+     ],
+     "method": "automated-lexical",
+     "score": 0.401,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-375",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10",
+      "MAT-E1-O28"
+     ],
+     "method": "automated-lexical",
+     "score": 0.393,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-376",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10",
+      "MAT-E1-O32",
+      "MAT-E1-O28"
+     ],
+     "method": "automated-lexical",
+     "score": 0.404,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-377",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O32",
+      "MAT-E1-O25"
+     ],
+     "method": "automated-lexical",
+     "score": 0.423,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-378",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O32",
+      "MAT-E1-O25"
+     ],
+     "method": "automated-lexical",
+     "score": 0.423,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-379",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O32"
+     ],
+     "method": "human-reviewed",
+     "score": 0.455,
+     "confidence": "high",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "high-sha256-50",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O28",
+       "MAT-E1-O25"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-380",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O32"
+     ],
+     "method": "automated-lexical",
+     "score": 0.462,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-381",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O32",
+      "MAT-E1-O18",
+      "MAT-E1-O25"
+     ],
+     "method": "automated-lexical",
+     "score": 0.345,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-382",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O32",
+      "MAT-E1-O25"
+     ],
+     "method": "automated-lexical",
+     "score": 0.342,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-383",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O32",
+      "MAT-E1-O25"
+     ],
+     "method": "automated-lexical",
+     "score": 0.342,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-384",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O32",
+      "MAT-E1-O16",
+      "MAT-E1-O25"
+     ],
+     "method": "automated-lexical",
+     "score": 0.357,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-385",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O32"
+     ],
+     "method": "automated-lexical",
+     "score": 0.467,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-386",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10",
+      "MAT-E1-O32",
+      "MAT-E1-O28"
+     ],
+     "method": "automated-lexical",
+     "score": 0.404,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-387",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.453,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-388",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O32"
+     ],
+     "method": "automated-lexical",
+     "score": 0.467,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-389",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O32",
+      "MAT-E1-O16",
+      "MAT-E1-O18"
+     ],
+     "method": "automated-lexical",
+     "score": 0.325,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-390",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O32"
+     ],
+     "method": "automated-lexical",
+     "score": 0.467,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-391",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O32",
+      "MAT-E1-O25"
+     ],
+     "method": "automated-lexical",
+     "score": 0.423,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-392",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O32",
+      "MAT-E1-O25"
+     ],
+     "method": "automated-lexical",
+     "score": 0.401,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-393",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O27",
+      "MAT-E1-O25"
+     ],
+     "method": "human-reviewed",
+     "score": 0.335,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "medium-random-100",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O32",
+       "MAT-E1-O06",
+       "MAT-E1-O25"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-394",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O32",
+      "MAT-E1-O25"
+     ],
+     "method": "automated-lexical",
+     "score": 0.42,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-395",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O27"
+     ],
+     "method": "human-reviewed",
+     "score": 0.401,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "medium-random-100",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O32",
+       "MAT-E1-O25"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-396",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O32",
+      "MAT-E1-O25"
+     ],
+     "method": "automated-lexical",
+     "score": 0.419,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-397",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O32",
+      "MAT-E1-O25",
+      "MAT-E1-O06"
+     ],
+     "method": "automated-lexical",
+     "score": 0.373,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-398",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O06",
+      "MAT-E1-O32"
+     ],
+     "method": "automated-lexical",
+     "score": 0.38,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-399",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O32",
+      "MAT-E1-O25"
+     ],
+     "method": "automated-lexical",
+     "score": 0.401,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-400",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O32",
+      "MAT-E1-O25"
+     ],
+     "method": "automated-lexical",
+     "score": 0.401,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-401",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O06",
+      "MAT-E1-O32"
+     ],
+     "method": "automated-lexical",
+     "score": 0.339,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-402",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O32",
+      "MAT-E1-O25"
+     ],
+     "method": "automated-lexical",
+     "score": 0.401,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-403",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O32",
+      "MAT-E1-O29"
+     ],
+     "method": "automated-lexical",
+     "score": 0.395,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-404",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O32",
+      "MAT-E1-O25"
+     ],
+     "method": "automated-lexical",
+     "score": 0.401,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-405",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O32",
+      "MAT-E1-O25"
+     ],
+     "method": "automated-lexical",
+     "score": 0.401,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-406",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O28"
+     ],
+     "method": "human-reviewed",
+     "score": 0.404,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "medium-random-100",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O10",
+       "MAT-E1-O32",
+       "MAT-E1-O28"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-407",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10",
+      "MAT-E1-O32",
+      "MAT-E1-O28"
+     ],
+     "method": "automated-lexical",
+     "score": 0.336,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-408",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O32",
+      "MAT-E1-O25"
+     ],
+     "method": "automated-lexical",
+     "score": 0.342,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-409",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O32"
+     ],
+     "method": "automated-lexical",
+     "score": 0.403,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-410",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O32",
+      "MAT-E1-O25"
+     ],
+     "method": "automated-lexical",
+     "score": 0.345,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-411",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O32",
+      "MAT-E1-O25"
+     ],
+     "method": "automated-lexical",
+     "score": 0.342,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-412",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O19"
+     ],
+     "method": "human-reviewed",
+     "score": 0.257,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O30",
+       "MAT-E1-O28"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-413",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O20"
+     ],
+     "method": "human-reviewed",
+     "score": 0.238,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O18",
+       "MAT-E1-O25",
+       "MAT-E1-O17"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-414",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O15",
+      "MAT-E1-O20",
+      "MAT-E1-O21"
+     ],
+     "method": "automated-lexical",
+     "score": 0.354,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-415",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0
+    },
+    {
+     "id": "MAT-EXAM-1-FC-416",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O20"
+     ],
+     "method": "human-reviewed",
+     "score": 0.238,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O18",
+       "MAT-E1-O25",
+       "MAT-E1-O17"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-417",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0
+    },
+    {
+     "id": "MAT-EXAM-1-FC-418",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O06"
+     ],
+     "method": "automated-lexical",
+     "score": 0.415,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-419",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O06"
+     ],
+     "method": "automated-lexical",
+     "score": 0.415,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-420",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O06"
+     ],
+     "method": "automated-lexical",
+     "score": 0.415,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-421",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O20"
+     ],
+     "method": "human-reviewed",
+     "score": 0.383,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "medium-random-100",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O20",
+       "MAT-E1-O21",
+       "MAT-E1-O04"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-422",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.452,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-423",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O28"
+     ],
+     "method": "automated-lexical",
+     "score": 0.501,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-424",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O28"
+     ],
+     "method": "automated-lexical",
+     "score": 0.501,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-425",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O31"
+     ],
+     "method": "human-reviewed",
+     "score": 0.238,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O18",
+       "MAT-E1-O25",
+       "MAT-E1-O17"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-426",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O25",
+      "MAT-E1-O26"
+     ],
+     "method": "automated-lexical",
+     "score": 0.425,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-427",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O06"
+     ],
+     "method": "automated-lexical",
+     "score": 0.502,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-428",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O28"
+     ],
+     "method": "automated-lexical",
+     "score": 0.478,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-429",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0
+    },
+    {
+     "id": "MAT-EXAM-1-FC-430",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O32"
+     ],
+     "method": "human-reviewed",
+     "score": 0.238,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O18",
+       "MAT-E1-O25",
+       "MAT-E1-O17"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-431",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O28"
+     ],
+     "method": "automated-lexical",
+     "score": 0.501,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-432",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O11",
+      "MAT-E1-O14",
+      "MAT-E1-O15"
+     ],
+     "method": "automated-lexical",
+     "score": 0.41,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-433",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10",
+      "MAT-E1-O05"
+     ],
+     "method": "automated-lexical",
+     "score": 0.396,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-434",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O19"
+     ],
+     "method": "automated-lexical",
+     "score": 0.422,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-435",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O18",
+      "MAT-E1-O17"
+     ],
+     "method": "automated-lexical",
+     "score": 0.677,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-436",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O18",
+      "MAT-E1-O17"
+     ],
+     "method": "automated-lexical",
+     "score": 0.677,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-437",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O28",
+      "MAT-E1-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.369,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-438",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O09"
+     ],
+     "method": "automated-lexical",
+     "score": 0.412,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-439",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O13"
+     ],
+     "method": "automated-lexical",
+     "score": 0.449,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-440",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O03"
+     ],
+     "method": "automated-lexical",
+     "score": 0.668,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-441",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0
+    },
+    {
+     "id": "MAT-EXAM-1-FC-442",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O07"
+     ],
+     "method": "automated-lexical",
+     "score": 0.465,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-443",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O07"
+     ],
+     "method": "automated-lexical",
+     "score": 0.557,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-444",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O06"
+     ],
+     "method": "automated-lexical",
+     "score": 0.542,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-445",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O15"
+     ],
+     "method": "automated-lexical",
+     "score": 0.518,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-446",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O15",
+      "MAT-E1-O09"
+     ],
+     "method": "automated-lexical",
+     "score": 0.334,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-447",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O15"
+     ],
+     "method": "human-reviewed",
+     "score": 0.345,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "medium-random-100",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O17",
+       "MAT-E1-O28",
+       "MAT-E1-O15"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-448",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O28"
+     ],
+     "method": "automated-lexical",
+     "score": 0.443,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-449",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0
+    },
+    {
+     "id": "MAT-EXAM-1-FC-450",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O07"
+     ],
+     "method": "automated-lexical",
+     "score": 0.384,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-451",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O15"
+     ],
+     "method": "human-reviewed",
+     "score": 0.265,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O30",
+       "MAT-E1-O15"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-452",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O15"
+     ],
+     "method": "automated-lexical",
+     "score": 0.466,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-453",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O15"
+     ],
+     "method": "automated-lexical",
+     "score": 0.4,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-454",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O15"
+     ],
+     "method": "automated-lexical",
+     "score": 0.416,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-455",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O20",
+      "MAT-E1-O21",
+      "MAT-E1-O04"
+     ],
+     "method": "automated-lexical",
+     "score": 0.371,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-456",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0
+    },
+    {
+     "id": "MAT-EXAM-1-FC-457",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O01",
+      "MAT-E1-O06"
+     ],
+     "method": "automated-lexical",
+     "score": 0.328,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-458",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0
+    },
+    {
+     "id": "MAT-EXAM-1-FC-459",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O16"
+     ],
+     "method": "automated-lexical",
+     "score": 0.675,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-460",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O16"
+     ],
+     "method": "automated-lexical",
+     "score": 0.675,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-461",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O15"
+     ],
+     "method": "automated-lexical",
+     "score": 0.475,
+     "confidence": "high"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-462",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0
+    },
+    {
+     "id": "MAT-EXAM-1-FC-463",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10"
+     ],
+     "method": "human-reviewed",
+     "score": 0.296,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O30",
+       "MAT-E1-O22"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-464",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O05"
+     ],
+     "method": "automated-lexical",
+     "score": 0.355,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-465",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O10",
+      "MAT-E1-O05"
+     ],
+     "method": "automated-lexical",
+     "score": 0.335,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-466",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O13"
+     ],
+     "method": "automated-lexical",
+     "score": 0.32,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-467",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O20"
+     ],
+     "method": "human-reviewed",
+     "score": 0.238,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "MAT-E1-O18",
+       "MAT-E1-O25",
+       "MAT-E1-O17"
+      ]
+     }
+    },
+    {
+     "id": "MAT-EXAM-1-FC-468",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O30"
+     ],
+     "method": "automated-lexical",
+     "score": 0.3,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-469",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O20",
+      "MAT-E1-O21",
+      "MAT-E1-O04"
+     ],
+     "method": "automated-lexical",
+     "score": 0.371,
+     "confidence": "medium"
+    },
+    {
+     "id": "MAT-EXAM-1-FC-470",
+     "kind": "flashcard",
+     "objectives": [
+      "MAT-E1-O15"
+     ],
+     "method": "automated-lexical",
+     "score": 0.518,
+     "confidence": "high"
+    }
+   ]
+  }
+ },
+ "humanReview": {
+  "date": "2026-11-23",
+  "by": "Study QA",
+  "scope": "Review coverage is recorded by sample on each reviewed row. Unreviewed rows retain automated mappings.",
+  "lowReviewed": 74,
+  "mediumSampled": 18,
+  "corrected": 65,
+  "movedToUnmapped": 2,
+  "mediumAdditionalReviewed": 0,
+  "highSampled": 4
+ }
+}

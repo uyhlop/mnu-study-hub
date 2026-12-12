@@ -1,0 +1,1759 @@
+{
+  "examId": "import-hr-1-ex2-pt-1",
+  "examName": "Exam 2 — Perioperative, GI, Liver & Malnutrition Pt.1 (Health Restoration I)",
+  "year": 1,
+  "semester": "spring",
+  "course": "health-restoration",
+  "courseLabel": "Health Restoration I",
+  "subject": "Health Restoration",
+  "sourceUrl": "https://codepen.io/Ray-Kosgei/pen/myrbRJr",
+  "targetQuestions": 83,
+  "questions": [
+    {
+      "id": "hr-1-ex2-pt-1-q1",
+      "type": "mcq",
+      "category": "Perioperative - Preoperative",
+      "difficulty": "medium",
+      "stem": "A nurse is reviewing preoperative orders for a 58-year-old patient scheduled for elective bowel resection. Which laboratory finding should the nurse report to the surgeon BEFORE the patient is taken to the operating room?",
+      "options": [
+        "Hemoglobin 11.2 g/dL with no active bleeding",
+        "Potassium 3.1 mEq/L with a current heart rate of 88 bpm",
+        "Sodium 138 mEq/L with no signs of fluid overload",
+        "INR 1.3 in a patient not on anticoagulation therapy"
+      ],
+      "rationale": "A potassium of ==3.1 mEq/L (hypokalemia)== places the patient at significant risk for cardiac arrhythmias during general anesthesia and in the operative period. This ==must be corrected before proceeding==. Mild anemia (Hgb 11.2) is concerning but not immediately surgery-stopping unless more severe. A normal sodium and INR below 1.5 are acceptable for surgery.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q2",
+      "type": "sata",
+      "category": "Perioperative - Preoperative",
+      "difficulty": "medium",
+      "stem": "A nurse is completing a preoperative assessment on a patient scheduled for laparoscopic cholecystectomy. Which findings should the nurse report to the surgical team as potential risk factors that could complicate the procedure or anesthesia? SELECT ALL THAT APPLY.",
+      "options": [
+        "Blood pressure 192/104 mmHg on admission",
+        "Serum creatinine 2.8 mg/dL (baseline is 0.9 mg/dL)",
+        "Patient reports taking ibuprofen 800 mg daily for knee pain",
+        "Temperature 36.8°C (98.2°F)",
+        "Patient's last meal was 10 hours ago with clear liquids 3 hours ago",
+        "FEV1/FVC ratio of 0.65 on recent pulmonary function testing",
+        "BMI of 22 kg/m²",
+        "Patient reports a latex allergy with a previous anaphylactic reaction"
+      ],
+      "rationale": "==Uncontrolled hypertension (>180/110)== can delay surgery. ==Acute rise in creatinine== indicates renal compromise affecting drug clearance. Daily ==NSAID use increases bleeding risk== and should be held pre-operatively. Reduced FEV1/FVC indicates ==obstructive lung disease== increasing respiratory risk. ==Latex allergy with anaphylaxis== history requires latex-free OR setup. Normal temperature, appropriate NPO status, and normal BMI are not risk concerns.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        2,
+        5,
+        7
+      ]
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q3",
+      "type": "mcq",
+      "category": "Perioperative - Consent",
+      "difficulty": "medium",
+      "stem": "A nurse enters a patient's room to witness the informed consent signature for an exploratory laparotomy scheduled in 45 minutes. The patient states, 'I am not sure exactly what the surgeon will find or remove. Will it hurt a lot?' What is the nurse's PRIORITY action?",
+      "options": [
+        "Explain the procedure in detail, including expected pain levels and possible outcomes, since the surgeon is unavailable",
+        "Document that the patient verbalized concerns and witness the signature after reassuring the patient it is a routine procedure",
+        "Notify the surgeon that the patient has unanswered questions about the procedure before the consent is signed",
+        "Administer the pre-operative anxiolytic medication and then obtain the signature once the patient is more relaxed"
+      ],
+      "rationale": "The ==surgeon is responsible== for explaining the procedure, risks, benefits, and alternatives — not the nurse. The nurse's role is to WITNESS the signature and ensure the patient is competent and voluntary, NOT to explain surgical details. The consent ==cannot be witnessed if the patient has unresolved questions== about what the surgeon will do. Administering sedation and then obtaining consent would render the consent legally invalid.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q4",
+      "type": "sata",
+      "category": "Perioperative - Safety",
+      "difficulty": "medium",
+      "stem": "A nurse working in the perioperative unit is reviewing the National Patient Safety Goals (NPSGs) with a new graduate nurse. Which practices correctly reflect NPSG implementation in the surgical setting? SELECT ALL THAT APPLY.",
+      "options": [
+        "Verifying patient identity using the patient's room number and date of birth",
+        "Marking the surgical site with an indelible marker before the patient enters the OR",
+        "Using two patient identifiers (name and date of birth or MRN) before every procedure",
+        "Conducting a surgical time-out immediately after the first incision is made",
+        "Reconciling the patient's home medications and allergies in the preoperative period",
+        "Having a team member verbally confirm the procedure, site, and patient during the surgical time-out",
+        "Using SBAR communication format when transferring care between the OR and PACU",
+        "Relying on the anesthesia provider to confirm surgical site marking if the patient is sedated"
+      ],
+      "rationale": "Correct NPSGs include: marking the surgical site pre-operatively, using two identifiers (==NOT room number== — that changes), medication reconciliation, verbal team confirmation during time-out, and structured communication like SBAR. The time-out occurs ==BEFORE incision==, not after. Relying on one team member for site marking bypasses the team safety check.",
+      "source": "author-original",
+      "correctIndices": [
+        1,
+        2,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q5",
+      "type": "mcq",
+      "category": "Perioperative - NPO",
+      "difficulty": "medium",
+      "stem": "A patient is scheduled for a total knee replacement at 10:00 AM. The anesthesiologist has not left specific NPO instructions. Using standard NPO guidelines, which meal schedule is MOST appropriate for this patient?",
+      "options": [
+        "No food or fluids of any kind after midnight the night before surgery",
+        "Clear liquids allowed until 8:00 AM, no solid food after 2:00 AM",
+        "Regular breakfast allowed until 6:00 AM since surgery is not until 10:00 AM",
+        "Clear liquids allowed until 4:00 AM, light meal (toast/juice) permitted until 7:00 AM"
+      ],
+      "rationale": "Standard ASA/AANA NPO guidelines: ==clear liquids are safe until 2 hours before surgery==, so 8:00 AM for a 10:00 AM case. Solid food requires 6-8 hours, so nothing solid after approximately 2:00 AM for a light meal (4:00 AM for regular food). 'Nothing after midnight' is outdated and unnecessarily restrictive. Clear liquids include water, apple juice, and black coffee — NOT milk or orange juice with pulp.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q6",
+      "type": "mcq",
+      "category": "Perioperative - Teaching",
+      "difficulty": "medium",
+      "stem": "A nurse is preparing discharge teaching for a patient who will have an open abdominal hernia repair in one week. Which teaching point demonstrates the HIGHEST priority for preventing postoperative complications?",
+      "options": [
+        "Plan to have someone drive you home after the procedure and stay with you the first night.",
+        "Purchase a high-fiber stool softener before surgery so you have it at home for after.",
+        "Practice using the incentive spirometer before surgery so you can do it correctly while you have pain.",
+        "Weigh yourself every morning for the first two weeks after surgery and report a gain of more than two pounds."
+      ],
+      "rationale": "Practicing incentive spirometry technique ==preoperatively== is a priority because post-abdominal surgery, pain-guarding significantly reduces respiratory effort. Patients who have already mastered the technique perform it more effectively post-op, directly preventing ==atelectasis and pneumonia== — the most common complications after abdominal surgery.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q7",
+      "type": "sata",
+      "category": "Perioperative - Intraoperative Safety",
+      "difficulty": "medium",
+      "stem": "A circulating nurse is preparing for a scheduled laparoscopic appendectomy. Which actions are part of the nurse's role in maintaining intraoperative safety? SELECT ALL THAT APPLY.",
+      "options": [
+        "Confirming the patient's name, procedure, and surgical site during the time-out",
+        "Documenting the exact count of sponges, needles, and instruments before closure",
+        "Administering IV antibiotics within 60 minutes before the first incision",
+        "Positioning the patient on the OR table and ensuring pressure points are padded",
+        "Performing the surgical scrub and draping the patient in sterile fashion",
+        "Monitoring and maintaining normothermia using forced-air warming blankets",
+        "Obtaining informed consent from the patient if the surgeon has not yet done so",
+        "Confirming allergy status with both the patient and the surgical team"
+      ],
+      "rationale": "Circulating nurse responsibilities include: time-out participation, instrument counts, antibiotic timing verification, patient positioning, normothermia maintenance, and allergy confirmation. The ==surgical scrub and sterile draping are performed by the scrub tech/scrub nurse==, not the circulating nurse. ==Obtaining informed consent is ALWAYS the surgeon's responsibility== — the nurse witnesses but does not obtain consent.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        7
+      ]
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q8",
+      "type": "mcq",
+      "category": "Perioperative - Malignant Hyperthermia",
+      "difficulty": "medium",
+      "stem": "During an abdominal surgery under general anesthesia with sevoflurane, the anesthesiologist calls out that the patient's end-tidal CO₂ has risen to 68 mmHg, temperature is 39.8°C and rising rapidly, and the patient has developed jaw rigidity and tachycardia at 138 bpm. What is the nurse's PRIORITY action?",
+      "options": [
+        "Prepare to administer IV naloxone as the patient is showing signs of opioid toxicity",
+        "Notify the surgeon to immediately halt the procedure and prepare to administer dantrolene sodium",
+        "Apply cooling blankets and administer acetaminophen IV per protocol for intraoperative fever",
+        "Increase the flow rate of the volatile anesthetic to deepen anesthesia and reduce muscle rigidity"
+      ],
+      "rationale": "This is a classic presentation of ==malignant hyperthermia (MH)==: rising end-tidal CO₂ (earliest sign), rapid hyperthermia, muscle rigidity, and tachycardia triggered by volatile anesthetics. Priority is to ==STOP the triggering agent== and administer ==dantrolene sodium== 2.5 mg/kg IV immediately. Increasing the volatile anesthetic would worsen MH. Naloxone treats opioid effects, not MH.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q9",
+      "type": "mcq",
+      "category": "Perioperative - PACU Assessment",
+      "difficulty": "medium",
+      "stem": "A patient arrives in the PACU following a 3-hour abdominal surgery under general anesthesia. The nurse's FIRST assessment action should be:",
+      "options": [
+        "Assess the surgical dressing for drainage and apply pressure if saturated",
+        "Obtain a full set of vital signs including blood pressure, heart rate, temperature, and oxygen saturation",
+        "Open the patient's airway with a jaw-thrust or chin-lift and assess airway patency and respiratory effort",
+        "Connect the patient to continuous cardiac monitoring and review the intraoperative anesthesia record"
+      ],
+      "rationale": "==ABCs are ALWAYS first== in the PACU. Airway patency must be confirmed immediately upon patient arrival. The residual effects of general anesthesia can cause airway obstruction and respiratory depression. No other assessment — vital signs, cardiac monitoring, or dressing checks — takes priority over confirming the patient has a patent airway and adequate ventilation.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q10",
+      "type": "sata",
+      "category": "Perioperative - Postoperative Assessment",
+      "difficulty": "medium",
+      "stem": "A nurse receives a patient from the OR following open sigmoid colectomy. Which findings during the initial head-to-toe postoperative assessment require IMMEDIATE nursing action? SELECT ALL THAT APPLY.",
+      "options": [
+        "Respiratory rate of 8 breaths/min with SpO₂ 88% on 2L nasal cannula",
+        "Blood pressure 94/56 mmHg with heart rate 124 bpm and cool clammy skin",
+        "Patient rates pain 6/10 and is grimacing when taking deep breaths",
+        "Urine output of 18 mL over the last hour (patient weighs 70 kg)",
+        "Temperature 36.0°C with one hour post-extubation shivering",
+        "Wound dressing has a 3 cm × 3 cm area of serosanguineous drainage",
+        "Absent bowel sounds in all four quadrants",
+        "NG tube draining 250 mL of green-tinged fluid"
+      ],
+      "rationale": "IMMEDIATE action needed for ABC/Perfusion issues: RR 8 with SpO₂ 88% = ==respiratory compromise==; Hypotension + tachycardia + cool skin = ==hemorrhagic shock==; Urine output <0.5 mL/kg/hr (<35 mL/hr) = ==inadequate perfusion==. Post-op shivering, absent bowel sounds, and NG drainage are all EXPECTED findings after colectomy. Pain (6/10) should be treated but is not immediately life-threatening.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q11",
+      "type": "mcq",
+      "category": "Perioperative - Postoperative Hemorrhage",
+      "difficulty": "medium",
+      "stem": "A patient returns from PACU after a right hemicolectomy. Four hours postoperatively, the nurse notes that the patient's heart rate has increased from 78 to 112 bpm over the past two hours. Blood pressure is 108/72 mmHg, the abdominal dressing is dry and intact, and the Jackson-Pratt drain has 30 mL of serosanguineous fluid. The patient reports mild dizziness when repositioned. What is the nurse's BEST interpretation of these findings?",
+      "options": [
+        "The findings are consistent with normal postoperative pain response and position-related orthostatic hypotension",
+        "The progressive tachycardia and dizziness suggest early signs of internal hemorrhage requiring immediate provider notification",
+        "The dry dressing confirms the bleeding is controlled, and the vital sign changes are likely from inadequate pain management",
+        "The minimal drain output rules out any significant bleeding and the vital sign changes should be documented and monitored"
+      ],
+      "rationale": "==Tachycardia is the FIRST and most sensitive sign of hemorrhage== — it precedes hypotension. Progressive rise from 78 to 112 bpm with positional dizziness (orthostatic symptoms) signals internal bleeding even with an intact dressing and minimal drain output (blood may be pooling internally). ==Never reassure yourself with a dry dressing== — abdominal hemorrhage is internal.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q12",
+      "type": "sata",
+      "category": "Perioperative - Wound Complications",
+      "difficulty": "medium",
+      "stem": "A nurse caring for a patient on postoperative day 5 after an open bowel resection notes that the patient's wound has completely opened, and a large loop of bowel is visible through the abdominal incision. Which actions should the nurse take? SELECT ALL THAT APPLY.",
+      "options": [
+        "Cover the exposed bowel with large sterile saline-moistened gauze immediately",
+        "Attempt to gently reduce the bowel back into the abdominal cavity using a sterile-gloved hand",
+        "Place the patient in low Fowler's position with knees slightly flexed to reduce abdominal tension",
+        "Call the surgeon STAT and prepare the patient for emergent return to the operating room",
+        "Make the patient NPO and establish or confirm IV access",
+        "Apply an abdominal binder firmly over the wound to prevent further herniation",
+        "Administer an anxiolytic medication to calm the patient while waiting for the surgeon",
+        "Reassure the patient calmly while monitoring vital signs for signs of shock"
+      ],
+      "rationale": "Evisceration (bowel visible) is a ==surgical emergency==. ==NEVER push organs back== — this causes contamination and injury. Cover immediately with large sterile saline-moistened gauze. Position in ==low Fowler's with knees bent== to reduce abdominal wall tension. Call surgeon STAT. Make NPO and confirm IV access for the OR. An abdominal binder would apply dangerous pressure to the exposed bowel.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        2,
+        3,
+        4,
+        7
+      ]
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q13",
+      "type": "mcq",
+      "category": "Perioperative - Atelectasis Prevention",
+      "difficulty": "medium",
+      "stem": "A nurse is teaching a patient about incentive spirometry on the morning after a laparoscopic cholecystectomy. The patient states, 'This hurts too much to breathe deeply — I'll skip the breathing exercises and just rest until I feel better.' What is the nurse's BEST response?",
+      "options": [
+        "I completely understand. You can restart the spirometry tomorrow when you feel stronger and the pain improves.",
+        "The pain you are feeling is normal but very important to push through because breathing exercises are mandatory per hospital policy.",
+        "The best approach is actually to manage your pain first so you CAN breathe deeply — let me give you your pain medication, then we will try again together in 30 minutes.",
+        "Breathing exercises are not needed after laparoscopic surgery since the incisions are small and the chest was not entered."
+      ],
+      "rationale": "Untreated pain → splinting → shallow breathing → atelectasis → pneumonia is the classic post-op respiratory complication cascade. The correct approach is to ==TREAT PAIN FIRST== so the patient is able to perform deep breathing effectively. Skipping exercises risks alveolar collapse.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q14",
+      "type": "sata",
+      "category": "Perioperative - DVT/PE Prevention",
+      "difficulty": "medium",
+      "stem": "A nurse is implementing a DVT prevention plan for a 68-year-old patient on postoperative day 1 following total hip replacement. Which nursing interventions are APPROPRIATE for this patient? SELECT ALL THAT APPLY.",
+      "options": [
+        "Apply bilateral SCDs to both lower extremities when the patient is in bed or resting in a chair",
+        "Vigorously massage both calves three times per shift to promote venous circulation",
+        "Administer prescribed subcutaneous enoxaparin at the scheduled time each evening",
+        "Assist the patient to ambulate in the hallway three times daily as tolerated",
+        "Elevate the head of the bed to 90 degrees to promote circulation to the extremities",
+        "Ensure adequate hydration with IV or oral fluids to maintain appropriate blood viscosity",
+        "Instruct the patient to perform ankle pumps and foot circles while in bed",
+        "Remove the SCDs when the patient ambulates and reapply upon return to bed"
+      ],
+      "rationale": "DVT prevention bundle includes: bilateral SCDs (on when resting, removed for ambulation), anticoagulation, early ambulation, hydration, and active ankle exercises. ==NEVER massage calves== — this can dislodge an existing clot and cause PE. Elevating HOB to 90 degrees is not a DVT prevention strategy.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        2,
+        3,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q15",
+      "type": "mcq",
+      "category": "Perioperative - Sepsis",
+      "difficulty": "medium",
+      "stem": "A patient is on postoperative day 2 following an emergency exploratory laparotomy for perforated diverticulitis. The nurse assesses a temperature of 38.9°C, heart rate of 104 bpm, respiratory rate of 24 breaths/min, blood pressure of 96/58 mmHg, and the patient appears confused. Which action should the nurse take FIRST?",
+      "options": [
+        "Administer the patient's scheduled acetaminophen to bring down the fever and reassess in one hour",
+        "Notify the rapid response team or primary provider immediately and obtain blood cultures before starting any antibiotics",
+        "Increase IV fluid rate to 150 mL/hr and document the findings in the patient's chart for the next provider visit",
+        "Reassess the vital signs in 30 minutes to establish a trend before escalating to avoid unnecessary provider notification"
+      ],
+      "rationale": "This patient meets ==sepsis criteria==: altered mental status, tachycardia, tachypnea, fever, and hypotension after an abdominal infection. Time is critical — ==blood cultures must be obtained BEFORE antibiotics== within 1 hour. Delaying by reassessing or treating fever alone while the patient is hemodynamically compromised is dangerous.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q16",
+      "type": "sata",
+      "category": "Perioperative - Postoperative Complications",
+      "difficulty": "medium",
+      "stem": "A nurse is educating a new graduate nurse about postoperative complications and how to recognize them early. Which statements about postoperative fever are CORRECT? SELECT ALL THAT APPLY.",
+      "options": [
+        "Fever occurring within the first 24-48 hours post-op is most likely caused by atelectasis",
+        "Fever at postoperative day 3-5 is most commonly associated with urinary tract infection or wound infection",
+        "Any postoperative fever above 37.2°C must be immediately treated with broad-spectrum antibiotics",
+        "A fever on postoperative day 7-10 following bowel surgery may indicate an anastomotic leak",
+        "Early ambulation and incentive spirometry help reduce the risk of early postoperative fever",
+        "All post-op fevers are caused by wound infections and require wound culture",
+        "Fever caused by deep vein thrombosis typically presents on postoperative day 4-7 alongside leg swelling",
+        "Atelectasis-related fever is treated with respiratory interventions, not necessarily antibiotics"
+      ],
+      "rationale": "The 5 W's of post-op fever: Wind (atelectasis) — days 1-2; Water (UTI) — days 3-5; Wound — days 5-7; Walking (DVT) — days 4-7; Wonder drugs (medications). ==Anastomotic leak fever at 7-10 days== is critical to recognize. Not every fever requires antibiotics — the source must be identified first.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        3,
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q17",
+      "type": "mcq",
+      "category": "Perioperative - Urinary Retention",
+      "difficulty": "medium",
+      "stem": "It has been 6 hours since a patient returned from the PACU following an inguinal hernia repair under spinal anesthesia. The patient reports feeling pressure in the lower abdomen and a strong urge to void but cannot do so. Bladder scan reveals 520 mL of urine. Which action should the nurse take NEXT?",
+      "options": [
+        "Reassure the patient that this is normal after spinal anesthesia and encourage oral fluid intake to stimulate voiding",
+        "Perform a straight catheterization to empty the bladder and then reassess voiding within the next 4 hours",
+        "Try privacy measures, warm water over the perineum, and running water before proceeding to catheterization",
+        "Place an indwelling Foley catheter per the standing order and leave it in for the remainder of hospitalization"
+      ],
+      "rationale": "A bladder volume of ==520 mL is above the threshold for intervention (>500 mL)== and the patient has already demonstrated the inability to void. Non-invasive measures are appropriate first-line, but since the patient cannot void and is already at 520 mL with significant discomfort, ==straight catheterization== is now indicated.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q18",
+      "type": "sata",
+      "category": "Perioperative - Labs & Clinical Judgment",
+      "difficulty": "medium",
+      "stem": "A nurse is reviewing morning labs for a patient on postoperative day 2 after a Whipple procedure (pancreaticoduodenectomy). Which laboratory values require the nurse to notify the provider? SELECT ALL THAT APPLY.",
+      "options": [
+        "Blood glucose 298 mg/dL in a patient with no prior history of diabetes",
+        "Serum amylase 3× above normal on postoperative day 2",
+        "Sodium 137 mEq/L with no edema or neurological changes",
+        "Hemoglobin 8.1 g/dL with a downward trend from 10.2 g/dL on postoperative day 1",
+        "Total bilirubin rising from 1.2 to 4.8 mg/dL with new onset yellowing of sclera",
+        "Platelet count 210,000/μL",
+        "White blood cell count 18,500/μL with temperature 38.7°C",
+        "Serum phosphorus 1.4 mg/dL in a patient receiving early enteral nutrition"
+      ],
+      "rationale": "All require notification: hyperglycemia after Whipple (islet cell disruption), elevated amylase (pancreatic fistula risk), falling hemoglobin (ongoing bleeding), rising bilirubin with jaundice (bile leak or anastomotic stricture), leukocytosis with fever (infection), and ==hypophosphatemia== with enteral feeds (refeeding syndrome risk). Normal sodium and platelets need only routine documentation.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        3,
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q19",
+      "type": "mcq",
+      "category": "Perioperative - Psychosocial",
+      "difficulty": "medium",
+      "stem": "A patient scheduled for a mastectomy the following morning tells the nurse, 'I can't sleep. I keep thinking about what I will look like after this surgery. I don't think my husband will love me anymore.' What is the nurse's MOST therapeutic response?",
+      "options": [
+        "Many women feel this way before surgery, but most find their husbands are very supportive and adjust well to the change.",
+        "You sound very frightened about how this surgery will affect your body and your marriage. Tell me more about what you are feeling.",
+        "You should try to rest and not worry about this right now — focusing on anxiety before surgery can make the recovery harder.",
+        "I can connect you with a social worker tomorrow after surgery to help you and your husband process these feelings together."
+      ],
+      "rationale": "This response uses ==therapeutic communication== — reflecting the patient's emotions (fear, body image, relationship concerns) and inviting her to share more. It validates her feelings without minimizing them ('many women feel this way' normalizes and dismisses), without redirecting or deferring.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q20",
+      "type": "mcq",
+      "category": "GERD - Pathophysiology",
+      "difficulty": "medium",
+      "stem": "A patient with a long-standing history of gastroesophageal reflux disease (GERD) undergoes an upper endoscopy. The gastroenterologist reports finding columnar epithelium in the lower esophagus with intestinal metaplasia on biopsy. The patient asks the nurse what this means. What is the MOST accurate nursing response?",
+      "options": [
+        "This is a normal response of the esophagus to protect itself from acid — no additional follow-up is needed.",
+        "This finding called Barrett's esophagus means the cells that line your esophagus have changed due to chronic acid exposure, which increases your risk for a type of esophageal cancer and requires regular monitoring.",
+        "These cells will return to normal if you consistently take your acid-reducing medications — repeat endoscopy in 10 years unless symptoms worsen.",
+        "This change means you already have esophageal cancer and will need to discuss treatment options with an oncologist immediately."
+      ],
+      "rationale": "==Barrett's esophagus== is a precancerous condition where chronic GERD causes replacement of normal squamous cells with intestinal-type columnar cells (metaplasia). This significantly increases the risk of ==esophageal adenocarcinoma==. It does NOT mean cancer is present, but it DOES require regular endoscopic surveillance.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q21",
+      "type": "sata",
+      "category": "GERD - Lifestyle Teaching",
+      "difficulty": "medium",
+      "stem": "A nurse is developing a teaching plan for a patient newly diagnosed with GERD. Which lifestyle modifications should be included in the teaching plan? SELECT ALL THAT APPLY.",
+      "options": [
+        "Elevate the head of the bed 6-8 inches using blocks or a foam wedge",
+        "Drink a large glass of water with each meal to dilute stomach acid",
+        "Avoid eating within 2-3 hours before bedtime",
+        "Eat three large, high-calorie meals per day to maximize nutrient intake",
+        "Eliminate or significantly reduce caffeine, alcohol, and chocolate from the diet",
+        "Wear loose-fitting clothing around the waist and abdomen",
+        "Begin a smoking cessation program as nicotine relaxes the lower esophageal sphincter",
+        "Lie down for 30 minutes after meals to allow gravity to aid digestion"
+      ],
+      "rationale": "Evidence-based GERD lifestyle modifications: elevate HOB (gravity reduces reflux), ==no eating before bed== (prevents overnight reflux), eliminate LES-relaxing triggers (caffeine, alcohol, chocolate, nicotine), and avoid tight clothing. Large volumes of liquid with meals increases gastric pressure. Lying down after meals promotes reflux.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        2,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q22",
+      "type": "mcq",
+      "category": "GERD - Drug Therapy Teaching",
+      "difficulty": "medium",
+      "stem": "A patient with GERD is prescribed pantoprazole (Protonix) 40 mg daily. Which statement by the patient indicates that FURTHER TEACHING is needed?",
+      "options": [
+        "I should take this pill 30-60 minutes before I eat breakfast for it to work properly.",
+        "If I have been on this medicine for years, I should have my B12 level checked periodically.",
+        "Since this medication completely eliminates acid production, I can continue eating whatever I want without worrying about triggers.",
+        "I should not stop this medication suddenly without talking to my doctor since it can cause rebound acid secretion."
+      ],
+      "rationale": "PPIs significantly reduce acid production but do ==NOT eliminate it completely== or eliminate the need for lifestyle changes. Lifestyle modifications (dietary triggers, positioning, weight management) remain essential alongside medication therapy.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q23",
+      "type": "sata",
+      "category": "Hiatal Hernia - Assessment & Interventions",
+      "difficulty": "medium",
+      "stem": "A nurse is caring for a patient diagnosed with a large rolling (paraesophageal) hiatal hernia. Which assessment findings and nursing actions are APPROPRIATE for this patient? SELECT ALL THAT APPLY.",
+      "options": [
+        "Assess for severe chest or epigastric pain that is unrelieved by antacids or position change",
+        "Monitor for tachycardia and hypotension as signs of possible vascular compromise to the herniated stomach",
+        "Instruct the patient that this type of hernia always requires immediate emergency surgery",
+        "Teach the patient to eat small, frequent meals and remain upright for at least 2 hours after eating",
+        "Assess for dysphagia and a feeling of early satiety as common symptoms of paraesophageal hernia",
+        "Instruct the patient to avoid increasing intra-abdominal pressure (Valsalva, heavy lifting, constipation)",
+        "Notify the surgeon immediately if the patient develops sudden inability to vomit or pass gas along with severe pain",
+        "Reassure the patient that a rolling hernia has a lower complication risk than a sliding hernia"
+      ],
+      "rationale": "Rolling/paraesophageal hernias have a ==higher strangulation risk== than sliding hernias. Severe, constant pain unrelieved by position change, combined with hemodynamic instability, is an emergency. Symptoms include dysphagia and early satiety. Inability to vomit with severe pain suggests volvulus/strangulation — ==surgical emergency==.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q24",
+      "type": "mcq",
+      "category": "Esophageal Disorders - Interprofessional Collaboration",
+      "difficulty": "medium",
+      "stem": "A patient with severe GERD and dysphagia is admitted for nutritional assessment. The patient reports losing 18 pounds in two months and can only tolerate thin liquids. Which interprofessional team members should the nurse consult FIRST for this patient?",
+      "options": [
+        "Social work for food assistance and physical therapy for activity management",
+        "Speech-language pathologist for dysphagia evaluation and dietitian for nutritional assessment",
+        "Respiratory therapy for breathing exercises and occupational therapy for adaptive eating utensils",
+        "Palliative care for comfort-focused nutrition planning and pharmacy for medication review"
+      ],
+      "rationale": "A patient with dysphagia and significant weight loss (18 lb in 2 months) urgently needs: (1) ==SLP== for formal swallowing evaluation to establish safe texture and consistency, preventing aspiration; and (2) ==registered dietitian== for nutritional assessment, caloric needs, and possible enteral nutrition recommendation.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q25",
+      "type": "sata",
+      "category": "GERD - CAM & Medication Teaching",
+      "difficulty": "medium",
+      "stem": "A patient asks about complementary and alternative medicine (CAM) options for managing GERD alongside their prescribed omeprazole. Which nursing responses about CAM therapies for GERD are APPROPRIATE? SELECT ALL THAT APPLY.",
+      "options": [
+        "Ginger has antiemetic and anti-inflammatory properties and may be a helpful adjunct for some patients.",
+        "DGL (deglycyrrhizinated licorice) lozenges may help soothe the esophageal mucosa when taken before meals.",
+        "St. John's Wort is a safe herbal option that can be combined with your omeprazole to enhance acid suppression.",
+        "Aloe vera juice in small quantities has been used to help reduce esophageal irritation.",
+        "Always inform your doctor and pharmacist about any herbal supplements you take, as some interact with your prescription medications.",
+        "Mindfulness and stress reduction techniques may reduce stress-related gastric acid production.",
+        "Herbal and natural supplements are always safe because they are derived from plants and do not interact with medications.",
+        "CAM therapies should complement, not replace, your prescribed acid-suppression medications and lifestyle changes."
+      ],
+      "rationale": "St. John's Wort is a CYP450 inducer that ==reduces the effectiveness of many medications== including PPIs and is NOT safe to add without provider guidance. CAM supplements can and do interact with medications — the claim they are always safe is dangerous and incorrect.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        7
+      ]
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q26",
+      "type": "mcq",
+      "category": "Gastritis - Prevention",
+      "difficulty": "medium",
+      "stem": "A 45-year-old patient is prescribed a 3-month course of oral prednisone for rheumatoid arthritis. The prescribing provider adds pantoprazole to the regimen. When the patient asks why they are also getting an 'acid pill,' the nurse's BEST response is:",
+      "options": [
+        "Prednisone causes constipation and the pantoprazole prevents that by keeping your digestive tract moving.",
+        "Corticosteroids reduce the protective mucus lining of the stomach and can cause gastric irritation or ulcers — the pantoprazole helps prevent that.",
+        "Pantoprazole helps the prednisone absorb more effectively so your arthritis treatment will work better.",
+        "Steroids cause the stomach to overproduce acid within the first 24 hours of use, so the pantoprazole is just needed for the first week."
+      ],
+      "rationale": "Corticosteroids impair prostaglandin synthesis, ==reducing gastric mucus secretion== and bicarbonate production — the natural mucosal defense mechanisms. This increases risk for gastric irritation, erosive gastritis, and peptic ulceration, especially with chronic use. PPIs are a standard gastroprotective co-prescription.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q27",
+      "type": "sata",
+      "category": "PUD - Complications",
+      "difficulty": "medium",
+      "stem": "A nurse is caring for a patient admitted with peptic ulcer disease. Which findings indicate that the patient has developed a COMPLICATION of PUD requiring IMMEDIATE escalation of care? SELECT ALL THAT APPLY.",
+      "options": [
+        "Sudden onset of severe, diffuse abdominal pain with the patient lying rigid and still",
+        "Hematemesis of 200 mL of bright red blood with blood pressure 88/54 mmHg",
+        "Black, tarry, foul-smelling stool with a hemoglobin of 7.2 g/dL",
+        "Mild epigastric burning that is relieved within 30 minutes of taking an antacid",
+        "Vomiting of undigested food eaten 8 hours earlier with abdominal distension",
+        "New onset epigastric pain 6/10 that worsens within 20 minutes of eating",
+        "Rigid abdomen with absent bowel sounds and free air under the diaphragm on X-ray",
+        "Patient's blood pressure drops from 128/76 to 102/68 when moving from lying to sitting"
+      ],
+      "rationale": "PUD complications requiring immediate action: ==Perforation== (sudden severe pain, rigid abdomen, free air on X-ray — SURGICAL EMERGENCY); ==Active hemorrhage== with hemodynamic instability; ==Melena== with significant anemia; ==Pyloric obstruction== (vomiting of old food, distension); Orthostatic hypotension suggests significant blood loss.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        2,
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q28",
+      "type": "mcq",
+      "category": "Upper GI Bleed - Management",
+      "difficulty": "medium",
+      "stem": "A patient with a history of NSAID use presents with hematemesis, blood pressure 86/52 mmHg, and heart rate 128 bpm. The nurse has established IV access. What is the correct ORDER of priority interventions?",
+      "options": [
+        "Call the gastroenterologist, obtain type and crossmatch, then start IV fluids",
+        "Start high-flow O₂, insert a second large-bore IV, draw type and crossmatch, call rapid response",
+        "Administer IV pantoprazole first since this is likely a PUD bleed, then call gastroenterology",
+        "Insert a nasogastric tube for lavage first to determine if the bleeding is active, then address hemodynamics"
+      ],
+      "rationale": "Hemodynamic instability (BP 86/52, HR 128) with active upper GI bleeding requires ==immediate circulatory support==. Priority order: high-flow O₂, second large-bore IV access, type & crossmatch (prepare for transfusion), rapid response/provider notification. PPI infusion and NG tube follow stabilization of ABCs.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q29",
+      "type": "sata",
+      "category": "Gastric Cancer - Monitoring",
+      "difficulty": "medium",
+      "stem": "A nurse is monitoring a patient admitted with suspected gastric cancer. Which assessment findings are associated with ADVANCED (late-stage) gastric cancer? SELECT ALL THAT APPLY.",
+      "options": [
+        "Left supraclavicular lymph node enlargement (Virchow's node)",
+        "Progressive unintentional weight loss of more than 10% body weight",
+        "Intermittent mild heartburn relieved by antacids taken after meals",
+        "Palpable epigastric mass on abdominal examination",
+        "Iron deficiency anemia not explained by other causes",
+        "Bilateral enlarged ovarian masses in a female patient (Krukenberg tumor)",
+        "Persistent vague epigastric discomfort that does not respond to PPI therapy",
+        "Hematochezia (bright red blood per rectum) as the presenting symptom"
+      ],
+      "rationale": "Late/advanced gastric cancer: ==Virchow's node== (left supraclavicular metastasis), significant weight loss, palpable mass, Krukenberg tumor (ovarian metastasis), iron deficiency anemia from occult bleeding, and persistent epigastric pain unresponsive to PPIs. Early gastric cancer is often asymptomatic. Hematochezia is typically lower GI pathology.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q30",
+      "type": "mcq",
+      "category": "Dumping Syndrome - Teaching",
+      "difficulty": "medium",
+      "stem": "A patient who underwent a Roux-en-Y gastric bypass six weeks ago calls the clinic nurse reporting episodes of flushing, palpitations, diarrhea, and dizziness approximately 20 minutes after eating. Which dietary teaching should the nurse reinforce?",
+      "options": [
+        "Increase your fluid intake during meals to help slow down how quickly food moves through your stomach.",
+        "Avoid simple carbohydrates and refined sugars, eat protein first at each meal, and wait 30-60 minutes after eating before drinking fluids.",
+        "These symptoms indicate your body is rejecting the bypass and you should go to the emergency room immediately.",
+        "Try taking an antacid with each meal — these symptoms are likely from excess acid production related to your surgery."
+      ],
+      "rationale": "These are classic ==early dumping syndrome== symptoms (within 30 minutes): rapid gastric emptying pulls fluid into the bowel causing osmotic shift. Management: ==avoid simple carbs/refined sugars==, eat protein/fat first, and ==separate liquids from meals==. Drinking fluids WITH meals worsens dumping.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q31",
+      "type": "sata",
+      "category": "Hernia - Pre/Post-Op Care",
+      "difficulty": "medium",
+      "stem": "A nurse is developing a preoperative and postoperative care plan for a patient having an elective open inguinal hernia repair. Which elements should be included in the care plan? SELECT ALL THAT APPLY.",
+      "options": [
+        "Preoperatively: teach NPO guidelines and deep breathing/splinting techniques",
+        "Postoperatively: restrict all oral intake for 48 hours to prevent ileus",
+        "Postoperatively: assess for urinary retention, especially in male patients",
+        "Postoperatively: instruct the patient to support the incision when coughing, sneezing, or straining",
+        "Preoperatively: instruct the patient to purchase a stool softener to prevent constipation post-op",
+        "Postoperatively: instruct the patient to resume heavy lifting within one week to strengthen the repair",
+        "Postoperatively: expect and report scrotal edema/bruising in male patients as a serious complication",
+        "Preoperatively: ensure the patient understands to notify the provider of signs of infection (fever, increasing pain, drainage)"
+      ],
+      "rationale": "Inguinal hernia repair care includes teaching NPO, splinting with coughing protects the repair, buying stool softener before surgery prevents constipation-induced strain post-op, and ==urinary retention assessment== is essential. Scrotal edema/bruising is EXPECTED, not a serious complication. Heavy lifting restriction is 4-6 WEEKS, not one week.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        2,
+        3,
+        4,
+        7
+      ]
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q32",
+      "type": "mcq",
+      "category": "IBD - UC vs Crohn's",
+      "difficulty": "medium",
+      "stem": "A 28-year-old patient presents to the gastroenterology clinic with a 4-month history of bloody diarrhea (10-12 stools/day), tenesmus, severe rectal urgency, and crampy abdominal pain. Colonoscopy reveals continuous mucosal inflammation starting at the rectum and extending to the splenic flexure. Which condition does this presentation MOST likely represent?",
+      "options": [
+        "Crohn's disease, because the diarrhea is high-volume and the inflammation is extensive",
+        "Ulcerative colitis, because of the bloody diarrhea, tenesmus, and continuous mucosal inflammation beginning at the rectum",
+        "Infectious colitis, because the onset was within 4 months and bloody diarrhea is typically caused by bacterial infection",
+        "Irritable bowel syndrome, because the patient is young and has crampy abdominal pain with frequent stools"
+      ],
+      "rationale": "This is a classic UC presentation: ==bloody diarrhea with tenesmus==, ==continuous inflammation starting at the rectum== (hallmark of UC), mucosal (not transmural) involvement. Crohn's disease typically causes non-bloody diarrhea, affects any part of the GI tract with skip lesions and transmural inflammation, and does NOT always start at the rectum.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q33",
+      "type": "sata",
+      "category": "IBD - Medication Management",
+      "difficulty": "medium",
+      "stem": "A patient with moderate-to-severe Crohn's disease is starting infliximab (Remicade) therapy. Which pretreatment assessments and patient teachings should the nurse complete? SELECT ALL THAT APPLY.",
+      "options": [
+        "Screen for latent tuberculosis with a tuberculin skin test or QuantiFERON-Gold test",
+        "Instruct the patient that live vaccines (MMR, varicella, live flu) are contraindicated while on infliximab",
+        "Inform the patient that infliximab permanently cures Crohn's disease and surgery will not be needed",
+        "Assess for history of congestive heart failure, demyelinating disease, or prior malignancy as contraindications",
+        "Instruct the patient to report any signs of infection, including fever, chills, or persistent cough, immediately",
+        "Check hepatitis B serologies before initiating therapy as infliximab can reactivate latent HBV",
+        "Inform the patient that infliximab is administered as a daily oral tablet",
+        "Educate about the increased risk of lymphoma and serious infections with biologic therapy"
+      ],
+      "rationale": "Pre-infliximab assessment: ==TB screening== (can reactivate latent TB), ==HBV serology==, contraindications screening. Teaching: ==no live vaccines==, report infections immediately. Infliximab does NOT cure Crohn's — it is biologic maintenance therapy. Infliximab is an IV infusion, not an oral tablet.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        7
+      ]
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q34",
+      "type": "mcq",
+      "category": "Toxic Megacolon",
+      "difficulty": "medium",
+      "stem": "A patient with ulcerative colitis reports that their diarrhea has suddenly STOPPED after days of high-volume bloody diarrhea. The nurse assesses a temperature of 39.4°C, heart rate 118 bpm, blood pressure 92/60 mmHg, and a markedly distended, tender abdomen with absent bowel sounds. What is the nurse's interpretation of these findings?",
+      "options": [
+        "The cessation of diarrhea indicates the patient's UC is improving and the fever is likely from a concurrent respiratory infection",
+        "This presentation is consistent with toxic megacolon — a life-threatening complication requiring immediate emergent intervention",
+        "The patient is likely dehydrated from prior diarrhea, causing the hemodynamic changes and abdominal distension",
+        "Absent bowel sounds indicate the bowel is resting, which is therapeutic for UC and should be encouraged"
+      ],
+      "rationale": "==Sudden CESSATION of diarrhea== in a patient with active UC combined with fever, hemodynamic instability, and a distended silent abdomen is PATHOLOGICAL — this is a classic ==toxic megacolon== presentation. The bowel is so dilated and inflamed that it has stopped moving. This is a surgical emergency.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q35",
+      "type": "sata",
+      "category": "Appendicitis - Assessment & Priority Nursing",
+      "difficulty": "medium",
+      "stem": "A nurse in the emergency department is caring for a 22-year-old patient with suspected appendicitis. Which nursing actions are APPROPRIATE during the assessment and preoperative preparation? SELECT ALL THAT APPLY.",
+      "options": [
+        "Apply a heating pad to the right lower quadrant to reduce muscle guarding and improve patient comfort",
+        "Maintain NPO status and establish IV access for fluids and antibiotics",
+        "Administer IV analgesics as ordered — adequate pain management does not mask the diagnosis on imaging",
+        "Administer a fleet enema to relieve constipation as a possible contributing cause of the right lower quadrant pain",
+        "Assess for Rovsing's sign by palpating the left lower quadrant while monitoring for right lower quadrant pain",
+        "Prepare the patient for a CT scan of the abdomen and pelvis with contrast to confirm diagnosis",
+        "Educate the patient that sudden relief of pain followed by worsening generalized pain may indicate rupture",
+        "Position the patient on their right side with knees drawn up to promote comfort while awaiting imaging"
+      ],
+      "rationale": "Appropriate: NPO and IV access, analgesics (pain control does NOT prevent diagnosis), Rovsing's sign assessment, CT abdomen/pelvis, and patient education about rupture signs. ==NEVER apply heat== to the abdomen with suspected appendicitis — vasodilation promotes rupture. ==NEVER give enemas== — risk of precipitating rupture.",
+      "source": "author-original",
+      "correctIndices": [
+        1,
+        2,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q36",
+      "type": "mcq",
+      "category": "Peritonitis - Emergency Management",
+      "difficulty": "medium",
+      "stem": "A patient arrives in the emergency department following a fall with abdominal trauma. Assessment reveals: board-like rigid abdomen, guarding, absent bowel sounds in all four quadrants, temperature 39.1°C, heart rate 122 bpm, blood pressure 88/56 mmHg, and WBC 22,000/μL. X-ray shows free air under the diaphragm. Which action takes HIGHEST priority?",
+      "options": [
+        "Administer IV acetaminophen to reduce fever and obtain serial abdominal examinations every hour",
+        "Establish large-bore IV access, begin aggressive fluid resuscitation, initiate broad-spectrum antibiotics, and notify the surgical team immediately",
+        "Place the patient in Trendelenburg position to improve venous return and insert a nasogastric tube",
+        "Obtain blood and urine cultures and then wait 48 hours for culture results before initiating antibiotic therapy"
+      ],
+      "rationale": "This patient has ==peritonitis with septic shock== (free air = perforation, systemic sepsis signs). Priority: large-bore IV access and aggressive fluid resuscitation, BROAD-SPECTRUM antibiotics IMMEDIATELY (within 1 hour — do not wait for culture results), and emergent surgical consultation for repair.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q37",
+      "type": "sata",
+      "category": "Diverticular Disease - Teaching",
+      "difficulty": "medium",
+      "stem": "A patient recently recovered from acute diverticulitis treated with antibiotics and bowel rest. Which points should be included in discharge teaching to PREVENT future episodes? SELECT ALL THAT APPLY.",
+      "options": [
+        "Begin increasing dietary fiber gradually to 25-35 grams per day once symptoms have fully resolved",
+        "Drink at least 8-10 glasses of water daily to support fiber's effectiveness and maintain stool consistency",
+        "Avoid a high-fiber diet permanently because fiber tears the weakened diverticula and causes recurrence",
+        "Maintain a healthy body weight through regular exercise as obesity increases diverticulitis risk",
+        "Return to a low-residue diet for at least one year to rest the bowel after an acute episode",
+        "Report symptoms of fever, left lower quadrant pain, or changes in bowel habits to the provider promptly",
+        "Schedule a follow-up colonoscopy 6-8 weeks after the acute episode to rule out colorectal cancer",
+        "Avoid NSAIDs when possible as they may worsen mucosal integrity in diverticular disease"
+      ],
+      "rationale": "Prevention of recurrent diverticulitis: ==HIGH fiber diet== (the opposite of acute treatment), adequate hydration, weight management, and avoiding NSAIDs. Follow-up colonoscopy is recommended 6-8 weeks after resolution to exclude underlying colorectal cancer. Low-fiber diet is ONLY for the ACUTE phase.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        3,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q38",
+      "type": "mcq",
+      "category": "Colorectal Cancer - Screening & Prevention",
+      "difficulty": "medium",
+      "stem": "A 47-year-old African American male patient presents for a routine physical. He has no personal or family history of colorectal cancer, inflammatory bowel disease, or polyps. He has a BMI of 31 and reports eating a diet high in red and processed meats. Which recommendation regarding colorectal cancer screening should the nurse include in patient teaching?",
+      "options": [
+        "CRC screening is not recommended until age 50 for average-risk patients regardless of diet or BMI",
+        "Colorectal cancer screening should begin now at age 47 with colonoscopy, as current guidelines recommend starting at 45 for average-risk adults",
+        "This patient's elevated BMI qualifies him for a higher-risk screening protocol beginning at age 40",
+        "Annual digital rectal examinations are the preferred and sufficient screening tool for colorectal cancer"
+      ],
+      "rationale": "The American Cancer Society and USPSTF guidelines recommend CRC screening beginning at ==age 45 for AVERAGE-risk adults== — not 50. This patient is 47 with multiple risk factors and is overdue for screening. Annual digital rectal exam alone is NOT a sufficient CRC screening strategy.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q39",
+      "type": "sata",
+      "category": "Ostomy - Patient Teaching",
+      "difficulty": "medium",
+      "stem": "A nurse is providing discharge teaching to a patient with a new sigmoid colostomy following bowel resection for colorectal cancer. Which instructions are CORRECT for this patient? SELECT ALL THAT APPLY.",
+      "options": [
+        "Empty the ostomy pouch when it is one-third to one-half full to prevent leakage and skin breakdown",
+        "Measure the stoma at each pouch change for the first 6-8 weeks because the stoma will shrink as edema resolves",
+        "The stoma should appear dark purple or black in color — this indicates healthy tissue oxygenation",
+        "A pink or brick-red stoma is the expected, healthy color for a well-perfused stoma",
+        "Foods such as eggs, fish, onions, and asparagus may increase ostomy output odor",
+        "If the patient returns to swimming or exercising, the colostomy is a permanent contraindication to these activities",
+        "Applesauce, bananas, rice, and toast can be consumed to help thicken loose ostomy output",
+        "Report any dark brown or black discoloration of the stoma to the provider immediately as this may indicate ischemia"
+      ],
+      "rationale": "Ostomy care: empty when 1/3-1/2 full; measure stoma at each change for 6-8 weeks; ==healthy stoma = pink/brick-red==; dark purple/black = ischemia/necrosis — report IMMEDIATELY. Patients with ostomies CAN swim, exercise, and resume normal activities.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        3,
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q40",
+      "type": "mcq",
+      "category": "Bowel Obstruction - Assessment",
+      "difficulty": "medium",
+      "stem": "A nurse is assessing two patients with suspected bowel obstruction. Patient A has high-pitched tinkling bowel sounds with colicky, cramping abdominal pain that comes and goes in waves. Patient B has completely absent bowel sounds with constant dull abdominal discomfort and diffuse distension three days after abdominal surgery. Which interpretation is CORRECT?",
+      "options": [
+        "Both patients have paralytic ileus caused by post-surgical inflammation and should be treated identically",
+        "Patient A most likely has a mechanical obstruction while Patient B most likely has a paralytic ileus",
+        "Patient A has paralytic ileus because tinkling bowel sounds indicate bowel sounds are present, which is reassuring",
+        "Patient B's absent bowel sounds indicate complete mechanical obstruction, while Patient A's tinkling sounds indicate ileus"
+      ],
+      "rationale": "==Mechanical obstruction== early findings: high-pitched tinkling bowel sounds, colicky/cramping intermittent pain. ==Paralytic ileus==: absent bowel sounds, constant dull discomfort, diffuse distension, often in post-op setting. Both need NG tube decompression, NPO, and IV fluids.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q41",
+      "type": "sata",
+      "category": "IBS - Management",
+      "difficulty": "medium",
+      "stem": "A 35-year-old patient has been diagnosed with IBS-D (diarrhea-predominant irritable bowel syndrome) after thorough workup excluded IBD, celiac disease, and colorectal cancer. Which interventions should be included in the management plan? SELECT ALL THAT APPLY.",
+      "options": [
+        "Recommend a trial of a low-FODMAP diet to identify and eliminate fermentable carbohydrate triggers",
+        "Discuss corticosteroid therapy as first-line pharmacological management for IBS-D",
+        "Encourage keeping a food and symptom diary to identify individual dietary triggers",
+        "Refer the patient for cognitive behavioral therapy (CBT) as there is evidence for its effectiveness in IBS",
+        "Recommend antispasmodic medications (dicyclomine, hyoscine) for abdominal cramping",
+        "Initiate broad-spectrum antibiotics immediately as IBS is caused by bacterial overgrowth",
+        "Discuss the gut-brain connection and the role of stress, anxiety, and sleep in symptom management",
+        "Suggest probiotics as an adjunct therapy that may modulate gut flora and reduce symptoms in some patients"
+      ],
+      "rationale": "IBS management is functional and multimodal: ==low-FODMAP diet==, food diary, CBT, antispasmodics for cramping, patient education about brain-gut axis, and probiotics. Corticosteroids are for IBD, not IBS — ==IBS has no inflammatory pathology==. Antibiotics are not routine first-line for IBS-D.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        2,
+        3,
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q42",
+      "type": "mcq",
+      "category": "Cirrhosis - Pathophysiology",
+      "difficulty": "medium",
+      "stem": "A patient with end-stage cirrhosis develops massive bilateral lower extremity edema and a tense, distended abdomen with a fluid wave on percussion. Which pathophysiological mechanism PRIMARILY explains the development of ascites in this patient?",
+      "options": [
+        "Increased lymphatic production of fluid from dilated hepatic lymphatics overflowing into the peritoneal cavity",
+        "Portal hypertension from hepatic scarring combined with hypoalbuminemia decreasing oncotic pressure, allowing fluid to shift from the vasculature into the peritoneal cavity",
+        "Renal tubular dysfunction causing the kidneys to retain excess sodium and water, which redistributes into the peritoneal cavity",
+        "Activation of the renin-angiotensin-aldosterone system as a secondary compensation mechanism that is the primary driver of ascites formation"
+      ],
+      "rationale": "Ascites in cirrhosis involves two primary mechanisms: (1) ==Portal hypertension== increases hydrostatic pressure, forcing fluid into the peritoneal space; and (2) ==Hypoalbuminemia== reduces oncotic pressure, preventing fluid from being drawn back into the vasculature. RAAS activation is a secondary consequence.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q43",
+      "type": "sata",
+      "category": "Hepatic Encephalopathy - Management",
+      "difficulty": "medium",
+      "stem": "A nurse is caring for a patient with hepatic encephalopathy (Grade 2) admitted with worsening confusion, asterixis, and ammonia level of 128 μmol/L. Which nursing interventions and clinical decisions are appropriate? SELECT ALL THAT APPLY.",
+      "options": [
+        "Administer lactulose 30 mL orally or via NGT titrated to produce 2-3 soft stools per day",
+        "Administer lorazepam 1 mg IV for the patient's agitation and confused state",
+        "Identify and treat potential precipitating factors such as GI bleeding, infection, constipation, or electrolyte imbalances",
+        "Restrict all dietary protein completely as protein is the direct cause of ammonia production",
+        "Assess orientation, asterixis, and ability to complete number-connection tests at regular intervals",
+        "Administer rifaximin as ordered to reduce ammonia-producing gut bacteria",
+        "Reorient the patient with each interaction, maintain a calm environment, and ensure safety with fall precautions",
+        "Prepare the patient for immediate emergent liver transplant as HE indicates end-stage failure"
+      ],
+      "rationale": "HE management: ==lactulose== (converts NH3 to NH4+, excreted in stool), identify/treat precipitants, rifaximin, safety, and reorientation. ==Benzodiazepines (lorazepam) are CONTRAINDICATED== in HE — they are hepatically metabolized and can deepen encephalopathy. Complete protein restriction is outdated.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        2,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q44",
+      "type": "mcq",
+      "category": "Esophageal Varices - Emergency",
+      "difficulty": "medium",
+      "stem": "A patient with known cirrhosis suddenly begins vomiting large amounts of bright red blood. The patient's blood pressure is 76/44 mmHg, heart rate is 136 bpm, and SpO₂ is 90% on room air. What is the nurse's FIRST action?",
+      "options": [
+        "Administer IV propranolol to reduce portal pressure and control the variceal hemorrhage",
+        "Assess the airway and apply high-flow oxygen immediately, then call rapid response and establish two large-bore IV access sites",
+        "Position the patient flat with legs elevated to improve cerebral and cardiac perfusion during active hemorrhage",
+        "Insert a nasogastric tube immediately to determine the source and volume of the upper GI bleed"
+      ],
+      "rationale": "Active variceal hemorrhage with hemodynamic collapse and low SpO₂ — the ==FIRST priority is airway assessment and oxygenation==. High-flow O₂, rapid response, and two large-bore IVs are next. Propranolol is for PREVENTION, not acute treatment. Positioning flat increases aspiration risk.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q45",
+      "type": "sata",
+      "category": "Cirrhosis - Lab Interpretation",
+      "difficulty": "medium",
+      "stem": "A nurse is reviewing morning laboratory results for a patient with Child-Pugh Class C cirrhosis. Which results are consistent with the expected laboratory findings of late-stage cirrhosis? SELECT ALL THAT APPLY.",
+      "options": [
+        "Platelet count 58,000/μL",
+        "Serum albumin 2.1 g/dL",
+        "INR 2.8",
+        "Hemoglobin 16.8 g/dL",
+        "Serum ammonia 142 μmol/L",
+        "Total bilirubin 6.4 mg/dL",
+        "AST 246 U/L and ALT 180 U/L",
+        "Serum creatinine 0.6 mg/dL"
+      ],
+      "rationale": "Expected in cirrhosis: ==thrombocytopenia== (splenomegaly), ==hypoalbuminemia==, ==elevated INR== (liver cannot synthesize clotting factors), elevated ammonia, elevated bilirubin, elevated AST/ALT. Normal or elevated hemoglobin would be unexpected — cirrhosis typically causes anemia.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q46",
+      "type": "mcq",
+      "category": "Paracentesis - Nursing Role",
+      "difficulty": "medium",
+      "stem": "A nurse is assisting with a therapeutic paracentesis to remove 5 liters of ascitic fluid from a patient with refractory ascites secondary to cirrhosis. Which nursing action is MOST important in the immediate post-procedure period?",
+      "options": [
+        "Position the patient supine for 4 hours and restrict all oral intake to prevent electrolyte imbalance",
+        "Monitor the patient closely for hypotension, administer albumin infusion as ordered, and check urine output",
+        "Apply a firm abdominal binder for 24 hours to prevent fluid re-accumulation in the peritoneal space",
+        "Administer a bolus of IV normal saline to replenish the intravascular volume lost during the procedure"
+      ],
+      "rationale": "After large-volume paracentesis (>5 L), rapid intravascular fluid shifts can cause circulatory dysfunction and hypotension. ==Albumin infusion (6-8 g per liter removed)== is the standard of care to maintain oncotic pressure and prevent hepatorenal syndrome. Normal saline bolus alone is not recommended.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q47",
+      "type": "sata",
+      "category": "Hepatitis - Prevention Teaching",
+      "difficulty": "medium",
+      "stem": "A public health nurse is developing prevention education for a community group about hepatitis. Which statements about hepatitis prevention are CORRECT? SELECT ALL THAT APPLY.",
+      "options": [
+        "Hepatitis A can be prevented through vaccination and is transmitted through contaminated food and water",
+        "Hepatitis B vaccination is a three-dose series that provides protection against both HBV and HCV",
+        "Hepatitis C currently has no available vaccine — the best prevention is avoiding blood-to-blood exposure",
+        "Hepatitis E is transmitted fecally and is a particular risk during pregnancy due to high mortality",
+        "Post-exposure prophylaxis for hepatitis B includes both the HBV vaccine and hepatitis B immune globulin (HBIG) within 24 hours",
+        "Hepatitis B can be sexually transmitted and appropriate barrier contraception can reduce transmission risk",
+        "Chronic hepatitis C is now curable with direct-acting antiviral therapy achieving >95% sustained virologic response",
+        "All three hepatitis vaccines (A, B, and C) are available and recommended for all healthcare workers"
+      ],
+      "rationale": "Correct: HAV = fecal-oral, preventable by vaccine; ==no HCV vaccine exists== — blood-borne; HEV = fecal-oral with high mortality in pregnancy; HBV post-exposure = vaccine + HBIG within 24 hours; HBV is sexually transmitted; HCV is now curable with DAAs. The HBV vaccine does NOT protect against HCV.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q48",
+      "type": "mcq",
+      "category": "Cirrhosis - Collaborative Care",
+      "difficulty": "medium",
+      "stem": "A patient with late-stage cirrhosis has a MELD score of 32, Child-Pugh Class C, with refractory ascites, grade 3 hepatic encephalopathy, and recent variceal bleeding. The patient's family asks the nurse who the different team members are and what they do for the patient. Which response BEST represents the interprofessional care team for this patient?",
+      "options": [
+        "The hepatologist manages all aspects of care and the nursing staff assists with comfort and monitoring.",
+        "Hepatology manages the liver disease and medications; nursing coordinates care, monitors, and educates; the dietitian optimizes nutrition with protein and sodium restrictions; pharmacy avoids hepatotoxic drugs; social work addresses support systems; and palliative care manages comfort and goals of care.",
+        "Since the liver disease is end-stage, only palliative care and nursing are needed at this point — the specialists have done what they can.",
+        "The patient would only benefit from an immediate liver transplant evaluation — no other team members can improve outcomes for a MELD score of 32."
+      ],
+      "rationale": "Late-stage cirrhosis requires ==true interprofessional collaboration==: hepatology, nursing, dietitian (protein/sodium restriction balance), pharmacy (avoid hepatotoxins), social work, and palliative care (symptom management, goals of care conversations).",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q49",
+      "type": "sata",
+      "category": "Cholecystitis - Assessment & Management",
+      "difficulty": "medium",
+      "stem": "A patient presents to the ED with 8 hours of constant right upper quadrant pain radiating to the right shoulder blade, fever of 38.8°C, nausea, and a positive Murphy's sign. Ultrasound confirms acute cholecystitis. Which nursing actions are APPROPRIATE? SELECT ALL THAT APPLY.",
+      "options": [
+        "Maintain the patient NPO in preparation for possible surgical intervention",
+        "Encourage a high-fat clear liquid diet to stimulate gallbladder emptying and relieve obstruction",
+        "Administer IV antibiotics as ordered covering gram-negative and anaerobic organisms",
+        "Administer analgesics as ordered for pain management and assess effectiveness",
+        "Assess for new onset jaundice or darkening of urine which may indicate common bile duct involvement",
+        "Reassure the patient that the positive Murphy's sign is a normal variation and not indicative of a serious condition",
+        "Monitor WBC trends, vital signs, and assess for worsening peritoneal signs indicating perforation",
+        "Instruct the patient to ambulate in the hallway every 2 hours to promote gallbladder drainage"
+      ],
+      "rationale": "Acute cholecystitis management: NPO for surgery prep, IV antibiotics, analgesics, monitoring for CBD involvement (jaundice = choledocholithiasis), monitoring for deterioration. ==High-fat diet is CONTRAINDICATED== — stimulates gallbladder contraction worsening obstruction and pain. Murphy's sign positive indicates cholecystitis.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        2,
+        3,
+        4,
+        6
+      ]
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q50",
+      "type": "mcq",
+      "category": "Post-Cholecystectomy Care",
+      "difficulty": "medium",
+      "stem": "A patient who underwent laparoscopic cholecystectomy 4 hours ago calls the nurse complaining of severe right shoulder pain rated 8/10. The patient's vital signs are stable, incision sites appear intact with minimal drainage, and there are no signs of abdominal rigidity. The nurse's BEST response to this patient's shoulder pain is:",
+      "options": [
+        "Notify the surgeon immediately as right shoulder pain after laparoscopic cholecystectomy indicates internal bleeding at the surgical site",
+        "Explain that the shoulder pain is referred pain from carbon dioxide gas remaining under the diaphragm irritating the phrenic nerve, and encourage the patient to ambulate",
+        "Administer an intramuscular morphine injection since the patient rates the pain at 8/10 and it is likely related to the surgery itself",
+        "Obtain a STAT right shoulder X-ray to rule out air embolism as a complication of the laparoscopic procedure"
+      ],
+      "rationale": "Right shoulder pain after laparoscopic surgery is a classic, ==EXPECTED finding== caused by residual CO₂ gas under the diaphragm irritating the phrenic nerve. Treatment: ==ambulation== (gravity helps gas redistribute and reabsorb), positioning, time. This is NOT a surgical complication.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q51",
+      "type": "sata",
+      "category": "Obstructive Jaundice - Assessment",
+      "difficulty": "medium",
+      "stem": "A patient with obstructive jaundice secondary to choledocholithiasis (common bile duct stone) is admitted for pre-ERCP care. Which assessment findings are consistent with obstructive jaundice and which nursing interventions are appropriate? SELECT ALL THAT APPLY.",
+      "options": [
+        "Yellow/amber discoloration of the skin and sclera",
+        "Clay-colored or pale beige stools indicating absence of bile in the GI tract",
+        "Dark brown or cola-colored urine from bilirubin excretion by the kidneys",
+        "Petechiae and easy bruising from fat-soluble vitamin K deficiency affecting clotting",
+        "Bright red rectal bleeding as a primary symptom of obstructive jaundice",
+        "Administering oral vitamin K supplementation to address fat-soluble vitamin absorption impairment",
+        "Teaching the patient that pruritus (itching) is caused by bile salt accumulation in the skin",
+        "Monitoring PT/INR as a priority assessment given impaired vitamin K absorption"
+      ],
+      "rationale": "Obstructive jaundice findings: yellow sclera/skin, ==clay stools== (no bile to color stool), ==dark urine== (bilirubin excreted renally), ==vitamin K deficiency== (bile needed for fat-soluble vitamins) causing coagulopathy, and pruritus. Bright red rectal bleeding is NOT a manifestation of obstructive jaundice.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q52",
+      "type": "mcq",
+      "category": "Acute Pancreatitis - Etiology",
+      "difficulty": "medium",
+      "stem": "A 52-year-old patient is admitted with severe epigastric pain radiating to the back, nausea, vomiting, and a lipase of 1,840 U/L (normal <160 U/L). The patient reports drinking one to two bottles of wine daily for 15 years. Recent triglyceride level was 1,240 mg/dL. Which is the MOST likely etiology of this patient's acute pancreatitis?",
+      "options": [
+        "Gallstone pancreatitis is the most likely cause since it is the most common overall cause",
+        "Both ethanol use and hypertriglyceridemia are significant contributing factors, with alcohol likely the primary driver given the chronic heavy use history",
+        "ERCP-induced pancreatitis, as procedure-related pancreatitis occurs frequently in patients with elevated triglycerides",
+        "Autoimmune pancreatitis, since alcohol typically causes chronic but not acute pancreatitis"
+      ],
+      "rationale": "This patient has two major pancreatitis risk factors: 15 years of heavy daily alcohol use AND hypertriglyceridemia >1,000 mg/dL. Both are significant contributors. Gallstones are the #1 OVERALL cause of pancreatitis, but must be identified by imaging. Alcohol DOES cause acute pancreatitis as well as chronic.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q53",
+      "type": "sata",
+      "category": "Acute Pancreatitis - Nursing Management",
+      "difficulty": "medium",
+      "stem": "A nurse is caring for a patient with severe acute pancreatitis admitted to the step-down unit. Which nursing interventions are APPROPRIATE for this patient? SELECT ALL THAT APPLY.",
+      "options": [
+        "Administer aggressive IV fluid resuscitation with Lactated Ringer's solution, targeting urine output >0.5 mL/kg/hr",
+        "Maintain strict NPO status with no nutrition support for the first 30 days until the pancreas is fully rested",
+        "Monitor serum calcium and magnesium levels as saponification can cause hypocalcemia in severe pancreatitis",
+        "Administer morphine IV for pain management as it is the drug of choice in pancreatitis",
+        "Monitor for complications including ARDS (frequent respiratory assessment, SpO₂ monitoring)",
+        "If the patient cannot tolerate oral intake beyond 5-7 days, initiate enteral nutrition via nasojejunal tube",
+        "Educate the patient that complete and permanent alcohol cessation is essential to prevent recurrence",
+        "Monitor blood glucose levels frequently as islet cell disruption can cause hyperglycemia"
+      ],
+      "rationale": "Pancreatitis management: aggressive LR hydration, monitor Ca/Mg (fat saponification depletes these), watch for ARDS, enteral nutrition via NJ tube if NPO >5-7 days, alcohol cessation teaching, glucose monitoring. Morphine is typically avoided (sphincter of Oddi spasm). Prolonged NPO >7 days without nutrition is harmful.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q54",
+      "type": "mcq",
+      "category": "Chronic Pancreatitis - Patient Teaching",
+      "difficulty": "medium",
+      "stem": "A patient with chronic pancreatitis secondary to alcohol use is being discharged with a prescription for pancrelipase (Creon). Which statement by the patient indicates CORRECT understanding of the medication?",
+      "options": [
+        "I will take my Creon once a day in the morning on an empty stomach, like my other medications.",
+        "I should take my Creon capsules with every meal and snack to help digest the food I eat.",
+        "I will only take Creon when I have severe abdominal pain to reduce the workload on my pancreas.",
+        "I should open the capsule and mix the powder in hot coffee or tea to help it absorb faster."
+      ],
+      "rationale": "Pancreatic enzyme replacement therapy (PERT) must be taken ==WITH every meal and snack==. The enzymes must be present in the duodenum at the same time as food to effectively digest fats, proteins, and carbohydrates. Crushing or exposing to heat destroys the enteric coating.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q55",
+      "type": "sata",
+      "category": "Pancreatitis - Acute vs. Chronic Comparison",
+      "difficulty": "medium",
+      "stem": "A nursing student asks a preceptor to explain the differences between acute and chronic pancreatitis. Which statements correctly contrast these two conditions? SELECT ALL THAT APPLY.",
+      "options": [
+        "Acute pancreatitis is potentially reversible; chronic pancreatitis causes irreversible pancreatic damage",
+        "Both acute and chronic pancreatitis are always caused by alcohol use",
+        "Grey-Turner's sign (flank bruising) and Cullen's sign (periumbilical bruising) are associated with hemorrhagic acute pancreatitis",
+        "Chronic pancreatitis may lead to exocrine insufficiency (steatorrhea) and endocrine insufficiency (diabetes mellitus)",
+        "Lipase is more specific than amylase for diagnosing acute pancreatitis",
+        "Steatorrhea in chronic pancreatitis is best managed by eliminating all dietary fat permanently",
+        "Serum amylase is always markedly elevated in chronic pancreatitis",
+        "Acute pancreatitis management prioritizes fluid resuscitation while chronic pancreatitis management focuses on enzyme replacement and pain control"
+      ],
+      "rationale": "Correct contrasts: acute is potentially reversible, chronic is irreversible; hemorrhagic signs are specific to acute; chronic leads to exocrine/endocrine insufficiency; lipase is more specific for acute. Gallstones are the #1 overall cause of ACUTE pancreatitis. Steatorrhea is managed with PERT + LOW-fat diet, not complete elimination. Serum amylase is often NORMAL in chronic pancreatitis.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        2,
+        3,
+        4,
+        7
+      ]
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q56",
+      "type": "mcq",
+      "category": "Pancreatic Cancer - Assessment",
+      "difficulty": "medium",
+      "stem": "A 67-year-old patient presents with progressive fatigue, 22-pound weight loss over 3 months, new-onset diabetes mellitus, painless jaundice, and a palpable non-tender gallbladder on abdominal examination. Which condition does this clinical presentation MOST suggest?",
+      "options": [
+        "Choledocholithiasis with acute cholangitis, as the combination of jaundice and palpable gallbladder is classic",
+        "Pancreatic head adenocarcinoma, as painless jaundice with Courvoisier's sign and new-onset diabetes in an older adult is the classic presentation",
+        "Hepatocellular carcinoma, because the weight loss and jaundice pattern is most consistent with liver-origin cancer",
+        "Primary biliary cholangitis, which typically presents with painless jaundice and weight loss in this age group"
+      ],
+      "rationale": "This is a textbook presentation of ==pancreatic head adenocarcinoma==: painless jaundice (mass obstructs CBD), Courvoisier's sign (palpable non-tender gallbladder), new-onset diabetes, and significant weight loss. Choledocholithiasis causes painful jaundice (biliary colic).",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q57",
+      "type": "sata",
+      "category": "Post-Whipple Care",
+      "difficulty": "medium",
+      "stem": "A nurse is caring for a patient on postoperative day 3 following a pancreaticoduodenectomy (Whipple procedure). Which findings should be reported to the surgeon IMMEDIATELY? SELECT ALL THAT APPLY.",
+      "options": [
+        "Resting heart rate increasing from 84 to 118 bpm over 2 hours with new low-grade fever",
+        "Blood glucose of 186 mg/dL requiring insulin correction",
+        "Bilious yellow-green drainage from the abdominal drain increasing to 350 mL in the last 4 hours",
+        "Serum lipase rising to 5× the upper limit of normal on postoperative day 3",
+        "Presence of bowel sounds in all four quadrants on postoperative day 3",
+        "Nausea and inability to tolerate sips of clear liquids with gastric residual >300 mL",
+        "Mild sore throat reported by patient who was intubated during surgery",
+        "WBC 22,000/μL with temperature 39.1°C and abdominal rigidity"
+      ],
+      "rationale": "Whipple complications requiring immediate reporting: progressive tachycardia with fever (==anastomotic leak==), increasing bilious drain output (==bile leak==), post-op day 3 lipase elevation (==post-pancreatectomy fistula==), inability to tolerate oral intake with high gastric residual (==delayed gastric emptying==), and WBC/fever/rigidity (==sepsis/peritonitis==). Mild hyperglycemia is expected.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        2,
+        3,
+        5,
+        7
+      ]
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q58",
+      "type": "mcq",
+      "category": "Malnutrition - Risk Assessment",
+      "difficulty": "medium",
+      "stem": "A nurse is reviewing charts on a medical-surgical unit and identifying patients at high risk for malnutrition who should be referred to the registered dietitian. Which patient should receive the HIGHEST priority referral?",
+      "options": [
+        "A 35-year-old with a BMI of 24 who reports eating three meals per day but has mild anorexia since admission",
+        "A 72-year-old with pancreatic cancer who has lost 14% of body weight in 6 weeks, albumin of 2.4 g/dL, and reports eating less than 25% of meals for 8 days",
+        "A 55-year-old post-appendectomy patient who is tolerating a full liquid diet on postoperative day 2",
+        "A 45-year-old with stable GERD who is on a soft mechanical diet and meeting 70% of nutritional goals"
+      ],
+      "rationale": "The 72-year-old has multiple severe malnutrition risk factors: ==>10% weight loss in 6 weeks==, markedly low albumin (==2.4 g/dL==), and minimal intake for more than 7 days. The MUST or SGA tool would score this patient as 'high risk' requiring urgent RD referral.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q59",
+      "type": "sata",
+      "category": "Refeeding Syndrome - Prevention",
+      "difficulty": "medium",
+      "stem": "A patient with anorexia nervosa and a BMI of 14 is admitted for medical stabilization. The team is planning to initiate nutritional support. Which interventions are ESSENTIAL to prevent refeeding syndrome? SELECT ALL THAT APPLY.",
+      "options": [
+        "Administer thiamine (vitamin B1) supplementation BEFORE starting carbohydrate-containing fluids or nutrition",
+        "Begin nutritional support at 30-40 kcal/kg/day and advance aggressively to reach goal calories within 24 hours",
+        "Correct hypophosphatemia, hypokalemia, and hypomagnesemia before and during nutritional repletion",
+        "Monitor serum phosphorus, potassium, and magnesium every 6-12 hours during the initial refeeding period",
+        "Start carbohydrate infusion at 3 g/kg/day and advance rapidly to maximize nitrogen balance",
+        "Begin calories conservatively at 10-20 kcal/kg/day and advance slowly over 5-7 days",
+        "Monitor cardiac rhythm as severe hypophosphatemia can cause life-threatening arrhythmias",
+        "Restrict all oral intake and start TPN immediately as enteral nutrition causes rapid refeeding syndrome"
+      ],
+      "rationale": "Refeeding syndrome prevention: ==thiamine BEFORE carbohydrates==, correct electrolytes first (phosphorus most critical), monitor electrolytes q6-12h, ==start calories SLOWLY== (10-20 kcal/kg/day), advance slowly over 5-7 days, monitor cardiac for arrhythmias. Starting at 30-40 kcal/kg/day and advancing rapidly CAUSES refeeding syndrome.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        2,
+        3,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q60",
+      "type": "mcq",
+      "category": "Tube Feeding - Safety",
+      "difficulty": "medium",
+      "stem": "A nurse is preparing to administer an enteral tube feeding via nasogastric tube. Before initiating the feeding, which intervention is the MOST reliable method to confirm correct tube placement?",
+      "options": [
+        "Inject 30 mL of air and auscultate the epigastrium for a bubbling or gurgling sound",
+        "Obtain an X-ray of the abdomen and chest to confirm the tube tip position, especially for a newly placed tube",
+        "Aspirate gastric contents and check the color — green fluid indicates the tube is in the correct position",
+        "Ask the patient to swallow a sip of water and observe for coughing to rule out tracheal placement"
+      ],
+      "rationale": "==X-ray== (abdominal/chest radiograph) is the GOLD STANDARD for verifying nasogastric/nasojejunal tube placement. Auscultation of air bolus is unreliable and no longer considered safe.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q61",
+      "type": "sata",
+      "category": "TPN - Nursing Priorities",
+      "difficulty": "medium",
+      "stem": "A patient with Crohn's disease and short bowel syndrome is receiving total parenteral nutrition (TPN). Which nursing interventions are ESSENTIAL for safe TPN administration? SELECT ALL THAT APPLY.",
+      "options": [
+        "Administer TPN via a dedicated central venous catheter line — no other medications through the TPN port",
+        "Monitor blood glucose levels every 4-6 hours initially and maintain within the ordered target range",
+        "If the TPN bag runs out and a new bag is not immediately available, hang a bag of D10W to prevent hypoglycemia",
+        "Change TPN tubing every 48-72 hours per general IV tubing protocol",
+        "Assess for signs of catheter-associated infection (fever, site redness, chills) at least once per shift",
+        "If the nurse needs to stop TPN for a procedure, abruptly clamp the line to prevent air entry",
+        "Document intake and output, daily weight, and weekly metabolic panels to monitor TPN response",
+        "Inspect the TPN bag for clarity and check the pharmacy label for correct contents before hanging"
+      ],
+      "rationale": "TPN safety essentials: ==dedicated line==, ==glucose monitoring==, ==D10W bridge== if TPN unavailable, infection monitoring, documentation, and inspection before hanging. TPN tubing is changed ==every 24 HOURS== (not 48-72 hours) per CDC guidelines. Never abruptly clamp TPN as this causes hypoglycemia.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        2,
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q62",
+      "type": "mcq",
+      "category": "Bariatric Surgery - Postoperative",
+      "difficulty": "medium",
+      "stem": "A patient who underwent Roux-en-Y gastric bypass surgery 18 hours ago develops a resting heart rate of 128 bpm, slight fever of 38.2°C, and reports worsening left upper quadrant abdominal pain. The abdominal dressing is dry and intact. What is the nurse's PRIORITY interpretation of these findings?",
+      "options": [
+        "These findings are expected post-bariatric surgery — tachycardia is common from pain and the fever indicates normal post-surgical inflammation",
+        "The tachycardia is the MOST sensitive early sign of anastomotic leak, and these findings together require immediate surgical team notification",
+        "The dry dressing confirms there is no significant bleeding, and the tachycardia is likely from the patient's anxiety about the surgery",
+        "The findings suggest pulmonary embolism from prolonged operative time — obtain a STAT CT pulmonary angiogram"
+      ],
+      "rationale": "In bariatric surgery, ==tachycardia is the FIRST and MOST SENSITIVE sign of anastomotic leak== — it precedes fever, pain changes, and visible signs. The surgical team must be notified immediately. Leaks are internal, so a dry dressing means nothing.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q63",
+      "type": "sata",
+      "category": "Nutrition - Psychosocial & Social Determinants",
+      "difficulty": "medium",
+      "stem": "A nurse is conducting a nutrition-focused assessment for a 78-year-old patient living alone who has lost 20 pounds in 3 months and reports barely eating. Which assessments should the nurse include to identify psychosocial and social determinants contributing to this patient's malnutrition? SELECT ALL THAT APPLY.",
+      "options": [
+        "Screening for depression using a validated tool (e.g., PHQ-2) as depression is a major contributor to poor intake",
+        "Assessing whether the patient has the financial resources to purchase adequate food (food security screening)",
+        "Determining whether the patient is physically able to prepare meals independently or needs assistance",
+        "Ordering a full-body bone scan to determine the exact cause of weight loss",
+        "Asking about cultural and religious food preferences that may affect dietary intake",
+        "Assessing the patient's social support network and whether they eat meals alone",
+        "Evaluating medication burden, as polypharmacy can cause anorexia, taste changes, or GI side effects",
+        "Referring to social work for assessment of eligibility for Meals on Wheels and community resources"
+      ],
+      "rationale": "Comprehensive psychosocial/social determinants nutrition assessment includes: ==depression screening==, ==food security==, functional ability to cook/shop, cultural preferences, social isolation, medication side effects, and social work referral. A bone scan does not identify causes of weight loss.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q64",
+      "type": "mcq",
+      "category": "Malnutrition - Manifestations",
+      "difficulty": "medium",
+      "stem": "A nurse is assessing a patient admitted with suspected protein-calorie malnutrition. Which physical finding is MOST consistent with severe protein deficiency?",
+      "options": [
+        "Increased body weight from muscle hypertrophy due to catabolism of stored fat for energy",
+        "Pitting edema of the lower extremities and dependent areas secondary to hypoalbuminemia",
+        "Petechiae and ecchymoses from vitamin C deficiency impacting collagen synthesis and capillary fragility",
+        "Peripheral neuropathy and glossitis specifically from thiamine and B12 deficiency in isolation"
+      ],
+      "rationale": "Protein deficiency leads to ==hypoalbuminemia==, which reduces oncotic pressure, allowing fluid to leak from the vasculature into interstitial spaces, causing ==pitting edema==.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q65",
+      "type": "sata",
+      "category": "Nutrition Care Coordination - Transition",
+      "difficulty": "medium",
+      "stem": "A patient with cirrhosis and protein-calorie malnutrition is being discharged on home enteral nutrition via PEG tube. Which elements should be included in the discharge and transition planning? SELECT ALL THAT APPLY.",
+      "options": [
+        "Arrange home health nursing to provide tube feeding training reinforcement and monitoring in the home",
+        "Confirm the patient has a home caregiver or family member trained in tube feeding administration",
+        "Instruct the patient that tube feeding can be discontinued without provider guidance once they begin eating normally",
+        "Schedule follow-up lab work (electrolytes, albumin, prealbumin) within 1-2 weeks of discharge",
+        "Provide written instructions in plain language about feeding schedule, formula type, and troubleshooting",
+        "Connect the patient with community resources such as Meals on Wheels for additional nutrition support if applicable",
+        "Contact the registered dietitian for a home tube feeding prescription with clear caloric and rate goals",
+        "Educate the patient and family on signs of tube feeding complications to report (aspiration symptoms, tube clogging, site infection)"
+      ],
+      "rationale": "Comprehensive transition management for home tube feeding includes: home health nursing, trained caregiver, follow-up labs, written plain-language instructions, community resources, RD involvement, and complication education. Patients should ==NEVER stop tube feeding without provider guidance==.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q66",
+      "type": "mcq",
+      "category": "GERD - Anatomy/Physiology Application",
+      "difficulty": "medium",
+      "stem": "A nurse is explaining GERD pathophysiology to a patient. Which anatomical structure, when dysfunctional, is the PRIMARY cause of gastroesophageal reflux disease?",
+      "options": [
+        "The pyloric sphincter, which controls the rate of gastric emptying into the duodenum",
+        "The lower esophageal sphincter (LES), which normally prevents gastric contents from flowing retrograde into the esophagus",
+        "The upper esophageal sphincter (UES), which prevents regurgitation of esophageal contents into the pharynx",
+        "The ileocecal valve, which prevents colonic bacteria from entering the terminal ileum"
+      ],
+      "rationale": "The ==LES== is the tonically contracted ring of smooth muscle at the gastroesophageal junction that serves as the primary barrier preventing acid reflux. LES dysfunction allows gastric acid and contents to escape upward into the esophagus.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q67",
+      "type": "sata",
+      "category": "Cirrhosis - Priority Patient Problems",
+      "difficulty": "medium",
+      "stem": "A nurse is analyzing assessment data for a patient with late-stage cirrhosis to determine priority nursing diagnoses and problems. Which findings would be used to identify the MOST urgent priority problems? SELECT ALL THAT APPLY.",
+      "options": [
+        "Hematemesis with INR 3.4 and platelet count 42,000/μL",
+        "Asterixis present with ammonia level 168 μmol/L and slurred speech",
+        "Mild bilateral ankle edema managed with sodium restriction",
+        "Abdominal girth increased by 4 cm from yesterday with tense distension and dyspnea at rest",
+        "Total bilirubin 2.8 mg/dL with mild scleral icterus",
+        "SpO₂ 88% on room air with respiratory rate 30 breaths/min from ascites-induced diaphragm elevation",
+        "Sleep pattern reversal with mild confusion (Grade 1 HE)",
+        "Scratch marks on skin from pruritus affecting quality of sleep"
+      ],
+      "rationale": "Priority problems (life-threatening): active bleeding with coagulopathy = ==hemorrhage risk==; asterixis with high ammonia = ==progressing encephalopathy==; rapidly increasing ascites with dyspnea = ==respiratory compromise==; SpO₂ 88% with RR 30 = ==respiratory failure==. Mild edema and pruritus are lower priority.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q68",
+      "type": "mcq",
+      "category": "Perioperative - Head-to-Toe Assessment Application",
+      "difficulty": "medium",
+      "stem": "A nurse is performing a head-to-toe assessment on a patient 24 hours after open bowel resection. Applying knowledge of anatomy and physiology, which assessment finding is the MOST concerning and requires immediate action?",
+      "options": [
+        "Absent bowel sounds in all four quadrants with no flatus since surgery",
+        "Wound edges approximated with mild serosanguineous drainage on the dressing",
+        "The patient's right calf is 3 cm larger in circumference than the left calf, with warmth, erythema, and tenderness on palpation",
+        "Low-grade temperature of 37.6°C on postoperative day 1 with mild discomfort on deep inspiration"
+      ],
+      "rationale": "Unilateral calf swelling, warmth, erythema, and tenderness are ==classic DVT signs== requiring immediate provider notification. DVT can progress to life-threatening PE. Absent bowel sounds, mild serosanguineous drainage, and low-grade fever are expected post-op findings.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q69",
+      "type": "sata",
+      "category": "Lower GI - Diagnostics",
+      "difficulty": "medium",
+      "stem": "A nurse is educating a patient about a scheduled colonoscopy for colorectal cancer screening. Which information should the nurse include in the teaching? SELECT ALL THAT APPLY.",
+      "options": [
+        "Effective bowel preparation is essential — incomplete bowel prep is the most common reason for missed polyps or rescheduled procedures",
+        "The patient will be given moderate sedation (conscious sedation) and will need a driver to take them home after the procedure",
+        "After the colonoscopy, the patient may notice abdominal cramping and gas due to air instilled during the procedure",
+        "If a polyp is discovered during colonoscopy, a second procedure will always be required to remove it",
+        "Rare but serious post-procedure complications to report include severe abdominal pain, rectal bleeding beyond normal spotting, and fever",
+        "The patient should resume a normal diet immediately after recovery since there are no dietary restrictions post-colonoscopy",
+        "If no polyps are found in an average-risk patient, the next screening colonoscopy is typically recommended in 10 years",
+        "Blood thinners should be managed per provider guidance before the procedure to reduce bleeding risk if polypectomy is performed"
+      ],
+      "rationale": "Colonoscopy teaching: bowel prep is critical; sedation requires a driver; post-procedure gas is expected; report signs of perforation; average-risk interval is 10 years; manage anticoagulants. Polyps ==CAN== often be removed DURING the same colonoscopy.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        2,
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q70",
+      "type": "mcq",
+      "category": "Celiac Disease - Management",
+      "difficulty": "medium",
+      "stem": "A patient newly diagnosed with celiac disease asks the nurse, 'How do I know which foods have gluten in them? I thought gluten was just in bread.' What is the MOST comprehensive nursing response?",
+      "options": [
+        "Gluten is only found in wheat, barley, and rye — if you avoid obvious sources like bread, pasta, and beer, you will be fine.",
+        "Gluten is found in wheat, barley, and rye and can be hidden in many unexpected foods and products such as soy sauce, salad dressings, soups, medications, lip products, and oats unless labeled gluten-free — reading all labels carefully is essential.",
+        "A low-gluten diet is acceptable for celiac disease management — you do not need to eliminate it completely, just reduce consumption to a few times per week.",
+        "Your gastroenterologist will provide a specific list of safe brands — you do not need to read ingredient labels since certified products are already screened."
+      ],
+      "rationale": "Celiac disease management requires ==STRICT LIFELONG GLUTEN-FREE DIET==. Even trace amounts of gluten cause intestinal mucosal damage. Gluten is hidden in countless products: soy sauce, medications, lip balm, and oats. 'Low gluten' is NOT acceptable.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q71",
+      "type": "sata",
+      "category": "IBD - Psychosocial Support",
+      "difficulty": "medium",
+      "stem": "A 24-year-old patient with newly diagnosed Crohn's disease expresses feeling 'overwhelmed and embarrassed about the constant bathroom trips.' They ask the nurse, 'Is this going to be my life forever?' Which nursing responses and interventions are therapeutic and appropriate? SELECT ALL THAT APPLY.",
+      "options": [
+        "Validate the patient's feelings: 'It makes complete sense that you're feeling overwhelmed — this is a significant diagnosis and your feelings are valid.'",
+        "Provide honest, evidence-based information: 'Crohn's is a chronic condition, but many people achieve long periods of remission with proper treatment and lifestyle management.'",
+        "Reassure the patient by saying 'Don't worry — you will be completely cured once the right medication is found.'",
+        "Refer the patient to a Crohn's and Colitis Foundation support group for peer connection and shared experience",
+        "Discuss coping strategies including dietary management, stress reduction techniques, and activity planning",
+        "Screen for depression and anxiety, which occur at higher rates in patients with IBD than the general population",
+        "Ensure privacy during bowel care and assessments to protect dignity and reduce embarrassment",
+        "Educate the family about IBD and involve them in the care plan with the patient's permission"
+      ],
+      "rationale": "Therapeutic responses: validate feelings, provide honest info, peer support, coping strategies, depression screening, dignity preservation, and family care. Telling the patient they will be 'completely cured' is ==false== — Crohn's is a chronic, incurable condition managed for remission.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q72",
+      "type": "mcq",
+      "category": "PUD - Nutritional Impact",
+      "difficulty": "medium",
+      "stem": "A nurse is evaluating the nutritional status of a patient who has had chronic gastric ulcer disease for two years. The patient reports eating only small amounts due to fear that food will worsen pain, has lost 18 pounds, and labs show hemoglobin 9.2 g/dL, serum iron low, and vitamin B12 in the low-normal range. Which explanation BEST accounts for this patient's nutritional complications?",
+      "options": [
+        "Chronic gastric ulcers cause malabsorption by damaging the small intestinal brush border where most nutrients are absorbed",
+        "Chronic gastric ulcer disease causes pain with eating, leading to food avoidance, inadequate intake, chronic occult GI bleeding causing iron deficiency anemia, and potential B12 impairment if fundal acid production is reduced",
+        "The patient's weight loss is entirely psychosomatic — gastric ulcers do not directly affect nutritional intake or absorption",
+        "This degree of weight loss indicates the gastric ulcer has progressed to gastric cancer — immediate oncology referral is needed"
+      ],
+      "rationale": "Gastric disorders impact nutritional status through multiple mechanisms: ==pain-related food avoidance== reduces caloric intake; ==chronic occult bleeding== causes iron deficiency anemia; chronic gastritis may impair intrinsic factor production reducing ==B12 absorption==.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q73",
+      "type": "sata",
+      "category": "Perioperative - Evidence-Based Postoperative Care",
+      "difficulty": "medium",
+      "stem": "A nurse is planning care for a patient on postoperative day 1 following a laparoscopic sigmoid colectomy. Using evidence-based practice, which interventions should be implemented as part of an Enhanced Recovery After Surgery (ERAS) protocol? SELECT ALL THAT APPLY.",
+      "options": [
+        "Encourage ambulation in the hallway at least twice daily starting postoperative day 1",
+        "Maintain NPO status with IV fluids for 5 days until bowel function is confirmed by bowel movement",
+        "Use multimodal analgesia (acetaminophen, NSAIDs, and regional blocks) to minimize opioid use",
+        "Remove urinary catheter within 24 hours of surgery if the patient is ambulatory",
+        "Advance the diet from clear liquids to regular food as tolerated, as early oral feeding reduces ileus duration",
+        "Maintain IV fluid infusion at high rates to ensure maximum hydration throughout the hospital stay",
+        "Use SCDs, early ambulation, and anticoagulation for VTE prevention starting postoperatively",
+        "Provide oral carbohydrate loading up to 2 hours before surgery (unless contraindicated) as part of the pre-operative ERAS protocol"
+      ],
+      "rationale": "ERAS principles: ==early mobilization==, ==multimodal/opioid-sparing analgesia==, ==early catheter removal==, ==early oral feeding==, VTE bundle, and ==pre-op carbohydrate loading==. Prolonged NPO and high-volume IV fluids are CONTRARY to ERAS principles.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        2,
+        3,
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q74",
+      "type": "mcq",
+      "category": "Hepatitis B - Prevention Teaching",
+      "difficulty": "medium",
+      "stem": "A nurse is counseling a 22-year-old patient who tested negative for hepatitis B antibodies and is being offered the vaccine series. The patient asks, 'I already had the hepatitis B vaccine as a child — why do I need it again?' Which response is MOST appropriate?",
+      "options": [
+        "You are correct — you only need hepatitis B vaccination once in your lifetime since childhood vaccines provide lifelong immunity.",
+        "The testing shows you no longer have protective antibodies against hepatitis B, which may mean the childhood vaccine did not produce lasting immunity. Revaccination is recommended to restore protection.",
+        "The negative result means you currently have active hepatitis B infection — we should not vaccinate until treatment is complete.",
+        "Revaccination is only needed if you are a healthcare worker — since you have a low-risk lifestyle, observation is sufficient."
+      ],
+      "rationale": "A ==negative anti-HBs== result indicates absence of protective antibodies. Childhood vaccines do not always provide lifelong immunity — serological testing guides revaccination decisions. Anti-HBs negative does NOT indicate active infection — that would be HBsAg positive.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q75",
+      "type": "sata",
+      "category": "Perioperative - SSI Prevention",
+      "difficulty": "medium",
+      "stem": "A surgical team is implementing a bundle to reduce surgical site infections (SSIs) for patients undergoing colorectal surgery. Which evidence-based interventions should be included? SELECT ALL THAT APPLY.",
+      "options": [
+        "Administer prophylactic IV antibiotics within 60 minutes before skin incision (120 minutes for vancomycin/fluoroquinolones)",
+        "Shave the surgical site the evening before surgery using a multi-blade razor for the closest shave",
+        "Maintain intraoperative blood glucose <180 mg/dL using insulin as needed",
+        "Maintain normothermia intraoperatively using forced-air warming blankets",
+        "Use chlorhexidine-based skin antiseptic preparation at the surgical site",
+        "Limit antibiotic prophylaxis to a single dose given 2 hours before surgery for maximum effect",
+        "Ensure antibiotic re-dosing during prolonged surgery (>2-3 half-lives of the chosen antibiotic)",
+        "Restrict pre-operative bathing to prevent disruption of normal skin flora that protects against SSI"
+      ],
+      "rationale": "SSI bundle: antibiotics ==within 60 min== of incision, glucose control ==<180==, ==normothermia==, CHG skin prep, and re-dosing for prolonged procedures. Shaving with a razor INCREASES infection risk — ==clipping== is correct. CHG bathing preoperatively is RECOMMENDED.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        2,
+        3,
+        4,
+        6
+      ]
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q76",
+      "type": "mcq",
+      "category": "IBD - 5-ASA Medications",
+      "difficulty": "medium",
+      "stem": "A patient with mild-to-moderate ulcerative colitis is prescribed mesalamine (Asacol HD) 1.6 g orally three times daily. Which statement by the patient indicates CORRECT understanding of this medication?",
+      "options": [
+        "\"I should only take this pill during flares — once my symptoms improve I can stop it to avoid side effects.\"",
+        "\"I need to take this medication continuously even when I feel well, because mesalamine works to maintain remission and reduce the risk of colorectal cancer in long-standing UC.\"",
+        "\"Mesalamine is a steroid that suppresses my immune system, so I need to avoid crowded places while taking it.\"",
+        "\"I should take this medication on an empty stomach for the best absorption since food interferes with its release.\""
+      ],
+      "rationale": "5-ASA agents (mesalamine, sulfasalazine) are anti-inflammatory agents that work ==locally on the colonic mucosa== — NOT systemic immunosuppressants like steroids or biologics. They are taken ==continuously (maintenance therapy)== even in remission to prevent relapse and reduce CRC risk in long-standing UC. Stopping during remission is a primary cause of relapse. Mesalamine should be taken ==WITH food== to reduce GI side effects. This drug class is first-line for mild-to-moderate UC.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q77",
+      "type": "mcq",
+      "category": "Gastric Surgery - Complications",
+      "difficulty": "medium",
+      "stem": "A patient who underwent Billroth II partial gastrectomy three months ago reports episodes of diaphoresis, tremulousness, palpitations, and confusion occurring approximately 2 hours after meals. These symptoms are distinct from the flushing and diarrhea they experienced immediately after eating in the early post-op weeks. What is the MOST likely explanation for these new symptoms?",
+      "options": [
+        "Early dumping syndrome caused by rapid gastric emptying of hyperosmolar contents into the small intestine",
+        "Late dumping syndrome caused by reactive hypoglycemia — rapid carbohydrate absorption triggers an exaggerated insulin response, causing blood glucose to drop 1-3 hours post-meal",
+        "Anastomotic leak presenting with systemic symptoms weeks after surgery",
+        "Adrenal insufficiency triggered by the stress of surgery and the change in dietary habits"
+      ],
+      "rationale": "Late dumping syndrome (1-3 hours post-meal) is caused by ==reactive hypoglycemia==: rapid glucose absorption → exaggerated insulin release → rebound hypoglycemia → adrenergic symptoms (diaphoresis, tremors, palpitations) and neuroglycopenic symptoms (confusion). This is distinct from early dumping (within 30 min — osmotic/vasomotor symptoms from rapid gastric emptying). Management: eat small frequent meals, avoid simple carbohydrates, include protein and fat with each meal, and eat a small protein snack before bed. Recognizing the difference between early and late dumping is clinically essential.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q78",
+      "type": "sata",
+      "category": "Intestinal Surgery - Short Bowel Syndrome",
+      "difficulty": "medium",
+      "stem": "A patient with Crohn's disease underwent an emergency bowel resection leaving only 90 cm of functional small intestine. The patient is being evaluated for short bowel syndrome (SBS). Which statements about short bowel syndrome are CORRECT? SELECT ALL THAT APPLY.",
+      "options": [
+        "Short bowel syndrome results in malabsorption of macronutrients, fluids, and electrolytes due to insufficient absorptive surface area",
+        "Patients with less than 100-150 cm of small intestine without a colon will likely require long-term parenteral nutrition",
+        "The terminal ileum is particularly critical because it is the exclusive site of vitamin B12 absorption and bile salt reabsorption",
+        "Intestinal adaptation occurs over 1-2 years after resection as the remaining bowel undergoes villous hyperplasia to increase absorptive capacity",
+        "All patients with SBS require permanent TPN and will never achieve enteral autonomy",
+        "High-output ileostomy or stoma is a common challenge in SBS, requiring careful fluid and electrolyte replacement",
+        "Patients with SBS are at risk for D-lactic acidosis from bacterial fermentation of unabsorbed carbohydrates in the colon",
+        "Teduglutide (Gattex) is a GLP-2 analogue approved to promote intestinal adaptation and reduce TPN dependence in SBS"
+      ],
+      "rationale": "SBS results from inadequate absorptive length. <100-150 cm without colon typically requires ==long-term PN==. Terminal ileum loss = ==B12 deficiency and bile salt malabsorption== (causing fat malabsorption and steatorrhea). Intestinal adaptation is real and occurs over 1-2 years — many patients can wean from TPN with time and support. Some patients DO achieve enteral autonomy, especially with preserved colon — permanent TPN is NOT inevitable for all. High-output stoma/fistula is a major SBS management challenge. ==D-lactic acidosis== occurs when colonic bacteria ferment unabsorbed carbohydrates. Teduglutide is an approved medication specifically for SBS-intestinal failure. This directly supports the malnutrition interprofessional care objectives.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q79",
+      "type": "mcq",
+      "category": "Liver Failure - Hepatic Encephalopathy",
+      "difficulty": "medium",
+      "stem": "A nurse is assessing a patient with cirrhosis for hepatic encephalopathy using the West Haven criteria. The patient is oriented to person and place but not time, has a shortened attention span, is able to perform simple tasks slowly, and has subtle personality changes noted by the family. Which HE grade does this presentation represent, and what is the correct nursing priority?",
+      "options": [
+        "Grade 1 HE — the nurse should implement fall precautions, administer lactulose as ordered, identify precipitants, and monitor for progression",
+        "Grade 3 HE — the patient is at risk for aspiration and should be intubated prophylactically immediately",
+        "Grade 4 HE — the patient is in hepatic coma and requires emergent liver transplant evaluation",
+        "This presentation does not meet criteria for hepatic encephalopathy — no nursing action beyond routine documentation is needed"
+      ],
+      "rationale": "West Haven HE grades: Grade 1 = subtle personality change, shortened attention, impaired addition/subtraction, sleep disturbance; Grade 2 = asterixis, lethargy, obvious behavioral change, disoriented to time; Grade 3 = somnolent but arousable, gross disorientation, bizarre behavior; Grade 4 = coma (unresponsive to painful stimuli). This patient has Grade 1-2 features but the description best fits ==Grade 1==. Nursing priorities: ==fall precautions== (even Grade 1 increases fall risk), ==lactulose administration== (reduce ammonia), precipitant identification (GI bleed, infection, constipation, electrolyte imbalance), and monitoring for progression. Prophylactic intubation is reserved for Grade 3-4 with airway compromise.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q80",
+      "type": "mcq",
+      "category": "Perioperative - Wound Healing",
+      "difficulty": "medium",
+      "stem": "A nurse is caring for a patient on postoperative day 10 following an open inguinal hernia repair. The wound has well-approximated edges, minimal drainage, and the patient reports mild itching at the incision site. Applying knowledge of wound healing phases, which phase is this wound MOST likely in, and what does the itching indicate?",
+      "options": [
+        "Inflammatory phase — the itching indicates an allergic reaction to the suture material requiring antihistamine administration",
+        "Proliferative (granulation) phase — the itching is caused by nerve regeneration and new collagen synthesis, which is a normal sign of active healing",
+        "Remodeling (maturation) phase — at day 10, the wound has already completed healing and itching indicates chronic scar formation requiring steroid injection",
+        "Hemostasis phase — the itching indicates clot dissolution under the skin surface"
+      ],
+      "rationale": "The four phases of wound healing: (1) Hemostasis (minutes to hours — clot formation); (2) Inflammatory (days 1-4 — erythema, edema, exudate, WBC migration); (3) ==Proliferative/Granulation (days 4-21)== — fibroblast activity, new collagen synthesis, angiogenesis, wound contraction; (4) Remodeling/Maturation (day 21 → up to 2 years — collagen reorganization, scar maturation, tensile strength increases). At day 10, the wound is in the proliferative phase. ==Itching is NORMAL== and results from nerve regeneration and histamine release from mast cells during collagen synthesis. It is not an allergic reaction and does not require treatment beyond reassurance — advise the patient not to scratch. Wound reaches only ~70-80% of original tensile strength even after full maturation.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q81",
+      "type": "mcq",
+      "category": "Peptic Ulcer Disease - Complications",
+      "difficulty": "medium",
+      "stem": "A 44-year-old patient presents with recurrent peptic ulcers in unusual locations (distal duodenum and jejunum), severe GERD, chronic diarrhea with steatorrhea, and a fasting serum gastrin level of 1,800 pg/mL (normal <110 pg/mL). The patient has had two previous Helicobacter pylori-negative ulcers requiring hospitalization. Which condition does this presentation MOST suggest, and what is the nurse's role in this patient's care?",
+      "options": [
+        "Refractory H. pylori infection — the nurse should prepare for a repeat triple therapy course with quadruple antibiotic regimen",
+        "Zollinger-Ellison syndrome (ZES) caused by a gastrin-secreting tumor (gastrinoma) — the nurse should anticipate high-dose PPI therapy, coordinate imaging studies to locate the tumor, educate the patient about MEN1 syndrome association, and monitor for surgical intervention",
+        "Chronic NSAID use causing refractory PUD — the nurse should focus teaching on NSAID cessation and gastroprotection",
+        "Autoimmune gastritis with pernicious anemia — the nurse should prepare the patient for B12 injections and endoscopic surveillance"
+      ],
+      "rationale": "Zollinger-Ellison syndrome is caused by a gastrin-secreting neuroendocrine tumor (gastrinoma), most commonly in the pancreas or duodenum. Hallmarks: ==markedly elevated fasting gastrin== (>1,000 pg/mL is diagnostic), recurrent ulcers in ==atypical locations== (distal duodenum, jejunum), diarrhea/steatorrhea from acid inactivating pancreatic enzymes. ZES is associated with ==MEN1== (Multiple Endocrine Neoplasia Type 1) syndrome — screen family members. Nursing role: high-dose PPI therapy (requires much higher doses than standard PUD), coordinate CT/MRI/octreotide scan for tumor localization, surgical resection if possible, and MEN1 education. This directly addresses the objective to identify the most common medical complications of PUD and diagnostic differentiation.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q82",
+      "type": "sata",
+      "category": "Enteral Nutrition - Tubes",
+      "difficulty": "medium",
+      "stem": "A nurse is participating in a care conference for two patients who require enteral nutrition support. Patient A has severe acute pancreatitis and cannot tolerate oral intake. Patient B has a large hiatal hernia with severe GERD and is at high aspiration risk. Which statements about tube selection and rationale are CORRECT for these patients? SELECT ALL THAT APPLY.",
+      "options": [
+        "Patient A (pancreatitis) should receive a nasojejunal (NJ) tube placed post-pyloric to bypass the duodenum and minimize cholecystokinin-stimulated pancreatic secretion",
+        "Patient B (GERD/aspiration risk) would benefit from a nasojejunal tube to deliver formula below the pylorus, reducing the risk of regurgitation and aspiration compared to nasogastric feeding",
+        "A nasogastric tube is preferred for both patients because gastric feeding is always safer and easier to manage",
+        "Nasojejunal tube placement is confirmed by X-ray verifying the tube tip is past the ligament of Treitz (at or beyond the jejunum)",
+        "Nasojejunal tubes can be used for bolus feeding since the jejunum has a large reservoir capacity",
+        "Nasogastric tubes allow for gastric residual volume checks to monitor feeding tolerance, while NJ tubes do not have a gastric port for residual checks in standard single-lumen designs",
+        "In patients with delayed gastric emptying (gastroparesis), nasojejunal tube feeding bypasses the dysfunctional stomach and delivers nutrition directly to the small bowel",
+        "Continuous pump-controlled feeding is required for nasojejunal tubes because the jejunum cannot tolerate large bolus volumes"
+      ],
+      "rationale": "NJ tubes are indicated for: pancreatitis (==post-pyloric = less pancreatic stimulation==), aspiration risk (==bypasses the stomach==), gastroparesis (bypasses non-emptying stomach). Placement confirmed by X-ray at/beyond ligament of Treitz. NJ tubes require ==CONTINUOUS pump feeding== — the jejunum has no reservoir capacity and cannot tolerate bolus volumes (bolus feeding causes osmotic diarrhea, cramping, and dumping). Standard single-lumen NJ tubes have no gastric port — ==residual checks are not possible==. NG tubes have the advantage of gastric residual monitoring. These distinctions directly address the anatomy/physiology and clinical judgment objectives for enteral nutrition.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        3,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "hr-1-ex2-pt-1-q83",
+      "type": "sata",
+      "category": "IBD - Pharmacology",
+      "difficulty": "medium",
+      "stem": "A nurse is educating a patient with newly diagnosed mild ulcerative colitis who will be starting sulfasalazine (Azulfidine). Which teaching points should be included? SELECT ALL THAT APPLY.",
+      "options": [
+        "Take sulfasalazine with food and a full glass of water to reduce GI side effects including nausea",
+        "Drink at least 8 glasses of water per day to prevent sulfasalazine-induced crystalluria and kidney stones",
+        "Report any signs of hypersensitivity including rash, fever, or jaundice as sulfasalazine contains a sulfa component",
+        "Sulfasalazine impairs folate absorption — folic acid supplementation 1 mg/day is recommended",
+        "Male patients should be aware that sulfasalazine can cause reversible oligospermia and infertility",
+        "Sulfasalazine can be safely discontinued without provider guidance once stools normalize",
+        "Annual CBC monitoring is recommended as sulfasalazine can cause dose-dependent hemolytic anemia, especially in G6PD-deficient patients",
+        "Patients who cannot tolerate sulfasalazine due to sulfa allergy can be switched to mesalamine (5-ASA without the sulfa carrier)"
+      ],
+      "rationale": "Comprehensive sulfasalazine teaching: ==take with food/water== (GI protection), ==high fluid intake== (prevent crystalluria), sulfa allergy awareness (sulfa component can cause hypersensitivity), ==folate supplementation== (sulfasalazine is a dihydrofolate reductase inhibitor — causes folate deficiency), ==reversible male infertility== (clinically significant counseling point), ==CBC monitoring== (hemolytic anemia risk, especially G6PD deficiency), and mesalamine as alternative for sulfa-intolerant patients. Medication should NEVER be discontinued without provider guidance — doing so precipitates relapse.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1933 @@
+{
+  "examId": "import-pharm-practice-2-exam-1",
+  "examName": "Exam 1 — Pharm Mastery: Nursing Process Edition (Pharmacology)",
+  "year": 1,
+  "semester": "fall",
+  "course": "pharmacology",
+  "courseLabel": "Pharmacology",
+  "subject": "Pharmacology",
+  "sourceUrl": "https://codepen.io/Ray-Kosgei/pen/ZYOKVOK",
+  "targetQuestions": 120,
+  "questions": [
+    {
+      "id": "pharm-practice-2-exam-1-q1",
+      "type": "mcq",
+      "category": "Pharmacokinetics",
+      "difficulty": "medium",
+      "stem": "A 75-year-old with low serum albumin (2.5 g/dL) is prescribed Warfarin (99% protein bound). What is the nurse's priority assessment?",
+      "options": [
+        "Monitor for bleeding/bruising",
+        "Assess for constipation",
+        "Check apical pulse",
+        "Assess for edema"
+      ],
+      "rationale": "Low albumin means fewer binding sites, leading to higher levels of free (active) Warfarin, increasing bleeding risk. Edema is related to albumin but not the drug priority. Hint: Less protein = More free drug.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q2",
+      "type": "mcq",
+      "category": "Pharmacokinetics",
+      "difficulty": "medium",
+      "stem": "A patient with liver cirrhosis is prescribed a prodrug (Codeine) for pain. What outcome should the nurse anticipate?",
+      "options": [
+        "Reduced pain relief",
+        "Respiratory depression",
+        "Rapid toxicity",
+        "Allergic reaction"
+      ],
+      "rationale": "Prodrugs are inactive until metabolized by the liver. Cirrhosis prevents conversion to the active form. Toxicity comes from accumulation of active drugs. Hint: Prodrugs need the liver to activate.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q3",
+      "type": "mcq",
+      "category": "Pharmacokinetics",
+      "difficulty": "medium",
+      "stem": "A patient taking a CYP450 Inducer (Rifampin) is also prescribed Oral Contraceptives. What is the best nursing action?",
+      "options": [
+        "Advise barrier method contraception",
+        "Tell patient to double the pill dose",
+        "Take pills with food",
+        "Stop Rifampin"
+      ],
+      "rationale": "Inducers accelerate metabolism of other drugs, making birth control ineffective. Doubling dose is not standard protocol without MD order. Hint: Inducers speed up metabolism.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q4",
+      "type": "mcq",
+      "category": "Pharmacokinetics",
+      "difficulty": "medium",
+      "stem": "A patient with Stage 4 CKD (GFR 25) is prescribed Digoxin 0.25mg. What is the nurse's priority action?",
+      "options": [
+        "Hold and verify dose with provider",
+        "Give with full glass of water",
+        "Assess BP",
+        "Give immediately"
+      ],
+      "rationale": "Poor GFR leads to toxic accumulation. Dose should likely be reduced. Water doesn't fix clearance issues. Hint: Kidneys excrete Digoxin.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q5",
+      "type": "mcq",
+      "category": "Pharmacokinetics",
+      "difficulty": "medium",
+      "stem": "Which route provides the fastest onset for cardiac arrest medications?",
+      "options": [
+        "Intravenous (IV)",
+        "Intraosseous (IO)",
+        "Sublingual",
+        "Rectal"
+      ],
+      "rationale": "IV puts drug directly into circulation. IO is second best in emergencies. SL takes minutes, IV takes seconds. Hint: Direct access.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q6",
+      "type": "mcq",
+      "category": "Pharmacokinetics",
+      "difficulty": "medium",
+      "stem": "A patient takes an extended-release anti-hypertensive (Toprol XL). Which action by the patient requires correction?",
+      "options": [
+        "Chewing the tablet",
+        "Taking it at the same time daily",
+        "Monitoring BP",
+        "Checking pulse"
+      ],
+      "rationale": "Chewing XL/SR meds releases the full dose instantly, risking hypotension/toxicity. Consistency is good. Hint: Dose dumping.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q7",
+      "type": "mcq",
+      "category": "Pharmacokinetics",
+      "difficulty": "medium",
+      "stem": "What order does the nurse anticipate?",
+      "options": [
+        "Loading dose",
+        "Maintenance dose",
+        "Taper dose",
+        "PRN dose"
+      ],
+      "rationale": "Loading doses quickly raise plasma levels to therapeutic range. Maintenance keeps it there. Hint: Fill the tank.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q8",
+      "type": "mcq",
+      "category": "Pharmacokinetics",
+      "difficulty": "medium",
+      "stem": "Vancomycin trough level is 5 mcg/mL (Low). What is the impact on the care plan?",
+      "options": [
+        "The dose may need to be increased",
+        "The frequency should be decreased",
+        "The drug is toxic",
+        "Stop the infusion"
+      ],
+      "rationale": "Low trough means the drug is clearing too fast or dose is too low to kill bacteria. High trough indicates toxicity. Hint: Sub-therapeutic.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q9",
+      "type": "mcq",
+      "category": "Pharmacokinetics",
+      "difficulty": "medium",
+      "stem": "A breastfeeding mother takes a lipid-soluble drug. What education is priority?",
+      "options": [
+        "Pump and dump may be needed",
+        "The baby will not be affected",
+        "Take on empty stomach",
+        "Drink more water"
+      ],
+      "rationale": "Lipid-soluble drugs pass easily into breast milk. Baby is definitely affected. Hint: Milk is fatty.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q10",
+      "type": "mcq",
+      "category": "Pharmacokinetics",
+      "difficulty": "medium",
+      "stem": "An elderly patient has a 'Start Low, Go Slow' order. This rationale is based on which physiological change?",
+      "options": [
+        "Decreased renal/hepatic function",
+        "Increased body water",
+        "Increased muscle mass",
+        "Faster metabolism"
+      ],
+      "rationale": "Elderly have reduced clearance, increasing toxicity risk. Elderly have less water/muscle, slower metabolism. Hint: Aging organs.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q11",
+      "type": "mcq",
+      "category": "Pharmacokinetics",
+      "difficulty": "medium",
+      "stem": "Which patient is at highest risk for Idiosyncratic Reaction?",
+      "options": [
+        "Patient with genetic enzyme deficiency",
+        "Patient with kidney failure",
+        "Patient with allergy",
+        "Patient on multiple meds"
+      ],
+      "rationale": "Idiosyncratic reactions are genetically determined abnormal responses. Kidney failure causes toxicity, not idiosyncrasy. Hint: Genetic/Unpredictable.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q12",
+      "type": "mcq",
+      "category": "Pharmacokinetics",
+      "difficulty": "medium",
+      "stem": "Peak levels are drawn to assess:",
+      "options": [
+        "Risk of Toxicity",
+        "Therapeutic failure",
+        "Rate of absorption",
+        "Renal clearance"
+      ],
+      "rationale": "Peak determines if the concentration is too high (toxic). Trough assesses if it remains therapeutic. Hint: Highest point.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q13",
+      "type": "mcq",
+      "category": "Pharmacokinetics",
+      "difficulty": "medium",
+      "stem": "Patient prescribed Nitroglycerin for chest pain. Why use Sublingual route?",
+      "options": [
+        "Bypass First-Pass effect",
+        "Prevent vomiting",
+        "Slower absorption",
+        "Taste preference"
+      ],
+      "rationale": "Oral nitro is destroyed by liver before reaching heart. SL bypasses liver. SL is rapid. Hint: Liver destroys oral Nitro.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q14",
+      "type": "mcq",
+      "category": "Pharmacokinetics",
+      "difficulty": "medium",
+      "stem": "Agonist vs Antagonist?",
+      "options": [
+        "Agonist activates, Antagonist blocks",
+        "Agonist blocks, Antagonist activates",
+        "Both activate",
+        "Both block"
+      ],
+      "rationale": "Agonists mimic the body's signal; Antagonists block it. Definitions reversed. Hint: Go vs Stop.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q15",
+      "type": "mcq",
+      "category": "Pharmacokinetics",
+      "difficulty": "medium",
+      "stem": "Which finding indicates a Teratogenic effect?",
+      "options": [
+        "Fetal malformation",
+        "Maternal nausea",
+        "Premature labor",
+        "Hypertension"
+      ],
+      "rationale": "Teratogens cause structural defects in the fetus. Nausea is side effect. Hint: Monster maker.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q16",
+      "type": "mcq",
+      "category": "Pharmacokinetics",
+      "difficulty": "medium",
+      "stem": "Patient takes St. John's Wort and SSRIs. What assessment is priority?",
+      "options": [
+        "Signs of Serotonin Syndrome",
+        "Signs of depression",
+        "Liver failure",
+        "Constipation"
+      ],
+      "rationale": "Herb-Drug interaction causes toxic serotonin levels (Rigidity, Fever, Confusion). Constipation is minor. Hint: Synergy.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q17",
+      "type": "mcq",
+      "category": "Pharmacokinetics",
+      "difficulty": "medium",
+      "stem": "Maintenance dose calculation depends primarily on:",
+      "options": [
+        "Clearance rate",
+        "Absorption rate",
+        "Loading dose",
+        "Flavor"
+      ],
+      "rationale": "Maintenance is meant to replace what the body eliminates. Loading dose is separate. Hint: Input = Output.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q18",
+      "type": "mcq",
+      "category": "Pharmacokinetics",
+      "difficulty": "medium",
+      "stem": "Blood Brain Barrier allows passage of:",
+      "options": [
+        "Lipid-soluble drugs",
+        "Water-soluble drugs",
+        "Proteins",
+        "Ions"
+      ],
+      "rationale": "Only small lipid-soluble molecules cross the BBB. Water soluble are repelled. Hint: Fat loves fat.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q19",
+      "type": "mcq",
+      "category": "Pharmacokinetics",
+      "difficulty": "medium",
+      "stem": "Physical dependence is characterized by:",
+      "options": [
+        "Withdrawal symptoms",
+        "Craving",
+        "Seeking behavior",
+        "Tolerance"
+      ],
+      "rationale": "Dependence = Body reacts negatively when drug stops. Craving is addiction. Hint: Physiological need.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q20",
+      "type": "mcq",
+      "category": "Pharmacokinetics",
+      "difficulty": "medium",
+      "stem": "First Pass Effect occurs in which organ?",
+      "options": [
+        "Liver",
+        "Kidney",
+        "Stomach",
+        "Lungs"
+      ],
+      "rationale": "Initial metabolism of oral drugs happens in liver. Kidneys excrete. Hint: Portal vein.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q21",
+      "type": "mcq",
+      "category": "Legal & Safety",
+      "difficulty": "medium",
+      "stem": "Nurse finds a discrepancy in the opioid count. What is the FIRST action?",
+      "options": [
+        "Contact Pharmacy/Supervisor",
+        "Resolve it on next shift",
+        "Ask the previous nurse",
+        "Ignore it"
+      ],
+      "rationale": "Discrepancies indicate potential diversion and must be investigated immediately. Waiting puts license at risk. Hint: Chain of command.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q22",
+      "type": "mcq",
+      "category": "Legal & Safety",
+      "difficulty": "medium",
+      "stem": "MD gives a verbal order during a non-emergency. Best nurse response?",
+      "options": [
+        "Ask MD to enter it into CPOE",
+        "Take the order",
+        "Write it down and sign",
+        "Refuse"
+      ],
+      "rationale": "Verbal orders are for emergencies only to prevent error. Taking it increases liability. Hint: Policy.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q23",
+      "type": "mcq",
+      "category": "Legal & Safety",
+      "difficulty": "medium",
+      "stem": "Patient refuses morning meds. Correct documentation?",
+      "options": [
+        "Document refusal and reason",
+        "Document 'Given' to avoid trouble",
+        "Leave blank",
+        "Document 'Patient confused'"
+      ],
+      "rationale": "Must document the event and the education provided. Falsifying is illegal. Hint: Facts only.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q24",
+      "type": "mcq",
+      "category": "Legal & Safety",
+      "difficulty": "medium",
+      "stem": "Nurse administers drug to wrong patient. Priority action?",
+      "options": [
+        "Assess the patient for harm",
+        "Complete incident report",
+        "Notify provider",
+        "Call family"
+      ],
+      "rationale": "Always stabilize/assess patient before administrative tasks. Report comes later. Hint: Patient first.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q25",
+      "type": "mcq",
+      "category": "Legal & Safety",
+      "difficulty": "medium",
+      "stem": "Black Box Warning implies:",
+      "options": [
+        "Serious life-threatening risk",
+        "Drug is illegal",
+        "Generic only",
+        "Do not use"
+      ],
+      "rationale": "Strongest warning regarding safety. Does not mean banned. Hint: FDA Warning.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q26",
+      "type": "mcq",
+      "category": "Legal & Safety",
+      "difficulty": "medium",
+      "stem": "Medication Reconciliation priority time?",
+      "options": [
+        "Admission/Transfer/Discharge",
+        "Morning rounds",
+        "Shift change",
+        "Lunch"
+      ],
+      "rationale": "Errors happen most during transitions of care. Shift change is handoff. Hint: Transitions.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q27",
+      "type": "mcq",
+      "category": "Legal & Safety",
+      "difficulty": "medium",
+      "stem": "Nurse prepares Insulin U-500. Safety requirement?",
+      "options": [
+        "Independent double check",
+        "Check blood sugar",
+        "Give IV",
+        "Dilute"
+      ],
+      "rationale": "High alert meds require 2 nurses to verify. Never dilute without order. Hint: High Alert.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q28",
+      "type": "mcq",
+      "category": "Legal & Safety",
+      "difficulty": "medium",
+      "stem": "Schedule II vs Schedule III?",
+      "options": [
+        "II has no refills",
+        "II is OTC",
+        "III is illegal",
+        "II is safer"
+      ],
+      "rationale": "Schedule II (high abuse) cannot have refills without new Rx. Schedule I is illegal. Hint: Strict control.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q29",
+      "type": "mcq",
+      "category": "Legal & Safety",
+      "difficulty": "medium",
+      "stem": "Sentinel Event example?",
+      "options": [
+        "Death due to med error",
+        "Late medication",
+        "Missed dose (no harm)",
+        "Patient complaint"
+      ],
+      "rationale": "Sentinel events involve death or permanent harm. Near miss is not sentinel. Hint: Serious harm.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q30",
+      "type": "mcq",
+      "category": "Legal & Safety",
+      "difficulty": "medium",
+      "stem": "Tall Man Lettering purpose?",
+      "options": [
+        "Prevent look-alike errors",
+        "FDA branding",
+        "Ease of reading",
+        "Dosage calculation"
+      ],
+      "rationale": "Distinguishes similar drug names. Not for branding. Hint: hydrOXYzine.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q31",
+      "type": "mcq",
+      "category": "Legal & Safety",
+      "difficulty": "medium",
+      "stem": "A nurse suspects a coworker is impaired. Ethical duty?",
+      "options": [
+        "Report to manager",
+        "Confront coworker",
+        "Cover for them",
+        "Ignore"
+      ],
+      "rationale": "Duty to protect patients mandates reporting. Confrontation can be volatile. Hint: Patient safety.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q32",
+      "type": "mcq",
+      "category": "Legal & Safety",
+      "difficulty": "medium",
+      "stem": "Phase 1 Clinical Trials test for:",
+      "options": [
+        "Safety in healthy humans",
+        "Efficacy in sick",
+        "Animal toxicity",
+        "Long term effects"
+      ],
+      "rationale": "Safety and dosage range in healthy volunteers. Efficacy is Phase 2. Hint: First step.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q33",
+      "type": "mcq",
+      "category": "Legal & Safety",
+      "difficulty": "medium",
+      "stem": "Patient asks to take home meds during stay. Hospital policy?",
+      "options": [
+        "Must be identified/verified by pharmacy",
+        "Patient takes freely",
+        "Nurse holds them in pocket",
+        "Family holds them"
+      ],
+      "rationale": "Home meds must be verified to prevent interactions/errors. Unsupervised taking is unsafe. Hint: Verification.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q34",
+      "type": "mcq",
+      "category": "Legal & Safety",
+      "difficulty": "medium",
+      "stem": "What validates 'Right Patient'?",
+      "options": [
+        "Name + DOB",
+        "Room number",
+        "Physical appearance",
+        "Diagnosis"
+      ],
+      "rationale": "Must use two unique identifiers. Room numbers change. Hint: 2 identifiers.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q35",
+      "type": "mcq",
+      "category": "Legal & Safety",
+      "difficulty": "medium",
+      "stem": "Beers Criteria is for:",
+      "options": [
+        "Elderly safety",
+        "Pediatrics",
+        "Alcohol withdrawal",
+        "Fluid resuscitation"
+      ],
+      "rationale": "List of meds potentially inappropriate for older adults. Not alcohol. Hint: Geriatrics.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q36",
+      "type": "mcq",
+      "category": "Legal & Safety",
+      "difficulty": "medium",
+      "stem": "Order says 'QD'. Action?",
+      "options": [
+        "Clarify (Do not use list)",
+        "Give daily",
+        "Give QID",
+        "Give every other day"
+      ],
+      "rationale": "QD is on the Do Not Use list due to confusion with QID/OD. Guessing is unsafe. Hint: Joint Commission.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q37",
+      "type": "mcq",
+      "category": "Legal & Safety",
+      "difficulty": "medium",
+      "stem": "Generic name characteristics?",
+      "options": [
+        "Lowercase/Official",
+        "Capitalized",
+        "Proprietary",
+        "Expensive"
+      ],
+      "rationale": "Generic is the official chemical name (e.g. acetaminophen). Trade names are capitalized. Hint: Non-brand.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q38",
+      "type": "mcq",
+      "category": "Legal & Safety",
+      "difficulty": "medium",
+      "stem": "Category X in pregnancy?",
+      "options": [
+        "Contraindicated",
+        "Use with caution",
+        "Safe",
+        "Unknown"
+      ],
+      "rationale": "Known fetal abnormalities. Cat A is safe. Hint: X = NO.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q39",
+      "type": "mcq",
+      "category": "Legal & Safety",
+      "difficulty": "medium",
+      "stem": "Witnessing waste requires:",
+      "options": [
+        "Visualizing the disposal",
+        "Signing the chart only",
+        "Checking the count later",
+        "Trusting the nurse"
+      ],
+      "rationale": "Witness must actually see the med being destroyed. Signing without seeing is negligence. Hint: Eyes on.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q40",
+      "type": "mcq",
+      "category": "Legal & Safety",
+      "difficulty": "medium",
+      "stem": "1000mg Tylenol vs 1g Tylenol?",
+      "options": [
+        "Same dose",
+        "Different dose",
+        "Error",
+        "Metric confusion"
+      ],
+      "rationale": "1g = 1000mg. Understanding metric conversion is vital. Hint: Math.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q41",
+      "type": "mcq",
+      "category": "Pain & Opioids",
+      "difficulty": "medium",
+      "stem": "Patient on PCA pump is hard to arouse, RR 8. First intervention?",
+      "options": [
+        "Stop pump",
+        "Call MD",
+        "Give Narcan",
+        "Assess BP"
+      ],
+      "rationale": "Stop the infusion immediately, then support airway/give antidote. Narcan comes after stopping the source. Hint: Stop the harm.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q42",
+      "type": "mcq",
+      "category": "Pain & Opioids",
+      "difficulty": "medium",
+      "stem": "Opioid naïve patient prescribed Fentanyl Patch. Action?",
+      "options": [
+        "Question order",
+        "Apply patch",
+        "Monitor closely",
+        "Cut patch in half"
+      ],
+      "rationale": "Patches are for opioid tolerant patients only. Fatal in naïve. Cutting patches destroys mechanism. Hint: Tolerance needed.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q43",
+      "type": "mcq",
+      "category": "Pain & Opioids",
+      "difficulty": "medium",
+      "stem": "Patient with Head Injury complains of pain. Why caution with opioids?",
+      "options": [
+        "Masks neuro changes",
+        "Increases bleeding",
+        "Causes seizures",
+        "Lowers BP too much"
+      ],
+      "rationale": "Sedation from opioids makes it hard to assess worsening neurological status. Bleeding is not the issue. Hint: LOC.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q44",
+      "type": "mcq",
+      "category": "Pain & Opioids",
+      "difficulty": "medium",
+      "stem": "Antidote for Opioid Overdose?",
+      "options": [
+        "Naloxone",
+        "Flumazenil",
+        "Acetylcysteine",
+        "Atropine"
+      ],
+      "rationale": "Displaces opioid from Mu receptors. Flumazenil is for benzos. Hint: Narcan.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q45",
+      "type": "mcq",
+      "category": "Pain & Opioids",
+      "difficulty": "medium",
+      "stem": "Most serious side effect of Opioids?",
+      "options": [
+        "Respiratory Depression",
+        "Constipation",
+        "Itching",
+        "Nausea"
+      ],
+      "rationale": "Suppressing the drive to breathe is fatal. Constipation is most common, not most serious. Hint: ABC.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q46",
+      "type": "mcq",
+      "category": "Pain & Opioids",
+      "difficulty": "medium",
+      "stem": "Patient on chronic opioids reports no bowel movement in 4 days. Diagnosis?",
+      "options": [
+        "Risk for Paralytic Ileus",
+        "Diarrhea",
+        "Fluid deficit",
+        "Normal"
+      ],
+      "rationale": "Opioids slow peristalsis. Constipation needs proactive treatment. Fluid deficit is secondary. Hint: Slow gut.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q47",
+      "type": "mcq",
+      "category": "Pain & Opioids",
+      "difficulty": "medium",
+      "stem": "Opioid Tolerance definition?",
+      "options": [
+        "Need higher dose for effect",
+        "Addiction",
+        "Withdrawal",
+        "Seeking"
+      ],
+      "rationale": "Receptors downgrade, requiring more drug for same analgesia. Addiction is psychological. Hint: Adaptation.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q48",
+      "type": "mcq",
+      "category": "Pain & Opioids",
+      "difficulty": "medium",
+      "stem": "Signs of Opioid Withdrawal?",
+      "options": [
+        "Agitation/Diarrhea/Rhinorrhea",
+        "Sedation/Constipation",
+        "Coma",
+        "Pinpoint pupils"
+      ],
+      "rationale": "CNS hyperactivity occurs when suppressor is removed. Sedation is OD. Hint: Flu-like.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q49",
+      "type": "mcq",
+      "category": "Pain & Opioids",
+      "difficulty": "medium",
+      "stem": "Morphine IV push rate?",
+      "options": [
+        "Slow (over 4-5 mins)",
+        "Rapid bolus",
+        "Intermittent",
+        "Gravity"
+      ],
+      "rationale": "Rapid push causes hypotension and severe respiratory depression. Bolus is unsafe. Hint: Avoid the rush.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q50",
+      "type": "mcq",
+      "category": "Pain & Opioids",
+      "difficulty": "medium",
+      "stem": "Patient with OSA (Sleep Apnea) prescribed Morphine. Planning priority?",
+      "options": [
+        "Continuous Pulse Ox/Capnography",
+        "Fluid restriction",
+        "Foley catheter",
+        "Soft diet"
+      ],
+      "rationale": "OSA patients are high risk for airway loss with sedation. Fluids unrelated. Hint: Airway risk.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q51",
+      "type": "mcq",
+      "category": "Pain & Opioids",
+      "difficulty": "medium",
+      "stem": "Codeine is often used for:",
+      "options": [
+        "Cough suppression",
+        "Seizures",
+        "Anesthesia",
+        "Anti-inflammatory"
+      ],
+      "rationale": "Codeine suppresses the cough reflex in the medulla. Weak analgesic. Hint: Antitussive.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q52",
+      "type": "mcq",
+      "category": "Pain & Opioids",
+      "difficulty": "medium",
+      "stem": "Methadone half-life implication?",
+      "options": [
+        "Risk for accumulation",
+        "Dose every 4 hours",
+        "No risk",
+        "Fast clearance"
+      ],
+      "rationale": "Long half-life means it accumulates even after analgesic effect wears off. Dosing is usually daily. Hint: Long variable.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q53",
+      "type": "mcq",
+      "category": "Pain & Opioids",
+      "difficulty": "medium",
+      "stem": "Buprenorphine benefit?",
+      "options": [
+        "Ceiling effect on resp depression",
+        "Stronger euphoria",
+        "No withdrawal",
+        "OTC"
+      ],
+      "rationale": "Safer profile than full agonists. Still causes dependence. Hint: Partial agonist.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q54",
+      "type": "mcq",
+      "category": "Pain & Opioids",
+      "difficulty": "medium",
+      "stem": "Patient takes Oxycodone then drinks alcohol. Result?",
+      "options": [
+        "Severe CNS depression",
+        "Reduced effect",
+        "Hypertension",
+        "Seizure"
+      ],
+      "rationale": "Synergistic depressant effect can be fatal. Effect is increased. Hint: 1+1=3.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q55",
+      "type": "mcq",
+      "category": "Pain & Opioids",
+      "difficulty": "medium",
+      "stem": "Meperidine (Demerol) metabolite risk?",
+      "options": [
+        "Seizures",
+        "Bleeding",
+        "Liver fail",
+        "Rash"
+      ],
+      "rationale": "Toxic metabolite accumulates, causing tremors/seizures. Avoid in elderly/renal failure. Hint: Normeperidine.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q56",
+      "type": "mcq",
+      "category": "Pain & Opioids",
+      "difficulty": "medium",
+      "stem": "OxyContin instruction?",
+      "options": [
+        "Do not crush",
+        "Take PRN",
+        "Dissolve",
+        "Chew"
+      ],
+      "rationale": "Crushing destroys the time-release mechanism, causing overdose. Scheduled dosing. Hint: Extended release.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q57",
+      "type": "mcq",
+      "category": "Pain & Opioids",
+      "difficulty": "medium",
+      "stem": "Hydromorphone vs Morphine potency?",
+      "options": [
+        "Hydromorphone is stronger",
+        "Morphine is stronger",
+        "Equal",
+        "Unknown"
+      ],
+      "rationale": "1.5mg Dilaudid approx 10mg Morphine. Dosing error risk. Hint: 7x.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q58",
+      "type": "mcq",
+      "category": "Pain & Opioids",
+      "difficulty": "medium",
+      "stem": "Hospice patient has RR 10, pain 9/10. Ethical action?",
+      "options": [
+        "Treat pain",
+        "Withhold med",
+        "Give Narcan",
+        "Call family"
+      ],
+      "rationale": "Priority is comfort. Tolerance to resp depression develops. Withholding is unethical. Hint: Double effect.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q59",
+      "type": "mcq",
+      "category": "Pain & Opioids",
+      "difficulty": "medium",
+      "stem": "Narcan half-life concern?",
+      "options": [
+        "Shorter than opioid (Redosing needed)",
+        "Longer than opioid",
+        "Permanent",
+        "One dose is enough"
+      ],
+      "rationale": "Narcan wears off fast; patient may go back into coma. Monitor for recurrence. Hint: Wear off.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q60",
+      "type": "mcq",
+      "category": "Pain & Opioids",
+      "difficulty": "medium",
+      "stem": "Mu receptor activation causes:",
+      "options": [
+        "Analgesia + Resp Depression",
+        "Alertness",
+        "Diarrhea",
+        "HTN"
+      ],
+      "rationale": "The primary mechanism of opioid action and risk. Alertness is opposite. Hint: Double edged sword.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q61",
+      "type": "mcq",
+      "category": "NSAIDs & Non-Opioids",
+      "difficulty": "medium",
+      "stem": "Asthmatic patient takes Aspirin and wheezes. Diagnosis?",
+      "options": [
+        "AERD (Aspirin Exacerbated Resp Disease)",
+        "Infection",
+        "Normal",
+        "Anxiety"
+      ],
+      "rationale": "Asthma + Polyps + ASA = Bronchospasm. Not infection. Hint: Samter's Triad.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q62",
+      "type": "mcq",
+      "category": "NSAIDs & Non-Opioids",
+      "difficulty": "medium",
+      "stem": "Patient with Peptic Ulcer history requests pain med. Contraindicated?",
+      "options": [
+        "Ibuprofen",
+        "Acetaminophen",
+        "Fentanyl",
+        "Morphine"
+      ],
+      "rationale": "NSAIDs inhibit prostaglandins that protect the stomach. Tylenol is safe for gut. Hint: Stomach lining.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q63",
+      "type": "mcq",
+      "category": "NSAIDs & Non-Opioids",
+      "difficulty": "medium",
+      "stem": "Tylenol overdose antidote?",
+      "options": [
+        "Acetylcysteine",
+        "Naloxone",
+        "Vitamin K",
+        "Flumazenil"
+      ],
+      "rationale": "Restores glutathione preventing liver death. Naloxone for opioids. Hint: Mucomyst.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q64",
+      "type": "mcq",
+      "category": "NSAIDs & Non-Opioids",
+      "difficulty": "medium",
+      "stem": "Tylenol max daily dose?",
+      "options": [
+        "3000mg",
+        "5000mg",
+        "1000mg",
+        "8000mg"
+      ],
+      "rationale": "Recent guidelines suggest 3g cap to prevent toxicity. 4g was old limit. Hint: Liver safety.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q65",
+      "type": "mcq",
+      "category": "NSAIDs & Non-Opioids",
+      "difficulty": "medium",
+      "stem": "Patient taking NSAIDs reports black tarry stool. Meaning?",
+      "options": [
+        "GI Bleed",
+        "Iron supplement",
+        "Normal",
+        "Constipation"
+      ],
+      "rationale": "Digested blood indicates upper GI bleeding. Iron causes black but not tarry. Hint: Melena.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q66",
+      "type": "mcq",
+      "category": "NSAIDs & Non-Opioids",
+      "difficulty": "medium",
+      "stem": "Child with fever + virus. Why avoid Aspirin?",
+      "options": [
+        "Reye's Syndrome",
+        "Seizures",
+        "Diarrhea",
+        "Rash"
+      ],
+      "rationale": "Fatal encephalopathy/liver failure risk. Use Tylenol/Advil. Hint: Brain/Liver.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q67",
+      "type": "mcq",
+      "category": "NSAIDs & Non-Opioids",
+      "difficulty": "medium",
+      "stem": "Celebrex advantage?",
+      "options": [
+        "GI sparing (COX-2)",
+        "Stronger",
+        "No renal risk",
+        "Cheaper"
+      ],
+      "rationale": "Targets inflammation only, sparing stomach lining. Still has renal/cardiac risk. Hint: Selective.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q68",
+      "type": "mcq",
+      "category": "NSAIDs & Non-Opioids",
+      "difficulty": "medium",
+      "stem": "Patient with CHF takes NSAIDs. Risk?",
+      "options": [
+        "Fluid retention/Exacerbation",
+        "Liver fail",
+        "Hypotension",
+        "Weight loss"
+      ],
+      "rationale": "NSAIDs cause sodium/water retention, worsening heart failure. Liver is Tylenol. Hint: Sodium.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q69",
+      "type": "mcq",
+      "category": "NSAIDs & Non-Opioids",
+      "difficulty": "medium",
+      "stem": "Ketorolac (Toradol) restriction?",
+      "options": [
+        "Max 5 days",
+        "Chronic use",
+        "Oral only",
+        "Safe for renal failure"
+      ],
+      "rationale": "High risk of renal failure and bleeding. Not for chronic pain. Hint: Kidney killer.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q70",
+      "type": "mcq",
+      "category": "NSAIDs & Non-Opioids",
+      "difficulty": "medium",
+      "stem": "Aspirin toxicity first sign?",
+      "options": [
+        "Tinnitus",
+        "Blindness",
+        "Apnea",
+        "Rash"
+      ],
+      "rationale": "Ringing in ears indicates salicylism. Apnea is late. Hint: Ears.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q71",
+      "type": "mcq",
+      "category": "NSAIDs & Non-Opioids",
+      "difficulty": "medium",
+      "stem": "Patient on Warfarin asks for headache med. Recommendation?",
+      "options": [
+        "Tylenol",
+        "Aspirin",
+        "Ibuprofen",
+        "Naproxen"
+      ],
+      "rationale": "NSAIDs increase bleeding risk. Tylenol does not. Aspirin is antiplatelet. Hint: Bleeding.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q72",
+      "type": "mcq",
+      "category": "NSAIDs & Non-Opioids",
+      "difficulty": "medium",
+      "stem": "Misoprostol use with NSAIDs?",
+      "options": [
+        "Prevent ulcers",
+        "Increase pain relief",
+        "Prevent diarrhea",
+        "Flavor"
+      ],
+      "rationale": "Replaces protective gut prostaglandins. Pregnancy category X. Hint: Prostaglandin.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q73",
+      "type": "mcq",
+      "category": "NSAIDs & Non-Opioids",
+      "difficulty": "medium",
+      "stem": "Patient post-CABG prescribed NSAID. Action?",
+      "options": [
+        "Hold and question",
+        "Give",
+        "Double dose",
+        "Crush"
+      ],
+      "rationale": "NSAIDs increase thrombotic risk, contraindicated after heart surgery. Giving risks MI. Hint: Black box.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q74",
+      "type": "mcq",
+      "category": "NSAIDs & Non-Opioids",
+      "difficulty": "medium",
+      "stem": "Indomethacin primary use?",
+      "options": [
+        "Gout",
+        "Headache",
+        "Sleep",
+        "BP"
+      ],
+      "rationale": "Potent anti-inflammatory for acute gout. Too strong for simple pain. Hint: Strong.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q75",
+      "type": "mcq",
+      "category": "NSAIDs & Non-Opioids",
+      "difficulty": "medium",
+      "stem": "Allopurinol mechanism?",
+      "options": [
+        "Reduces uric acid production",
+        "Increases excretion",
+        "Relieves pain",
+        "Sedation"
+      ],
+      "rationale": "Preventative for gout. Colchicine is acute. Hint: Xanthine oxidase.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q76",
+      "type": "mcq",
+      "category": "NSAIDs & Non-Opioids",
+      "difficulty": "medium",
+      "stem": "Sumatriptan contraindication?",
+      "options": [
+        "CAD/Angina",
+        "Depression",
+        "Asthma",
+        "Diabetes"
+      ],
+      "rationale": "Triptans constrict vessels, risking MI in CAD patients. Treats migraine. Hint: Vasoconstriction.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q77",
+      "type": "mcq",
+      "category": "NSAIDs & Non-Opioids",
+      "difficulty": "medium",
+      "stem": "NSAID renal effect?",
+      "options": [
+        "Decreased blood flow",
+        "Increased GFR",
+        "Diuresis",
+        "None"
+      ],
+      "rationale": "Inhibits prostaglandins that keep renal arteries open. Can cause failure. Hint: Constriction.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q78",
+      "type": "mcq",
+      "category": "NSAIDs & Non-Opioids",
+      "difficulty": "medium",
+      "stem": "Salicylate overdose breathing pattern?",
+      "options": [
+        "Hyperventilation",
+        "Apnea",
+        "Wheezing",
+        "Normal"
+      ],
+      "rationale": "Stimulates respiratory center. Metabolic acidosis follows. Hint: Resp Alkalosis.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q79",
+      "type": "mcq",
+      "category": "NSAIDs & Non-Opioids",
+      "difficulty": "medium",
+      "stem": "Colchicine side effect?",
+      "options": [
+        "Diarrhea/Nausea",
+        "Constipation",
+        "Euphoria",
+        "Sleep"
+      ],
+      "rationale": "Dose limited by GI upset. Used for acute gout. Hint: GI toxicity.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q80",
+      "type": "mcq",
+      "category": "NSAIDs & Non-Opioids",
+      "difficulty": "medium",
+      "stem": "Tylenol vs NSAID inflammation?",
+      "options": [
+        "Tylenol has little anti-inflammatory effect",
+        "Tylenol is stronger",
+        "Same",
+        "Tylenol causes ulcers"
+      ],
+      "rationale": "Tylenol is central acting; minimal peripheral inflammation effect. NSAIDs reduce swelling. Hint: Brain only.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q81",
+      "type": "mcq",
+      "category": "Neuro & Anesthesia",
+      "difficulty": "medium",
+      "stem": "Succinylcholine given. Pt becomes rigid, Temp 104. Priority?",
+      "options": [
+        "Dantrolene",
+        "Tylenol",
+        "Blankets",
+        "Antibiotics"
+      ],
+      "rationale": "Malignant Hyperthermia emergency. Dantrolene relaxes muscle. Tylenol ineffective. Hint: MH.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q82",
+      "type": "mcq",
+      "category": "Neuro & Anesthesia",
+      "difficulty": "medium",
+      "stem": "Epinephrine + Lidocaine purpose?",
+      "options": [
+        "Prolong anesthesia",
+        "Reduce pain",
+        "Prevent infection",
+        "Sedate"
+      ],
+      "rationale": "Keeps lidocaine local. Avoid in fingers/toes. Hint: Vasoconstrict.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q83",
+      "type": "mcq",
+      "category": "Neuro & Anesthesia",
+      "difficulty": "medium",
+      "stem": "NMBD effect on consciousness?",
+      "options": [
+        "None (Paralyzed Awake)",
+        "Sedation",
+        "Amnesia",
+        "Pain relief"
+      ],
+      "rationale": "Paralyzes muscles only. Must sedate! Crucial safety point. Hint: Nightmare.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q84",
+      "type": "mcq",
+      "category": "Neuro & Anesthesia",
+      "difficulty": "medium",
+      "stem": "Post-Spinal Anesthesia headache. Intervention?",
+      "options": [
+        "Lie flat",
+        "Sit up",
+        "Walk",
+        "Aspirin"
+      ],
+      "rationale": "Equalizes pressure to stop leak. Sitting worsens it. Hint: CSF leak.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q85",
+      "type": "mcq",
+      "category": "Neuro & Anesthesia",
+      "difficulty": "medium",
+      "stem": "Propofol infusion safety?",
+      "options": [
+        "Change tubing q12h",
+        "Keep bottle 48h",
+        "Room temp",
+        "Mix with heparin"
+      ],
+      "rationale": "High bacterial growth risk in lipids. Sepsis risk. Hint: Lipids.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q86",
+      "type": "mcq",
+      "category": "Neuro & Anesthesia",
+      "difficulty": "medium",
+      "stem": "Midazolam (Versed) indications?",
+      "options": [
+        "Sedation/Amnesia",
+        "Analgesia",
+        "Paralysis",
+        "BP control"
+      ],
+      "rationale": "Used for conscious sedation. No pain relief. Hint: Benzo.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q87",
+      "type": "mcq",
+      "category": "Neuro & Anesthesia",
+      "difficulty": "medium",
+      "stem": "Phenytoin (Dilantin) oral care?",
+      "options": [
+        "Prevent Gingival Hyperplasia",
+        "Prevent cavities",
+        "Prevent thrush",
+        "Taste"
+      ],
+      "rationale": "Common side effect requires dental hygiene. Not fungus. Hint: Gum overgrowth.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q88",
+      "type": "mcq",
+      "category": "Neuro & Anesthesia",
+      "difficulty": "medium",
+      "stem": "Carbamazepine (Tegretol) risk?",
+      "options": [
+        "Bone marrow suppression",
+        "Liver fail",
+        "Kidney stones",
+        "HTN"
+      ],
+      "rationale": "Monitor CBC for leukopenia/anemia. Auto-induction of metabolism. Hint: Blood cells.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q89",
+      "type": "mcq",
+      "category": "Neuro & Anesthesia",
+      "difficulty": "medium",
+      "stem": "Status Epilepticus first drug?",
+      "options": [
+        "Benzo (Lorazepam/Diazepam)",
+        "Phenytoin",
+        "Phenobarbital",
+        "Propofol"
+      ],
+      "rationale": "Benzos stop the seizure fast. Phenytoin prevents recurrence. Hint: Stop it now.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q90",
+      "type": "mcq",
+      "category": "Neuro & Anesthesia",
+      "difficulty": "medium",
+      "stem": "Patient on Valproic Acid has abdominal pain/nausea. Concern?",
+      "options": [
+        "Pancreatitis/Hepatotoxicity",
+        "Ulcer",
+        "Constipation",
+        "Kidney stone"
+      ],
+      "rationale": "Serious adverse effects. Monitor Amylase/LFTs. Hint: Liver/Pancreas.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q91",
+      "type": "mcq",
+      "category": "Neuro & Anesthesia",
+      "difficulty": "medium",
+      "stem": "Therapeutic range for Phenytoin?",
+      "options": [
+        "10-20 mcg/mL",
+        "50-100",
+        "1-2",
+        "0.5-1"
+      ],
+      "rationale": "Toxic > 20 (Nystagmus, Ataxia). Know the number. Hint: Narrow.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q92",
+      "type": "mcq",
+      "category": "Neuro & Anesthesia",
+      "difficulty": "medium",
+      "stem": "Parkinson's meds (Levodopa) goal?",
+      "options": [
+        "Increase Dopamine",
+        "Decrease Dopamine",
+        "Increase ACh",
+        "Block Serotonin"
+      ],
+      "rationale": "Restores Dopamine in basal ganglia. Psychosis treats high dopamine. Hint: Balance.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q93",
+      "type": "mcq",
+      "category": "Neuro & Anesthesia",
+      "difficulty": "medium",
+      "stem": "Donepezil (Aricept) mechanism?",
+      "options": [
+        "Increases Acetylcholine",
+        "Blocks Dopamine",
+        "Stimulates GABA",
+        "Serotonin"
+      ],
+      "rationale": "Cholinesterase inhibitor improves memory. Rest and digest side effects. Hint: Alzheimer's.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q94",
+      "type": "mcq",
+      "category": "Neuro & Anesthesia",
+      "difficulty": "medium",
+      "stem": "Tensilon test is for?",
+      "options": [
+        "Myasthenia Gravis",
+        "Parkinson's",
+        "ALS",
+        "MS"
+      ],
+      "rationale": "Edrophonium improves strength briefly in MG. Diagnostic. Hint: Muscle strength.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q95",
+      "type": "mcq",
+      "category": "Neuro & Anesthesia",
+      "difficulty": "medium",
+      "stem": "Lidocaine toxicity symptoms?",
+      "options": [
+        "Confusion/Tremors (SAMS)",
+        "Rash",
+        "Constipation",
+        "Fever"
+      ],
+      "rationale": "Slurred speech, Altered CNS, Muscle twitching, Seizures. Cardiac arrest follows. Hint: CNS excitement.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q96",
+      "type": "mcq",
+      "category": "Neuro & Anesthesia",
+      "difficulty": "medium",
+      "stem": "Benztropine (Cogentin) side effects?",
+      "options": [
+        "Anticholinergic (Dry/Retention)",
+        "Diarrhea",
+        "Drooling",
+        "Sedation"
+      ],
+      "rationale": "Blocks ACh to treat tremor. Manage fluids. Hint: Cant see/pee/spit/poop.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q97",
+      "type": "mcq",
+      "category": "Neuro & Anesthesia",
+      "difficulty": "medium",
+      "stem": "Which anesthesia causes malignant hyperthermia?",
+      "options": [
+        "Succinylcholine/Volatile Gas",
+        "Lidocaine",
+        "Propofol",
+        "Ketamine"
+      ],
+      "rationale": "Classic triggers for MH. Locals are safe. Hint: Genetic trigger.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q98",
+      "type": "mcq",
+      "category": "Neuro & Anesthesia",
+      "difficulty": "medium",
+      "stem": "Neostigmine action?",
+      "options": [
+        "Reverses NMBDs",
+        "Causes paralysis",
+        "Sedates",
+        "Numbs"
+      ],
+      "rationale": "Increases ACh to overcome paralysis. Watch for bradycardia. Hint: Wake up muscle.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q99",
+      "type": "mcq",
+      "category": "Neuro & Anesthesia",
+      "difficulty": "medium",
+      "stem": "Spinal vs Epidural?",
+      "options": [
+        "Spinal enters CSF",
+        "Epidural enters CSF",
+        "Same",
+        "Spinal is slower"
+      ],
+      "rationale": "Spinal goes deeper into CSF (fast/dense). Epidural is outside dura. Hint: Subarachnoid.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q100",
+      "type": "mcq",
+      "category": "Neuro & Anesthesia",
+      "difficulty": "medium",
+      "stem": "Nitrous Oxide caution?",
+      "options": [
+        "B12 deficiency",
+        "Iron",
+        "Calcium",
+        "Potassium"
+      ],
+      "rationale": "Chronic use depletes B12. Neuropathy risk. Hint: Nerves.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q101",
+      "type": "mcq",
+      "category": "Muscle Relaxants",
+      "difficulty": "medium",
+      "stem": "Patient stops Baclofen pump abruptly. Risk?",
+      "options": [
+        "Seizures/Hallucinations",
+        "Sleep",
+        "Diarrhea",
+        "Rash"
+      ],
+      "rationale": "Severe rebound spasticity and CNS excitation. Medical emergency. Hint: Withdrawal.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q102",
+      "type": "mcq",
+      "category": "Muscle Relaxants",
+      "difficulty": "medium",
+      "stem": "Flexeril + Alcohol. Outcome?",
+      "options": [
+        "Severe CNS depression",
+        "Liver fail",
+        "HTN",
+        "None"
+      ],
+      "rationale": "Additive sedation/respiratory risk. Avoid driving. Hint: Synergy.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q103",
+      "type": "mcq",
+      "category": "Muscle Relaxants",
+      "difficulty": "medium",
+      "stem": "Dantrolene Black Box?",
+      "options": [
+        "Hepatotoxicity",
+        "Renal fail",
+        "MI",
+        "Stroke"
+      ],
+      "rationale": "Monitor LFTs. Used for MH and spasticity. Hint: Liver.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q104",
+      "type": "mcq",
+      "category": "Muscle Relaxants",
+      "difficulty": "medium",
+      "stem": "Baclofen mechanism?",
+      "options": [
+        "Central (GABA)",
+        "Direct Muscle",
+        "Opioid",
+        "NSAID"
+      ],
+      "rationale": "Inhibits reflexes at spinal level. Dantrolene is direct. Hint: Spinal cord.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q105",
+      "type": "mcq",
+      "category": "Muscle Relaxants",
+      "difficulty": "medium",
+      "stem": "Cyclobenzaprine teaching?",
+      "options": [
+        "Do not drive",
+        "Take on empty stomach",
+        "Stop abruptly",
+        "Drink alcohol"
+      ],
+      "rationale": "Causes significant sedation. Safety first. Hint: Drowsy.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q106",
+      "type": "mcq",
+      "category": "Muscle Relaxants",
+      "difficulty": "medium",
+      "stem": "Botox risk?",
+      "options": [
+        "Dysphagia/Spread",
+        "Pain",
+        "Infection",
+        "Rash"
+      ],
+      "rationale": "Toxin can spread causing airway issues. Emergency. Hint: Paralysis.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q107",
+      "type": "mcq",
+      "category": "Muscle Relaxants",
+      "difficulty": "medium",
+      "stem": "Soma (Carisoprodol) concern?",
+      "options": [
+        "Abuse/Dependence",
+        "Rash",
+        "Kidney",
+        "Liver"
+      ],
+      "rationale": "Metabolized to meprobamate. Holy Trinity component. Hint: Controlled.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q108",
+      "type": "mcq",
+      "category": "Muscle Relaxants",
+      "difficulty": "medium",
+      "stem": "Methocarbamol urine color?",
+      "options": [
+        "Green/Black",
+        "Red",
+        "Blue",
+        "Clear"
+      ],
+      "rationale": "Benign side effect. Warn patient. Hint: Harmless.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q109",
+      "type": "mcq",
+      "category": "Muscle Relaxants",
+      "difficulty": "medium",
+      "stem": "Diazepam for muscle spasm?",
+      "options": [
+        "Effective but sedating",
+        "Ineffective",
+        "Stimulating",
+        "Non-habit forming"
+      ],
+      "rationale": "Works centrally but limits use due to sedation/dependence. Short term only. Hint: Benzo.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q110",
+      "type": "mcq",
+      "category": "Muscle Relaxants",
+      "difficulty": "medium",
+      "stem": "Tizanidine (Zanaflex) safety?",
+      "options": [
+        "Fall risk (Hypotension)",
+        "HTN",
+        "Tachycardia",
+        "Seizure"
+      ],
+      "rationale": "Causes hypotension like Clonidine. Change positions slowly. Hint: Alpha-2.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q111",
+      "type": "mcq",
+      "category": "Muscle Relaxants",
+      "difficulty": "medium",
+      "stem": "Orphenadrine side effects?",
+      "options": [
+        "Anticholinergic",
+        "Cholinergic",
+        "Diarrhea",
+        "Drooling"
+      ],
+      "rationale": "Retention, dry mouth, constipation. Avoid in elderly. Hint: Dry.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q112",
+      "type": "mcq",
+      "category": "Muscle Relaxants",
+      "difficulty": "medium",
+      "stem": "Elderly patient prescribed muscle relaxant. Concern?",
+      "options": [
+        "Falls/Confusion",
+        "HTN",
+        "Fluid overload",
+        "Weight gain"
+      ],
+      "rationale": "High risk of adverse CNS events. Use lower dose or avoid. Hint: Beers list.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q113",
+      "type": "mcq",
+      "category": "Muscle Relaxants",
+      "difficulty": "medium",
+      "stem": "Non-pharm for spasm?",
+      "options": [
+        "Heat/Cold/PT",
+        "Surgery",
+        "Bed rest",
+        "Casting"
+      ],
+      "rationale": "Try before meds. Movement helps. Hint: First line.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q114",
+      "type": "mcq",
+      "category": "Muscle Relaxants",
+      "difficulty": "medium",
+      "stem": "Metaxalone (Skelaxin) benefit?",
+      "options": [
+        "Less sedation",
+        "Stronger",
+        "IV only",
+        "Cheaper"
+      ],
+      "rationale": "Often chosen for less CNS depression. Liver monitor needed. Hint: Mild.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q115",
+      "type": "mcq",
+      "category": "Muscle Relaxants",
+      "difficulty": "medium",
+      "stem": "Chlorzoxazone side effect?",
+      "options": [
+        "Orange/Red urine",
+        "Blue urine",
+        "Green urine",
+        "None"
+      ],
+      "rationale": "Harmless discoloration. Hepatotoxicity risk exists. Hint: Color.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q116",
+      "type": "mcq",
+      "category": "Muscle Relaxants",
+      "difficulty": "medium",
+      "stem": "Duration of acute relaxant use?",
+      "options": [
+        "2-3 weeks",
+        "Lifetime",
+        "6 months",
+        "1 year"
+      ],
+      "rationale": "Meant for acute injury, not chronic pain (except Baclofen). Avoid dependence. Hint: Short term.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q117",
+      "type": "mcq",
+      "category": "Muscle Relaxants",
+      "difficulty": "medium",
+      "stem": "IV Methocarbamol risk?",
+      "options": [
+        "Extravasation/Necrosis",
+        "Rash",
+        "Fever",
+        "Cough"
+      ],
+      "rationale": "Very irritating to tissue. Check IV patency. Hint: Vesicant.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q118",
+      "type": "mcq",
+      "category": "Muscle Relaxants",
+      "difficulty": "medium",
+      "stem": "Dantrolene oral indications?",
+      "options": [
+        "Chronic spasticity (CP/MS)",
+        "Acute back pain",
+        "Headache",
+        "Sleep"
+      ],
+      "rationale": "Useful for CNS lesions causing spasticity. Not for skeletal injury. Hint: Direct.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q119",
+      "type": "mcq",
+      "category": "Muscle Relaxants",
+      "difficulty": "medium",
+      "stem": "Succinylcholine vs Baclofen?",
+      "options": [
+        "Succ is Paralytic, Baclofen is Relaxant",
+        "Same",
+        "Succ is Relaxant",
+        "Both paralyze"
+      ],
+      "rationale": "NMBDs paralyze (Stop breathing). Relaxants reduce tone. Huge safety difference. Hint: Surgery vs Rehab.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-practice-2-exam-1-q120",
+      "type": "mcq",
+      "category": "Muscle Relaxants",
+      "difficulty": "medium",
+      "stem": "Priority check before Tizanidine?",
+      "options": [
+        "BP",
+        "HR",
+        "Temp",
+        "Skin"
+      ],
+      "rationale": "Alpha-2 agonist effects. Fall precautions. Hint: Hypotension.",
+      "source": "author-original",
+      "correctIndex": 0
+    }
+  ]
+}

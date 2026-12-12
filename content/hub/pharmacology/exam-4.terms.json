@@ -1,0 +1,1793 @@
+{
+ "schema": "mnu-hub/terms@1",
+ "id": "pharmacology/exam-4",
+ "class": "Pharmacology",
+ "classSlug": "pharmacology",
+ "examTitle": "Exam 4",
+ "examSlug": "exam-4",
+ "title": "Pharmacology Exam 4 terms",
+ "status": "aligned-pending",
+ "disclaimer": null,
+ "sources": [
+  "pens/Pharmacology/Pharm exam 4 practice terms",
+  "pens/Pharmacology/exam 4 pharm practice",
+  "pens/Pharmacology/pharm exam 4 bowtie questions"
+ ],
+ "flashcards": [
+  {
+   "id": "PHARM-EXAM-4-FC-001",
+   "front": "Sympathetic Nervous System (SNS)",
+   "back": "• The division of the ANS responsible for **\"fight or flight\"** responses.\n• **Increases heart rate**, **dilates pupils**, bronchodilation, vasoconstriction, **decreases GI motility**.",
+   "hint": "**\"Think 'fight or flight' — your body prepping for action.\"**",
+   "topic": "AUTONOMIC NERVOUS SYSTEM — BACKGROUND",
+   "model": "General Pharmacology",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_0"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-002",
+   "front": "Parasympathetic Nervous System (PNS)",
+   "back": "• The division of the ANS responsible for **\"rest and digest\"** responses.\n• **Decreases heart rate**, **increases GI motility**, promotes urination and digestion, **constricts pupils**.",
+   "hint": "**\"Think 'rest and digest' — your body chilling out.\"**",
+   "topic": "AUTONOMIC NERVOUS SYSTEM — BACKGROUND",
+   "model": "General Pharmacology",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_1"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-003",
+   "front": "Adrenergic Receptor",
+   "back": "• A receptor that responds to **epinephrine and norepinephrine**; found in the SNS.\n• Subtypes include **alpha-1, alpha-2, beta-1, and beta-2**.",
+   "hint": "**\"'Adrenaline receptors' — they respond to your adrenaline (epinephrine).\"**",
+   "topic": "AUTONOMIC NERVOUS SYSTEM — BACKGROUND",
+   "model": "General Pharmacology",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_2"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-004",
+   "front": "Cholinergic Receptor",
+   "back": "• A receptor that responds to **acetylcholine (ACh)**; associated with the PNS.\n• Stimulation mimics parasympathetic effects.",
+   "hint": "**\"Cholinergic = acetylCholine — the PNS neurotransmitter.\"**",
+   "topic": "AUTONOMIC NERVOUS SYSTEM — BACKGROUND",
+   "model": "General Pharmacology",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_3"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-005",
+   "front": "Dopaminergic Receptor",
+   "back": "• A receptor stimulated by **dopamine** that causes **dilation** of renal, mesenteric, coronary, and cerebral blood vessels.\n• Increases blood flow to those organs.",
+   "hint": "**\"Dopamine at low doses = dilate key organ vessels. Think 'D for Dilation.'\"**",
+   "topic": "AUTONOMIC NERVOUS SYSTEM — BACKGROUND",
+   "model": "General Pharmacology",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_4"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-006",
+   "front": "Neurotransmitter",
+   "back": "• A chemical messenger released by neurons that transmits signals across a synapse to a target receptor.\n• Examples: **acetylcholine, norepinephrine, dopamine**.",
+   "hint": "**\"The chemical 'text message' between nerve cells.\"**",
+   "topic": "AUTONOMIC NERVOUS SYSTEM — BACKGROUND",
+   "model": "General Pharmacology",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_5"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-007",
+   "front": "Agonist",
+   "back": "• A drug or substance that binds to a receptor and **activates it**.\n• Mimics the effect of the natural neurotransmitter.",
+   "hint": "**\"Agonist = activator. It says 'yes' to the receptor.\"**",
+   "topic": "AUTONOMIC NERVOUS SYSTEM — BACKGROUND",
+   "model": "General Pharmacology",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_6"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-008",
+   "front": "Antagonist",
+   "back": "• A drug or substance that binds to a receptor and **blocks it**.\n• Prevents the natural neurotransmitter from activating it.",
+   "hint": "**\"Antagonist = blocker. It says 'no' to the receptor.\"**",
+   "topic": "AUTONOMIC NERVOUS SYSTEM — BACKGROUND",
+   "model": "General Pharmacology",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_7"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-009",
+   "front": "Dopamine — MOA",
+   "back": "• Naturally occurring catecholamine with **dose-dependent effects**.\n• **Low dose:** stimulates dopaminergic receptors (**vasodilation**).\n• **Moderate dose:** stimulates beta-1 receptors (**increases cardiac output**).\n• **High dose:** stimulates alpha-1 receptors (**vasoconstriction**).",
+   "hint": "**\"Low = dilate, middle = heart, high = squeeze. 'D-M-H: Dilate, More pump, Hypertension.'\"**",
+   "topic": "ADRENERGIC AGONISTS (SYMPATHOMIMETICS)",
+   "model": "MOA / Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_8"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-010",
+   "front": "Dopamine — Indications",
+   "back": "• Used in critical illness and **ICU settings** for shock, hypotension, and to improve cardiac output and renal perfusion.\n• Administered as an **IV drip**.",
+   "hint": "**\"ICU drug only — always an IV drip, never a pill.\"**",
+   "topic": "ADRENERGIC AGONISTS (SYMPATHOMIMETICS)",
+   "model": "Indications / Presentation",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_9"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-011",
+   "front": "Dopamine — Nursing Considerations",
+   "back": "• Monitor IV site for **infiltration and extravasation** (can cause tissue damage).\n• Use an **infusion pump**, dose in mcg/kg/min.\n• Monitor BP and cardiac rhythm, assess for signs of adequate perfusion (urine output, skin color, LOC).",
+   "hint": "**\"'PUMP it slow, watch the site, check the flow' — infusion pump, extravasation, perfusion signs.\"**",
+   "topic": "ADRENERGIC AGONISTS (SYMPATHOMIMETICS)",
+   "model": "Nursing Considerations",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_10"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-012",
+   "front": "Epinephrine — MOA",
+   "back": "• Endogenous catecholamine; prototypical **nonselective** adrenergic agonist.\n• Acts on **both alpha and beta** adrenergic receptors.\n• Produces **vasoconstriction**, **increased heart rate/contractility**, and **bronchodilation**.",
+   "hint": "**\"Epi hits everything — alpha AND beta. The ultimate 'fight or flight' drug.\"**",
+   "topic": "ADRENERGIC AGONISTS (SYMPATHOMIMETICS)",
+   "model": "MOA / Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_11"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-013",
+   "front": "Epinephrine — Indications",
+   "back": "• **Cardiac arrest** (asystole — IV push in codes).\n• **Anaphylaxis** (subcutaneous).\n• Used as an IV drip in critical care settings similar to norepinephrine.",
+   "hint": "**\"Two big uses: code blue (IV push) and anaphylaxis (SQ). Think EpiPen for allergic reactions.\"**",
+   "topic": "ADRENERGIC AGONISTS (SYMPATHOMIMETICS)",
+   "model": "Indications / Presentation",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_12"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-014",
+   "front": "Epinephrine — Nursing Considerations",
+   "back": "• Check IV site frequently for **extravasation**.\n• Use an infusion pump, **monitor cardiac rhythm** and vital signs continuously.\n• Watch for dangerous cardiovascular effects; assess perfusion.",
+   "hint": "**\"Same general vasoactive drug rules as dopamine — watch the site, use the pump, monitor the heart.\"**",
+   "topic": "ADRENERGIC AGONISTS (SYMPATHOMIMETICS)",
+   "model": "Nursing Considerations",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_13"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-015",
+   "front": "Metoprolol — MOA",
+   "back": "• **Selective beta-1** adrenergic blocker.\n• Blocks beta-1 receptors in the heart, **reducing heart rate, contractility, and blood pressure**.",
+   "hint": "**\"Metro = heart only (selective beta-1). Slows the heart down. 'Metoprolol minds the heart.'\"**",
+   "topic": "ADRENERGIC BLOCKERS",
+   "model": "MOA / Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_14"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-016",
+   "front": "Metoprolol — Indications and Key Effects",
+   "back": "• Used for **hypertension, angina, heart failure, and dysrhythmias**.\n• Lowers heart rate and blood pressure by blocking sympathetic stimulation of the heart.",
+   "hint": "**\"Beta blockers end in '-olol.' Metoprolol slows the beat and drops the pressure.\"**",
+   "topic": "ADRENERGIC BLOCKERS",
+   "model": "MOA / Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_15"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-017",
+   "front": "Doxazosin — MOA",
+   "back": "• **Alpha-1 adrenergic blocker**.\n• Blocks alpha-1 receptors causing **vasodilation**, which lowers blood pressure.\n• Also **relaxes smooth muscle** in the prostate and bladder neck.",
+   "hint": "**\"Alpha blockers dilate blood vessels. Doxazosin = dilation. Also used for BPH.\"**",
+   "topic": "ADRENERGIC BLOCKERS",
+   "model": "MOA / Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_16"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-018",
+   "front": "Doxazosin — Indications",
+   "back": "• **Hypertension** and **benign prostatic hyperplasia (BPH)**.\n• In BPH, it relaxes smooth muscle in the prostate and bladder neck, improving urinary flow.",
+   "hint": "**\"Alpha-1 receptors control both blood vessel tone and prostate/bladder neck tension. Block them = lower BP and easier urination. 'Doxazosin drains the pressure — in your vessels and your bladder.'\"**",
+   "topic": "ADRENERGIC BLOCKERS",
+   "model": "Indications / Presentation",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_17"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-019",
+   "front": "Doxazosin — Key Adverse Effect",
+   "back": "• **Orthostatic hypotension** — a significant drop in blood pressure upon standing.\n• Risks dizziness and falls, especially with the first dose (**\"first-dose effect\"**).",
+   "hint": "**\"Alpha blockers = vasodilation = blood pools in legs when you stand up. Teach patients to rise slowly.\"**",
+   "topic": "ADRENERGIC BLOCKERS",
+   "model": "General Pharmacology",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_18"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-020",
+   "front": "Cholinergic Agonist — Effects",
+   "back": "• Drugs that mimic parasympathetic (PNS) stimulation.\n• **Increased GI motility** and peristalsis, stimulation of **bladder emptying**, increased secretions, **bradycardia**, **bronchoconstriction**, miosis (pupil constriction).",
+   "hint": "**\"Cholinergic = PNS = 'rest and digest' on overdrive.\"**",
+   "topic": "CHOLINERGIC AGONISTS",
+   "model": "MOA / Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_19"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-021",
+   "front": "Cholinergic Crisis — Symptoms (SLUDGE)",
+   "back": "• Overstimulation of cholinergic receptors causing: **S**alivation, **L**acrimation, **U**rinary incontinence, **D**iarrhea, **G**I cramps, **E**mesis.\n• More severe: heart block, dyspnea, respiratory depression, circulatory collapse, cardiac arrest.",
+   "hint": "**\"SLUDGE — everything is dripping and cramping. Antidote is atropine.\"**",
+   "topic": "CHOLINERGIC AGONISTS",
+   "model": "Indications / Presentation",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_20"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-022",
+   "front": "Bethanechol (Urecholine) — MOA",
+   "back": "• **Direct-acting cholinergic agonist** that binds and activates cholinergic receptors.\n• Stimulates **bladder contraction** and promotes urination.",
+   "hint": "**\"'Bethanechol makes you pee' — direct PNS receptor activator for urinary retention.\"**",
+   "topic": "CHOLINERGIC AGONISTS",
+   "model": "MOA / Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_21"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-023",
+   "front": "Bethanechol — Indications",
+   "back": "• **Urinary retention** (non-obstructive).",
+   "hint": "**\"One main use: can't pee? Bethanechol. Remember it directly activates the bladder.\"**",
+   "topic": "CHOLINERGIC AGONISTS",
+   "model": "Indications / Presentation",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_22"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-024",
+   "front": "Bethanechol — Nursing Considerations and Adverse Effects",
+   "back": "• Monitor BP, pulse, and respirations; watch for **SLUDGE** symptoms.\n• **Use with caution** in patients with peptic ulcer disease, GI inflammation, asthma, or COPD (can worsen bronchoconstriction).",
+   "hint": "**\"It's a PNS drug — COPD patients and GI disease patients are at risk because PNS tightens airways and stimulates GI.\"**",
+   "topic": "CHOLINERGIC AGONISTS",
+   "model": "MOA / Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_23"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-025",
+   "front": "Anticholinergic Drug Effects",
+   "back": "• **Block acetylcholine** at muscarinic receptors.\n• Producing: **increased heart rate**, **bronchodilation**, **decreased** respiratory secretions, **decreased** GI motility, **decreased** bladder tone, **pupil dilation** (mydriasis), and dry mouth.",
+   "hint": "**\"Anticholinergics block the 'rest and digest' system — everything dries up and speeds up. 'Can't see, can't pee, can't spit, can't sh**.'\"**",
+   "topic": "ANTICHOLINERGIC DRUGS",
+   "model": "MOA / Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_24"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-026",
+   "front": "Anticholinergic Side Effects",
+   "back": "• **Dry mouth, urinary retention, constipation**, blurred vision, tachycardia, confusion (especially in elderly), anhidrosis (inability to sweat), photophobia.",
+   "hint": "**\"Same mnemonic — 'Can't see, can't pee, can't spit, can't defecate' plus a fast heart.\"**",
+   "topic": "ANTICHOLINERGIC DRUGS",
+   "model": "MOA / Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_25"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-027",
+   "front": "Atropine — MOA",
+   "back": "• Anticholinergic (muscarinic receptor blocker) that **blocks the effects of acetylcholine**.\n• Results in **increasing heart rate** and **decreasing secretions**.",
+   "hint": "**\"Atropine blocks ACh — blocks the brake on the heart, speeds it up.\"**",
+   "topic": "ANTICHOLINERGIC DRUGS",
+   "model": "MOA / Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_26"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-028",
+   "front": "Atropine — Indications",
+   "back": "• **Bradycardia** (sinus node dysfunction, symptomatic second-degree heart block — IV push).\n• Suppressing secretions during surgery or hospice care, pupil dilation during eye exams.\n• **Antidote for cholinergic crisis**.",
+   "hint": "**\"'Atropine attacks bradycardia.' Also the antidote when someone has a SLUDGE-y cholinergic crisis.\"**",
+   "topic": "ANTICHOLINERGIC DRUGS",
+   "model": "Indications / Presentation",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_27"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-029",
+   "front": "Atropine — Nursing Considerations",
+   "back": "• Given **IV push** for cardiac emergencies.\n• Monitor heart rate closely. Watch for anticholinergic side effects.\n• Use caution in elderly (**high risk for confusion**).",
+   "hint": "**\"Push it fast in a code for slow heart rate; watch for the 'dry-up' side effects everywhere else.\"**",
+   "topic": "ANTICHOLINERGIC DRUGS",
+   "model": "Nursing Considerations",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_28"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-030",
+   "front": "Lorazepam (Ativan) — MOA",
+   "back": "• Benzodiazepine that potentiates the effects of **GABA** (an inhibitory neurotransmitter).\n• **Depresses CNS activity** in the brainstem and limbic system to reduce anxiety.",
+   "hint": "**\"Benzo = boosts GABA = brakes on the brain. 'Lorazepam lowers anxiety by letting GABA win.'\"**",
+   "topic": "CNS DRUGS — ANXIOLYTICS",
+   "model": "MOA / Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_29"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-031",
+   "front": "Lorazepam — Indications",
+   "back": "• **Anxiety**, **seizure management** (acute), procedural sedation, alcohol withdrawal.",
+   "hint": "**\"Ativan = anxiety and acute seizures. A versatile CNS depressant.\"**",
+   "topic": "CNS DRUGS — ANXIOLYTICS",
+   "model": "Indications / Presentation",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_30"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-032",
+   "front": "Lorazepam — Adverse Effects",
+   "back": "• **Sedation**, **respiratory depression**, confusion, hypotension, nausea, vomiting.\n• Risk of **tolerance, dependence, and fetal harm**. Neonatal withdrawal if used in pregnancy.",
+   "hint": "**\"CNS depression = the main risk. Respiratory depression is the most dangerous — especially with IV administration.\"**",
+   "topic": "CNS DRUGS — ANXIOLYTICS",
+   "model": "MOA / Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_31"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-033",
+   "front": "Lorazepam — Nursing Considerations",
+   "back": "• Monitor respirations closely (especially IV).\n• Have antidote **flumazenil** available.\n• Avoid in pregnancy, assess for signs of CNS depression, **do not combine** with other CNS depressants or alcohol.",
+   "hint": "**\"Antidote = Flumazenil. Always watch breathing with IV lorazepam.\"**",
+   "topic": "CNS DRUGS — ANXIOLYTICS",
+   "model": "Nursing Considerations",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_32"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-034",
+   "front": "Flumazenil",
+   "back": "• **Benzodiazepine antagonist** used as the **antidote** for benzodiazepine overdose.\n• Reverses CNS and respiratory depression.",
+   "hint": "**\"Flu-maze-nil — it unmazifies (reverses) the benzo.\"**",
+   "topic": "CNS DRUGS — ANXIOLYTICS",
+   "model": "General Pharmacology",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_33"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-035",
+   "front": "Tricyclic Antidepressants (TCAs) — MOA",
+   "back": "• **Block the reuptake of norepinephrine and serotonin** at nerve endings.\n• Causes accumulation of these neurotransmitters at the synapse. Considered second-line for depression.",
+   "hint": "**\"TCAs block the reuptake vacuum — neurotransmitters pile up. Now replaced mostly by SSRIs.\"**",
+   "topic": "ANTIDEPRESSANTS",
+   "model": "MOA / Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_34"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-036",
+   "front": "SSRIs — MOA",
+   "back": "• **Selectively inhibit the reuptake of serotonin** into the presynaptic neuron.\n• Increases serotonin availability at the synapse. **First-line drugs** for depression.",
+   "hint": "**\"SSRIs = Serotonin Stays. The reuptake transporter is blocked so serotonin lingers.\"**",
+   "topic": "ANTIDEPRESSANTS",
+   "model": "MOA / Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_35"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-037",
+   "front": "SNRIs — MOA",
+   "back": "• **Inhibit reuptake of both serotonin and norepinephrine**, increasing availability of both at the synapse.\n• Used for depression, anxiety, and pain syndromes.",
+   "hint": "**\"SNRI = Serotonin + Norepinephrine Reuptake Inhibitors — double the blockade.\"**",
+   "topic": "ANTIDEPRESSANTS",
+   "model": "MOA / Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_36"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-038",
+   "front": "MAOIs — MOA",
+   "back": "• **Inhibit monoamine oxidase**, the enzyme that breaks down serotonin, norepinephrine, and dopamine.\n• Results in increasing levels of all three neurotransmitters.",
+   "hint": "**\"MAO breaks down monoamines. MAOIs block that breakdown. More monoamines = antidepressant effect.\"**",
+   "topic": "ANTIDEPRESSANTS",
+   "model": "MOA / Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_37"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-039",
+   "front": "MAOIs — Patient Teaching: Tyramine Restriction",
+   "back": "• MAOIs block the breakdown of tyramine in the gut and liver.\n• Eating **tyramine-rich foods** (aged cheeses, cured or smoked meats, fermented foods, red wine, beer, soy sauce, fava beans) while on an MAOI causes a sudden, severe surge in norepinephrine leading to a **hypertensive crisis** — a life-threatening spike in blood pressure.",
+   "hint": "**\"'Tyramine + MAOI = hypertensive crisis.' Teach patients to avoid anything aged, cured, fermented, or pickled. The classic example: aged cheese. 'No wine and cheese on MAOIs.'\"**",
+   "topic": "ANTIDEPRESSANTS",
+   "model": "Nursing Considerations",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_38"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-040",
+   "front": "Serotonin Syndrome — Symptoms",
+   "back": "• Too much serotonergic activity causing: **agitation, delirium, tachycardia, diaphoresis, myoclonus, hyperreflexia, shivering, coarse tremors**.\n• Severe: hyperthermia, seizures, rhabdomyolysis, renal failure, cardiac dysrhythmias, DIC.",
+   "hint": "**\"Serotonin syndrome = everything is revved up and twitching. Think: 'too much sero = tremors, tachycardia, temperature spike.'\"**",
+   "topic": "ANTIDEPRESSANTS",
+   "model": "Indications / Presentation",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_39"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-041",
+   "front": "Amitriptyline (Elavil) — MOA",
+   "back": "• **TCA** that blocks reuptake of norepinephrine and serotonin.\n• Also has significant **anticholinergic** and **antihistamine** properties.",
+   "hint": "**\"TCA = blocks reuptake + heavy anticholinergic side effects. Elavil elevates neurotransmitters.\"**",
+   "topic": "ANTIDEPRESSANTS",
+   "model": "MOA / Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_40"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-042",
+   "front": "Amitriptyline — Indications",
+   "back": "• Depression (second-line), **neurogenic/neuropathic pain** (trigeminal neuralgia), anorexia nervosa, enuresis, OCD.",
+   "hint": "**\"TCAs are versatile beyond depression: pain, bed-wetting, eating disorders. Think 'TCA does more.'\"**",
+   "topic": "ANTIDEPRESSANTS",
+   "model": "Indications / Presentation",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_41"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-043",
+   "front": "Amitriptyline — Adverse Effects",
+   "back": "• **Anticholinergic effects** (dry mouth, constipation, blurred vision, urinary retention), dysrhythmias, drowsiness, **orthostatic hypotension**, impotence.\n• **Contraindicated in pregnancy**. Must be weaned before surgery.",
+   "hint": "**\"The 'anti-everything' side effects: anti-pee, anti-poop, anti-see, plus heart rhythm issues. Wean before surgery — interacts with anesthetics.\"**",
+   "topic": "ANTIDEPRESSANTS",
+   "model": "MOA / Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_42"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-044",
+   "front": "Fluoxetine (Prozac) — MOA",
+   "back": "• Prototypical **SSRI**; selectively **blocks serotonin reuptake**, increasing serotonin at the synapse.",
+   "hint": "**\"Prozac = the original SSRI. Everything SSRI you know starts with Prozac.\"**",
+   "topic": "ANTIDEPRESSANTS",
+   "model": "MOA / Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_43"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-045",
+   "front": "Fluoxetine — Indications",
+   "back": "• **Major depressive disorder**, bulimia nervosa, OCD, panic disorder, premenstrual dysphoric disorder (PMDD).",
+   "hint": "**\"Prozac is broad: depression, bulimia, OCD, panic, PMDD. Remember the '5 Ps.'\"**",
+   "topic": "ANTIDEPRESSANTS",
+   "model": "Indications / Presentation",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_44"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-046",
+   "front": "Fluoxetine — Adverse Effects and Nursing Considerations",
+   "back": "• Weight gain, **sexual dysfunction**, insomnia, headache, dizziness, drowsiness.\n• Risks: **suicidal ideation** (especially early treatment), **serotonin syndrome**, discontinuation syndrome.\n• **Contraindicated with MAOIs**. Takes 4-6 weeks for full effect.",
+   "hint": "**\"The big three risks with SSRIs: suicide watch, serotonin syndrome, discontinuation syndrome. Never stop abruptly — taper.\"**",
+   "topic": "ANTIDEPRESSANTS",
+   "model": "MOA / Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_45"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-047",
+   "front": "Antidepressant Discontinuation Syndrome",
+   "back": "• **Flu-like symptoms**, GI disturbance, dizziness, difficulty concentrating, and fainting.\n• Occurs when antidepressants are **stopped abruptly** rather than tapered.",
+   "hint": "**\"'Don't stop cold turkey' — taper all antidepressants slowly to avoid this.\"**",
+   "topic": "ANTIDEPRESSANTS",
+   "model": "Adverse Effects / Risks",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_46"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-048",
+   "front": "Venlafaxine (Effexor) — MOA",
+   "back": "• **SNRI**; inhibits reuptake of **both serotonin and norepinephrine**, increasing availability of both at the synapse.",
+   "hint": "**\"Effexor = effects both serotonin and norepinephrine. Double duty SNRI.\"**",
+   "topic": "ANTIDEPRESSANTS",
+   "model": "MOA / Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_47"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-049",
+   "front": "Venlafaxine — Indications",
+   "back": "• Depression, generalized anxiety disorder (GAD), **diabetic peripheral neuropathy, fibromyalgia**.",
+   "hint": "**\"Effexor is good for pain syndromes too — fibro and diabetic nerve pain. Depression + pain = think Effexor.\"**",
+   "topic": "ANTIDEPRESSANTS",
+   "model": "Indications / Presentation",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_48"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-050",
+   "front": "Venlafaxine — Adverse Effects",
+   "back": "• Dizziness, drowsiness, headache, GI upset, anorexia, insomnia.\n• Also: **discontinuation syndrome**, **increased suicide risk**, **serotonin syndrome**.",
+   "hint": "**\"Same big-three SSRI risks apply to SNRIs. Effexor especially notorious for discontinuation syndrome.\"**",
+   "topic": "ANTIDEPRESSANTS",
+   "model": "MOA / Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_49"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-051",
+   "front": "Lithium — MOA",
+   "back": "• Complex mechanism; **alters neurotransmitter activity** in the brain and affects **sodium ion transport** across neuronal membranes.\n• Used to stabilize mood in bipolar disorder.",
+   "hint": "**\"Lithium's exact MOA is complex — just know it alters Na transport and neurotransmitters. It's the classic bipolar drug.\"**",
+   "topic": "MOOD STABILIZERS & CNS STIMULANTS",
+   "model": "MOA / Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_50"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-052",
+   "front": "Lithium — Therapeutic Range",
+   "back": "• **0.6 to 1.2 mEq/L.**\n• Narrow therapeutic window — levels must be monitored regularly to avoid toxicity.",
+   "hint": "**\"'0.6 to 1.2' — memorize this range. Lithium has one of the narrowest windows in pharmacology.\"**",
+   "topic": "MOOD STABILIZERS & CNS STIMULANTS",
+   "model": "General Pharmacology",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_51"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-053",
+   "front": "Lithium Toxicity — Signs and Causes",
+   "back": "• GI discomfort, tremor, confusion, somnolence, seizures, and potentially death.\n• **Hyponatremia increases lithium toxicity** because sodium depletion causes the kidney to retain lithium instead.",
+   "hint": "**\"Low sodium = more lithium retained = toxicity. Keep sodium levels stable. Dehydration is dangerous on lithium.\"**",
+   "topic": "MOOD STABILIZERS & CNS STIMULANTS",
+   "model": "Adverse Effects / Risks",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_52"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-054",
+   "front": "Lithium — Nursing Considerations",
+   "back": "• **Monitor serum levels** regularly, maintain **adequate sodium and fluid intake**.\n• **Avoid NSAIDs and diuretics** (increase lithium levels).\n• Assess for signs of toxicity, educate patient not to adjust dose without provider guidance.",
+   "hint": "**\"Lithium and sodium compete — keep the patient hydrated and sodium-stable. Watch for 'SLCT': Shaking, LOC changes, Confusion, Tremor.\"**",
+   "topic": "MOOD STABILIZERS & CNS STIMULANTS",
+   "model": "Nursing Considerations",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_53"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-055",
+   "front": "CNS Stimulants — MOA",
+   "back": "• Stimulate specific areas of the brain by **mimicking SNS neurotransmitters** (norepinephrine, dopamine, serotonin).\n• Increases mental alertness, energy, and focus while **suppressing appetite**.",
+   "hint": "**\"CNS stimulants = more dopamine and norepinephrine = brain on high alert.\"**",
+   "topic": "MOOD STABILIZERS & CNS STIMULANTS",
+   "model": "MOA / Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_54"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-056",
+   "front": "Methylphenidate (Ritalin) — MOA",
+   "back": "• Amphetamine-class **CNS stimulant** that **blocks reuptake of dopamine and norepinephrine** in the brain.\n• Increases concentration and reduces hyperactivity in ADHD.",
+   "hint": "**\"Ritalin = reuptake blocker for dopamine/norepinephrine. More of those = better focus in ADHD.\"**",
+   "topic": "MOOD STABILIZERS & CNS STIMULANTS",
+   "model": "MOA / Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_55"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-057",
+   "front": "Methylphenidate — Indications",
+   "back": "• **ADHD** (primary), narcolepsy.",
+   "hint": "**\"Ritalin calms hyperactivity and keeps narcoleptics awake — opposite of what you'd expect from a stimulant in ADHD.\"**",
+   "topic": "MOOD STABILIZERS & CNS STIMULANTS",
+   "model": "Indications / Presentation",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_56"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-058",
+   "front": "Methylphenidate — Adverse Effects",
+   "back": "• Changes in mental status, **tachycardia, insomnia, loss of appetite**, physical dependence, seizures.\n• **Contraindicated** in cardiac disease, HTN, glaucoma, tic disorders, known drug allergy.",
+   "hint": "**\"Stimulant side effects = too much SNS: fast heart, no sleep, no appetite. Watch growth in kids (monitor height and weight).\"**",
+   "topic": "MOOD STABILIZERS & CNS STIMULANTS",
+   "model": "MOA / Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_57"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-059",
+   "front": "Methylphenidate — Nursing Considerations",
+   "back": "• Monitor **cardiovascular status**, dietary intake, **weight, sleep patterns, and growth** in children.\n• Assess for signs of misuse or addiction. Avoid giving with MAOIs, caffeine, or other stimulants.\n• Administer in the **morning** to avoid insomnia.",
+   "hint": "**\"Morning dose only, monitor growth and heart rate. Parents often ask about appetite — reassure but track weight.\"**",
+   "topic": "MOOD STABILIZERS & CNS STIMULANTS",
+   "model": "Nursing Considerations",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_58"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-060",
+   "front": "Psychosis",
+   "back": "• A severe mental disorder characterized by **loss of contact with reality, hallucinations, delusions**, and impaired daily functioning.\n• Examples: schizophrenia, drug-induced psychosis.",
+   "hint": "**\"Psychosis = detached from reality. Hallmark is hallucinations and delusions.\"**",
+   "topic": "ANTIPSYCHOTICS",
+   "model": "General Pharmacology",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_59"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-061",
+   "front": "Antipsychotics — MOA",
+   "back": "• **Block dopamine receptors** in the brain (particularly in the limbic system and basal ganglia).\n• Reduces dopamine activity and produces a tranquilizing effect. Newer atypical antipsychotics **also block serotonin** receptors.",
+   "hint": "**\"Antipsychotics block dopamine. Too much dopamine = psychosis. Block the receptor = calm.\"**",
+   "topic": "ANTIPSYCHOTICS",
+   "model": "MOA / Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_60"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-062",
+   "front": "Risperidone — MOA",
+   "back": "• **Atypical antipsychotic**; dopamine and serotonin receptor antagonist.\n• **Blocks both D2 and 5-HT2 receptors**, addressing both positive and negative symptoms of schizophrenia.",
+   "hint": "**\"Risperdal = blocks dopamine AND serotonin. The dual blockade is what makes it 'atypical.'\"**",
+   "topic": "ANTIPSYCHOTICS",
+   "model": "MOA / Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_61"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-063",
+   "front": "Risperidone — Indications",
+   "back": "• **Schizophrenia**, mania in **bipolar disorder**.\n• Reduces excitement, paranoia, and negative behaviors.",
+   "hint": "**\"Risperidone = schizophrenia + bipolar mania. Think 'Risperdal reins in the symptoms.'\"**",
+   "topic": "ANTIPSYCHOTICS",
+   "model": "Indications / Presentation",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_62"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-064",
+   "front": "Risperidone — Adverse Effects",
+   "back": "• Nausea, fatigue, dizziness, **orthostatic hypotension**, visual disturbances, **weight gain**, hyperglycemia, sexual dysfunction, menstrual disorders, **extrapyramidal symptoms (EPS)**.\n• **Black Box Warning:** increased risk of death in elderly patients with dementia-related psychosis.",
+   "hint": "**\"EPS + metabolic effects + BBW in dementia. 'Risperdal — watch the elderly, the weight, and the movements.'\"**",
+   "topic": "ANTIPSYCHOTICS",
+   "model": "MOA / Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_63"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-065",
+   "front": "Extrapyramidal Symptoms (EPS)",
+   "back": "• Movement side effects caused by antipsychotics blocking dopamine in motor pathways.\n• Include **acute dystonia** (muscle spasms), **akathisia** (restlessness), **pseudoparkinsonism** (shuffling gait, tremor), and **tardive dyskinesia**.",
+   "hint": "**\"EPS = dopamine blocked in the wrong place (motor areas). Tardive dyskinesia is the worst — often permanent lip smacking and tongue movements.\"**",
+   "topic": "ANTIPSYCHOTICS",
+   "model": "Indications / Presentation",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_64"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-066",
+   "front": "Tardive Dyskinesia",
+   "back": "• Late-onset, **often irreversible EPS** characterized by **involuntary repetitive movements** of the face, lips, tongue, and extremities (lip smacking, tongue protrusion, facial grimacing) caused by long-term antipsychotic use.",
+   "hint": "**\"'Tardive' = late. 'Dyskinesia' = bad movement. Lip smacking is the classic sign.\"**",
+   "topic": "ANTIPSYCHOTICS",
+   "model": "General Pharmacology",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_65"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-067",
+   "front": "Neuroleptic Malignant Syndrome (NMS)",
+   "back": "• A rare but life-threatening reaction to antipsychotics characterized by **high fever, severe muscle rigidity, unstable blood pressure**, altered mental status, and myoglobinemia.",
+   "hint": "**\"NMS = 'FEVER + RIGID + CONFUSED' — a medical emergency. Distinguish from serotonin syndrome (NMS has rigidity and fever; SS has hyperreflexia and clonus).\"**",
+   "topic": "ANTIPSYCHOTICS",
+   "model": "Adverse Effects / Risks",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_66"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-068",
+   "front": "Agranulocytosis",
+   "back": "• A **severe drop in white blood cells** (specifically granulocytes) that can occur as a blood dyscrasia with certain antipsychotics, **greatly increasing infection risk**.",
+   "hint": "**\"Agran = no granulocytes = no immune defense. Monitor CBC. Associated with clozapine in particular.\"**",
+   "topic": "ANTIPSYCHOTICS",
+   "model": "General Pharmacology",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_67"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-069",
+   "front": "Epilepsy",
+   "back": "• A chronic neurological disorder characterized by **recurrent seizures** caused by **abnormal electrical activity** in the brain.",
+   "hint": "**\"Epilepsy = recurrent, unprovoked seizures. Seizure = abnormal brain electricity.\"**",
+   "topic": "ANTISEIZURE MEDICATIONS",
+   "model": "General Pharmacology",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_68"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-070",
+   "front": "Anticonvulsants — MOA (General)",
+   "back": "• Suppress neuronal excitability by: **inhibiting sodium and/or calcium influx** into neurons, **enhancing GABA**, or **blocking glutamate**.",
+   "hint": "**\"Three strategies: block Na/Ca channels, boost GABA (inhibitory), block glutamate (excitatory). All reduce abnormal firing.\"**",
+   "topic": "ANTISEIZURE MEDICATIONS",
+   "model": "MOA / Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_69"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-071",
+   "front": "Diazepam (Valium) — MOA",
+   "back": "• **Benzodiazepine**; enhances **GABA activity** in the CNS.\n• Produces CNS depression and **stops seizure activity**.",
+   "hint": "**\"Same as lorazepam — GABA booster. Valium is the go-to for status epilepticus.\"**",
+   "topic": "ANTISEIZURE MEDICATIONS",
+   "model": "MOA / Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_70"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-072",
+   "front": "Diazepam — Indications",
+   "back": "• **Status epilepticus** (IV, rectal), short-term seizure control, anxiety.\n• Given IV, PO, or rectal suppository.",
+   "hint": "**\"Status epilepticus = emergency seizure not stopping. Valium stops it. Short-term only — tolerance develops.\"**",
+   "topic": "ANTISEIZURE MEDICATIONS",
+   "model": "Indications / Presentation",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_71"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-073",
+   "front": "Diazepam — Adverse Effects and Nursing Considerations",
+   "back": "• **Sedation, respiratory depression**, hypotension, tolerance, and dependency.\n• **Must not be combined** with alcohol or other CNS depressants. Not for long-term seizure control.",
+   "hint": "**\"Benzo = CNS depression risk. Short-term only. Watch breathing. No alcohol.\"**",
+   "topic": "ANTISEIZURE MEDICATIONS",
+   "model": "MOA / Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_72"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-074",
+   "front": "Phenytoin (Dilantin) — MOA",
+   "back": "• **Sodium channel blocker**; suppresses seizure activity by inhibiting sodium influx across neuronal membranes.\n• Stabilizes the electrical threshold against hyperexcitability.",
+   "hint": "**\"Phenytoin plugs the Na channel — no sodium rush = no abnormal firing. 'Dilantin dulls the spark.'\"**",
+   "topic": "ANTISEIZURE MEDICATIONS",
+   "model": "MOA / Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_73"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-075",
+   "front": "Phenytoin — Indications",
+   "back": "• **First-line drug** for generalized and focal seizures.",
+   "hint": "**\"Phenytoin = classic first-line seizure drug. If you see 'Dilantin,' think seizures first.\"**",
+   "topic": "ANTISEIZURE MEDICATIONS",
+   "model": "Indications / Presentation",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_74"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-076",
+   "front": "Phenytoin — Adverse Effects",
+   "back": "• **Gingival hyperplasia** (gum overgrowth), rash, hirsutism, acne, hepatitis, blood dyscrasias, drowsiness, nystagmus.\n• **IV Black Box:** hypotension and cardiac dysrhythmias — **must infuse slowly** with cardiac monitoring. **Fetal harm**.",
+   "hint": "**\"'Phenytoin makes your gums grow and your blood go wrong.' Gingival hyperplasia is the classic, unique adverse effect.\"**",
+   "topic": "ANTISEIZURE MEDICATIONS",
+   "model": "MOA / Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_75"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-077",
+   "front": "Valproic Acid (Depakote) — MOA",
+   "back": "• Suppresses **sodium influx** across neuronal membranes (similar to phenytoin).\n• Also **enhances GABA activity**.",
+   "hint": "**\"Depakote = double action: blocks Na channels AND boosts GABA. More than phenytoin.\"**",
+   "topic": "ANTISEIZURE MEDICATIONS",
+   "model": "MOA / Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_76"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-078",
+   "front": "Valproic Acid — Indications",
+   "back": "• All seizure types, mood stabilizer in **bipolar disorder**, **migraine prophylaxis**.",
+   "hint": "**\"Depakote does triple duty: seizures, bipolar, migraines. Very versatile.\"**",
+   "topic": "ANTISEIZURE MEDICATIONS",
+   "model": "Indications / Presentation",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_77"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-079",
+   "front": "Valproic Acid — Adverse Effects",
+   "back": "• Skin rash, GI upset, **liver toxicity (hepatotoxicity)**, blood dyscrasias (thrombocytopenia), tremor, ataxia.\n• **Fetal harm (teratogenic — neural tube defects)**.",
+   "hint": "**\"Big risks: liver toxicity and fetal harm. Monitor LFTs and avoid in pregnancy. Depakote is one of the most teratogenic drugs.\"**",
+   "topic": "ANTISEIZURE MEDICATIONS",
+   "model": "MOA / Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_78"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-080",
+   "front": "General Anticonvulsant Nursing Considerations",
+   "back": "• **Never stop antiseizure medications abruptly** (can precipitate seizures).\n• **Monitor drug levels**, assess for CNS depression, educate on fall risk, avoid alcohol.\n• Women of childbearing age need counseling on **fetal risks**.",
+   "hint": "**\"Never stop cold turkey. Seizure drugs need level monitoring and slow tapering if discontinued.\"**",
+   "topic": "ANTISEIZURE MEDICATIONS",
+   "model": "Nursing Considerations",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_79"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-081",
+   "front": "Carbidopa-Levodopa (Sinemet) — MOA",
+   "back": "• **Levodopa** is a dopamine precursor that crosses the blood-brain barrier and is converted to dopamine.\n• **Carbidopa** inhibits peripheral breakdown of levodopa, increasing its CNS availability.\n• Together they **restore dopamine levels** to reduce Parkinson's symptoms.",
+   "hint": "**\"Levodopa = dopamine's 'passport' into the brain. Carbidopa = bodyguard that stops it from breaking down before it gets there.\"**",
+   "topic": "PARKINSON'S & ALZHEIMER'S",
+   "model": "MOA / Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_80"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-082",
+   "front": "Carbidopa-Levodopa — Indications",
+   "back": "• **Parkinson's disease** — relieves motor symptoms such as tremor, rigidity, bradykinesia, and postural instability.",
+   "hint": "**\"Parkinson's = not enough dopamine in the brain. Sinemet restores it.\"**",
+   "topic": "PARKINSON'S & ALZHEIMER'S",
+   "model": "Indications / Presentation",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_81"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-083",
+   "front": "Carbidopa-Levodopa — Adverse Effects",
+   "back": "• Cardiac dysrhythmias, confusion and hallucinations (**psychosis**), involuntary movements (**dyskinesias**), **orthostatic hypotension**.\n• Contraindicated in glaucoma and melanoma.",
+   "hint": "**\"Too much dopamine replacement = psychosis and involuntary movements. Watch for dyskinesias — a sign the dose may be too high.\"**",
+   "topic": "PARKINSON'S & ALZHEIMER'S",
+   "model": "MOA / Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_82"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-084",
+   "front": "Carbidopa-Levodopa — Patient Teaching",
+   "back": "• May take **up to 6 months** for full therapeutic response.\n• **Avoid high-protein foods** (decrease absorption).\n• Urine and sweat may **darken** — this is normal. Rise slowly to prevent orthostatic hypotension. Do not stop abruptly.",
+   "hint": "**\"'6 months, no protein, dark pee is okay, stand slow.' These are the classic teaching points for Sinemet.\"**",
+   "topic": "PARKINSON'S & ALZHEIMER'S",
+   "model": "Nursing Considerations",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_83"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-085",
+   "front": "Donepezil (Aricept) — MOA",
+   "back": "• **Cholinesterase inhibitor**; blocks the enzyme acetylcholinesterase, which breaks down acetylcholine.\n• Resulting in **increased ACh concentration** at cholinergic synapses in the brain.",
+   "hint": "**\"Donepezil = don't destroy ACh. More acetylcholine = better memory function (temporarily).\"**",
+   "topic": "PARKINSON'S & ALZHEIMER'S",
+   "model": "MOA / Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_84"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-086",
+   "front": "Donepezil — Indications",
+   "back": "• **Alzheimer's disease** — slows symptom progression but is **not a cure**.\n• Therapeutic effects may not appear for up to 6 weeks.",
+   "hint": "**\"Aricept ≠ cure. It slows decline. Expect 6 weeks before seeing any benefit.\"**",
+   "topic": "PARKINSON'S & ALZHEIMER'S",
+   "model": "Indications / Presentation",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_85"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-087",
+   "front": "Donepezil — Adverse Effects",
+   "back": "• GI: nausea, diarrhea. CV: fainting, hypotension, **bradycardia** (a priority finding).\n• CNS: abnormal dreams, insomnia, depression, irritability, headache.",
+   "hint": "**\"Priority adverse effect = bradycardia. Cholinesterase inhibitors = more ACh = slowed heart. Report HR below 50.\"**",
+   "topic": "PARKINSON'S & ALZHEIMER'S",
+   "model": "MOA / Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_86"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-088",
+   "front": "Donepezil — Nursing Considerations",
+   "back": "• Give **with food** to reduce GI upset, monitor weight, assess for GI bleeding.\n• Keep patient safe from falls (dizziness), **monitor heart rate**, report CNS changes.",
+   "hint": "**\"Food, fall prevention, watch the heart rate. Six weeks before judging effectiveness.\"**",
+   "topic": "PARKINSON'S & ALZHEIMER'S",
+   "model": "Nursing Considerations",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_87"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-089",
+   "front": "Antacids — MOA",
+   "back": "• **Neutralize existing stomach acid** (do not reduce production).\n• Work immediately but effects are short-lived.",
+   "hint": "**\"Antacids neutralize acid already in the stomach — they're reactive, not preventive.\"**",
+   "topic": "GI DRUGS — ACID CONTROL & BOWEL",
+   "model": "MOA / Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_88"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-090",
+   "front": "Aluminum Hydroxide vs. Calcium Carbonate — Comparison",
+   "back": "• Both are antacids that neutralize stomach acid and both cause **constipation**.\n• Key difference: calcium carbonate (Tums) carries additional risks of **hypercalcemia and renal calculi** with chronic overuse, while aluminum hydroxide (Amphojel) does not.\n• Magnesium-based antacids cause diarrhea and are combined with aluminum to balance GI effects.",
+   "hint": "**\"'Al and Ca both plug you up, but Ca can stone your kidneys over time.' Mag cancels out the constipation when combined.\"**",
+   "topic": "GI DRUGS — ACID CONTROL & BOWEL",
+   "model": "Adverse Effects / Risks",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_89"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-091",
+   "front": "Aluminum Hydroxide (Amphojel)",
+   "back": "• Aluminum-based antacid that neutralizes gastric acid.\n• Main adverse effect: **constipation**. Decreases absorption of other medications — **take 1 hour apart** from other drugs.",
+   "hint": "**\"Aluminum = constipation. Think 'Al plugs you up.'\"**",
+   "topic": "GI DRUGS — ACID CONTROL & BOWEL",
+   "model": "General Pharmacology",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_90"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-092",
+   "front": "Calcium Carbonate (Tums)",
+   "back": "• Calcium-based antacid that neutralizes gastric acid.\n• Adverse effects: **constipation**, hypercalcemia, and **renal calculi** with overuse.",
+   "hint": "**\"Tums = too much calcium over time = kidney stones. Use as directed, not chronically.\"**",
+   "topic": "GI DRUGS — ACID CONTROL & BOWEL",
+   "model": "General Pharmacology",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_91"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-093",
+   "front": "Magnesium Hydroxide (Milk of Magnesia)",
+   "back": "• Magnesium-based antacid. Adverse effect: **diarrhea**.\n• Often combined with aluminum products (Maalox, Mylanta) to **balance GI effects**.",
+   "hint": "**\"Magnesium = diarrhea (opposite of aluminum). 'Mag runs, Al plugs' — combined = balanced.\"**",
+   "topic": "GI DRUGS — ACID CONTROL & BOWEL",
+   "model": "General Pharmacology",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_92"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-094",
+   "front": "Antacids — General Nursing Considerations",
+   "back": "• Take **1 hour before or 2 hours after** other medications (decreases absorption of quinolones, warfarin, digoxin).\n• Use PRN only. Prevent overuse.",
+   "hint": "**\"Antacids steal absorption from other drugs. Space them out at least 1 hour.\"**",
+   "topic": "GI DRUGS — ACID CONTROL & BOWEL",
+   "model": "Nursing Considerations",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_93"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-095",
+   "front": "Famotidine (Pepcid) — MOA",
+   "back": "• **H2 receptor blocker (H2RB)**; blocks histamine-2 receptors on parietal cells of the stomach, **reducing acid secretion**.",
+   "hint": "**\"Famotidine blocks H2 = fewer acid-producing signals to parietal cells. 'Pepcid prevents parietal cell pumping.'\"**",
+   "topic": "GI DRUGS — ACID CONTROL & BOWEL",
+   "model": "MOA / Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_94"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-096",
+   "front": "Famotidine — Indications and Adverse Effects",
+   "back": "• GERD, gastritis, peptic ulcer disease.\n• Adverse effects are mild. Rare: **confusion in elderly** (high doses), impotence in men. **Smoking decreases effectiveness**.",
+   "hint": "**\"H2 blockers = well-tolerated. Biggest clinical concern: elderly confusion and tell smokers it won't work as well.\"**",
+   "topic": "GI DRUGS — ACID CONTROL & BOWEL",
+   "model": "MOA / Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_95"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-097",
+   "front": "Omeprazole (Prilosec) — MOA",
+   "back": "• **Proton pump inhibitor (PPI)**; irreversibly blocks the H+/K+ ATPase enzyme (proton pump) in parietal cells.\n• Produces the **most potent acid suppression** of all acid-controlling drug classes.",
+   "hint": "**\"PPI = most powerful acid blocker. Blocks the actual pump that makes acid. '-prazole' suffix = PPI.\"**",
+   "topic": "GI DRUGS — ACID CONTROL & BOWEL",
+   "model": "MOA / Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_96"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-098",
+   "front": "Omeprazole — Indications",
+   "back": "• GERD, peptic ulcer disease, erosive esophagitis.\n• **H. pylori eradication** (combined with antibiotics).",
+   "hint": "**\"PPIs are used for all acid-related conditions. H. pylori treatment = PPI + 2 antibiotics x 2 weeks.\"**",
+   "topic": "GI DRUGS — ACID CONTROL & BOWEL",
+   "model": "Indications / Presentation",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_97"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-099",
+   "front": "Omeprazole — Adverse Effects",
+   "back": "• Long-term risks: **C. difficile infection**, **osteoporosis and fractures**, hypomagnesemia, decreased B12 absorption.\n• Drug interactions: increases levels of diazepam and phenytoin; interferes with digoxin absorption.",
+   "hint": "**\"Long-term PPIs weaken bones, deplete magnesium, and allow C. diff to grow. Limit to 2 months when possible.\"**",
+   "topic": "GI DRUGS — ACID CONTROL & BOWEL",
+   "model": "MOA / Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_98"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-100",
+   "front": "Omeprazole — Nursing Considerations",
+   "back": "• Take on an **empty stomach** (food decreases absorption).\n• Use for shortest duration possible. Monitor for GI infections, assess bone density with long-term use.",
+   "hint": "**\"Empty stomach, short-term use. 'Prilosec on an empty stomach — prazoles need space.'\"**",
+   "topic": "GI DRUGS — ACID CONTROL & BOWEL",
+   "model": "Nursing Considerations",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_99"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-101",
+   "front": "Sucralfate (Carafate) — MOA",
+   "back": "• **Coats and adheres** to eroded gastric mucosa.\n• Forms a **protective barrier** over ulcers to promote healing. Does not neutralize or reduce acid.",
+   "hint": "**\"Sucralfate = bandage on the ulcer. It coats, not neutralizes. Think 'Sue covers the sore.'\"**",
+   "topic": "GI DRUGS — ACID CONTROL & BOWEL",
+   "model": "MOA / Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_100"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-102",
+   "front": "Sucralfate — Indications and Administration",
+   "back": "• Stress ulcers and peptic ulcer disease.\n• Taken as a tablet dissolved in water (slurry), QID, **one hour before meals and at bedtime**.",
+   "hint": "**\"'Slurry, QID, before meals and bedtime.' Sucralfate needs to coat before food arrives.\"**",
+   "topic": "GI DRUGS — ACID CONTROL & BOWEL",
+   "model": "Indications / Presentation",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_101"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-103",
+   "front": "Peptic Ulcer Disease (PUD) — Treatment",
+   "back": "• Combination of: **PPI** (to reduce acid), **two antibiotics** for 2 weeks (to eradicate H. pylori), and lifestyle modifications.",
+   "hint": "**\"PUD = PPI + 2 antibiotics x 2 weeks + lifestyle. The three-pronged attack on H. pylori.\"**",
+   "topic": "GI DRUGS — ACID CONTROL & BOWEL",
+   "model": "General Pharmacology",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_102"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-104",
+   "front": "H. pylori Triple Therapy — Components",
+   "back": "• **PPI (omeprazole)** plus **two antibiotics** — typically clarithromycin and amoxicillin (or metronidazole if penicillin-allergic).\n• Taken for 2 weeks to eradicate H. pylori and allow ulcer healing.",
+   "hint": "**\"'PAC for 2 weeks' — PPI, Amoxicillin, Clarithromycin. Penicillin allergy? Swap amoxicillin for metronidazole.\"**",
+   "topic": "GI DRUGS — ACID CONTROL & BOWEL",
+   "model": "General Pharmacology",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_103"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-105",
+   "front": "Diphenoxylate with Atropine (Lomotil) — MOA",
+   "back": "• Diphenoxylate (opioid) **slows peristalsis** and reduces GI motility.\n• Atropine (anticholinergic) is added in subtherapeutic doses to **discourage abuse**.",
+   "hint": "**\"Lomotil = opioid that slows the gut + atropine to prevent misuse. Low abuse potential by design.\"**",
+   "topic": "GI DRUGS — ACID CONTROL & BOWEL",
+   "model": "MOA / Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_104"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-106",
+   "front": "Diphenoxylate with Atropine — Nursing Considerations",
+   "back": "• Avoid alcohol, prescription only, monitor for **anticholinergic effects** from atropine at higher doses, assess for signs of dependence.",
+   "hint": "**\"13+, prescription, no alcohol. The atropine makes overdose unpleasant — part of the anti-abuse design.\"**",
+   "topic": "GI DRUGS — ACID CONTROL & BOWEL",
+   "model": "Nursing Considerations",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_105"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-107",
+   "front": "Psyllium (Metamucil) — MOA",
+   "back": "• **Bulk-forming laxative**; absorbs water in the intestine to form a gel, increasing stool bulk and stimulating peristalsis.",
+   "hint": "**\"Psyllium = fiber supplement that bulks up stool. Must drink plenty of water with it.\"**",
+   "topic": "GI DRUGS — ACID CONTROL & BOWEL",
+   "model": "MOA / Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_106"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-108",
+   "front": "Psyllium — Indications",
+   "back": "• Acute and chronic **constipation, irritable bowel syndrome (IBS)**, diverticulosis.",
+   "hint": "**\"Metamucil = fiber for constipation, IBS, and diverticulosis. Natural, bulk-forming approach.\"**",
+   "topic": "GI DRUGS — ACID CONTROL & BOWEL",
+   "model": "Indications / Presentation",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_107"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-109",
+   "front": "Psyllium and Bisacodyl — Drug-Specific Nursing Considerations",
+   "back": "• **Psyllium (Metamucil):** must be taken with a full glass of water (8 oz minimum) and adequate daily fluid intake — without enough water it can cause esophageal or intestinal obstruction.\n• **Bisacodyl (Dulcolax):** do not crush or chew enteric-coated tablets, do not take within 1 hour of antacids or milk (dissolves the coating prematurely causing stomach irritation), onset is typically 6-12 hours orally.",
+   "hint": "**\"'Psyllium needs a flood — no water, no go, and possible blockage.' 'Dulcolax: don't break the coat, don't take with milk.'\"**",
+   "topic": "GI DRUGS — ACID CONTROL & BOWEL",
+   "model": "Nursing Considerations",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_108"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-110",
+   "front": "Polyethylene Glycol (Miralax) — MOA",
+   "back": "• **Osmotic/hyperosmotic laxative**; draws water into the colon by osmosis, softening stool and stimulating bowel movement.",
+   "hint": "**\"Miralax pulls water into the bowel. 'Osmosis makes it go.' Used for chronic constipation and bowel prep.\"**",
+   "topic": "GI DRUGS — ACID CONTROL & BOWEL",
+   "model": "MOA / Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_109"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-111",
+   "front": "Bisacodyl (Dulcolax) — MOA",
+   "back": "• **Stimulant laxative**; directly stimulates the sensory nerve endings in the colonic mucosa, **increasing peristalsis**.",
+   "hint": "**\"Dulcolax = stimulates the bowel wall directly. Fast-acting. Used for acute constipation and surgical/diagnostic prep.\"**",
+   "topic": "GI DRUGS — ACID CONTROL & BOWEL",
+   "model": "MOA / Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_110"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-112",
+   "front": "Docusate (Colace) — MOA",
+   "back": "• **Emollient/stool softener**; acts as a surfactant to allow water and fats to penetrate the stool.\n• **Softens without stimulating peristalsis**.",
+   "hint": "**\"Colace = 'surfactant soap' for the stool. Softens without pushing. Best for prevention of straining (post-op, cardiac patients).\"**",
+   "topic": "GI DRUGS — ACID CONTROL & BOWEL",
+   "model": "MOA / Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_111"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-113",
+   "front": "Laxative Adverse Effects",
+   "back": "• **Fluid imbalance, electrolyte imbalances**, decreased vitamin absorption, GI discomfort, abdominal cramping, diarrhea.",
+   "hint": "**\"Overuse of laxatives = electrolyte problems. Never use laxatives in acute abdomen.\"**",
+   "topic": "GI DRUGS — ACID CONTROL & BOWEL",
+   "model": "MOA / Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_112"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-114",
+   "front": "Laxatives — Nursing Considerations",
+   "back": "• Encourage **high fiber diet and adequate fluid intake** (especially with bulk-forming agents).\n• **Do not use in acute abdomen**, assess for overuse/dependence.",
+   "hint": "**\"Fluid and fiber first. No laxative if there's an acute abdomen — could mask or worsen the problem.\"**",
+   "topic": "GI DRUGS — ACID CONTROL & BOWEL",
+   "model": "Nursing Considerations",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_113"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-115",
+   "front": "Ondansetron (Zofran) — MOA",
+   "back": "• **Serotonin (5-HT3) receptor antagonist**; blocks serotonin receptors in the GI tract and the chemoreceptor trigger zone (CTZ) of the brain, preventing nausea and vomiting.",
+   "hint": "**\"Zofran blocks serotonin in the gut and brain. 'Zofran zaps nausea via serotonin.'\"**",
+   "topic": "ANTIEMETICS & TPN",
+   "model": "MOA / Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_114"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-116",
+   "front": "Ondansetron — Indications",
+   "back": "• Chemotherapy-induced nausea and vomiting, post-operative nausea, radiation-induced nausea.\n• **Take 30-60 minutes before chemotherapy**.",
+   "hint": "**\"Chemo patients get it before and after treatment. Timing is key — pretreat 30-60 min before.\"**",
+   "topic": "ANTIEMETICS & TPN",
+   "model": "Indications / Presentation",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_115"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-117",
+   "front": "Ondansetron — Adverse Effects",
+   "back": "• Drowsiness, headache, diarrhea.\n• Risk for **cardiac dysrhythmias (prolonged QT interval)**.",
+   "hint": "**\"QT prolongation is the serious cardiac risk. Avoid in patients with cardiac disorders or electrolyte disturbances.\"**",
+   "topic": "ANTIEMETICS & TPN",
+   "model": "MOA / Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_116"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-118",
+   "front": "Ondansetron — Nursing Considerations",
+   "back": "• **Avoid in first trimester** of pregnancy (risk of cleft palate).\n• Take 30-60 minutes before chemotherapy. Monitor for sedation.",
+   "hint": "**\"Pregnancy (first trimester) = avoid. Cardiac history = check QT before giving. 'Zofran and the heart — watch the QT.'\"**",
+   "topic": "ANTIEMETICS & TPN",
+   "model": "Nursing Considerations",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_117"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-119",
+   "front": "Total Parenteral Nutrition (TPN) — Purpose",
+   "back": "• Supplies **complete nutrition** (glucose, amino acids, lipids, electrolytes, vitamins) **intravenously** to patients who cannot absorb nutrients via the GI tract.\n• Administered through a **central vein** for long-term use.",
+   "hint": "**\"TPN bypasses the gut entirely — straight to the bloodstream. Central line for long-term, peripheral for short-term.\"**",
+   "topic": "ANTIEMETICS & TPN",
+   "model": "Indications / Presentation",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_118"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-120",
+   "front": "TPN — Nursing Considerations: Monitoring",
+   "back": "• Monitor weight, fluid balance, electrolytes, **blood glucose** (may need sliding scale insulin), liver/renal function, and **CBC** (infection surveillance).",
+   "hint": "**\"TPN monitoring = weight, glucose, electrolytes, labs, and infection. Blood sugar spikes are common — have insulin coverage ready.\"**",
+   "topic": "ANTIEMETICS & TPN",
+   "model": "Nursing Considerations",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_119"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-121",
+   "front": "TPN — Nursing Considerations: Administration",
+   "back": "• Use **strict aseptic technique**, refrigerate TPN until 30 minutes before infusion.\n• Change IV site dressing per protocol, use an **infusion pump** for precise rate control.",
+   "hint": "**\"Sterile technique, use the pump, refrigerate until near infusion time. TPN is a high infection risk — central line care is critical.\"**",
+   "topic": "ANTIEMETICS & TPN",
+   "model": "Nursing Considerations",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm exam 4 practice terms",
+    "sourceId": "card_120"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-122",
+   "front": "Dopamine",
+   "back": "Category: ANS\nMechanism: Dose-dependent: Low=dopaminergic (vasodilation), Mod=beta-1 (↑CO), High=alpha-1 (vasoconstriction)\nIndications: Shock, hypotension, low cardiac output (ICU IV drip only)\nAdverse effects: Tachycardia, dysrhythmias, extravasation injury, hypertension (high dose)\nBlack box warning: Extravasation causes tissue necrosis. Antidote: Phentolamine infiltration.\nNursing implications: Monitor IV site closely; use central line if possible; use infusion pump (mcg/kg/min); continuous cardiac/BP monitoring.\nTeaching: ICU-administered only; report any pain or burning at the IV site immediately.\nCritical alerts: Extravasation risk\nDose-dependent effects\nMnemonic: Low=Dilate, Mid=Heart, High=Squeeze → 'D-M-H'",
+   "topic": "ANS",
+   "cardType": "drug",
+   "origin": {
+    "source": "pens/Pharmacology/exam 4 pharm practice",
+    "sourceId": "dopamine"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-123",
+   "front": "Epinephrine",
+   "back": "Category: ANS\nMechanism: Nonselective alpha + beta agonist → vasoconstriction, ↑HR/contractility, bronchodilation\nIndications: Cardiac arrest (IV push), anaphylaxis (SQ/IM/EpiPen), critical care drip\nAdverse effects: Hypertension, tachycardia, dysrhythmias, anxiety, tremor\nNursing implications: Continuous cardiac monitoring for drips; IM preferred for anaphylaxis (anterolateral thigh).\nTeaching: EpiPen: teach thigh injection, hold for 10s, carry 2 doses, seek ER immediately after use.\nCritical alerts: Extravasation\nCardiac monitoring essential\nMnemonic: Epi hits EVERYTHING — alpha AND beta",
+   "topic": "ANS",
+   "cardType": "drug",
+   "origin": {
+    "source": "pens/Pharmacology/exam 4 pharm practice",
+    "sourceId": "epinephrine"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-124",
+   "front": "Metoprolol",
+   "back": "Category: ANS\nMechanism: Selective beta-1 blocker → ↓HR, ↓contractility, ↓BP\nIndications: Hypertension, angina, heart failure, dysrhythmias\nAdverse effects: Bradycardia, hypotension, fatigue, masks hypoglycemia signs\nBlack box warning: Do not abruptly discontinue in CAD; requires tapering.\nNursing implications: Hold if HR <60 or SBP <90 (or per orders); monitor for heart block.\nTeaching: Rise slowly; do not stop suddenly; check pulse daily; report dizziness.\nCritical alerts: Hold parameters\nTaper required\nMnemonic: '-olol' = beta blocker; 'Metro minds the heart (beta-1)'",
+   "topic": "ANS",
+   "cardType": "drug",
+   "origin": {
+    "source": "pens/Pharmacology/exam 4 pharm practice",
+    "sourceId": "metoprolol"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-125",
+   "front": "Doxazosin",
+   "back": "Category: ANS\nMechanism: Alpha-1 blocker → vasodilation + prostate/bladder neck relaxation\nIndications: Hypertension, benign prostatic hyperplasia (BPH)\nAdverse effects: Orthostatic hypotension (first-dose effect), dizziness, fatigue\nNursing implications: Give first dose at bedtime; monitor BP lying/standing.\nTeaching: Rise slowly from sitting/lying; avoid driving until effects known; take first dose at night.\nCritical alerts: First-dose syncope risk\nMnemonic: Doxazosin drains pressure — vessels AND bladder",
+   "topic": "ANS",
+   "cardType": "drug",
+   "origin": {
+    "source": "pens/Pharmacology/exam 4 pharm practice",
+    "sourceId": "doxazosin"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-126",
+   "front": "Bethanechol (Urecholine)",
+   "back": "Category: ANS\nMechanism: Direct cholinergic agonist → stimulates muscarinic receptors → bladder contraction\nIndications: Non-obstructive urinary retention\nAdverse effects: SLUDGE symptoms, bradycardia, bronchospasm, hypotension\nNursing implications: Monitor BP/pulse/resp; assess for urinary output; contraindicated in asthma/COPD/PUD.\nTeaching: Report wheezing, severe cramping, dizziness; take as directed.\nCritical alerts: Contraindicated in asthma/COPD\nAntidote: Atropine\nMnemonic: SLUDGE = Salivation, Lacrimation, Urination, Diarrhea, GI cramps, Emesis",
+   "topic": "ANS",
+   "cardType": "drug",
+   "origin": {
+    "source": "pens/Pharmacology/exam 4 pharm practice",
+    "sourceId": "bethanechol"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-127",
+   "front": "Atropine",
+   "back": "Category: ANS\nMechanism: Muscarinic antagonist → blocks ACh → ↑HR, ↓secretions\nIndications: Symptomatic bradycardia (IV push), cholinergic crisis antidote, pre-op secretions\nAdverse effects: Dry mouth, blurred vision, urinary retention, tachycardia, confusion (elderly)\nNursing implications: IV push for codes/bradycardia; monitor HR closely; assess for anticholinergic toxicity.\nTeaching: Report inability to urinate, severe dry mouth, confusion; use sunglasses for photophobia.\nCritical alerts: Use caution in elderly\nAntidote for cholinergic crisis\nMnemonic: 'Can't see, can't pee, can't spit, can't defecate' + fast heart",
+   "topic": "ANS",
+   "cardType": "drug",
+   "origin": {
+    "source": "pens/Pharmacology/exam 4 pharm practice",
+    "sourceId": "atropine"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-128",
+   "front": "Lorazepam (Ativan)",
+   "back": "Category: CNS\nMechanism: Enhances GABA → CNS depression → anxiolysis, sedation, anticonvulsant\nIndications: Anxiety, acute seizures, alcohol withdrawal, procedural sedation\nAdverse effects: Sedation, respiratory depression, confusion, dependence\nBlack box warning: Concurrent opioid use → profound sedation, respiratory depression, coma, death.\nNursing implications: Monitor respirations (esp. IV); have flumazenil available; assess fall risk; taper.\nTeaching: Avoid alcohol/depressants; do not drive; do not stop abruptly.\nCritical alerts: Respiratory depression risk\nFlumazenil antidote\nMnemonic: Benzo = boosts GABA = brakes on brain",
+   "topic": "CNS",
+   "cardType": "drug",
+   "origin": {
+    "source": "pens/Pharmacology/exam 4 pharm practice",
+    "sourceId": "lorazepam"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-129",
+   "front": "Fluoxetine (Prozac)",
+   "back": "Category: CNS\nMechanism: Selective serotonin reuptake inhibitor → ↑serotonin at synapse\nIndications: MDD, OCD, panic disorder, bulimia\nAdverse effects: Insomnia, sexual dysfunction, weight changes, GI upset\nBlack box warning: Increased risk of suicidal thoughts in children, adolescents, young adults.\nNursing implications: Monitor for suicidal ideation (esp. first 4 weeks); assess for serotonin syndrome; 4-6 week onset.\nTeaching: Take in morning; report agitation/fever; do not stop abruptly.\nCritical alerts: Suicide monitoring\nSerotonin syndrome risk\nMnemonic: SSRI = Serotonin Stays",
+   "topic": "CNS",
+   "cardType": "drug",
+   "origin": {
+    "source": "pens/Pharmacology/exam 4 pharm practice",
+    "sourceId": "fluoxetine"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-130",
+   "front": "Amitriptyline (Elavil)",
+   "back": "Category: CNS\nMechanism: TCA: Blocks reuptake of NE + serotonin; strong anticholinergic effects\nIndications: Depression (2nd line), neuropathic pain\nAdverse effects: Anticholinergic effects, orthostatic hypotension, cardiac dysrhythmias\nBlack box warning: Suicidality warning (all antidepressants).\nNursing implications: Monitor ECG; assess for anticholinergic toxicity; wean before surgery.\nTeaching: Rise slowly; sugar-free gum for dry mouth; report palpitations.\nCritical alerts: Cardiac monitoring\nHigh anticholinergic burden\nMnemonic: TCA = 'Triple Caution: Anticholinergic, Cardiac, Abrupt stop'",
+   "topic": "CNS",
+   "cardType": "drug",
+   "origin": {
+    "source": "pens/Pharmacology/exam 4 pharm practice",
+    "sourceId": "amitriptyline"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-131",
+   "front": "Venlafaxine (Effexor)",
+   "back": "Category: CNS\nMechanism: SNRI: Inhibits reuptake of serotonin + norepinephrine\nIndications: MDD, GAD, social anxiety\nAdverse effects: Nausea, insomnia, dizziness, hypertension (dose-dependent)\nBlack box warning: Suicidality warning.\nNursing implications: Monitor BP; severe discontinuation syndrome if stopped abruptly.\nTeaching: Take with food; never stop abruptly; report severe headache/agitation.\nCritical alerts: BP monitoring\nDiscontinuation syndrome\nMnemonic: SNRI = Serotonin + Norepinephrine",
+   "topic": "CNS",
+   "cardType": "drug",
+   "origin": {
+    "source": "pens/Pharmacology/exam 4 pharm practice",
+    "sourceId": "venlafaxine"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-132",
+   "front": "Lithium",
+   "back": "Category: CNS\nMechanism: Alters neurotransmitter activity + neuronal sodium transport\nIndications: Bipolar disorder (acute mania + maintenance)\nAdverse effects: Tremor, polyuria, hypothyroidism, nephrotoxicity\nBlack box warning: Toxicity can occur at doses close to therapeutic levels.\nNursing implications: Monitor levels (0.6-1.2 mEq/L); consistent Na/fluid intake; avoid NSAIDs/thiazides.\nTeaching: Drink 2-3L fluids/day; normal salt intake; report vomiting, diarrhea, coarse tremor.\nCritical alerts: Narrow therapeutic window\nSodium balance critical\nMnemonic: Therapeutic range: '0.6 to 1.2'",
+   "topic": "CNS",
+   "cardType": "drug",
+   "origin": {
+    "source": "pens/Pharmacology/exam 4 pharm practice",
+    "sourceId": "lithium"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-133",
+   "front": "Methylphenidate (Ritalin)",
+   "back": "Category: CNS\nMechanism: CNS Stimulant: Blocks reuptake of dopamine + NE\nIndications: ADHD, narcolepsy\nAdverse effects: Insomnia, anorexia, tachycardia, growth suppression\nBlack box warning: High potential for abuse and dependence.\nNursing implications: Monitor height/weight in kids; cardiovascular screening; morning dose.\nTeaching: Take early to avoid insomnia; eat high-calorie snacks; report chest pain.\nCritical alerts: Cardiovascular screening\nGrowth monitoring\nMnemonic: Stimulant = SNS overdrive (fast heart, no sleep, no appetite)",
+   "topic": "CNS",
+   "cardType": "drug",
+   "origin": {
+    "source": "pens/Pharmacology/exam 4 pharm practice",
+    "sourceId": "methylphenidate"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-134",
+   "front": "Risperidone (Risperdal)",
+   "back": "Category: CNS\nMechanism: Atypical Antipsychotic: Dopamine D2 + serotonin 5-HT2 antagonist\nIndications: Schizophrenia, bipolar mania, autism irritability\nAdverse effects: EPS, weight gain, metabolic syndrome, hyperprolactinemia\nBlack box warning: Increased mortality in elderly patients with dementia-related psychosis.\nNursing implications: Monitor for EPS/NMS; assess glucose, lipids, weight.\nTeaching: Report muscle stiffness/fever (NMS); healthy diet/exercise.\nCritical alerts: BBW: elderly dementia\nNMS emergency\nMnemonic: Atypical = dopamine + serotonin blockade",
+   "topic": "CNS",
+   "cardType": "drug",
+   "origin": {
+    "source": "pens/Pharmacology/exam 4 pharm practice",
+    "sourceId": "risperidone"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-135",
+   "front": "Phenytoin (Dilantin)",
+   "back": "Category: Neuro\nMechanism: Sodium channel blocker → stabilizes neuronal membranes\nIndications: Generalized/focal seizures, status epilepticus\nAdverse effects: Gingival hyperplasia, nystagmus, ataxia, hepatotoxicity\nBlack box warning: IV: cardiovascular collapse with rapid infusion.\nNursing implications: Monitor levels (10-20 mcg/mL); infuse IV slowly (<50mg/min); oral care.\nTeaching: Brush/floss gently; report rash (SJS); avoid pregnancy.\nCritical alerts: IV infusion rate critical\nSJS risk\nTeratogenic\nMnemonic: Phenytoin = 'Gums grow, blood goes wrong'; IV = SLOW",
+   "topic": "Neuro",
+   "cardType": "drug",
+   "origin": {
+    "source": "pens/Pharmacology/exam 4 pharm practice",
+    "sourceId": "phenytoin"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-136",
+   "front": "Valproic Acid (Depakote)",
+   "back": "Category: Neuro\nMechanism: Blocks Na channels + enhances GABA\nIndications: All seizure types, bipolar mania, migraine prophylaxis\nAdverse effects: Weight gain, tremor, GI upset\nBlack box warning: Hepatotoxicity, pancreatitis, fetal neural tube defects.\nNursing implications: Monitor LFTs, CBC, amylase/lipase; ensure contraception.\nTeaching: Report abdominal pain/jaundice; use reliable contraception.\nCritical alerts: BBW: hepatotoxicity, pancreatitis, teratogenicity\nMnemonic: Triple risk: Liver, Pancreas, Baby",
+   "topic": "Neuro",
+   "cardType": "drug",
+   "origin": {
+    "source": "pens/Pharmacology/exam 4 pharm practice",
+    "sourceId": "valproic-acid"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-137",
+   "front": "Carbidopa-Levodopa (Sinemet)",
+   "back": "Category: Neuro\nMechanism: Levodopa crosses BBB; Carbidopa prevents peripheral breakdown\nIndications: Parkinson's disease motor symptoms\nAdverse effects: Dyskinesias, orthostatic hypotension, psychosis, dark urine\nNursing implications: Give with low-protein snack; monitor for dyskinesias (dose too high).\nTeaching: Urine/sweat may darken (normal); avoid high-protein meals; takes months for full effect.\nCritical alerts: Protein interferes with absorption\nMnemonic: Levodopa = passport to brain; Carbidopa = bodyguard",
+   "topic": "Neuro",
+   "cardType": "drug",
+   "origin": {
+    "source": "pens/Pharmacology/exam 4 pharm practice",
+    "sourceId": "carbidopa-levodopa"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-138",
+   "front": "Donepezil (Aricept)",
+   "back": "Category: Neuro\nMechanism: Cholinesterase inhibitor → ↑acetylcholine at synapses\nIndications: Mild-moderate Alzheimer's disease\nAdverse effects: Nausea, diarrhea, bradycardia, syncope\nNursing implications: Monitor heart rate (report <60); give with food; fall precautions.\nTeaching: Take at bedtime if causes nausea; report slow pulse/fainting; slows decline, no cure.\nCritical alerts: Bradycardia/syncope risk\nMnemonic: Donepezil = 'Don't destroy ACh'",
+   "topic": "Neuro",
+   "cardType": "drug",
+   "origin": {
+    "source": "pens/Pharmacology/exam 4 pharm practice",
+    "sourceId": "donepezil"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-139",
+   "front": "Omeprazole (Prilosec)",
+   "back": "Category: GI\nMechanism: Irreversibly blocks H+/K+ ATPase (proton pump)\nIndications: GERD, PUD, erosive esophagitis, H. pylori\nAdverse effects: Long-term: C. diff, osteoporosis, hypomagnesemia, B12 deficiency\nNursing implications: Give 30-60 min before breakfast; monitor Mg/B12 long-term.\nTeaching: Take on empty stomach before first meal; report severe diarrhea.\nCritical alerts: Long-term risks: bones, Mg, C. diff\nMnemonic: PPI = Empty stomach, watch long-term risks",
+   "topic": "GI",
+   "cardType": "drug",
+   "origin": {
+    "source": "pens/Pharmacology/exam 4 pharm practice",
+    "sourceId": "omeprazole"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-140",
+   "front": "Ondansetron (Zofran)",
+   "back": "Category: GI\nMechanism: 5-HT3 receptor antagonist in gut + CTZ\nIndications: Chemo-induced nausea, post-op nausea\nAdverse effects: Headache, constipation, QT prolongation\nNursing implications: Give 30-60 min before chemo; monitor ECG in cardiac patients; avoid in 1st trimester.\nTeaching: Take as prescribed before triggers; report palpitations.\nCritical alerts: QT prolongation risk\nMnemonic: Zofran zaps nausea; 'Watch the QT'",
+   "topic": "GI",
+   "cardType": "drug",
+   "origin": {
+    "source": "pens/Pharmacology/exam 4 pharm practice",
+    "sourceId": "ondansetron"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-141",
+   "front": "Famotidine (Pepcid)",
+   "back": "Category: GI\nMechanism: H2 Receptor Blocker: Competitively blocks histamine-2 (H2) receptors on gastric parietal cells → reduces gastric acid secretion\nIndications: GERD, peptic ulcer disease, gastritis, stress ulcer prophylaxis, heartburn\nAdverse effects: Headache, dizziness, diarrhea/constipation; rare: confusion (elderly, high doses), thrombocytopenia, gynecomastia\nNursing implications: Monitor for CNS changes in elderly; assess for therapeutic effect (reduced epigastric pain); advise smoking cessation (smoking decreases effectiveness); may give IV for acute bleeding\nTeaching: Take as directed, usually before meals or at bedtime; avoid smoking to maximize effectiveness; report confusion, unusual bruising, or breast tenderness\nCritical alerts: CNS changes in elderly\nMnemonic: 'Pepcid prevents parietal cell pumping.' H2 = Histamine blocked = less acid.",
+   "topic": "GI",
+   "cardType": "drug",
+   "origin": {
+    "source": "pens/Pharmacology/exam 4 pharm practice",
+    "sourceId": "famotidine"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-142",
+   "front": "Diazepam (Valium)",
+   "back": "Category: Neuro\nMechanism: Benzodiazepine: Enhances GABA activity in CNS → increases chloride influx → neuronal hyperpolarization → suppresses abnormal seizure activity\nIndications: Status epilepticus (IV/rectal), acute seizure control, anxiety, alcohol withdrawal, procedural sedation\nAdverse effects: Sedation, respiratory depression, hypotension, confusion, ataxia, dependence, withdrawal with abrupt discontinuation\nBlack box warning: Concurrent use with opioids → profound sedation, respiratory depression, coma, death; risk of abuse, misuse, addiction, and physical dependence\nNursing implications: Monitor respirations closely (especially IV); have flumazenil available; avoid abrupt discontinuation; assess fall risk; use infusion pump for IV; do not mix with other meds in same line\nTeaching: Avoid alcohol and CNS depressants; do not drive until effects known; do not stop abruptly; report excessive drowsiness, breathing difficulty, or confusion\nCritical alerts: Respiratory depression\nFlumazenil antidote\nMnemonic: Valium = Very fast for seizures, but tolerance develops. 'Don't stop cold turkey — taper slowly.'",
+   "topic": "Neuro",
+   "cardType": "drug",
+   "origin": {
+    "source": "pens/Pharmacology/exam 4 pharm practice",
+    "sourceId": "diazepam"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-143",
+   "front": "Aluminum Hydroxide (Amphojel)",
+   "back": "Category: GI\nMechanism: Antacid: Neutralizes existing gastric acid by chemical reaction → raises gastric pH; does not reduce acid production\nIndications: Heartburn, GERD, peptic ulcer disease (symptomatic relief), hyperphosphatemia in renal failure\nAdverse effects: Constipation, hypophosphatemia (with chronic use), decreased absorption of other medications, aluminum toxicity in renal impairment\nNursing implications: Administer 1 hour before or 2 hours after other medications to prevent absorption interactions; monitor phosphate levels with chronic use; assess bowel pattern; use caution in renal impairment\nTeaching: Take with full glass of water; space from other meds by at least 1 hour; report severe constipation or bone pain; do not use chronically without provider guidance\nCritical alerts: Space 1-2 hours from other meds\nConstipation risk\nMnemonic: 'Al plugs you up' — constipation is expected. 'Space it out' — 1 hour from other meds.",
+   "topic": "GI",
+   "cardType": "drug",
+   "origin": {
+    "source": "pens/Pharmacology/exam 4 pharm practice",
+    "sourceId": "aluminum-hydroxide"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-144",
+   "front": "Calcium Carbonate (Tums)",
+   "back": "Category: GI\nMechanism: Antacid: Neutralizes existing gastric acid via chemical reaction → raises gastric pH; provides supplemental calcium\nIndications: Heartburn, GERD, peptic ulcer disease (symptomatic relief), calcium supplementation, hypocalcemia\nAdverse effects: Constipation, hypercalcemia, renal calculi (with chronic overuse), rebound acid hypersecretion, decreased absorption of other medications\nNursing implications: Administer 1 hour before or 2 hours after other medications; monitor serum calcium with chronic use; assess for kidney stone symptoms; avoid in hypercalcemia or renal calculi history\nTeaching: Chew tablets thoroughly; take with water; space from other meds by at least 1 hour; report flank pain, excessive thirst, or confusion (signs of hypercalcemia)\nCritical alerts: Kidney stone risk\nSpace from other meds\nMnemonic: 'Tums = Too much calcium = kidney stones.' Use as directed, not chronically.",
+   "topic": "GI",
+   "cardType": "drug",
+   "origin": {
+    "source": "pens/Pharmacology/exam 4 pharm practice",
+    "sourceId": "calcium-carbonate"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-145",
+   "front": "Sucralfate (Carafate)",
+   "back": "Category: GI\nMechanism: Mucosal Protectant: Forms a viscous, adhesive barrier that binds to ulcerated/eroded gastric mucosa → protects from acid, pepsin, and bile salts; does not neutralize or reduce acid\nIndications: Peptic ulcer disease (active duodenal ulcers), stress ulcer prophylaxis in critically ill\nAdverse effects: Constipation, dry mouth, nausea, gastric bezoar formation (with high doses/renal impairment), decreased absorption of other medications\nNursing implications: Administer as slurry (tablet dissolved in water) on empty stomach: 1 hour before meals and at bedtime; space at least 2 hours from other medications; assess bowel pattern; monitor for aluminum toxicity in renal impairment\nTeaching: Dissolve tablet in water before taking; take on empty stomach for best effect; space from other meds by 2 hours; report severe constipation or difficulty swallowing\nCritical alerts: Empty stomach\nSpace 2 hrs from meds\nMnemonic: 'Sue covers the sore' — forms a protective bandage over ulcers. 'Slurry, QID, before meals.'",
+   "topic": "GI",
+   "cardType": "drug",
+   "origin": {
+    "source": "pens/Pharmacology/exam 4 pharm practice",
+    "sourceId": "sucralfate"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-146",
+   "front": "Diphenoxylate with Atropine (Lomotil)",
+   "back": "Category: GI\nMechanism: Antidiarrheal: Diphenoxylate (opioid) slows intestinal peristalsis; atropine added in subtherapeutic dose to discourage abuse via unpleasant anticholinergic effects if overdosed\nIndications: Acute, non-infectious diarrhea; adjunct in chronic diarrhea management\nAdverse effects: Drowsiness, dizziness, dry mouth, blurred vision, urinary retention, constipation, paradoxical diarrhea (with overuse), dependence potential\nBlack box warning: Keep out of reach of children — accidental ingestion can cause fatal respiratory depression\nNursing implications: Contraindicated in infectious diarrhea (C. diff, bacterial enteritis) or bloody diarrhea; monitor for anticholinergic effects; assess hydration status; avoid in children <6 years; use caution in hepatic impairment\nTeaching: Do not exceed prescribed dose; avoid alcohol and CNS depressants; report fever, bloody stools, or severe abdominal pain (signs of infection); maintain adequate fluid intake\nCritical alerts: Do not use in infectious diarrhea\nMnemonic: 'Lomotil locks the gut' — slows motility. Atropine = abuse deterrent. 'No blood, no bug, no Lomotil.'",
+   "topic": "GI",
+   "cardType": "drug",
+   "origin": {
+    "source": "pens/Pharmacology/exam 4 pharm practice",
+    "sourceId": "diphenoxylate-atropine"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-147",
+   "front": "Psyllium (Metamucil)",
+   "back": "Category: GI\nMechanism: Bulk-Forming Laxative: Absorbs water in intestine → forms viscous gel → increases stool bulk → stimulates peristalsis via mechanical distension\nIndications: Acute/chronic constipation, irritable bowel syndrome (IBS), diverticulosis, adjunct in hyperlipidemia and glycemic control\nAdverse effects: Bloating, gas, abdominal cramping; esophageal or intestinal obstruction if taken without adequate fluid\nNursing implications: Must be administered with full glass of water (8 oz minimum) and adequate daily fluid intake; assess bowel pattern and hydration; do not use in bowel obstruction or dysphagia; separate from other medications by 2 hours\nTeaching: Mix thoroughly with water and drink immediately; follow with another glass of water; maintain high fluid intake throughout day; report difficulty swallowing or severe abdominal pain\nCritical alerts: Take with minimum 8oz water to prevent obstruction\nMnemonic: 'Psyllium needs a flood — no water, no go.' Bulk = needs fluid to work safely.",
+   "topic": "GI",
+   "cardType": "drug",
+   "origin": {
+    "source": "pens/Pharmacology/exam 4 pharm practice",
+    "sourceId": "psyllium"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-148",
+   "front": "Polyethylene Glycol (Miralax)",
+   "back": "Category: GI\nMechanism: Osmotic Laxative: Hyperosmotic agent that draws water into colon via osmosis → softens stool, increases intraluminal volume → stimulates peristalsis\nIndications: Occasional constipation, chronic constipation, bowel preparation for procedures\nAdverse effects: Bloating, gas, nausea, abdominal cramping, diarrhea (with overuse), electrolyte imbalance (with excessive/prolonged use)\nNursing implications: Ensure adequate fluid intake; monitor electrolytes with prolonged use; assess for therapeutic effect within 1-3 days; avoid in bowel obstruction or perforation; use caution in renal impairment\nTeaching: Dissolve powder completely in 4-8 oz of liquid; drink plenty of fluids while using; report severe cramping, rectal bleeding, or no bowel movement after 7 days of use\nCritical alerts: Monitor electrolytes with prolonged use\nMnemonic: 'Miralax makes water move' — osmosis pulls fluid into bowel. 'Gentle, predictable, no cramping.'",
+   "topic": "GI",
+   "cardType": "drug",
+   "origin": {
+    "source": "pens/Pharmacology/exam 4 pharm practice",
+    "sourceId": "polyethylene-glycol"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-149",
+   "front": "Bisacodyl (Dulcolax)",
+   "back": "Category: GI\nMechanism: Stimulant Laxative: Directly stimulates sensory nerve endings in colonic mucosa → increases peristalsis and promotes evacuation; also increases fluid/electrolyte secretion into colon\nIndications: Acute constipation, bowel preparation for surgery/diagnostic procedures, opioid-induced constipation\nAdverse effects: Abdominal cramping, diarrhea, electrolyte imbalance (with overuse), rectal irritation (suppository), dependence with chronic use\nNursing implications: Administer oral tablets whole (do not crush/chew); avoid giving within 1 hour of antacids, milk, or PPIs (dissolves enteric coating prematurely); onset: oral 6-12 hrs, suppository 15-60 min; avoid in acute abdomen or bowel obstruction\nTeaching: Swallow tablets whole with water; do not take with antacids or milk; expect bowel movement within 6-12 hours (oral) or 15-60 min (suppository); do not use longer than 1 week without provider guidance\nCritical alerts: Do not crush/chew\nAvoid taking with milk/antacids\nMnemonic: 'Dulcolax = Direct stimulation.' Enteric-coated — don't break the coat, don't take with milk.",
+   "topic": "GI",
+   "cardType": "drug",
+   "origin": {
+    "source": "pens/Pharmacology/exam 4 pharm practice",
+    "sourceId": "bisacodyl"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-4-FC-150",
+   "front": "Docusate (Colace)",
+   "back": "Category: GI\nMechanism: Stool Softener (Emollient): Surfactant that lowers surface tension of stool → allows water and fats to penetrate → softens stool without stimulating peristalsis\nIndications: Prevention of constipation and straining (post-op, post-MI, hemorrhoids, anal fissures), adjunct with opioid therapy\nAdverse effects: Mild cramping, diarrhea (with high doses), throat irritation (liquid form), minimal systemic absorption\nNursing implications: Encourage adequate fluid intake for optimal effect; allow 12-72 hours for onset; safe for short-term use in cardiac/post-op patients where straining is dangerous; assess bowel pattern\nTeaching: Take with full glass of water; allow up to 3 days for effect; maintain high fluid and fiber intake; report no bowel movement after 3 days or severe abdominal pain\nCritical alerts: Does not stimulate peristalsis\nTakes 1-3 days for effect\nMnemonic: 'Colace = Coat and soften.' Prevents straining — ideal for heart patients. 'No push, just plush.'",
+   "topic": "GI",
+   "cardType": "drug",
+   "origin": {
+    "source": "pens/Pharmacology/exam 4 pharm practice",
+    "sourceId": "docusate"
+   }
+  }
+ ],
+ "quiz": {
+  "mcq": [],
+  "sata": []
+ }
+}

@@ -1,0 +1,151 @@
+{
+  "title": "Root Cause Analysis & Quality Improvement",
+  "subject": "Ethics, Quality & Safety",
+  "examDate": "",
+  "year": 1,
+  "semester": "spring",
+  "course": "ethics-quality-safety",
+  "courseLabel": "Ethics, Quality & Safety",
+  "cards": [
+    {
+      "term": "What is Root Cause Analysis (RCA)?",
+      "definition": "A structured method for identifying the underlying causes of an adverse event or near-miss, rather than attributing blame to individuals. Focuses on systems, processes, and environmental factors.",
+      "tip": "RCA asks 'Why did this happen?' not 'Who did this?' It's about fixing the system, not punishing the person.",
+      "category": "Quality Improvement",
+      "source": "author-original"
+    },
+    {
+      "term": "What is the '5 Whys' technique in RCA?",
+      "definition": "Iteratively asking 'why?' approximately five times to peel back layers of symptoms and reach the root cause. Simple but effective for straightforward problems.",
+      "tip": "Like peeling an onion — each 'why' reveals a deeper layer. If you stop at the first answer, you only fix symptoms.",
+      "category": "Quality Improvement",
+      "source": "author-original"
+    },
+    {
+      "term": "What is a fishbone (Ishikawa) diagram used for?",
+      "definition": "A visual tool that categorizes potential causes of a problem into major categories: People, Process, Equipment, Materials, Environment, and Management. Helps teams brainstorm systematically.",
+      "tip": "Fishbone = 'bones of the problem.' Each bone is a category. It forces teams to look beyond the obvious.",
+      "category": "Quality Improvement",
+      "source": "author-original"
+    },
+    {
+      "term": "What is the difference between a sentinel event and a near-miss?",
+      "definition": "Sentinel event: unexpected occurrence involving death or serious physical/psychological injury. Near-miss: an error that could have caused harm but was caught before reaching the patient.",
+      "tip": "Sentinel = 'red flag, investigate immediately.' Near-miss = 'free lesson — the system worked this time, but fix the hole.'",
+      "category": "Quality Improvement",
+      "source": "author-original"
+    },
+    {
+      "term": "What is the nurse's role in reporting errors?",
+      "definition": "Nurses must report errors, near-misses, and unsafe conditions promptly through the organization's incident reporting system. Reporting is protected and non-punitive. Silence endangers future patients.",
+      "tip": "Reporting = 'speak up to save the next patient.' Just culture protects reporters from punishment. Fear of blame kills safety culture.",
+      "category": "Safety Culture",
+      "source": "author-original"
+    },
+    {
+      "term": "What is a 'just culture' framework?",
+      "definition": "Balances accountability with learning. Distinguishes between: human error (no blame), at-risk behavior (coaching, fix systems), and reckless behavior (disciplinary action).",
+      "tip": "Just culture = 'blameless for mistakes, accountable for choices.' Human error → support. Recklessness → consequences.",
+      "category": "Safety Culture",
+      "source": "author-original"
+    },
+    {
+      "term": "What is the PDSA cycle?",
+      "definition": "Plan-Do-Study-Act: a four-step iterative model for testing and implementing changes. Plan the change, Do it on a small scale, Study the results, Act to adopt, adapt, or abandon.",
+      "tip": "PDSA = 'experiment, don't bet the farm.' Small tests of change before full rollout. Faster and safer than big bang implementations.",
+      "category": "Quality Improvement",
+      "source": "author-original"
+    },
+    {
+      "term": "What is a never event?",
+      "definition": "An adverse event that is unambiguous, serious, and usually preventable. Examples: wrong-site surgery, retained foreign object, medication error causing death. Often non-reimbursable by CMS.",
+      "tip": "Never events = 'should never happen, period.' They trigger mandatory reporting, RCA, and often are not reimbursed by insurance.",
+      "category": "Quality Improvement",
+      "source": "author-original"
+    },
+    {
+      "term": "What is the Swiss Cheese Model of accident causation?",
+      "definition": "Defenses against hazards are like slices of Swiss cheese with holes. Accidents occur when holes in multiple layers align, allowing a hazard to pass through all defenses.",
+      "tip": "Swiss Cheese = 'no single failure, no single fix.' Multiple small failures line up. Fix the holes in multiple layers.",
+      "category": "Safety Culture",
+      "source": "author-original"
+    },
+    {
+      "term": "What is the difference between quality assurance and quality improvement?",
+      "definition": "Quality assurance: reactive, policing, focuses on meeting minimum standards, often punitive. Quality improvement: proactive, continuous, focuses on improving systems, non-punitive, engages frontline staff.",
+      "tip": "QA = 'catch and punish.' QI = 'learn and improve.' Modern healthcare has shifted from QA to QI because punishing doesn't fix systems.",
+      "category": "Quality Improvement",
+      "source": "author-original"
+    },
+    {
+      "term": "What is a failure mode and effects analysis (FMEA)?",
+      "definition": "A proactive risk assessment tool that identifies ways a process might fail, estimates the probability and impact of each failure, and prioritizes interventions to prevent high-risk failures.",
+      "tip": "FMEA = 'predict failure before it happens.' Used before implementing new processes, not after an error occurs.",
+      "category": "Quality Improvement",
+      "source": "author-original"
+    },
+    {
+      "term": "What are the three domains of the Triple Aim in healthcare?",
+      "definition": "Improve patient experience, improve population health, reduce per-capita cost of care. The Quadruple Aim adds a fourth: improve clinician work-life balance and well-being.",
+      "tip": "Triple Aim = 'patients, populations, pennies.' Quadruple Aim = 'plus providers.' You can't achieve the first three without the fourth.",
+      "category": "Quality Improvement",
+      "source": "author-original"
+    },
+    {
+      "term": "What is a nurse's obligation when witnessing a medical error that a colleague tries to conceal?",
+      "definition": "The nurse has an ethical and legal duty to report the error through appropriate channels. Concealing errors violates patient safety, professional ethics (ANA Code), and potentially state mandatory reporting laws.",
+      "tip": "Whistleblowing = 'hard but right.' Anonymous reporting systems exist. Patient safety trumps collegial loyalty.",
+      "category": "Ethics",
+      "source": "author-original"
+    },
+    {
+      "term": "What is the role of data in quality improvement?",
+      "definition": "Data drives QI by establishing baseline performance, identifying variation, measuring improvement, and sustaining gains. Run charts, control charts, and statistical process control are key tools.",
+      "tip": "QI without data = 'flying blind.' You can't improve what you don't measure. Trend data over time, not single snapshots.",
+      "category": "Quality Improvement",
+      "source": "author-original"
+    },
+    {
+      "term": "What is the difference between process measures and outcome measures?",
+      "definition": "Process measures: what was done (vaccination rate, hand hygiene compliance). Outcome measures: what resulted (infection rate, mortality, readmissions). Both are needed for comprehensive QI.",
+      "tip": "Process = 'did we do it right?' Outcome = 'did it work?' High process compliance should lead to better outcomes.",
+      "category": "Quality Improvement",
+      "source": "author-original"
+    },
+    {
+      "term": "What is a health care-acquired infection (HAI) and how is it prevented?",
+      "definition": "Infection not present at admission, acquired 48+ hours after hospitalization. Prevented by hand hygiene, central line bundles, CAUTI prevention, VAP bundles, environmental cleaning, and antibiotic stewardship.",
+      "tip": "HAI = 'caught in our care.' Most are preventable. Hand hygiene alone prevents 50% of HAIs.",
+      "category": "Safety",
+      "source": "author-original"
+    },
+    {
+      "term": "What is the nurse's role in a Rapid Response Team (RRT)?",
+      "definition": "Nurses activate RRT when patients show early signs of deterioration. They provide bedside assessment, initiate interventions, communicate with the team, and advocate for the patient.",
+      "tip": "RRT = 'catch them before they crash.' Nurses know patients best. Calling RRT early saves lives. No penalty for false alarms.",
+      "category": "Safety",
+      "source": "author-original"
+    },
+    {
+      "term": "What is the difference between latent and active errors?",
+      "definition": "Latent errors: hidden system flaws (understaffing, poor design, equipment failure) that set the stage. Active errors: visible mistakes by frontline staff (wrong dose, missed step) that trigger the event.",
+      "tip": "Latent = 'accident waiting to happen.' Active = 'the match that lit the fire.' Fix latent errors to prevent active ones.",
+      "category": "Safety Culture",
+      "source": "author-original"
+    },
+    {
+      "term": "What is a Plan-Do-Study-Act (PDSA) test of change?",
+      "definition": "A small-scale experiment to test whether a change idea works. Example: test a new handoff protocol on one unit for one week before hospital-wide rollout. Minimizes risk and builds evidence.",
+      "tip": "PDSA test = 'try before you buy.' One unit, one week, one change. Learn fast, fail small, scale what works.",
+      "category": "Quality Improvement",
+      "source": "author-original"
+    },
+    {
+      "term": "What are SBAR and CUS words, and why do they matter for safety?",
+      "definition": "SBAR: Situation-Background-Assessment-Recommendation — structured communication for handoffs. CUS words: 'I am Concerned, Uncomfortable, this is a Safety issue' — escalation framework when concerns are dismissed.",
+      "tip": "SBAR + CUS = 'speak up so they listen.' Structured communication prevents information loss. CUS words bypass hierarchy when safety is at stake.",
+      "category": "Communication",
+      "source": "author-original"
+    }
+  ]
+}

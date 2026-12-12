@@ -1,0 +1,899 @@
+{
+  "examId": "import-pathophysiology-advanced-clinical-quiz",
+  "examName": "Advanced Clinical Quiz (Pathophysiology)",
+  "year": 1,
+  "semester": "fall",
+  "course": "pathophysiology",
+  "courseLabel": "Pathophysiology",
+  "subject": "Pathophysiology",
+  "sourceUrl": "https://codepen.io/Ray-Kosgei/pen/LEpXxwV",
+  "targetQuestions": 49,
+  "questions": [
+    {
+      "id": "pathophysiology-advanced-clinical-quiz-q1",
+      "type": "sata",
+      "category": "pathophysiology",
+      "difficulty": "hard",
+      "stem": "A 68-year-old male with a history of hypertension is admitted with dyspnea on exertion, orthopnea, and bilateral 3+ pitting edema. Vitals: BP 100/70 mmHg, HR 110 bpm, RR 24/min, O2 Sat 90% on room air. Labs: BNP 1200 pg/mL. Lung auscultation reveals bilateral crackles. Which of the following interventions are priorities for this patient? (Select all that apply)",
+      "options": [
+        "Administer supplemental oxygen.",
+        "Administer a loop diuretic like Furosemide.",
+        "Encourage a high-sodium diet.",
+        "Place the patient in a supine position.",
+        "Administer a rapid IV fluid bolus of 1L Normal Saline.",
+        "Initiate strict intake and output monitoring."
+      ],
+      "rationale": "The patient is in acute decompensated heart failure with significant fluid overload. Priorities are to improve oxygenation (oxygen), reduce preload and fluid volume (diuretics), and closely monitor fluid status (I&O). A high-sodium diet, fluid bolus, and supine position would all worsen the fluid overload and respiratory distress.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        5
+      ]
+    },
+    {
+      "id": "pathophysiology-advanced-clinical-quiz-q2",
+      "type": "mcq",
+      "category": "pathophysiology",
+      "difficulty": "hard",
+      "stem": "A 22-year-old with Type 1 Diabetes presents with confusion, abdominal pain, and nausea. He has had a stomach virus for two days. Vitals: BP 90/50 mmHg, HR 128 bpm, RR 30/min (deep, rapid). Labs: Glucose 550 mg/dL, Serum pH 7.20, Serum Ketones Positive, Serum K+ 5.8 mEq/L. Despite the high serum potassium level, the patient is started on an insulin infusion. What is the primary rationale for this, and what must the nurse monitor closely?",
+      "options": [
+        "Insulin will directly excrete potassium via the kidneys; monitor for hypertension.",
+        "Insulin is given to correct the acidosis; monitor for respiratory alkalosis.",
+        "Insulin drives potassium back into the cells; monitor for potentially severe hypokalemia.",
+        "The high potassium is a lab error; no specific monitoring is needed."
+      ],
+      "rationale": "In DKA, acidosis causes potassium to shift out of the cells, leading to a falsely elevated serum potassium level, even though total body potassium is depleted. As insulin corrects the acidosis, it drives potassium back into the cells. This can cause a rapid and dangerous drop in serum potassium (hypokalemia), leading to cardiac arrhythmias.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pathophysiology-advanced-clinical-quiz-q3",
+      "type": "sata",
+      "category": "pathophysiology",
+      "difficulty": "hard",
+      "stem": "A 58-year-old female with a BMI of 32 kg/m² and a history of smoking presents with severe, crushing substernal chest pain. An ECG shows ST-segment elevation. Vitals: BP 160/95 mmHg, HR 105 bpm. Labs: Troponin I Elevated. This patient is diagnosed with an ST-elevation myocardial infarction (STEMI). Which of the following are immediate therapeutic goals? (Select all that apply)",
+      "options": [
+        "Increase myocardial oxygen demand.",
+        "Re-perfuse the ischemic myocardial tissue.",
+        "Administer an antiplatelet agent like Aspirin.",
+        "Prevent further thrombus formation.",
+        "Increase the patient's blood pressure with vasopressors.",
+        "Relieve ischemic chest pain."
+      ],
+      "rationale": "In a STEMI, the goals are to restore blood flow to the heart muscle (re-perfusion, e.g., with PCI or thrombolytics), reduce the risk of clot expansion (aspirin, anticoagulants), and alleviate pain which also reduces cardiac workload. Increasing oxygen demand or blood pressure would further strain the ischemic heart.",
+      "source": "author-original",
+      "correctIndices": [
+        1,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "id": "pathophysiology-advanced-clinical-quiz-q4",
+      "type": "sata",
+      "category": "pathophysiology",
+      "difficulty": "hard",
+      "stem": "A 75-year-old is found lethargic with a productive cough. Vitals: BP 85/45 mmHg, HR 118 bpm, RR 26/min, Temp 38.8°C. Labs: WBC Count 18,500/mm³, Lactate 4.2 mmol/L. This patient is in septic shock. According to the Surviving Sepsis Campaign guidelines, which interventions should be initiated within the first hour? (Select all that apply)",
+      "options": [
+        "Administer broad-spectrum antibiotics.",
+        "Administer a rapid intravenous fluid bolus.",
+        "Obtain blood cultures before starting antibiotics.",
+        "Apply vasopressors if hypotension persists after fluids.",
+        "Wait for culture results before giving antibiotics.",
+        "Administer an antipyretic for the fever."
+      ],
+      "rationale": "The 'Hour-1 Bundle' for sepsis includes obtaining blood cultures, administering broad-spectrum antibiotics, starting rapid fluid resuscitation for hypotension, and applying vasopressors if the patient remains hypotensive. Delaying antibiotics significantly increases mortality. While treating fever is important, it is not part of the time-critical initial bundle.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "pathophysiology-advanced-clinical-quiz-q5",
+      "type": "mcq",
+      "category": "pathophysiology",
+      "difficulty": "hard",
+      "stem": "A 45-year-old male with chronic alcohol use is admitted with ascites and jaundice. Vitals: BP 105/65 mmHg, HR 95 bpm. Labs: Ammonia Elevated, Bilirubin Elevated, Albumin Low, PT/INR Prolonged. The low albumin and prolonged PT/INR are direct indicators of what pathophysiological change?",
+      "options": [
+        "Impaired renal excretion.",
+        "Acute inflammatory response.",
+        "Failure of the liver's synthetic function.",
+        "Portal hypertension."
+      ],
+      "rationale": "The liver is responsible for synthesizing many essential proteins, including albumin (which maintains oncotic pressure) and clotting factors (measured by PT/INR). In advanced liver disease, this synthetic function fails, leading to low albumin (causing ascites/edema) and a prolonged PT/INR (increasing bleeding risk).",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pathophysiology-advanced-clinical-quiz-q6",
+      "type": "mcq",
+      "category": "pathophysiology",
+      "difficulty": "hard",
+      "stem": "An 8-year-old child with a known history of asthma is brought to the clinic with audible wheezing and use of accessory muscles for breathing. Vitals: HR 130 bpm, RR 32/min, O2 Sat 91% on room air. The wheezing is caused by which primary pathophysiological mechanism?",
+      "options": [
+        "Fluid accumulation in the alveoli.",
+        "Bronchoconstriction and airway inflammation.",
+        "Collapse of the large airways.",
+        "Bacterial infection of the lung parenchyma."
+      ],
+      "rationale": "Asthma is characterized by airway hyperreactivity. During an exacerbation, exposure to a trigger causes intense bronchoconstriction (narrowing of the airways), inflammation, and increased mucus production. The wheezing sound is produced by turbulent airflow through these narrowed airways.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pathophysiology-advanced-clinical-quiz-q7",
+      "type": "sata",
+      "category": "pathophysiology",
+      "difficulty": "hard",
+      "stem": "A 62-year-old female who recently underwent a total knee replacement suddenly develops acute shortness of breath and pleuritic chest pain. Vitals: BP 95/60 mmHg, HR 125 bpm, RR 28/min, O2 Sat 88% on room air. A pulmonary embolism (PE) is suspected. Which of the following findings would support this diagnosis? (Select all that apply)",
+      "options": [
+        "Recent major surgery.",
+        "Sudden onset of tachycardia and hypoxia.",
+        "A normal D-dimer lab result.",
+        "Elevated temperature and purulent sputum.",
+        "Pleuritic chest pain (sharp pain on inspiration)."
+      ],
+      "rationale": "Major risk factors for PE include recent surgery and immobility (Virchow's triad). The classic clinical presentation involves the sudden onset of dyspnea, tachycardia, hypoxia, and pleuritic chest pain. A negative D-dimer helps rule out a PE, so an elevated one would be expected. Fever and sputum suggest pneumonia.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        4
+      ]
+    },
+    {
+      "id": "pathophysiology-advanced-clinical-quiz-q8",
+      "type": "mcq",
+      "category": "pathophysiology",
+      "difficulty": "hard",
+      "stem": "A 78-year-old male with a history of atrial fibrillation presents with sudden onset of left-sided weakness and facial droop. He was last seen normal 2 hours ago. Vitals: BP 170/90 mmHg, HR 110 bpm (irregular). Labs: Blood Glucose 130 mg/dL. A non-contrast head CT is performed and shows no hemorrhage. What is the most likely diagnosis and priority treatment?",
+      "options": [
+        "Hemorrhagic stroke; prepare for surgical evacuation.",
+        "Transient ischemic attack (TIA); schedule an outpatient workup.",
+        "Ischemic stroke; assess for thrombolytic (tPA) therapy.",
+        "Hypoglycemia; administer dextrose."
+      ],
+      "rationale": "The sudden onset of focal neurological deficits in a patient with a major risk factor (atrial fibrillation) strongly suggests an ischemic stroke. The negative head CT rules out a bleed. Because the patient is within the therapeutic window (typically 3-4.5 hours), assessment for thrombolytic therapy to dissolve the clot is the top priority.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pathophysiology-advanced-clinical-quiz-q9",
+      "type": "mcq",
+      "category": "pathophysiology",
+      "difficulty": "hard",
+      "stem": "A 65-year-old male with a 40-pack-year smoking history and a diagnosis of COPD presents with increased dyspnea and a change in sputum color. Vitals: RR 28/min. Labs: ABG pH 7.32, PaCO2 58 mmHg, HCO3 28 mEq/L. The arterial blood gas (ABG) results are indicative of which acid-base imbalance?",
+      "options": [
+        "Metabolic Acidosis, uncompensated.",
+        "Respiratory Alkalosis, partially compensated.",
+        "Respiratory Acidosis, partially compensated.",
+        "Metabolic Alkalosis, fully compensated."
+      ],
+      "rationale": "The pH is low (<7.35), indicating acidosis. The PaCO2 is high (>45 mmHg), indicating the cause is respiratory. The HCO3 is elevated (>26 mEq/L), indicating the kidneys have begun to compensate by retaining bicarbonate. Because the pH is still not in the normal range, it is partially compensated respiratory acidosis.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pathophysiology-advanced-clinical-quiz-q10",
+      "type": "sata",
+      "category": "pathophysiology",
+      "difficulty": "hard",
+      "stem": "A 50-year-old male with a history of heavy alcohol use presents with severe, boring epigastric pain that radiates to his back, along with nausea and vomiting. Vitals: BP 100/60 mmHg, HR 115 bpm. Labs: Amylase Elevated, Lipase Elevated, WBC 16,000/mm³. Which of the following are key components of the initial management for this patient with acute pancreatitis? (Select all that apply)",
+      "options": [
+        "Providing aggressive intravenous fluid resuscitation.",
+        "Keeping the patient NPO (nothing by mouth).",
+        "Administering adequate pain control.",
+        "Initiating a low-fat diet immediately.",
+        "Administering prophylactic antibiotics."
+      ],
+      "rationale": "Initial management of acute pancreatitis is supportive. It focuses on resting the pancreas (NPO), providing aggressive IV fluids to prevent hypovolemia and organ damage, and managing the severe pain. A diet is not started until the attack resolves. Prophylactic antibiotics are not recommended for routine pancreatitis.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "pathophysiology-advanced-clinical-quiz-q11",
+      "type": "mcq",
+      "category": "pathophysiology",
+      "difficulty": "hard",
+      "stem": "A patient develops urticaria, wheezing, and stridor minutes after being started on a new IV antibiotic. Their blood pressure drops to 70/40 mmHg. Vitals: BP 70/40 mmHg, HR 140 bpm, RR 30/min. What is the single most important, life-saving medication to administer immediately?",
+      "options": [
+        "Diphenhydramine (Benadryl) IV.",
+        "Albuterol nebulizer.",
+        "Epinephrine IM.",
+        "Hydrocortisone IV."
+      ],
+      "rationale": "This is anaphylactic shock. While all the other medications may be used as adjuncts, intramuscular epinephrine is the first-line, life-saving treatment. It causes vasoconstriction to raise blood pressure and bronchodilation to open the airways, counteracting the life-threatening effects of massive histamine release.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pathophysiology-advanced-clinical-quiz-q12",
+      "type": "sata",
+      "category": "pathophysiology",
+      "difficulty": "hard",
+      "stem": "A patient with Stage 4 Chronic Kidney Disease is seen in the clinic for a follow-up. Vitals: BP 155/92 mmHg. Labs: Creatinine 4.1 mg/dL, BUN 60 mg/dL, K+ 5.6 mEq/L, Hemoglobin 9.2 g/dL, Calcium 8.1 mg/dL, Phosphate 5.5 mg/dL. Which of the following conditions are direct pathophysiological consequences of this patient's advanced kidney disease? (Select all that apply)",
+      "options": [
+        "Hypertension.",
+        "Hyperkalemia.",
+        "Anemia.",
+        "Hypocalcemia.",
+        "Hyperphosphatemia.",
+        "Respiratory alkalosis."
+      ],
+      "rationale": "In CKD, the kidneys fail to: regulate blood pressure via the RAAS system (hypertension), excrete potassium (hyperkalemia), produce erythropoietin for RBC production (anemia), and activate Vitamin D, which is needed for calcium absorption (hypocalcemia). They also fail to excrete phosphate (hyperphosphatemia). Patients with CKD typically develop metabolic acidosis, not respiratory alkalosis.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "pathophysiology-advanced-clinical-quiz-q13",
+      "type": "mcq",
+      "category": "pathophysiology",
+      "difficulty": "hard",
+      "stem": "A 60-year-old patient with liver cirrhosis vomits a large amount of bright red blood (hematemesis). Vitals: BP 88/50 mmHg, HR 120 bpm, RR 22/min. This patient's bleeding is most likely due to which complication of portal hypertension?",
+      "options": [
+        "Gastric ulcers.",
+        "Esophageal varices.",
+        "Mallory-Weiss tear.",
+        "Hemorrhoids."
+      ],
+      "rationale": "Portal hypertension, a key complication of cirrhosis, causes blood to be shunted to collateral vessels. This leads to the formation of varices (dilated, fragile veins) in the esophagus and stomach. Rupture of these varices is a life-threatening emergency that causes massive upper GI bleeding.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pathophysiology-advanced-clinical-quiz-q14",
+      "type": "mcq",
+      "category": "pathophysiology",
+      "difficulty": "hard",
+      "stem": "A 45-year-old female complains of a 20-lb weight gain over 6 months despite no change in diet, constant fatigue, cold intolerance, and constipation. Vitals: BP 110/70 mmHg, HR 54 bpm. Labs: TSH High, Free T4 Low. These clinical and laboratory findings are classic for which endocrine disorder?",
+      "options": [
+        "Cushing's syndrome.",
+        "Primary hypothyroidism.",
+        "Hyperthyroidism (Grave's disease).",
+        "Addison's disease."
+      ],
+      "rationale": "Hypothyroidism is characterized by a slowed metabolic rate, leading to weight gain, fatigue, cold intolerance, bradycardia, and constipation. The lab pattern of a high TSH (the pituitary is trying to stimulate the thyroid) and a low Free T4 (the thyroid is not responding) confirms a diagnosis of primary hypothyroidism (i.e., the problem is in the thyroid gland itself).",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pathophysiology-advanced-clinical-quiz-q15",
+      "type": "sata",
+      "category": "pathophysiology",
+      "difficulty": "hard",
+      "stem": "A 19-year-old male presents with periumbilical pain that has now migrated to the right lower quadrant (RLQ). He has a low-grade fever and has not eaten in 24 hours. Vitals: Temp 38.1°C. Labs: WBC 14,000/mm³ with a left shift. Physical exam reveals RLQ tenderness at McBurney's point. Which findings are consistent with the pathophysiology of acute appendicitis? (Select all that apply)",
+      "options": [
+        "The primary cause is often a viral infection.",
+        "Obstruction of the appendiceal lumen is the initiating event.",
+        "Inflammation and bacterial overgrowth lead to increased pressure.",
+        "Perforation is a major risk, leading to peritonitis.",
+        "The condition typically resolves without intervention."
+      ],
+      "rationale": "Acute appendicitis usually begins with an obstruction (e.g., by a fecalith). This leads to mucus buildup, distension, bacterial overgrowth, and inflammation. The increasing pressure can compromise blood flow and lead to ischemia and perforation, spilling bacteria into the peritoneum and causing a life-threatening infection (peritonitis).",
+      "source": "author-original",
+      "correctIndices": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "pathophysiology-advanced-clinical-quiz-q16",
+      "type": "mcq",
+      "category": "pathophysiology",
+      "difficulty": "hard",
+      "stem": "An 80-year-old resident of a nursing home develops a fever, cough, and confusion. A chest x-ray reveals a consolidation in the right lower lobe. Vitals: Temp 38.5°C, RR 26/min, O2 Sat 92%. Labs: WBC 17,000/mm³. What is the primary pathophysiological process occurring in the affected lung lobe?",
+      "options": [
+        "Diffuse airway bronchoconstriction.",
+        "Accumulation of inflammatory exudate in the alveoli.",
+        "Rupture of alveolar walls creating large air spaces.",
+        "Pulmonary vascular obstruction by a thrombus."
+      ],
+      "rationale": "Pneumonia is an infection of the lung parenchyma. The inflammatory response to the pathogen (bacteria, virus) causes fluid, white blood cells, and proteins to leak into the alveoli. This inflammatory exudate fills the airspaces, leading to consolidation and impairing gas exchange, which causes hypoxia and shortness of breath.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pathophysiology-advanced-clinical-quiz-q17",
+      "type": "sata",
+      "category": "pathophysiology",
+      "difficulty": "hard",
+      "stem": "A patient is brought to the ER after having a 3-minute episode of rhythmic jerking of all extremities, loss of consciousness, and urinary incontinence. This describes a generalized tonic-clonic seizure. During the postictal phase immediately following the seizure, what are the priority nursing assessments? (Select all that apply)",
+      "options": [
+        "Assess for a patent airway and adequate breathing.",
+        "Check for injuries sustained during the seizure.",
+        "Perform a detailed neurological exam to assess for focal deficits.",
+        "Reorient the patient, who is likely to be confused and lethargic.",
+        "Administer prophylactic anti-seizure medication."
+      ],
+      "rationale": "The immediate postictal priorities are safety. This includes ensuring the airway is open (ABCs), checking for injuries (e.g., head trauma, tongue biting), and providing a safe environment for the patient who is typically confused and sleepy. A detailed neuro exam and decisions about medication come after the patient is stable.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "id": "pathophysiology-advanced-clinical-quiz-q18",
+      "type": "sata",
+      "category": "pathophysiology",
+      "difficulty": "hard",
+      "stem": "A 40-year-old female presents with central obesity (thin arms/legs, large abdomen), a 'moon face', a 'buffalo hump' on her upper back, and purple striae on her abdomen. Vitals: BP 160/100 mmHg. Labs: Glucose 150 mg/dL, K+ 3.2 mEq/L. These findings are characteristic of Cushing's syndrome, caused by excess cortisol. Which of these findings can be explained by the known effects of cortisol? (Select all that apply)",
+      "options": [
+        "Hypertension.",
+        "Hyperglycemia.",
+        "Hypokalemia.",
+        "Weight loss.",
+        "Bradycardia."
+      ],
+      "rationale": "Cortisol (a glucocorticoid) has several effects: it increases blood pressure, stimulates gluconeogenesis (leading to hyperglycemia), and has mineralocorticoid activity that causes sodium/water retention and potassium excretion (leading to hypokalemia). It also causes central fat redistribution, not overall weight loss.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "pathophysiology-advanced-clinical-quiz-q19",
+      "type": "mcq",
+      "category": "pathophysiology",
+      "difficulty": "hard",
+      "stem": "A patient with a history of autoimmune disease presents with profound weakness, fatigue, weight loss, and hyperpigmentation (bronze skin). Vitals: BP 85/50 mmHg. Labs: Na+ 128 mEq/L, K+ 5.7 mEq/L. This clinical picture is most consistent with which endocrine disorder?",
+      "options": [
+        "Primary hyperaldosteronism.",
+        "Adrenal insufficiency (Addison's disease).",
+        "Pheochromocytoma.",
+        "Diabetes Insipidus."
+      ],
+      "rationale": "Addison's disease is primary adrenal insufficiency, a lack of cortisol and aldosterone. Lack of cortisol causes fatigue and weakness. Lack of aldosterone causes sodium wasting (hyponatremia, hypotension) and potassium retention (hyperkalemia). The hyperpigmentation is due to excess ACTH stimulating melanocytes.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pathophysiology-advanced-clinical-quiz-q20",
+      "type": "mcq",
+      "category": "pathophysiology",
+      "difficulty": "hard",
+      "stem": "A patient sustains a cervical spinal cord injury in a diving accident. In the emergency department, he is hypotensive. Vitals: BP 80/45 mmHg, HR 50 bpm, Skin Warm and dry. The combination of hypotension and bradycardia is a hallmark of which type of shock?",
+      "options": [
+        "Hypovolemic",
+        "Cardiogenic",
+        "Anaphylactic",
+        "Neurogenic"
+      ],
+      "rationale": "Neurogenic shock is a form of distributive shock caused by a loss of sympathetic tone below the level of a spinal cord injury. This leads to massive vasodilation (causing hypotension) and unopposed vagal (parasympathetic) stimulation of the heart (causing bradycardia). The warm, dry skin is also characteristic, unlike the cool, clammy skin seen in other shock states.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pathophysiology-advanced-clinical-quiz-q21",
+      "type": "sata",
+      "category": "pathophysiology",
+      "difficulty": "hard",
+      "stem": "A patient with a traumatic brain injury is being monitored in the ICU. The nurse observes a change in the patient's status. Vitals: BP 180/80 mmHg, HR 48 bpm, RR 10/min (irregular). The nurse recognizes these vital sign changes, known as Cushing's triad, as a sign of dangerously increased intracranial pressure (ICP). What are the components of Cushing's triad? (Select all that apply)",
+      "options": [
+        "Hypotension.",
+        "Bradycardia.",
+        "Tachypnea.",
+        "Widening pulse pressure.",
+        "Irregular respirations."
+      ],
+      "rationale": "Cushing's triad is a late, ominous sign of brainstem compression due to high ICP. It consists of: 1) Bradycardia (pressure on the vagal nerve), 2) A widening pulse pressure (the difference between systolic and diastolic BP, e.g., 180-80=100), which reflects hypertension as a compensatory mechanism, and 3) Irregular breathing patterns (e.g., Cheyne-Stokes) from pressure on the respiratory centers.",
+      "source": "author-original",
+      "correctIndices": [
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "pathophysiology-advanced-clinical-quiz-q22",
+      "type": "mcq",
+      "category": "pathophysiology",
+      "difficulty": "hard",
+      "stem": "A 70-year-old patient who is 3 days post-operative from a hip replacement complains of pain, swelling, and redness in his left calf. These signs are most suggestive of which postoperative complication?",
+      "options": [
+        "Surgical site infection.",
+        "Compartment syndrome.",
+        "Deep vein thrombosis (DVT).",
+        "Nerve damage from surgery."
+      ],
+      "rationale": "The patient has several risk factors for DVT (age, immobility, recent major surgery), which align with Virchow's triad (stasis, endothelial injury, hypercoagulability). Unilateral calf pain, swelling, and erythema are the classic clinical signs of a DVT.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pathophysiology-advanced-clinical-quiz-q23",
+      "type": "sata",
+      "category": "pathophysiology",
+      "difficulty": "hard",
+      "stem": "A 35-year-old female reports anxiety, palpitations, a 15-lb unintentional weight loss, and heat intolerance. On exam, she has a fine tremor of her hands and exophthalmos (bulging eyes). Vitals: HR 110 bpm (at rest). Labs: TSH Low, Free T4 High. This presentation is consistent with Graves' disease. Which mechanisms explain her symptoms? (Select all that apply)",
+      "options": [
+        "An autoimmune process is stimulating the thyroid gland.",
+        "The body's metabolic rate is significantly increased.",
+        "There is a deficiency of thyroid hormone production.",
+        "The low TSH is due to negative feedback from high T4 levels.",
+        "The symptoms are caused by adrenal gland overproduction."
+      ],
+      "rationale": "Graves' disease is an autoimmune disorder where antibodies mimic TSH, causing the thyroid to overproduce T4 and T3. This leads to a hypermetabolic state (weight loss, tachycardia, heat intolerance). The high levels of T4/T3 suppress the pituitary's production of TSH through negative feedback. Exophthalmos is a specific sign of Graves' disease.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "id": "pathophysiology-advanced-clinical-quiz-q24",
+      "type": "mcq",
+      "category": "pathophysiology",
+      "difficulty": "hard",
+      "stem": "A patient involved in a severe motor vehicle accident has prolonged hypotension. On day 2 in the ICU, his urine output is low and his creatinine is rising. Labs: BUN 40 mg/dL, Creatinine 2.5 mg/dL. Based on the history, what is the most likely category of acute kidney injury?",
+      "options": [
+        "Prerenal.",
+        "Intrarenal (Intrinsic).",
+        "Postrenal.",
+        "Chronic."
+      ],
+      "rationale": "Prerenal AKI is caused by decreased blood flow (perfusion) to the kidneys. In this case, the prolonged hypotension from trauma led to renal hypoperfusion. If not corrected, this can progress to intrarenal injury (acute tubular necrosis), but the initial insult is prerenal.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pathophysiology-advanced-clinical-quiz-q25",
+      "type": "mcq",
+      "category": "pathophysiology",
+      "difficulty": "hard",
+      "stem": "A young woman presents with fatigue, shortness of breath on exertion, and reports craving ice (pica). Labs: Hgb 8.9 g/dL, Hct 27%, MCV 72 fL (low), Ferritin Low. The low mean corpuscular volume (MCV) indicates that her anemia is of what type?",
+      "options": [
+        "Normocytic.",
+        "Megaloblastic.",
+        "Microcytic.",
+        "Hemolytic."
+      ],
+      "rationale": "Iron is a key component of hemoglobin. In iron deficiency, the red blood cells that are produced are smaller than normal and contain less hemoglobin. This is reflected in a low MCV (microcytic) and pale color (hypochromic). The low ferritin (stored iron) confirms the diagnosis.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pathophysiology-advanced-clinical-quiz-q26",
+      "type": "mcq",
+      "category": "pathophysiology",
+      "difficulty": "hard",
+      "stem": "An elderly patient with a history of gastric bypass surgery complains of fatigue, a sore tongue (glossitis), and tingling in his hands and feet (paresthesias). Labs: Hgb 9.5 g/dL, Hct 29%, MCV 115 fL (high). The high MCV and neurological symptoms are strongly suggestive of a deficiency in which vitamin?",
+      "options": [
+        "Vitamin C",
+        "Vitamin B12",
+        "Iron",
+        "Folic Acid"
+      ],
+      "rationale": "Vitamin B12 is essential for both DNA synthesis in RBCs and maintenance of the myelin sheath in the nervous system. Its deficiency leads to the production of large, fragile RBCs (macrocytic or megaloblastic anemia, high MCV) and can cause irreversible neurological damage (paresthesias). Gastric surgery can impair B12 absorption by reducing intrinsic factor.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pathophysiology-advanced-clinical-quiz-q27",
+      "type": "sata",
+      "category": "pathophysiology",
+      "difficulty": "hard",
+      "stem": "A 55-year-old male is seen for an annual physical. He has a large waist circumference and does not exercise. Vitals: BP 145/90 mmHg. Labs: Triglycerides 200 mg/dL, HDL 35 mg/dL, Fasting Glucose 115 mg/dL. This patient meets the criteria for metabolic syndrome. This condition is a cluster of risk factors that significantly increases the risk for what future diseases? (Select all that apply)",
+      "options": [
+        "Type 2 Diabetes Mellitus.",
+        "Cardiovascular disease (e.g., MI, stroke).",
+        "Chronic obstructive pulmonary disease (COPD).",
+        "Autoimmune disorders like rheumatoid arthritis.",
+        "Non-alcoholic fatty liver disease (NAFLD)."
+      ],
+      "rationale": "Metabolic syndrome is defined by a combination of central obesity, hypertension, insulin resistance (high fasting glucose), and dyslipidemia (high triglycerides, low HDL). This state of chronic inflammation and insulin resistance is a major precursor to the development of Type 2 DM, atherosclerosis (leading to heart attack and stroke), and fatty liver disease.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        4
+      ]
+    },
+    {
+      "id": "pathophysiology-advanced-clinical-quiz-q28",
+      "type": "mcq",
+      "category": "pathophysiology",
+      "difficulty": "hard",
+      "stem": "A patient with a perforated duodenal ulcer develops a fever, severe diffuse abdominal pain, and a rigid, board-like abdomen. Vitals: BP 90/60 mmHg, HR 130 bpm, Temp 39.0°C. The rigid abdomen is a classic sign of what life-threatening condition?",
+      "options": [
+        "Intestinal obstruction.",
+        "Peritonitis.",
+        "Acute pancreatitis.",
+        "Cholecystitis."
+      ],
+      "rationale": "Perforation of a GI organ spills gastric and intestinal contents into the sterile peritoneal cavity, causing a massive chemical and bacterial inflammation known as peritonitis. This inflammation causes a reflex spasm of the abdominal muscles, leading to the characteristic rigid, board-like abdomen. It is a surgical emergency.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pathophysiology-advanced-clinical-quiz-q29",
+      "type": "mcq",
+      "category": "pathophysiology",
+      "difficulty": "hard",
+      "stem": "A patient develops severe sepsis and rapidly becomes hypoxic, requiring mechanical ventilation. A chest x-ray shows diffuse bilateral infiltrates. Vitals: O2 Sat 85% on 100% FiO2. This severe, refractory hypoxemia (hypoxia despite high levels of oxygen) is the hallmark of which condition?",
+      "options": [
+        "Cardiogenic pulmonary edema.",
+        "Asthma.",
+        "Acute Respiratory Distress Syndrome (ARDS).",
+        "Pleural effusion."
+      ],
+      "rationale": "ARDS is a severe inflammatory response in the lungs (often triggered by sepsis, trauma, or pancreatitis) that damages the alveolar-capillary membrane. This makes the membrane leaky, causing non-cardiogenic pulmonary edema and alveolar collapse (atelectasis). This severe impairment of gas exchange leads to refractory hypoxemia.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pathophysiology-advanced-clinical-quiz-q30",
+      "type": "mcq",
+      "category": "pathophysiology",
+      "difficulty": "hard",
+      "stem": "A patient with small cell lung cancer presents with confusion and lethargy. They have not been eating or drinking much. Labs: Serum Na+ 120 mEq/L, Serum Osmolality Low, Urine Osmolality High, Urine Na+ High. This pattern of dilutional hyponatremia with inappropriately concentrated urine is characteristic of what paraneoplastic syndrome?",
+      "options": [
+        "Diabetes Insipidus (DI).",
+        "Syndrome of Inappropriate Antidiuretic Hormone (SIADH).",
+        "Cushing's Syndrome.",
+        "Hypercalcemia of malignancy."
+      ],
+      "rationale": "Certain cancers can ectopically produce ADH. In SIADH, the excess ADH causes the kidneys to retain free water inappropriately. This leads to dilution of the blood (low serum sodium and osmolality) and the excretion of small amounts of highly concentrated urine (high urine osmolality and sodium). The treatment is fluid restriction.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pathophysiology-advanced-clinical-quiz-q31",
+      "type": "mcq",
+      "category": "pathophysiology",
+      "difficulty": "hard",
+      "stem": "A patient who sustained a severe head injury is now producing 8-10 liters of pale urine per day and complains of extreme thirst. Labs: Serum Na+ 155 mEq/L, Serum Osmolality High, Urine Osmolality Low. This massive output of dilute urine and resulting hypernatremia is caused by a deficiency of which hormone?",
+      "options": [
+        "Aldosterone",
+        "Cortisol",
+        "Antidiuretic Hormone (ADH)",
+        "Insulin"
+      ],
+      "rationale": "Central Diabetes Insipidus is caused by a lack of ADH production, often due to head trauma affecting the pituitary gland. Without ADH to tell the kidneys to reabsorb water, the patient excretes large volumes of dilute urine (polyuria). This leads to dehydration, hypernatremia (high serum sodium), and intense thirst (polydipsia).",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pathophysiology-advanced-clinical-quiz-q32",
+      "type": "sata",
+      "category": "pathophysiology",
+      "difficulty": "hard",
+      "stem": "A patient with bone metastases from cancer presents with confusion, constipation, and muscle weakness. Labs: Serum Calcium 13.5 mg/dL (high). This patient has hypercalcemia of malignancy. What are the expected pathophysiological effects of high calcium levels? (Select all that apply)",
+      "options": [
+        "Increased neuromuscular excitability (tetany).",
+        "Decreased neuromuscular excitability (lethargy, weakness).",
+        "Increased GI motility (diarrhea).",
+        "Decreased GI motility (constipation).",
+        "Risk of kidney stones."
+      ],
+      "rationale": "Calcium has a stabilizing effect on nerve cell membranes. High levels of calcium (hypercalcemia) decrease neuromuscular excitability, leading to the classic 'stones, bones, groans, and psychiatric overtones' - kidney stones, bone pain, constipation (groans), and confusion/lethargy. Tetany is a sign of hypocalcemia.",
+      "source": "author-original",
+      "correctIndices": [
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "pathophysiology-advanced-clinical-quiz-q33",
+      "type": "mcq",
+      "category": "pathophysiology",
+      "difficulty": "hard",
+      "stem": "A patient has a crush injury to his right lower leg and is placed in a cast. Several hours later, he complains of severe pain that is unrelieved by morphine. The leg is tense and swollen, and he has paresthesias in his foot. These signs are classic for which limb-threatening emergency?",
+      "options": [
+        "Deep vein thrombosis.",
+        "Fat embolism.",
+        "Compartment syndrome.",
+        "Osteomyelitis."
+      ],
+      "rationale": "Compartment syndrome occurs when swelling or bleeding within a muscle compartment increases pressure to the point that it compromises circulation and nerve function. The hallmark sign is pain out of proportion to the injury. The '6 Ps' are pain, pallor, pulselessness, paresthesia, paralysis, and poikilothermia. It is a surgical emergency requiring a fasciotomy.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pathophysiology-advanced-clinical-quiz-q34",
+      "type": "mcq",
+      "category": "pathophysiology",
+      "difficulty": "hard",
+      "stem": "A 40-year-old female presents with symmetrical swelling and pain in the small joints of her hands and wrists, with morning stiffness that lasts for over an hour. The joint destruction in rheumatoid arthritis is primarily caused by what?",
+      "options": [
+        "Wear and tear of the cartilage over time.",
+        "Deposition of uric acid crystals in the joint.",
+        "An autoimmune process leading to inflammation of the synovium.",
+        "A bacterial infection within the joint space."
+      ],
+      "rationale": "Rheumatoid arthritis is a systemic autoimmune disease where the immune system attacks the synovial membrane of the joints. This leads to chronic inflammation, synovitis, and the formation of a pannus (an abnormal layer of fibrovascular tissue) that erodes and destroys the cartilage and bone.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pathophysiology-advanced-clinical-quiz-q35",
+      "type": "sata",
+      "category": "pathophysiology",
+      "difficulty": "hard",
+      "stem": "A 40-year-old is rescued from a house fire with full-thickness burns covering his entire chest, abdomen, and both arms circumferentially. Using the Rule of Nines for an adult, what is the estimated total body surface area (TBSA) burned? Which interventions are immediate priorities? (Select all that apply)",
+      "options": [
+        "Estimated TBSA is 36%.",
+        "Begin aggressive IV fluid resuscitation using the Parkland formula.",
+        "Assess for signs of inhalation injury, such as soot in the nares or hoarseness.",
+        "Apply ice packs directly to the burn surfaces.",
+        "Administer prophylactic oral antibiotics."
+      ],
+      "rationale": "The chest (9%), abdomen (9%), and each full arm (9% each) total 36% TBSA. For major burns, the priorities are Airway (checking for inhalation injury) and Circulation (massive fluid resuscitation to prevent burn shock). Applying ice can cause more tissue damage, and prophylactic antibiotics are not indicated initially.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "pathophysiology-advanced-clinical-quiz-q36",
+      "type": "mcq",
+      "category": "pathophysiology",
+      "difficulty": "hard",
+      "stem": "A 55-year-old male presents with an acutely painful, red, swollen great toe. He reports eating steak and drinking beer the night before. Aspiration of the joint fluid would most likely reveal what? What is the underlying pathophysiology of this condition?",
+      "options": [
+        "An autoimmune attack on the synovial lining.",
+        "Deposition of monosodium urate crystals in the joint.",
+        "Bacterial infection of the joint space (septic arthritis).",
+        "Progressive degeneration of articular cartilage."
+      ],
+      "rationale": "This is a classic presentation of acute gouty arthritis. Gout is caused by hyperuricemia (high levels of uric acid in the blood), which leads to the precipitation of urate crystals in joints and tissues. These crystals trigger an intense inflammatory response, causing severe pain.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pathophysiology-advanced-clinical-quiz-q37",
+      "type": "sata",
+      "category": "pathophysiology",
+      "difficulty": "hard",
+      "stem": "A 24-year-old with sickle cell disease presents to the ED with a 10/10 pain in his chest and back. Vitals: O2 Sat 93% on room air. He is diagnosed with a vaso-occlusive crisis. What are the cornerstones of management for this condition? (Select all that apply)",
+      "options": [
+        "Aggressive intravenous hydration.",
+        "Adequate pain management with opioids.",
+        "Supplemental oxygen.",
+        "Application of cold compresses to painful areas.",
+        "Blood transfusion if hemoglobin is critically low."
+      ],
+      "rationale": "Vaso-occlusive crisis is caused by sickled red blood cells blocking small blood vessels, leading to ischemia and severe pain. Management focuses on reversing the sickling process and treating symptoms. This includes hydration (to decrease blood viscosity), oxygen (to prevent further sickling), and aggressive pain control. Cold can promote vasoconstriction and worsen the crisis.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "id": "pathophysiology-advanced-clinical-quiz-q38",
+      "type": "mcq",
+      "category": "pathophysiology",
+      "difficulty": "hard",
+      "stem": "A 30-year-old female reports several episodes over the past two years of blurred vision in one eye and weakness in her legs that last for a few weeks and then resolve. An MRI of the brain shows multiple plaques. This presentation is most characteristic of which neurologic disorder?",
+      "options": [
+        "Parkinson's disease.",
+        "Amyotrophic Lateral Sclerosis (ALS).",
+        "Multiple Sclerosis (MS).",
+        "Myasthenia Gravis."
+      ],
+      "rationale": "MS is an autoimmune disease characterized by the demyelination of neurons in the central nervous system. This process is inflammatory and leads to the formation of scar tissue (plaques). The pattern of neurological symptoms that relapse and remit, affecting different parts of the CNS (e.g., optic nerve, spinal cord) over time, is classic for MS.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pathophysiology-advanced-clinical-quiz-q39",
+      "type": "sata",
+      "category": "pathophysiology",
+      "difficulty": "hard",
+      "stem": "A 67-year-old male is noted to have a persistent tremor in his right hand that is most prominent at rest. His wife reports he walks with a shuffle and has little facial expression. These findings suggest Parkinson's disease, which is caused by a deficiency of dopamine in the brain. Which are the cardinal signs of this disease? (Select all that apply)",
+      "options": [
+        "Resting tremor.",
+        "Intention tremor (tremor with movement).",
+        "Muscle rigidity (cogwheeling).",
+        "Muscle spasticity.",
+        "Bradykinesia (slowness of movement).",
+        "Postural instability."
+      ],
+      "rationale": "The four cardinal signs of Parkinson's disease are resting tremor, rigidity, bradykinesia, and postural instability (which usually appears later). An intention tremor is more characteristic of cerebellar disease. Spasticity is an upper motor neuron sign, whereas the rigidity in Parkinson's is different ('lead pipe' or 'cogwheel').",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        2,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "pathophysiology-advanced-clinical-quiz-q40",
+      "type": "mcq",
+      "category": "pathophysiology",
+      "difficulty": "hard",
+      "stem": "A 52-year-old with uncontrolled hypertension suddenly complains of the 'worst headache of my life' and then becomes unresponsive. A non-contrast head CT reveals a large intracerebral bleed. What is the most critical and immediate management goal for this patient?",
+      "options": [
+        "Administer thrombolytics (tPA).",
+        "Perform a lumbar puncture to check for infection.",
+        "Strictly control blood pressure and consult neurosurgery.",
+        "Start an anti-seizure medication prophylactically."
+      ],
+      "rationale": "In a hemorrhagic stroke, the priorities are to prevent re-bleeding and manage intracranial pressure. This involves aggressively but carefully lowering the blood pressure to reduce pressure on the ruptured vessel. A neurosurgical consultation is vital to assess for potential surgical evacuation of the hematoma. Administering tPA would be catastrophic and is contraindicated. A lumbar puncture is dangerous as it can cause herniation.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pathophysiology-advanced-clinical-quiz-q41",
+      "type": "mcq",
+      "category": "pathophysiology",
+      "difficulty": "hard",
+      "stem": "A 28-year-old female presents with a 3-day history of dysuria and urinary frequency, which has now progressed to high fever, chills, and severe right-sided flank pain. Vitals: Temp 39.2°C. Physical exam reveals costovertebral angle (CVA) tenderness. This clinical picture indicates the infection has likely ascended to where?",
+      "options": [
+        "The bladder (cystitis).",
+        "The urethra (urethritis).",
+        "The kidney parenchyma (pyelonephritis).",
+        "The glomerulus (glomerulonephritis)."
+      ],
+      "rationale": "While the initial symptoms were of a lower UTI (cystitis), the development of systemic signs like fever, chills, and localized flank/CVA pain are classic signs that the bacteria have ascended the ureters to infect the kidney itself, a condition known as pyelonephritis.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pathophysiology-advanced-clinical-quiz-q42",
+      "type": "sata",
+      "category": "pathophysiology",
+      "difficulty": "hard",
+      "stem": "A patient complains of a chronic burning sensation in his chest after meals, especially when lying down, and a sour taste in his mouth in the morning. He is diagnosed with gastroesophageal reflux disease (GERD). Which are appropriate lifestyle modifications to recommend? (Select all that apply)",
+      "options": [
+        "Avoid trigger foods like caffeine, chocolate, and peppermint.",
+        "Eat two or three large meals per day.",
+        "Remain upright for at least 2-3 hours after eating.",
+        "Elevate the head of the bed on blocks.",
+        "Stop smoking."
+      ],
+      "rationale": "The pathophysiology of GERD involves the inappropriate relaxation of the lower esophageal sphincter (LES). Management aims to reduce factors that decrease LES pressure or increase intra-abdominal pressure. This includes avoiding trigger foods and smoking, eating smaller meals, not lying down after eating, and using gravity (elevating the head of the bed) to help keep stomach acid down.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "pathophysiology-advanced-clinical-quiz-q43",
+      "type": "mcq",
+      "category": "pathophysiology",
+      "difficulty": "hard",
+      "stem": "A patient reports a gnawing, burning epigastric pain that consistently improves immediately after he eats a meal, but returns 2-3 hours later. This pattern of pain relief with food is most characteristic of which type of ulcer?",
+      "options": [
+        "Gastric ulcer.",
+        "Duodenal ulcer.",
+        "Esophageal ulcer.",
+        "Stress ulcer."
+      ],
+      "rationale": "In a duodenal ulcer, pain occurs when the stomach is empty and acid passes into the duodenum. Eating food buffers the acid and stimulates the release of bicarbonate, providing temporary relief. In contrast, with a gastric ulcer, eating can often worsen the pain as it stimulates more acid production.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pathophysiology-advanced-clinical-quiz-q44",
+      "type": "mcq",
+      "category": "pathophysiology",
+      "difficulty": "hard",
+      "stem": "A child presents with failure to thrive, chronic diarrhea, abdominal distention, and irritability. A small bowel biopsy reveals significant villous atrophy. This condition, celiac disease, is caused by an immune-mediated intolerance to what?",
+      "options": [
+        "Lactose",
+        "Fructose",
+        "Gluten",
+        "Casein"
+      ],
+      "rationale": "Celiac disease is an autoimmune disorder where the ingestion of gluten (a protein in wheat, barley, and rye) leads to an immune response that attacks and damages the villi of the small intestine. This villous atrophy severely impairs nutrient absorption, leading to the symptoms of malabsorption.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pathophysiology-advanced-clinical-quiz-q45",
+      "type": "mcq",
+      "category": "pathophysiology",
+      "difficulty": "hard",
+      "stem": "A patient with a known history of Graves' disease who has not been taking her medication is involved in a car accident. In the hospital, she develops extreme agitation, a temperature of 40.5°C, severe tachycardia, and delirium. This acute, life-threatening exacerbation of hyperthyroidism is known as what?",
+      "options": [
+        "Myxedema coma.",
+        "Adrenal crisis.",
+        "Thyroid storm.",
+        "Malignant hyperthermia."
+      ],
+      "rationale": "Thyroid storm is a rare but deadly condition where a person with underlying hyperthyroidism experiences a major stressor (like trauma, surgery, or infection). This triggers a massive release of thyroid hormones, leading to a hypermetabolic state with high fever, extreme tachycardia, and CNS dysfunction. It is a medical emergency.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pathophysiology-advanced-clinical-quiz-q46",
+      "type": "mcq",
+      "category": "pathophysiology",
+      "difficulty": "hard",
+      "stem": "An 82-year-old female with a history of hypothyroidism is brought to the ED by her family for worsening lethargy. She is non-responsive. Vitals: Temp 34.5°C, HR 45 bpm, BP 80/50 mmHg, RR 8/min. Labs: Glucose 55 mg/dL. This severe, decompensated state of hypothyroidism is known as what?",
+      "options": [
+        "Septic shock.",
+        "Myxedema coma.",
+        "Neurogenic shock.",
+        "Diabetic ketoacidosis."
+      ],
+      "rationale": "Myxedema coma is the most severe form of hypothyroidism, often triggered by an infection or other stressor in a patient who is not adequately treated. It is characterized by a profound slowing of all body processes, leading to hypothermia, severe bradycardia, hypotension, respiratory failure, and altered mental status.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pathophysiology-advanced-clinical-quiz-q47",
+      "type": "mcq",
+      "category": "pathophysiology",
+      "difficulty": "hard",
+      "stem": "A patient suffers a massive anterior wall myocardial infarction. He becomes hypotensive, tachycardic, and has cool, clammy skin. Lung sounds reveal diffuse crackles. Vitals: BP 80/60 mmHg, HR 110 bpm. The presence of pulmonary edema (crackles) in this setting of shock is the key feature that points to which type of shock?",
+      "options": [
+        "Hypovolemic",
+        "Septic",
+        "Obstructive",
+        "Cardiogenic"
+      ],
+      "rationale": "Cardiogenic shock is shock due to pump failure. The damaged left ventricle cannot pump blood forward, leading to a backup of pressure into the pulmonary circulation, causing fluid to leak into the alveoli (pulmonary edema). This differentiates it from hypovolemic or distributive shocks, where the lungs are typically 'dry' initially.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pathophysiology-advanced-clinical-quiz-q48",
+      "type": "mcq",
+      "category": "pathophysiology",
+      "difficulty": "hard",
+      "stem": "A patient with inflammatory bowel disease undergoes a colonoscopy that reveals deep, linear ulcers, a 'cobblestone' appearance, and areas of normal-appearing mucosa adjacent to inflamed areas ('skip lesions'). These findings are characteristic of which condition?",
+      "options": [
+        "Crohn's Disease.",
+        "Ulcerative Colitis.",
+        "Diverticulitis.",
+        "Irritable Bowel Syndrome (IBS)."
+      ],
+      "rationale": "The key features differentiating Crohn's from Ulcerative Colitis are that Crohn's can affect any part of the GI tract ('gum to bum'), involves the full thickness of the bowel wall (transmural), and is discontinuous (skip lesions). This transmural inflammation is what creates the deep ulcers and cobblestone appearance.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pathophysiology-advanced-clinical-quiz-q49",
+      "type": "sata",
+      "category": "pathophysiology",
+      "difficulty": "hard",
+      "stem": "A nurse is comparing the lab values of two patients, one with SIADH and one with Diabetes Insipidus (DI). Which of the following lab value combinations are characteristic of SIADH? (Select all that apply)",
+      "options": [
+        "Low serum sodium.",
+        "High serum osmolality.",
+        "High urine osmolality.",
+        "Low urine specific gravity.",
+        "Evidence of fluid volume excess."
+      ],
+      "rationale": "In SIADH, there is too much ADH, so the body retains free water. This leads to: 1) Dilutional hyponatremia (low serum sodium), 2) Fluid volume overload, and 3) The kidneys excrete a small amount of inappropriately concentrated urine (high urine osmolality and specific gravity). DI is the exact opposite.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        2,
+        4
+      ]
+    }
+  ]
+}

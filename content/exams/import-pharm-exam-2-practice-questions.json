@@ -1,0 +1,1622 @@
+{
+  "examId": "import-pharm-exam-2-practice-questions",
+  "examName": "Exam 2 — Practice (Pharmacology)",
+  "targetQuestions": 100,
+  "year": 1,
+  "semester": "fall",
+  "course": "pharmacology",
+  "courseLabel": "Pharmacology",
+  "subject": "Pharmacology",
+  "sourceUrl": "https://codepen.io/Ray-Kosgei/pen/MYeraKO",
+  "questions": [
+    {
+      "id": "pharm-exam-2-practice-questions-q1",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient with deep vein thrombosis (DVT) is receiving a continuous IV infusion of heparin. The patient's latest aPTT is 110 seconds. Assessment reveals ecchymoses on the arms and bleeding gums. Which action should the nurse take immediately?",
+      "options": [
+        "Decrease the infusion rate by half.",
+        "Stop the heparin infusion.",
+        "Request a STAT PT/INR level.",
+        "Administer Vitamin K IM."
+      ],
+      "rationale": "An aPTT of 110 is significantly elevated (therapeutic is usually 1.5-2.5x baseline), indicating toxicity. ==With active signs of bleeding, the priority is to stop the drug immediately.== Vitamin K is the antidote for warfarin, not heparin.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q2",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient is being discharged on warfarin (Coumadin). Which statement by the patient indicates a need for further teaching regarding dietary considerations?",
+      "options": [
+        "'I need to report any black, tarry stools to my provider.'",
+        "'I will avoid drinking alcohol while on this medication.'",
+        "'I will maintain a consistent intake of green leafy vegetables.'",
+        "'I can add a spinach salad to my diet every day to get more iron.'"
+      ],
+      "rationale": "==Sudden increases in Vitamin K (spinach) can decrease the effectiveness of warfarin.== Patients should maintain a consistent intake, not drastically increase or decrease it. Alcohol should be avoided.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q3",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "The nurse is reviewing the medication list for a patient prescribed clopidogrel (Plavix). Which of the following findings in the patient's history would cause the most concern?",
+      "options": [
+        "Diagnosis of hypertension managed with lisinopril.",
+        "History of myocardial infarction 1 year ago.",
+        "Allergy to penicillin.",
+        "Current diagnosis of active peptic ulcer disease."
+      ],
+      "rationale": "Clopidogrel is an antiplatelet drug. ==Active bleeding processes, such as peptic ulcer disease, are a contraindication due to the increased risk of hemorrhage.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q4",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient is prescribed enoxaparin (Lovenox) for DVT prophylaxis following hip surgery. The nurse prepares to administer the medication via which route?",
+      "options": [
+        "Intramuscular into the deltoid.",
+        "Subcutaneous into the abdomen.",
+        "Oral tablet with food.",
+        "Intravenous push over 2 minutes."
+      ],
+      "rationale": "==Low-molecular-weight heparins (LMWHs) like enoxaparin are given subcutaneously.==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q5",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A client receiving warfarin has an INR of 4.5 and is experiencing gum bleeding. Which medication should the nurse anticipate administering?",
+      "options": [
+        "Alteplase",
+        "Phytonadione (Vitamin K)",
+        "Aminocaproic acid",
+        "Protamine sulfate"
+      ],
+      "rationale": "==Vitamin K (phytonadione) is the antidote for warfarin toxicity.== Protamine sulfate reverses heparin.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q6",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient is receiving IV heparin. Which laboratory value must the nurse monitor to evaluate the therapeutic effect of the medication?",
+      "options": [
+        "PT/INR",
+        "Hemoglobin",
+        "Platelet count",
+        "aPTT"
+      ],
+      "rationale": "==Heparin therapy is monitored using the aPTT.== PT/INR is used for warfarin.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q7",
+      "type": "sata",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "Which instruction should the nurse include when teaching a patient prescribed rivaroxaban (Xarelto) for atrial fibrillation? (Select All That Apply)",
+      "options": [
+        "'Report any signs of unusual bruising or bleeding immediately.'",
+        "'You will need weekly blood tests to monitor your INR.'",
+        "'If you miss a dose, double the next dose to catch up.'",
+        "'Avoid taking aspirin or NSAIDs unless directed by your provider.'",
+        "'This medication works by directly inhibiting Factor Xa.'"
+      ],
+      "rationale": "==Rivaroxaban is a Factor Xa inhibitor and causes bleeding risk, so NSAIDs should be avoided.== It does not require INR monitoring like warfarin. Doubling doses is unsafe.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q8",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient presents to the ED with an ischemic stroke. The team is considering alteplase (Activase). Which finding in the patient's history is an absolute contraindication?",
+      "options": [
+        "Onset of symptoms 2 hours ago.",
+        "Blood pressure of 130/80 mmHg.",
+        "Current use of a statin medication.",
+        "History of hemorrhagic stroke 6 months ago."
+      ],
+      "rationale": "==A prior hemorrhagic CVA (stroke) is a contraindication for thrombolytics due to the risk of recurrent bleeding.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q9",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "The nurse is caring for a patient receiving heparin who develops a platelet count of 80,000/mm³. The nurse suspects Heparin-Induced Thrombocytopenia (HIT). What is the priority nursing action?",
+      "options": [
+        "Decrease the heparin dose.",
+        "Administer Vitamin K.",
+        "Stop the heparin immediately.",
+        "Administer platelets."
+      ],
+      "rationale": "HIT is a serious adverse effect. ==The drug must be stopped immediately to prevent further thrombosis.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q10",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient on warfarin is scheduled for surgery. The nurse notes the INR is 2.8. What is the nurse's best interpretation?",
+      "options": [
+        "The value is normal for a patient not on anticoagulants.",
+        "The value is critical; cancel surgery.",
+        "The value is sub-therapeutic; a loading dose is needed.",
+        "The value is therapeutic for anticoagulation; surgery may carry bleeding risk."
+      ],
+      "rationale": "An INR of 2.0-3.0 is therapeutic for most indications. ==For surgery, this indicates a high bleeding risk, and the provider usually manages this by holding the drug prior to the procedure.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q11",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "Which patient statement indicates a correct understanding of dabigatran (Pradaxa)?",
+      "options": [
+        "'I should stop taking this if I get a headache.'",
+        "'I will need to crush the pill to mix it with applesauce.'",
+        "'This drug dissolves clots I already have.'",
+        "'I need to keep this medication in its original bottle to protect it from moisture.'"
+      ],
+      "rationale": "==Dabigatran is sensitive to moisture and must be kept in its original packaging.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q12",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient is prescribed aminocaproic acid (Amicar). The nurse understands this medication is indicated for:",
+      "options": [
+        "Breaking down a thrombus in a central line.",
+        "Preventing clot formation in atrial fibrillation.",
+        "Promoting clot formation in conditions with excessive bleeding.",
+        "Treating hyperlipidemia."
+      ],
+      "rationale": "==Aminocaproic acid is a hemostatic/antifibrinolytic that prevents fibrin lysis and promotes clot formation.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q13",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "The nurse is preparing to administer protamine sulfate. This medication is indicated for which condition?",
+      "options": [
+        "Warfarin overdose.",
+        "Thrombolytic hemorrhage.",
+        "Vitamin K deficiency.",
+        "Heparin toxicity."
+      ],
+      "rationale": "==Protamine sulfate is the specific antidote for heparin.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q14",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "Which medication acts by inhibiting the enzyme cyclooxygenase (COX) to prevent platelet aggregation?",
+      "options": [
+        "Clopidogrel",
+        "Heparin",
+        "Alteplase",
+        "Aspirin"
+      ],
+      "rationale": "==Aspirin is a COX inhibitor classified as an antiplatelet drug.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q15",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient with a mechanical heart valve is prescribed warfarin. What is the target INR range for this patient?",
+      "options": [
+        "2.0 - 3.0",
+        "4.0 - 5.0",
+        "2.5 - 3.5",
+        "1.0 - 2.0"
+      ],
+      "rationale": "==The target INR for mechanical heart valves is higher, typically 2.5 - 3.5.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q16",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient is receiving alteplase (tPA). The nurse should monitor for which serious adverse effect?",
+      "options": [
+        "Constipation",
+        "Hypertension",
+        "Hyperkalemia",
+        "Intracranial hemorrhage"
+      ],
+      "rationale": "==Thrombolytics lyse clots and carry a high risk of severe bleeding, including intracranial hemorrhage.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q17",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "The nurse is assessing a patient on enoxaparin. Which finding is a contraindication for administering this drug?",
+      "options": [
+        "An INR of 1.1.",
+        "A platelet count of 250,000/mm³.",
+        "An indwelling epidural catheter.",
+        "A history of hypertension."
+      ],
+      "rationale": "==LMWHs are contraindicated in patients with indwelling epidural catheters due to the risk of epidural hematoma.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q18",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "Which statement regarding the mechanism of action of heparin is accurate?",
+      "options": [
+        "'It dissolves existing clots.'",
+        "'It indirectly inhibits thrombin production.'",
+        "'It inhibits Vitamin K synthesis in the gut.'",
+        "'It prevents platelet aggregation by blocking ADP receptors.'"
+      ],
+      "rationale": "==Heparin indirectly inhibits thrombin production and inactivates clotting factors.==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q19",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient taking warfarin reports starting a course of antibiotics. The nurse anticipates which change in the patient's status?",
+      "options": [
+        "Immediate development of clots.",
+        "Decreased INR due to increased Vitamin K absorption.",
+        "Increased INR due to inhibition of Vitamin K-producing gut bacteria.",
+        "No change in INR."
+      ],
+      "rationale": "==Antibiotics can decrease normal intestinal flora that produce Vitamin K, potentially increasing the effect of warfarin (raising INR).==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q20",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "Which assessment finding suggests a patient receiving thrombolytic therapy is experiencing a complication?",
+      "options": [
+        "Heart rate 80 bpm.",
+        "BP 118/76 mmHg.",
+        "Relief of chest pain.",
+        "Decreased level of consciousness."
+      ],
+      "rationale": "==A change in LOC could indicate intracranial bleeding, a severe complication of thrombolytics.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q21",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient is prescribed atorvastatin (Lipitor). Which laboratory value should the nurse monitor to detect a serious adverse effect?",
+      "options": [
+        "Serum potassium.",
+        "Hemoglobin A1C.",
+        "Creatine kinase (CK).",
+        "Blood urea nitrogen (BUN)."
+      ],
+      "rationale": "==Statins can cause myopathy and rhabdomyolysis.== CK levels are monitored to detect muscle breakdown.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q22",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient taking a statin reports 'muscle aches and tea-colored urine.' The nurse suspects rhabdomyolysis. What is the physiological risk associated with this condition?",
+      "options": [
+        "Respiratory failure.",
+        "Liver cirrhosis.",
+        "Acute renal failure.",
+        "Heart failure."
+      ],
+      "rationale": "==Rhabdomyolysis releases myoglobin into the blood (myoglobinuria), which can clog the kidneys and lead to acute renal failure.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q23",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "Which instruction should the nurse provide to a patient prescribed gemfibrozil (Lopid)?",
+      "options": [
+        "'You may experience flushing of the face and neck.'",
+        "'Take this medication with grapefruit juice to enhance absorption.'",
+        "'This medication helps lower your triglyceride levels.'",
+        "'This drug works by binding bile acids in your intestine.'"
+      ],
+      "rationale": "==Fibric acid derivatives like gemfibrozil primarily affect triglyceride levels.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q24",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient is prescribed niacin for hyperlipidemia. The nurse explains that this medication lowers cholesterol by:",
+      "options": [
+        "Decreasing VLDL and LDL levels.",
+        "Binding bile acids.",
+        "Blocking cholesterol absorption in the small intestine.",
+        "Inhibiting HMG-CoA reductase."
+      ],
+      "rationale": "==Niacin works by decreasing both VLDL and LDL levels.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q25",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient on atorvastatin (Lipitor) asks if they can drink grapefruit juice. What is the nurse's best response?",
+      "options": [
+        "'No, grapefruit juice inhibits the metabolism of the drug, increasing the risk of toxicity.'",
+        "'No, it decreases the absorption of the drug, making it ineffective.'",
+        "'You can drink it only if you take the medication in the morning.'",
+        "'Yes, it is a healthy source of Vitamin C.'"
+      ],
+      "rationale": "==Grapefruit juice inhibits the metabolism of statins, leading to increased drug levels and risk of rhabdomyolysis.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q26",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient with chronic kidney disease (CKD) is prescribed epoetin alfa (Epogen). The nurse knows this drug is effective if:",
+      "options": [
+        "The hemoglobin and hematocrit increase.",
+        "The WBC count increases.",
+        "The patient's blood pressure decreases.",
+        "The reticulocyte count decreases."
+      ],
+      "rationale": "==Epoetin alfa stimulates erythropoiesis (RBC production), which should raise Hgb/Hct levels.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q27",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "Before administering epoetin alfa, the nurse checks the patient's vital signs. Which finding would cause the nurse to hold the medication?",
+      "options": [
+        "Blood Pressure 180/100 mmHg.",
+        "Respiratory Rate 18.",
+        "Temperature 99.1°F.",
+        "Heart Rate 88 bpm."
+      ],
+      "rationale": "==Uncontrolled hypertension is a contraindication for epoetin alfa due to the risk of stroke and MI.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q28",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient is prescribed ferrous sulfate (FeSO4) for iron deficiency anemia. Which instruction is appropriate?",
+      "options": [
+        "'Take with orange juice to increase absorption.'",
+        "'Sit upright for 30 minutes after taking to prevent reflux.'",
+        "'Stop the medication if your stools turn black.'",
+        "'Take this medication with milk to protect your stomach.'"
+      ],
+      "rationale": "==Vitamin C (as in orange juice) increases iron absorption.== Milk/antacids decrease absorption. Black stools are a common, harmless side effect.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q29",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "The nurse monitors a patient receiving epoetin alfa for which Black Box Warning?",
+      "options": [
+        "Severe liver toxicity.",
+        "Cardiovascular and thromboembolic events.",
+        "Tendon rupture.",
+        "Respiratory depression."
+      ],
+      "rationale": "==The Black Box warning for epoetin alfa includes cardiovascular (MI) and thromboembolic events (stroke).==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q30",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient taking a bile acid sequestrant should be advised that the mechanism of action involves:",
+      "options": [
+        "Inhibiting the absorption of cholesterol in the jejunum.",
+        "Binding bile acids to increase cholesterol excretion in the stool.",
+        "Activating lipase to break down triglycerides.",
+        "Blocking the enzyme HMG-CoA reductase."
+      ],
+      "rationale": "==Bile acid sequestrants bind bile acids, increasing cholesterol excretion in the feces.==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q31",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient is prescribed amoxicillin/clavulanate (Augmentin). The nurse explains that the clavulanate is added to:",
+      "options": [
+        "Reduce the risk of allergic reaction.",
+        "Inhibit beta-lactamase, preventing destruction of the amoxicillin.",
+        "Treat viral coinfections.",
+        "Increase the renal excretion of the drug."
+      ],
+      "rationale": "==Clavulanate is a beta-lactamase inhibitor, which protects the penicillin from enzymatic destruction.==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q32",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient with a history of severe anaphylaxis to penicillin is prescribed cefazolin (Ancef). What is the nurse's best action?",
+      "options": [
+        "Administer the drug as ordered.",
+        "Administer the drug with an antihistamine.",
+        "Monitor the patient for 15 minutes after administration.",
+        "Hold the dose and contact the provider due to cross-sensitivity."
+      ],
+      "rationale": "==There is a cross-sensitivity between penicillins and cephalosporins.== With a history of anaphylaxis, cephalosporins should generally be avoided.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q33",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "Which class of antibiotics works by inhibiting protein synthesis and is bacteriostatic?",
+      "options": [
+        "Cephalosporins",
+        "Fluoroquinolones",
+        "Penicillins",
+        "Tetracyclines"
+      ],
+      "rationale": "==Tetracyclines inhibit protein synthesis and are bacteriostatic.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q34",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient prescribed tetracycline asks why they cannot take it with a glass of milk. The nurse responds:",
+      "options": [
+        "'Milk causes the drug to become toxic.'",
+        "'Milk increases the risk of nausea.'",
+        "'Calcium in milk binds to the drug, reducing its absorption.'",
+        "'Dairy products increase the risk of photosensitivity.'"
+      ],
+      "rationale": "==Tetracyclines should not be taken with milk products, iron, or antacids because they bind to the drug and prevent absorption.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q35",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A child age 6 is diagnosed with an infection. The nurse questions a prescription for tetracycline because:",
+      "options": [
+        "It can cause permanent discoloration of teeth.",
+        "It causes growth suppression.",
+        "It is ototoxic in children.",
+        "It causes cartilage damage."
+      ],
+      "rationale": "==Tetracycline can cause discoloration of teeth and is contraindicated in children under 8.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q36",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient taking azithromycin (Zithromax) should be monitored for which potential cardiac side effect?",
+      "options": [
+        "Bradycardia",
+        "Heart block",
+        "Hypertension",
+        "QT Prolongation"
+      ],
+      "rationale": "==Macrolides like azithromycin can cause QT prolongation, which can lead to dysrhythmias.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q37",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "Which antibiotic class carries a Black Box Warning for increased risk of tendonitis and tendon rupture?",
+      "options": [
+        "Macrolides",
+        "Fluoroquinolones",
+        "Aminoglycosides",
+        "Sulfonamides"
+      ],
+      "rationale": "==Fluoroquinolones (e.g., ciprofloxacin) have a Black Box warning for tendonitis and Achilles tendon rupture.==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q38",
+      "type": "sata",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient is receiving gentamicin (an aminoglycoside) IV. The nurse plans to monitor which labs to prevent toxicity? (Select All That Apply)",
+      "options": [
+        "Potassium.",
+        "Serum creatinine and BUN.",
+        "Liver function tests (AST/ALT).",
+        "Peak and trough drug levels.",
+        "INR."
+      ],
+      "rationale": "==Aminoglycosides have a narrow therapeutic index and cause nephrotoxicity (monitored by Creatinine/BUN) and ototoxicity.== Peak and trough levels are essential.",
+      "source": "author-original",
+      "correctIndices": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q39",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient taking trimethoprim-sulfamethoxazole (Bactrim) should be instructed to:",
+      "options": [
+        "Drink 2-3 liters of fluid daily to prevent crystalluria.",
+        "Expect the urine to turn red-orange.",
+        "Take the medication with dairy products.",
+        "Limit fluid intake to prevent edema."
+      ],
+      "rationale": "==Sulfonamides can cause crystalluria (crystals in the urine), so high fluid intake is required.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q40",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient receiving vancomycin IV suddenly develops flushing of the face, neck, and upper body. The nurse identifies this as:",
+      "options": [
+        "Stevens-Johnson Syndrome.",
+        "Superinfection.",
+        "Red Man Syndrome.",
+        "Anaphylaxis."
+      ],
+      "rationale": "==Red Man Syndrome occurs with rapid infusion of vancomycin.== It is not a true allergy but a histamine release reaction.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q41",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "How should the nurse manage the administration of vancomycin to prevent Red Man Syndrome?",
+      "options": [
+        "Infuse the medication rapidly over 15 minutes.",
+        "Administer an antihistamine after the infusion.",
+        "Infuse the medication slowly over at least 60 minutes.",
+        "Administer the medication via IV push."
+      ],
+      "rationale": "==Vancomycin must be infused over 60+ minutes to prevent Red Man Syndrome.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q42",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "Which antibiotic is appropriate for treating Methicillin-Resistant Staphylococcus Aureus (MRSA)?",
+      "options": [
+        "Amoxicillin",
+        "Cephalexin",
+        "Azithromycin",
+        "Vancomycin"
+      ],
+      "rationale": "==Vancomycin is the drug of choice for MRSA.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q43",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A female patient taking oral contraceptives is prescribed an antibiotic. What advice must the nurse provide?",
+      "options": [
+        "'Stop taking your birth control pills while on the antibiotic.'",
+        "'Take the antibiotic 2 hours after your birth control pill.'",
+        "'Antibiotics increase the effectiveness of birth control.'",
+        "'You will need to use a backup method of contraception.'"
+      ],
+      "rationale": "==Antibiotics can decrease the efficacy of oral contraceptives due to effects on intestinal flora and metabolism.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q44",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient is taking ciprofloxacin (Cipro). The nurse advises the patient to limit the intake of:",
+      "options": [
+        "Protein.",
+        "Water.",
+        "Caffeine.",
+        "Vitamin K."
+      ],
+      "rationale": "==Ciprofloxacin can increase levels of caffeine, so restriction is advised.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q45",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "Which term describes an antibiotic that is effective against a wide variety of bacteria?",
+      "options": [
+        "Broad Spectrum",
+        "Prophylactic",
+        "Bacteriostatic",
+        "Narrow Spectrum"
+      ],
+      "rationale": "==Broad spectrum antibiotics are effective against a wide variety of bacteria.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q46",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "Superinfection is best described as:",
+      "options": [
+        "An infection that requires IV antibiotics.",
+        "An allergic reaction to an antibiotic.",
+        "An infection caused by a virus.",
+        "A secondary infection occurring when normal flora are destroyed."
+      ],
+      "rationale": "==Superinfection is a secondary infection (e.g., yeast, C.== diff) that occurs when antibiotics kill normal body flora.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q47",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient taking sulfonamides develops a severe rash with blistering. The nurse recognizes this as a sign of:",
+      "options": [
+        "Photosensitivity.",
+        "Anaphylaxis.",
+        "Stevens-Johnson Syndrome.",
+        "Red Man Syndrome."
+      ],
+      "rationale": "==Sulfonamides are associated with Stevens-Johnson Syndrome (SJS).==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q48",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "Which teaching point is critical for a patient taking antibiotics to prevent drug resistance?",
+      "options": [
+        "'Save leftover antibiotics for the next time you get sick.'",
+        "'Take the entire course of medication as prescribed.'",
+        "'Take a double dose if you miss one.'",
+        "'Stop the medication once you feel better.'"
+      ],
+      "rationale": "==Incomplete courses of antibiotics leave resistant organisms behind to divide and infect, leading to resistance.==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q49",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "Aminoglycosides should be used with caution in patients with:",
+      "options": [
+        "Gout.",
+        "Hypertension.",
+        "Myasthenia Gravis.",
+        "Diabetes."
+      ],
+      "rationale": "==Aminoglycosides can cause neuromuscular blockade and should be avoided in patients with Myasthenia Gravis.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q50",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "Which antibiotic class is described as a beta-lactam antibiotic?",
+      "options": [
+        "Sulfonamides",
+        "Tetracyclines",
+        "Penicillins",
+        "Macrolides"
+      ],
+      "rationale": "==Penicillins are beta-lactam antibiotics.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q51",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient on doxycycline reports severe sunburn after a short time outside. This is an example of:",
+      "options": [
+        "Stevens-Johnson Syndrome.",
+        "Allergic rash.",
+        "Photosensitivity.",
+        "Superinfection."
+      ],
+      "rationale": "==Photosensitivity is a known adverse effect of tetracyclines.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q52",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "The nurse anticipates administering which medication to a patient with a complicated urinary tract infection (UTI)?",
+      "options": [
+        "Vancomycin",
+        "Acyclovir",
+        "Trimethoprim-sulfamethoxazole (Bactrim)",
+        "Isoniazid"
+      ],
+      "rationale": "==Sulfonamides like Bactrim are indicated for UTIs.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q53",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "Empiric antibiotic therapy refers to:",
+      "options": [
+        "Selecting an antibiotic based on the most common cause of infection before culture results are known.",
+        "Administering antibiotics to prevent infection before surgery.",
+        "Selecting an antibiotic based on the identified organism from a culture.",
+        "Using broad-spectrum antibiotics for viral infections. (a lower-priority consideration that does not address the client's immediate needs)"
+      ],
+      "rationale": "==Empiric therapy is based on the most common cause of infection prior to definitive identification.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q54",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient taking cephalosporins should be assessed for which history to prevent an allergic response?",
+      "options": [
+        "Sulfa allergy.",
+        "Penicillin allergy.",
+        "Shellfish allergy.",
+        "Aspirin allergy."
+      ],
+      "rationale": "==Cross-reactivity exists between penicillins and cephalosporins.==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q55",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "Which laboratory test is most important to monitor in a patient receiving vancomycin?",
+      "options": [
+        "Platelet count.",
+        "Glucose.",
+        "Liver enzymes.",
+        "Creatinine and trough levels."
+      ],
+      "rationale": "==Vancomycin causes nephrotoxicity and requires trough level monitoring.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q56",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient is prescribed ciprofloxacin. The patient reports pain in the back of the ankle. What is the priority action?",
+      "options": [
+        "Advise the patient to stretch the area.",
+        "Apply ice to the ankle.",
+        "Instruct the patient to stop the medication and contact the provider.",
+        "Administer pain medication."
+      ],
+      "rationale": "==This suggests tendonitis/tendon rupture (Achilles), a Black Box warning.== The drug should be stopped.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q57",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "Which statement is true regarding the administration of Penicillin G?",
+      "options": [
+        "It is safe to take with acidic fruit juices.",
+        "The patient should be monitored for an allergic reaction for 30 minutes.",
+        "It is only given orally.",
+        "It has no drug interactions."
+      ],
+      "rationale": "==Allergic reactions are the most serious adverse effect==; monitoring for 30 minutes post-administration is standard.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q58",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient taking a macrolide like erythromycin reports nausea and vomiting. The nurse knows that:",
+      "options": [
+        "This is a sign of ototoxicity.",
+        "The medication should be discontinued immediately.",
+        "GI side effects are common with this class.",
+        "This indicates an allergic reaction."
+      ],
+      "rationale": "==GI side effects are the most common adverse reaction to macrolides.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q59",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "Which generation of cephalosporins is most effective against gram-negative organisms and reaches cerebrospinal fluid?",
+      "options": [
+        "None of the above.",
+        "First generation.",
+        "Second generation.",
+        "Subsequent generations (e.g., 3rd/4th/5th)."
+      ],
+      "rationale": "==Each subsequent generation of cephalosporins is more effective against gram-negatives and more likely to reach CSF.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q60",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient prescribed clindamycin develops watery diarrhea. The nurse suspects C. diff. This is an example of:",
+      "options": [
+        "Allergic reaction.",
+        "Superinfection.",
+        "Antibiotic resistance.",
+        "Therapeutic failure."
+      ],
+      "rationale": "C. ==diff is a superinfection resulting from the destruction of normal gut flora.==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q61",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "Which medication is listed as a therapy for Vancomycin-resistant enterococci (VRE)?",
+      "options": [
+        "Linezolid",
+        "Amoxicillin",
+        "Cefazolin",
+        "Erythromycin"
+      ],
+      "rationale": "==Linezolid is listed as a therapy example for VRE.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q62",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "Which mechanism of action belongs to the antibiotic class Sulfonamides?",
+      "options": [
+        "Inhibition of protein synthesis.",
+        "Alteration of DNA.",
+        "Disruption of cell membrane.",
+        "Inhibition of cell wall synthesis."
+      ],
+      "rationale": "==The notes classify Sulfonamides as Antimetabolites and state they inhibit protein synthesis.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q63",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "When assessing a patient for ototoxicity, the nurse asks about:",
+      "options": [
+        "Difficulty swallowing.",
+        "Numbness in the fingers.",
+        "Visual changes.",
+        "Tinnitus and dizziness."
+      ],
+      "rationale": "==Ototoxicity manifests as tinnitus (ringing in ears), vertigo, and hearing loss.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q64",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "Which antibiotic is contraindicated in pregnancy due to effects on fetal bone and teeth?",
+      "options": [
+        "Erythromycin",
+        "Tetracycline",
+        "Cephalexin",
+        "Penicillin"
+      ],
+      "rationale": "==Tetracyclines are contraindicated during pregnancy.==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q65",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient on gentamicin has a rising serum creatinine level. This indicates:",
+      "options": [
+        "Ototoxicity.",
+        "Hepatotoxicity.",
+        "Nephrotoxicity.",
+        "Neurotoxicity."
+      ],
+      "rationale": "==Nephrotoxicity (kidney damage) is monitored via renal function tests like creatinine.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q66",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "Prophylactic antibiotic therapy is defined as:",
+      "options": [
+        "Treatment given before exposure to prevent infection.",
+        "Treatment for a fungal infection.",
+        "Treatment for a confirmed infection.",
+        "Treatment for a viral infection."
+      ],
+      "rationale": "==Prophylactic therapy is taken before exposure to prevent infection (e.g., pre-surgery).==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q67",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "Which antibiotic class reduces vitamin K production in the gut, potentially affecting anticoagulants?",
+      "options": [
+        "Only Macrolides. (a lower-priority consideration that does not address the client's immediate needs)",
+        "All antibiotics, but specifically mentioned in context of drug interactions.",
+        "Only Antifungals.",
+        "Only Antivirals."
+      ],
+      "rationale": "==Antibiotics decrease normal intestinal flora, leading to less Vitamin K production and increased anticoagulant effects (like Warfarin).==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q68",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient is prescribed Amoxicillin. The nurse knows this drug is bactericidal, meaning it:",
+      "options": [
+        "Changes bacterial DNA.",
+        "Inhibits bacterial growth.",
+        "Kills bacteria.",
+        "Prevents bacterial reproduction."
+      ],
+      "rationale": "==Bactericidal antibiotics kill bacteria.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q69",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "Which adverse effect is associated with Quinolones (Fluoroquinolones)?",
+      "options": [
+        "Red Man Syndrome.",
+        "Peripheral neuropathy.",
+        "Bone marrow suppression.",
+        "Discoloration of teeth."
+      ],
+      "rationale": "==Peripheral neuropathy is listed as an adverse reaction for Quinolones.==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q70",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "The nurse is administering a cephalosporin. Which side effect is considered rare but serious?",
+      "options": [
+        "Headache.",
+        "Drowsiness.",
+        "Seizures.",
+        "GI upset."
+      ],
+      "rationale": "==Seizures are a rare side effect of cephalosporins.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q71",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient is prescribed Isoniazid (INH) for latent TB. Which supplement is often prescribed to prevent a common neurological side effect?",
+      "options": [
+        "Vitamin C",
+        "Magnesium",
+        "Iron",
+        "Vitamin B6 (Pyridoxine)"
+      ],
+      "rationale": "==Vitamin B6 is administered to decrease the risk of peripheral neuropathy associated with INH.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q72",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "The nurse is teaching a patient about rifampin. Which side effect should the nurse warn the patient about?",
+      "options": [
+        "Orange discoloration of urine, sweat, and tears.",
+        "Tendon rupture.",
+        "Ototoxicity.",
+        "Visual disturbances."
+      ],
+      "rationale": "==Rifampin causes orange discoloration of body fluids.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q73",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient taking ethambutol for TB should be monitored for which adverse effect?",
+      "options": [
+        "Optic neuritis.",
+        "Hepatotoxicity.",
+        "Peripheral neuropathy.",
+        "Ototoxicity."
+      ],
+      "rationale": "==Ethambutol can cause optic neuritis (visual disturbances).==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q74",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "Which statement about TB treatment compliance is accurate?",
+      "options": [
+        "'Directly Observed Therapy (DOT) may be used to ensure compliance.'",
+        "'If I feel better, I can stop the drugs.'",
+        "'Compliance is not a major issue with TB drugs.'",
+        "'I only need to take medication for 2 weeks.'"
+      ],
+      "rationale": "==TB treatment is long (6-12 months), and DOT is used to ensure patients take their medications to prevent resistance.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q75",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "Isoniazid carries a Black Box Warning for:",
+      "options": [
+        "Renal failure.",
+        "Severe hepatotoxicity.",
+        "Cardiac dysrhythmias.",
+        "Tendonitis."
+      ],
+      "rationale": "==INH has a warning for rare but serious hepatotoxicity.==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q76",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient with HIV is prescribed Highly Active Antiretroviral Therapy (HAART). The goal of this therapy is to:",
+      "options": [
+        "Kill the virus immediately.",
+        "Cure the HIV infection.",
+        "Reduce the viral load to undetectable levels.",
+        "Prevent all opportunistic infections."
+      ],
+      "rationale": "==The goal of HAART is to reduce the viral load.== It manages but does not cure HIV.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q77",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "Acyclovir (Zovirax) is indicated for the treatment of:",
+      "options": [
+        "HIV.",
+        "Herpes Simplex and Varicella Zoster.",
+        "Influenza.",
+        "Hepatitis C."
+      ],
+      "rationale": "==Acyclovir is used for Herpes Simplex (HSV) and Herpes Zoster (Shingles).==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q78",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient receiving IV acyclovir should be monitored for:",
+      "options": [
+        "Cardiac arrhythmias.",
+        "Hepatotoxicity.",
+        "Neurotoxicity and renal status.",
+        "Bone marrow suppression."
+      ],
+      "rationale": "==IV acyclovir can cause neurotoxicity and renal issues (nephrotoxicity is implied by hydration needs).==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q79",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "Amphotericin B is prescribed for a systemic fungal infection. The nurse premedicates the patient with antipyretics and antihistamines to prevent:",
+      "options": [
+        "Hypokalemia.",
+        "Anaphylaxis.",
+        "'Shake and Bake' infusion reactions (fever, chills, rigors).",
+        "Nephrotoxicity."
+      ],
+      "rationale": "==Amphotericin B causes fever, chills, and rigors within 1-3 hours of infusion.== Premedication helps mitigate this.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q80",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "Nystatin is most commonly used to treat:",
+      "options": [
+        "Systemic fungal infections.",
+        "Viral infections.",
+        "Superficial Candida infections (e.g., thrush).",
+        "Tuberculosis."
+      ],
+      "rationale": "==Nystatin is used for Candida infections of the skin and mouth (swish and swallow).==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q81",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "Which antifungal medication is effective for vaginal candidiasis and is usually given as a single oral dose?",
+      "options": [
+        "Amphotericin B",
+        "Nystatin",
+        "Acyclovir",
+        "Fluconazole (Diflucan)"
+      ],
+      "rationale": "==Fluconazole is effective for vaginal candidiasis and can be given PO.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q82",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient on antiretroviral therapy for HIV requires monitoring of which lab values to assess immune function?",
+      "options": [
+        "Serum potassium.",
+        "CD4 T cell count.",
+        "Hgb A1C.",
+        "PT/INR."
+      ],
+      "rationale": "==Monitoring includes CD4 T cell lymphocytes and viral load.==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q83",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "Zidovudine (AZT), a Nucleoside Reverse Transcriptase Inhibitor (NRTI), works by:",
+      "options": [
+        "Integrating viral DNA into host DNA.",
+        "Blocking the entry of the virus into the cell.",
+        "Inhibiting the protease enzyme.",
+        "Inhibiting the enzyme needed for viral DNA synthesis."
+      ],
+      "rationale": "==NRTIs like Zidovudine inhibit reverse transcriptase, stopping the synthesis of viral DNA.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q84",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient taking antitubercular drugs should avoid foods containing tyramine because:",
+      "options": [
+        "It increases the risk of hepatotoxicity.",
+        "It prevents drug absorption.",
+        "It causes a hypertensive crisis.",
+        "It causes gout."
+      ],
+      "rationale": "==Patients on antitubercular drugs should avoid tyramine-containing foods to prevent hypertensive crisis.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q85",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "Oseltamivir (Tamiflu) is used for the treatment of:",
+      "options": [
+        "Herpes Zoster.",
+        "Hepatitis.",
+        "HIV.",
+        "Influenza."
+      ],
+      "rationale": "==Oseltamivir is an antiviral for Influenza.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q86",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient taking amphotericin B develops hypokalemia. This is a result of:",
+      "options": [
+        "GI losses.",
+        "Liver toxicity.",
+        "Nephrotoxicity.",
+        "Bone marrow suppression."
+      ],
+      "rationale": "==Amphotericin B is nephrotoxic, which can lead to electrolyte imbalances like hypokalemia.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q87",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "Which virus causes Chickenpox and Shingles?",
+      "options": [
+        "Herpes Simplex Type 1.",
+        "Influenza A.",
+        "Hepatitis B.",
+        "Varicella Zoster."
+      ],
+      "rationale": "==Varicella Zoster causes Chickenpox and Shingles (Herpes Zoster).==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q88",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "Antiretroviral drugs from the class 'Protease Inhibitors' work by:",
+      "options": [
+        "Preventing the maturation of the virus.",
+        "Preventing viral entry.",
+        "Killing the host cell.",
+        "Inhibiting viral DNA replication."
+      ],
+      "rationale": "==Protease inhibitors prevent the processing of viral proteins, effectively preventing maturation.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q89",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "When administering Nystatin oral suspension for thrush, the nurse should instruct the patient to:",
+      "options": [
+        "Swish the medication in the mouth and then swallow.",
+        "Spit it out immediately.",
+        "Mix it with food.",
+        "Drink it quickly with water."
+      ],
+      "rationale": "==The 'Swish & Swallow' technique ensures contact with the oral lesions.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q90",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient on INH reports tingling and numbness in the fingers. The nurse recognizes this as:",
+      "options": [
+        "Optic neuritis.",
+        "Ototoxicity.",
+        "Peripheral neuropathy.",
+        "Hepatotoxicity."
+      ],
+      "rationale": "==Paresthesias (tingling) are a sign of peripheral neuropathy associated with INH.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q91",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient is prescribed fluconazole (Diflucan). The nurse knows this medication acts by:",
+      "options": [
+        "Killing bacteria.",
+        "Effective mainly for Candida albicans.",
+        "Inhibiting viral replication.",
+        "Binding to sterols in the fungal cell membrane."
+      ],
+      "rationale": "==The notes state Fluconazole is effective mainly for Candida albicans.==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q92",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "For a patient with an active TB infection, how long is the typical course of antibiotic therapy?",
+      "options": [
+        "2 years.",
+        "6-12 months.",
+        "1 month.",
+        "10 days."
+      ],
+      "rationale": "==TB requires a long treatment time, typically 6-12 months.==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q93",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "Which test confirms a diagnosis of active Tuberculosis?",
+      "options": [
+        "Positive sputum culture.",
+        "Positive skin test.",
+        "Blood test.",
+        "Chest X-ray only."
+      ],
+      "rationale": "==A positive sputum culture confirms active infection.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q94",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient is prescribed rifabutin. The nurse should assess for which gastrointestinal side effect?",
+      "options": [
+        "Dysphagia.",
+        "Pseudomembranous colitis.",
+        "Gastric ulcer.",
+        "Constipation."
+      ],
+      "rationale": "==Rifabutin can cause Clostridium difficile-associated diarrhea (pseudomembranous colitis).==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q95",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "Which statement is true regarding viruses?",
+      "options": [
+        "They can replicate on their own.",
+        "They are living cells.",
+        "They are treated effectively with antibiotics.",
+        "They require a host to replicate."
+      ],
+      "rationale": "==Viruses are particles, not cells, and require a host to replicate.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q96",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "Ledipasvir-sofosbuvir is indicated for the treatment of:",
+      "options": [
+        "HIV.",
+        "Hepatitis C.",
+        "Herpes.",
+        "Influenza."
+      ],
+      "rationale": "==Ledipasvir-sofosbuvir is listed as a medication for Hep C.==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q97",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "Which adverse effect is common to most HIV medications (HAART)?",
+      "options": [
+        "Hypoglycemia.",
+        "Hypertension.",
+        "Hepatotoxicity.",
+        "Bradycardia."
+      ],
+      "rationale": "==Hepatotoxicity is listed as a major side effect for HIV medications generally.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q98",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "Amphotericin B is reserved for severe infections because:",
+      "options": [
+        "It causes permanent blindness.",
+        "It is only available orally.",
+        "It is very expensive.",
+        "It is highly toxic (nephrotoxicity)."
+      ],
+      "rationale": "==Amphotericin B causes several adverse effects including nephrotoxicity and is used for systemic infections.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q99",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient is prescribed valacyclovir. The nurse understands this is a prodrug of:",
+      "options": [
+        "Penicillin.",
+        "Oseltamivir.",
+        "Ganciclovir.",
+        "Acyclovir."
+      ],
+      "rationale": "==Valacyclovir converts to acyclovir in the body.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-2-practice-questions-q100",
+      "type": "mcq",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "When caring for a patient with C. diff, which antibiotic is typically avoided because it can cause the infection, but another specific antibiotic is used to treat it?",
+      "options": [
+        "Avoid Tetracycline; Treat with Erythromycin.",
+        "Avoid Cipro; Treat with Amoxicillin.",
+        "Avoid Penicillin; Treat with Gentamicin.",
+        "Avoid Clindamycin; Treat with Vancomycin (PO) or Metronidazole."
+      ],
+      "rationale": "Superinfections like C. diff are often caused by broad-spectrum antibiotics (like Clindamycin). ==Vancomycin (oral) or Metronidazole are indicated for C.== diff treatment.",
+      "source": "author-original",
+      "correctIndex": 3
+    }
+  ]
+}

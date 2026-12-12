@@ -1,0 +1,238 @@
+{
+  "year": 1,
+  "semester": "spring",
+  "course": "health-restoration",
+  "courseLabel": "Health Restoration Nursing",
+  "examId": "oncology-exam",
+  "examName": "Chemotherapy & Complications & Symptom Management",
+  "subject": "Health Restoration Nursing",
+  "examDate": "",
+  "targetQuestions": 100,
+  "questions": [
+    {
+      "id": "ONC-001",
+      "category": "Chemotherapy",
+      "difficulty": "medium",
+      "stem": "A patient receiving doxorubicin complains of burning at the IV site. The nurse notes swelling and redness around the catheter. What is the priority action?",
+      "options": [
+        "Slow the infusion rate and apply a warm compress",
+        "Stop the infusion immediately and follow extravasation protocol",
+        "Continue the infusion and document the patient's complaint",
+        "Flush the line with normal saline to dilute the drug"
+      ],
+      "correctIndex": 1,
+      "rationale": "Doxorubicin is a vesicant that causes severe tissue necrosis if extravasated. ==Priority is stopping the infusion immediately, aspirating residual drug, and following the specific extravasation protocol.== Never flush the line.",
+      "source": "author-original"
+    },
+    {
+      "id": "ONC-002",
+      "category": "Infection Control",
+      "difficulty": "medium",
+      "stem": "A patient has an absolute neutrophil count (ANC) of 450 cells/mm³. Which nursing intervention is most appropriate?",
+      "options": [
+        "Administer live-virus vaccines for immunity",
+        "Perform rectal temperature checks every 4 hours",
+        "Allow fresh flowers in the room to improve mood",
+        "Implement neutropenic precautions and teach infection prevention"
+      ],
+      "correctIndex": 3,
+      "rationale": "ANC <500 indicates severe neutropenia with high infection risk. ==Neutropenic precautions include private room, no fresh plants/flowers, cooked foods only, strict hand hygiene, and avoiding rectal procedures.== Live vaccines are contraindicated.",
+      "source": "author-original"
+    },
+    {
+      "id": "ONC-003",
+      "category": "Complications",
+      "difficulty": "hard",
+      "stem": "A patient with non-Hodgkin lymphoma begins chemotherapy. Six hours later, the nurse notes confusion, muscle cramps, and peaked T waves on ECG. Which complication is most likely?",
+      "options": [
+        "Septic shock",
+        "Tumor lysis syndrome",
+        "Pulmonary embolism",
+        "Anaphylaxis to chemotherapy"
+      ],
+      "correctIndex": 1,
+      "rationale": "==Tumor lysis syndrome occurs when large numbers of tumor cells are killed rapidly, releasing intracellular contents.== Peaked T waves (hyperkalemia), confusion, and muscle cramps are classic signs. Most common with bulky, chemosensitive tumors like lymphoma and leukemia.",
+      "source": "author-original"
+    },
+    {
+      "id": "ONC-004",
+      "category": "Staging",
+      "difficulty": "easy",
+      "stem": "A patient's pathology report states 'T2N1M0.' What does this staging indicate?",
+      "options": [
+        "Small tumor, distant node involvement, no metastasis",
+        "Moderate tumor size, no node involvement, distant metastasis",
+        "Large tumor, no node involvement, no metastasis",
+        "Moderate tumor size, regional node involvement, no metastasis"
+      ],
+      "correctIndex": 3,
+      "rationale": "TNM staging: ==T2 = moderate tumor size/extent, N1 = regional lymph node involvement, M0 = no distant metastasis.== This is Stage IIIA for most cancers. The patient has locally advanced disease but no distant spread.",
+      "source": "author-original"
+    },
+    {
+      "id": "ONC-005",
+      "category": "Symptom Management",
+      "difficulty": "medium",
+      "stem": "A patient receiving highly emetogenic chemotherapy develops anticipatory nausea before the second cycle. What is the best nursing intervention?",
+      "options": [
+        "Switch to a less effective but less nauseating chemotherapy regimen",
+        "Delay the chemotherapy until nausea resolves",
+        "Use behavioral therapy and benzodiazepines, ensure aggressive antiemetic prophylaxis",
+        "Tell the patient to eat a large meal before chemotherapy"
+      ],
+      "correctIndex": 2,
+      "rationale": "Anticipatory nausea is a conditioned response. ==Best managed with benzodiazepines (reduce anxiety/conditioning), behavioral therapy, and ensuring the first cycle had optimal antiemetic control to prevent conditioning.== Delaying chemo or reducing efficacy are not appropriate.",
+      "source": "author-original"
+    },
+    {
+      "id": "ONC-006",
+      "category": "Complications",
+      "difficulty": "hard",
+      "stem": "A patient with metastatic lung cancer reports severe back pain, new leg weakness, and urinary retention. What is the priority nursing action?",
+      "options": [
+        "Reposition the patient to relieve pressure on the spine",
+        "Increase fluid intake to promote bladder emptying",
+        "Administer high-dose opioids and apply heat to the back",
+        "Notify the provider immediately for emergency MRI and prepare for possible radiation"
+      ],
+      "correctIndex": 3,
+      "rationale": "Back pain + neurologic deficits in a cancer patient = spinal cord compression until proven otherwise. ==This is an oncology emergency.== Immediate MRI, high-dose steroids, and radiation/surgery within 24 hours can preserve neurologic function. Delay causes permanent paralysis.",
+      "source": "author-original"
+    },
+    {
+      "id": "ONC-007",
+      "category": "Chemotherapy",
+      "difficulty": "medium",
+      "stem": "A patient receiving cisplatin has a urine output of 15 mL/hr for 4 hours. Which electrolyte imbalance is the nurse most concerned about?",
+      "options": [
+        "Hypercalcemia",
+        "Hyponatremia",
+        "Hypokalemia",
+        "Hypomagnesemia"
+      ],
+      "correctIndex": 3,
+      "rationale": "==Cisplatin causes dose-dependent nephrotoxicity and magnesium wasting through renal tubular damage.== Low urine output + cisplatin = acute kidney injury + magnesium loss. Monitor creatinine, magnesium, and ensure aggressive hydration per protocol.",
+      "source": "author-original"
+    },
+    {
+      "id": "ONC-008",
+      "category": "Radiation",
+      "difficulty": "medium",
+      "stem": "A patient receiving radiation to the head and neck develops painful oral ulcers and difficulty eating. What is the priority nursing intervention?",
+      "options": [
+        "NPO status to rest the mucosa",
+        "Ice chips to numb the mouth before meals",
+        "Oral care every 2 hours with gentle brushing, topical anesthetics, and nutritional support",
+        "Antibiotics to prevent secondary infection"
+      ],
+      "correctIndex": 2,
+      "rationale": "Mucositis from head/neck radiation requires meticulous oral hygiene, pain management, and nutritional support. NPO worsens malnutrition. ==Oral care every 2 hours with soft brush, saline/baking soda rinses, and magic mouthwash are standard.== Monitor for dehydration and weight loss.",
+      "source": "author-original"
+    },
+    {
+      "id": "ONC-009",
+      "category": "Safety",
+      "difficulty": "medium",
+      "stem": "A nurse who is 8 weeks pregnant is assigned to administer chemotherapy. What is the appropriate action?",
+      "options": [
+        "Have another nurse draw up the drug while she administers it",
+        "Administer the chemotherapy quickly to minimize exposure time",
+        "Wear double gloves and a standard surgical mask",
+        "Request reassignment to non-chemotherapy patients per institutional policy"
+      ],
+      "correctIndex": 3,
+      "rationale": "Chemotherapy drugs are teratogenic. ==Pregnant nurses should not handle chemotherapy or care for patients within 48 hours of chemo administration.== Reassignment is the standard safety practice per ONS and OSHA guidelines.",
+      "source": "author-original"
+    },
+    {
+      "id": "ONC-010",
+      "category": "Pathophysiology",
+      "difficulty": "hard",
+      "stem": "A patient asks why their benign breast lump does not require the same treatment as their friend's malignant breast cancer. What is the best explanation?",
+      "options": [
+        "Benign tumors are always smaller than malignant tumors",
+        "Benign tumors do not cause any symptoms",
+        "Benign tumors will eventually become malignant if untreated",
+        "Benign tumors are encapsulated, slow-growing, and do not metastasize"
+      ],
+      "correctIndex": 3,
+      "rationale": "==The key difference is behavior: benign tumors are well-differentiated, encapsulated, slow-growing, and non-invasive.== Malignant tumors are poorly differentiated, invasive, and metastasize. Size alone does not determine benign vs malignant, and benign tumors can cause symptoms by mass effect.",
+      "source": "author-original"
+    },
+    {
+      "id": "ONC-011",
+      "category": "Complications",
+      "difficulty": "medium",
+      "stem": "A patient with multiple myeloma has a serum calcium of 13.2 mg/dL. Which symptom would the nurse expect to find first during assessment?",
+      "options": [
+        "Jaundice",
+        "Altered mental status and confusion",
+        "Pathologic fracture",
+        "Gross hematuria"
+      ],
+      "correctIndex": 1,
+      "rationale": "==Hypercalcemia in multiple myeloma causes neuropsychiatric symptoms first: confusion, lethargy, weakness.== 'Bones, stones, groans, and psychiatric overtones' is the classic mnemonic. Pathologic fractures occur from bone destruction, not directly from calcium level.",
+      "source": "author-original"
+    },
+    {
+      "id": "ONC-012",
+      "category": "Chemotherapy",
+      "difficulty": "medium",
+      "stem": "A patient's platelet count is 18,000/mm³ after chemotherapy. Which nursing action is most appropriate?",
+      "options": [
+        "Administer aspirin for mild headache",
+        "Apply firm pressure for 5 minutes after any venipuncture and pad side rails",
+        "Use a manual toothbrush for oral hygiene",
+        "Encourage ambulation to prevent DVT"
+      ],
+      "correctIndex": 1,
+      "rationale": "Platelets <20,000 carry high risk of spontaneous bleeding. ==Nursing care includes: electric razor, soft toothbrush, no aspirin/NSAIDs, gentle handling, prolonged pressure after any puncture, padded side rails, stool softeners.== Transfuse platelets if <10,000 or active bleeding.",
+      "source": "author-original"
+    },
+    {
+      "id": "ONC-013",
+      "category": "Palliative Care",
+      "difficulty": "hard",
+      "stem": "A patient with terminal cancer is receiving morphine via continuous IV infusion for pain. The family expresses concern that the patient is sleeping more and breathing irregularly. What is the nurse's best response?",
+      "options": [
+        "Discontinue the morphine to prevent respiratory depression",
+        "Obtain an order for naloxone to reverse the morphine effect",
+        "Switch to oral morphine to reduce sedation (a lower-priority consideration that does not address the client's immediate needs)",
+        "Explain that this is expected with disease progression and that comfort is the priority"
+      ],
+      "correctIndex": 3,
+      "rationale": "Terminal cancer patients often develop Cheyne-Stokes respirations and increased sedation as part of the dying process. Morphine for pain at end of life is ethically appropriate per double-effect doctrine. ==The priority is comfort and family education about the normal dying process.== Naloxone reverses pain control.",
+      "source": "author-original"
+    },
+    {
+      "id": "ONC-014",
+      "category": "Symptom Management",
+      "difficulty": "medium",
+      "stem": "A patient receiving capecitabine reports redness, swelling, and pain on the palms of both hands. What is this condition called?",
+      "options": [
+        "Stevens-Johnson syndrome",
+        "Radiation dermatitis",
+        "Hand-foot syndrome (palmar-plantar erythrodysesthesia)",
+        "Contact dermatitis"
+      ],
+      "correctIndex": 2,
+      "rationale": "==Hand-foot syndrome is a dose-limiting toxicity of capecitabine and liposomal doxorubicin.== Characterized by redness, swelling, pain, and peeling on palms and soles. Managed with moisturizers, cooling, dose reduction, and treatment breaks.",
+      "source": "author-original"
+    },
+    {
+      "id": "ONC-015",
+      "category": "Treatment",
+      "difficulty": "medium",
+      "stem": "A patient asks why they need chemotherapy after their tumor was completely removed surgically. What is the best explanation?",
+      "options": [
+        "Chemotherapy will shrink the surgical scar",
+        "Chemotherapy is required for all cancer patients regardless of stage",
+        "Surgery alone is never curative for cancer",
+        "Adjuvant chemotherapy targets micrometastases that may remain after surgery"
+      ],
+      "correctIndex": 3,
+      "rationale": "==Adjuvant therapy is given after primary treatment to eliminate micrometastases and prevent recurrence.== It is standard for many cancers (breast, colon, lung) where recurrence risk exists despite complete surgical removal.",
+      "source": "author-original"
+    }
+  ]
+}

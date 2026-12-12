@@ -1,0 +1,186 @@
+{
+  "year": 1,
+  "semester": "spring",
+  "course": "health-restoration",
+  "courseLabel": "Health Restoration Nursing",
+  "title": "Respiratory Nursing",
+  "subject": "Health Restoration Nursing",
+  "examDate": "",
+  "cards": [
+    {
+      "term": "What are the normal ABG values for pH, PaCO2, PaO2, HCO3-, and SaO2?",
+      "definition": "pH 7.35-7.45, PaCO2 35-45 mmHg, PaO2 80-100 mmHg, HCO3- 22-26 mEq/L, SaO2 95-100%.",
+      "tip": "Remember the '15 rule': pH 7.35-7.45 (0.10 range), PaCO2 35-45 (±5 from 40), HCO3 22-26 (±2 from 24).",
+      "category": "ABG",
+      "source": "author-original"
+    },
+    {
+      "term": "How do you identify the primary disorder from an ABG?",
+      "definition": "Look at pH first: <7.35 = acidosis, >7.45 = alkalosis. Then check PaCO2 (respiratory) and HCO3 (metabolic). The parameter that matches the pH direction is the primary disorder.",
+      "tip": "pH down + PaCO2 up = respiratory acidosis. pH down + HCO3 down = metabolic acidosis. Match the direction.",
+      "category": "ABG",
+      "source": "author-original"
+    },
+    {
+      "term": "What is the difference between compensated and uncompensated acid-base disorders?",
+      "definition": "Uncompensated: pH is abnormal. Partially compensated: pH abnormal but other parameter is moving to correct it. Fully compensated: pH is normal (7.35-7.45) but both PaCO2 and HCO3 are abnormal.",
+      "tip": "Compensation never overcorrects. If pH is normal but both values are off, it's fully compensated.",
+      "category": "ABG",
+      "source": "author-original"
+    },
+    {
+      "term": "What is the hallmark of metabolic acidosis?",
+      "definition": "Low HCO3- (<22) with low pH. Causes: DKA, lactic acidosis, renal failure, diarrhea. Body compensates by hyperventilating (Kussmaul respirations) to blow off CO2.",
+      "tip": "Metabolic acidosis = 'too much acid or too little base.' Kussmaul = deep, rapid breathing to compensate.",
+      "category": "ABG",
+      "source": "author-original"
+    },
+    {
+      "term": "What is the hallmark of respiratory acidosis?",
+      "definition": "High PaCO2 (>45) with low pH. Causes: COPD, opioid overdose, chest trauma, neuromuscular weakness. Body compensates by retaining HCO3- through kidneys (takes 2-3 days).",
+      "tip": "Respiratory acidosis = 'can't blow off CO2.' Acute = HCO3 normal. Chronic = HCO3 elevated (kidneys have compensated).",
+      "category": "ABG",
+      "source": "author-original"
+    },
+    {
+      "term": "What are the early signs of hypoxemia?",
+      "definition": "Restlessness, irritability, tachycardia, tachypnea, and mild cyanosis. Late signs: bradycardia, hypotension, severe cyanosis, altered LOC.",
+      "tip": "The brain is most sensitive to hypoxia. Restlessness and confusion are early neurologic signs before SpO2 drops severely.",
+      "category": "Assessment",
+      "source": "author-original"
+    },
+    {
+      "term": "What is the difference between SpO2 and SaO2?",
+      "definition": "SaO2 is measured directly from arterial blood (ABG). SpO2 is estimated by pulse oximeter using light absorption. SpO2 can be inaccurate with poor perfusion, dark skin, nail polish, carbon monoxide, or motion.",
+      "tip": "Pulse ox is a trend monitor, not absolute. If SpO2 doesn't match clinical picture, get an ABG. CO poisoning gives falsely normal SpO2.",
+      "category": "Assessment",
+      "source": "author-original"
+    },
+    {
+      "term": "What is pursed-lip breathing and when is it used?",
+      "definition": "Inhale through nose for 2 counts, exhale through pursed lips for 4 counts. Creates back pressure keeping airways open. Used in COPD to prevent airway collapse and improve gas exchange.",
+      "tip": "Pursed-lip breathing = 'blow out the candle slowly.' Prevents dynamic hyperinflation in COPD.",
+      "category": "COPD",
+      "source": "author-original"
+    },
+    {
+      "term": "What is the pathophysiology of COPD?",
+      "definition": "Chronic inflammation causes destruction of alveolar walls (emphysema) and airway narrowing with mucus (chronic bronchitis). Air trapping, decreased elastic recoil, V/Q mismatch, and hypercapnia develop.",
+      "tip": "COPD = air can't get out. Pink puffer (emphysema) = thin, tachypneic. Blue bloater (bronchitis) = cyanotic, edematous.",
+      "category": "COPD",
+      "source": "author-original"
+    },
+    {
+      "term": "Why is high-flow oxygen dangerous for COPD patients?",
+      "definition": "COPD patients rely on hypoxic drive (low O2 stimulates breathing). High-flow O2 suppresses this drive, causing respiratory depression and CO2 retention. Use lowest effective FiO2 (usually 1-2 L NC).",
+      "tip": "Hypoxic drive is a backup system. Give O2 to keep SpO2 88-92% in COPD. Never withhold oxygen if severely hypoxic.",
+      "category": "COPD",
+      "source": "author-original"
+    },
+    {
+      "term": "What is the difference between asthma and COPD?",
+      "definition": "Asthma: reversible airway obstruction, triggered by allergens/irritants, onset often childhood, eosinophilic inflammation. COPD: progressive, largely irreversible, linked to smoking, onset after 40, neutrophilic/macrophage inflammation.",
+      "tip": "Asthma = reversible, episodic. COPD = progressive, fixed. Both cause wheezing but differ in cause, reversibility, and age of onset.",
+      "category": "Asthma",
+      "source": "author-original"
+    },
+    {
+      "term": "What is the stepwise approach to asthma treatment?",
+      "definition": "Step 1: SABA PRN. Step 2: Low-dose ICS + SABA. Step 3: Low-dose ICS-LABA or medium ICS. Step 4: Medium ICS-LABA. Step 5: High ICS-LABA + LAMA or biologic. Step 6: High ICS-LABA + oral corticosteroids.",
+      "tip": "GINA guidelines: ICS are foundation. SABA-only is no longer recommended for adults — always pair with ICS.",
+      "category": "Asthma",
+      "source": "author-original"
+    },
+    {
+      "term": "What is the correct use of a metered-dose inhaler (MDI) with spacer?",
+      "definition": "Shake inhaler, attach to spacer, exhale fully, seal lips around spacer, actuate one puff into spacer, inhale slowly and deeply over 3-5 seconds, hold breath 10 seconds, wait 30-60 seconds between puffs.",
+      "tip": "Spacer improves drug delivery by 4x. Without spacer, most medication hits the oropharynx. Rinse mouth after ICS to prevent thrush.",
+      "category": "Medication Administration",
+      "source": "author-original"
+    },
+    {
+      "term": "What are the signs of a tension pneumothorax?",
+      "definition": "Sudden severe respiratory distress, absent breath sounds, hyperresonance, tracheal deviation away from affected side, distended neck veins, hypotension, tachycardia. Medical emergency.",
+      "tip": "Tension pneumothorax = 'air goes in, can't get out.' Pressure builds, shifts mediastinum, collapses veins. Needle decompression immediately.",
+      "category": "Emergencies",
+      "source": "author-original"
+    },
+    {
+      "term": "What is the difference between a pleural effusion and pulmonary edema?",
+      "definition": "Pleural effusion: fluid in pleural space (outside lung), causes dullness to percussion, decreased fremitus, mediastinal shift if large. Pulmonary edema: fluid in alveoli/interstitium (inside lung), causes crackles, frothy sputum, orthopnea.",
+      "tip": "Effusion = outside lung (dull, quiet). Edema = inside lung (wet, crackly). Chest X-ray differentiates.",
+      "category": "Pathophysiology",
+      "source": "author-original"
+    },
+    {
+      "term": "What is the pathophysiology of pulmonary embolism (PE)?",
+      "definition": "Thrombus (usually from DVT) lodges in pulmonary vasculature, causing V/Q mismatch, increased dead space, right heart strain, hypoxemia, and potentially cardiovascular collapse.",
+      "tip": "PE = 'clot in the lung.' Classic triad: dyspnea, chest pain, tachypnea. But presentation varies — unexplained hypoxia is key clue.",
+      "category": "PE",
+      "source": "author-original"
+    },
+    {
+      "term": "What is the Wells score used for?",
+      "definition": "Clinical prediction rule for pre-test probability of PE/DVT. Score >4 = high probability (treat while awaiting imaging). ≤4 = low probability (D-dimer first).",
+      "tip": "Wells score guides testing: high probability → CTPA. Low probability → D-dimer. Don't CTPA everyone — radiation matters.",
+      "category": "PE",
+      "source": "author-original"
+    },
+    {
+      "term": "What is the nursing management of a patient on a mechanical ventilator?",
+      "definition": "Monitor ABGs, SpO2, ETCO2, lung sounds, ventilator settings, airway pressure, secretions, sedation level, prevent VAP (oral care, HOB 30-45°, subglottic suctioning, DVT prophylaxis), weaning readiness.",
+      "tip": "VAP bundle: head elevated, oral chlorhexidine, peptic ulcer prophylaxis, DVT prophylaxis, spontaneous awakening/breathing trials daily.",
+      "category": "Ventilation",
+      "source": "author-original"
+    },
+    {
+      "term": "What is ARDS and what are the nursing priorities?",
+      "definition": "Acute Respiratory Distress Syndrome: diffuse alveolar damage causing severe hypoxemia refractory to oxygen. Priorities: low tidal volume ventilation (6 mL/kg), prone positioning, conservative fluids, treat underlying cause, prevent complications.",
+      "tip": "ARDS = 'stiff, wet lungs.' Low tidal volume prevents barotrauma. PEEP recruits alveoli. Prone position improves V/Q matching.",
+      "category": "ARDS",
+      "source": "author-original"
+    },
+    {
+      "term": "What is the Allen test and why is it performed before arterial puncture?",
+      "definition": "Compresses radial and ulnar arteries, patient clenches fist, release ulnar artery while watching hand color. Tests collateral circulation via ulnar artery before radial ABG or arterial line placement.",
+      "tip": "Positive Allen = ulnar artery fills hand. Negative = no collateral flow, don't puncture radial artery (risk hand ischemia).",
+      "category": "Procedures",
+      "source": "author-original"
+    },
+    {
+      "term": "What is the pathophysiology of pneumonia?",
+      "definition": "Infectious agents cause alveolar inflammation and exudate, impairing gas exchange. Consolidation on X-ray. Community-acquired (Streptococcus pneumoniae) vs hospital-acquired (Pseudomonas, MRSA) differ in pathogens and resistance.",
+      "tip": "Pneumonia = 'consolidated lung.' CURB-65 score predicts severity: Confusion, Urea >7, RR ≥30, BP low, age ≥65.",
+      "category": "Infections",
+      "source": "author-original"
+    },
+    {
+      "term": "What are the classic findings in left-sided versus right-sided heart failure affecting the lungs?",
+      "definition": "Left-sided failure: pulmonary congestion, crackles, orthopnea, paroxysmal nocturnal dyspnea, frothy sputum. Right-sided failure: peripheral edema, JVD, hepatomegaly, ascites.",
+      "tip": "Left = lungs (wet). Right = body (swollen). Both eventually fail = biventricular failure = everything backs up.",
+      "category": "Heart Failure",
+      "source": "author-original"
+    },
+    {
+      "term": "What is the purpose of incentive spirometry?",
+      "definition": "Encourages deep sustained inhalation to prevent atelectasis, improve lung expansion, and mobilize secretions. Used postoperatively and in immobile patients. Goal: 10 times per hour while awake.",
+      "tip": "Incentive spirometry = 'blow up the balloon to open lungs.' Best prevention for post-op pneumonia and atelectasis.",
+      "category": "Interventions",
+      "source": "author-original"
+    },
+    {
+      "term": "What is the difference between CPAP and BiPAP?",
+      "definition": "CPAP: constant positive pressure during inhalation and exhalation (one pressure level). BiPAP: two pressures — higher IPAP for inhalation, lower EPAP for exhalation. BiPAP reduces work of breathing more.",
+      "tip": "CPAP = one pressure (good for sleep apnea). BiPAP = two pressures (good for respiratory failure, COPD).",
+      "category": "Non-Invasive Ventilation",
+      "source": "author-original"
+    },
+    {
+      "term": "What is the significance of paradoxical chest movement in trauma?",
+      "definition": "Flail chest: multiple rib fractures causing a segment to move inward on inspiration and outward on expiration. Indicates severe trauma, often with underlying pulmonary contusion. Requires pain control and possible ventilation.",
+      "tip": "Flail chest = 'sucking chest wound inside.' Stabilize with positive pressure, not external binding (that worsens restriction).",
+      "category": "Trauma",
+      "source": "author-original"
+    }
+  ]
+}

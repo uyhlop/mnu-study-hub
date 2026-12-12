@@ -1,0 +1,1292 @@
+{
+  "year": 1,
+  "semester": "fall",
+  "course": "fundamentals",
+  "courseLabel": "Fundamentals of Nursing",
+  "subject": "Fundamentals of Nursing",
+  "title": "Exam 3 — Terms (Fundamentals)",
+  "sourceUrl": "https://codepen.io/Ray-Kosgei/pen/ByjPazg",
+  "cards": [
+    {
+      "term": "Prescriber",
+      "definition": "The healthcare provider (Physician, APN, PA, Dentist) whose role includes obtaining patient history, making a diagnosis, prescribing medications, and monitoring the patient's response.",
+      "category": "Safe Med Admin",
+      "source": "author-original",
+      "tip": "Think \"Prescriber\" = \"Prescribes.\" They are the origin of the medication order."
+    },
+    {
+      "term": "Pharmacist",
+      "definition": "Their role is to prepare and distribute medications, often using unit-dose or automated medication dispensing systems (AMDS).",
+      "category": "Safe Med Admin",
+      "source": "author-original",
+      "tip": "Think \"Pharmacist\" = \"Pharmacy.\" They are the medication experts and the guardians of the supply, double-checking the prescriber's order."
+    },
+    {
+      "term": "Unit-Dose / AMDS",
+      "definition": "Systems used by pharmacists to prepare and distribute medications. Unit-dose means medications are packaged individually. AMDS (Automated Medication Dispensing System) is a computerized cabinet like a Pyxis.",
+      "category": "Safe Med Admin",
+      "source": "author-original",
+      "tip": "These systems are designed to reduce errors by having the pharmacist review the order and by dispensing the specific dose needed for one patient."
+    },
+    {
+      "term": "Nurse (Role in Med Admin)",
+      "definition": "Responsibilities include understanding laws, preparing/administering/evaluating meds, maintaining knowledge, ensuring order accuracy, safeguarding drugs, and reporting errors.",
+      "category": "Safe Med Admin",
+      "source": "author-original",
+      "tip": "The nurse is the final checkpoint and the patient's last line of defense. You are responsible for everything you give."
+    },
+    {
+      "term": "Nurse Practice Act",
+      "definition": "The laws that define the scope of nursing practice and responsibilities for medication administration within a specific state.",
+      "category": "Safe Med Admin",
+      "source": "author-original",
+      "tip": "This is your legal \"rulebook.\" It dictates what you can and cannot do as a nurse in your state (e.g., in most states, RNs cannot prescribe)."
+    },
+    {
+      "term": "Pharmacokinetics",
+      "definition": "Refers to how medications travel through the body. It involves four phases: Absorption, Distribution, Metabolism, and Excretion.",
+      "category": "SCI Knowledge",
+      "source": "author-original",
+      "tip": "Think \"Kinetics\" = \"Movement.\" This is what the body does to the drug. Remember the acronym ADME."
+    },
+    {
+      "term": "Absorption (Pharmacokinetics)",
+      "definition": "The transmission of a medication from the site of administration (e.g., GI tract, muscle) into the bloodstream.",
+      "category": "SCI Knowledge",
+      "source": "author-original",
+      "tip": "This is the \"entry\" phase. The route (PO, IV, IM) dictates the speed. IV is the fastest (100% absorption) because it's directly in the blood."
+    },
+    {
+      "term": "Rate of Absorption",
+      "definition": "Determines the medication's onset (how fast it starts to work).",
+      "category": "SCI Knowledge",
+      "source": "author-original",
+      "tip": "Think \"Rate\" = \"Race.\" How fast does the drug win the race to the bloodstream?"
+    },
+    {
+      "term": "Amount of Absorption",
+      "definition": "Determines the medication's intensity (how strong the effect will be).",
+      "category": "SCI Knowledge",
+      "source": "author-original",
+      "tip": "\"Amount\" = \"Intensity.\" A larger amount absorbed leads to a more intense response."
+    },
+    {
+      "term": "Distribution (Pharmacokinetics)",
+      "definition": "The transportation of medications by bodily fluids to their sites of action, influenced by circulation, membrane permeability, and plasma protein binding.",
+      "category": "SCI Knowledge",
+      "source": "author-original",
+      "tip": "This is the \"delivery\" phase. Think of a package being distributed by a mail truck (the bloodstream). If circulation is bad, delivery is slow."
+    },
+    {
+      "term": "Plasma Protein Binding",
+      "definition": "An influence on distribution where medication molecules bind to proteins in the blood (like albumin). Bound medication is inactive.",
+      "category": "SCI Knowledge",
+      "source": "author-original",
+      "tip": "Think of \"protein binding\" as a \"taxi cab.\" The drug can only work after it gets out of the cab. Patients with low protein (malnutrition) have more \"free\" (active) drug, increasing the risk of toxicity."
+    },
+    {
+      "term": "Metabolism (Biotransformation)",
+      "definition": "The process of changing medications into less active or inactive forms, primarily by enzymes in the liver.",
+      "category": "SCI Knowledge",
+      "source": "author-original",
+      "tip": "This is the \"breakdown\" phase. Think \"Metabolism\" = \"Metabolize\" = \"Break down.\" The liver is the primary \"processing plant.\" Liver disease = high risk of toxicity."
+    },
+    {
+      "term": "Excretion (Pharmacokinetics)",
+      "definition": "The elimination of medications from the body, primarily through the kidneys.",
+      "category": "SCI Knowledge",
+      "source": "author-original",
+      "tip": "This is the \"exit\" phase. Think \"Excretion\" = \"Exit.\" The kidneys are the primary \"filter.\" Kidney disease = high risk of toxicity."
+    },
+    {
+      "term": "First-Pass Effect",
+      "definition": "Some oral medications are inactivated when they pass through the liver for the first time, requiring a higher dose than other routes (like IV or SL).",
+      "category": "SCI Knowledge",
+      "source": "author-original",
+      "tip": "Think of it as a \"liver tax\" on oral meds. The liver takes a \"first pass\" and inactivates some before it can work. This is why PO doses are often much higher than IV doses of the same drug."
+    },
+    {
+      "term": "Pharmacodynamics",
+      "definition": "The interaction between medications and the body's target cells, systems, or organs to produce an effect.",
+      "category": "SCI Knowledge",
+      "source": "author-original",
+      "tip": "Think \"Dynamics\" = \"Power.\" This is what the drug does to the body. (Kinetics is body-on-drug, Dynamics is drug-on-body)."
+    },
+    {
+      "term": "Agonist",
+      "definition": "A medication that binds to a receptor and activates it, producing a response.",
+      "category": "SCI Knowledge",
+      "source": "author-original",
+      "tip": "Think \"Agonist\" = \"Activates.\" It's the \"key\" that fits the lock (receptor) and turns it to open the door."
+    },
+    {
+      "term": "Antagonist",
+      "definition": "A medication that binds to a receptor and blocks it, preventing a response.",
+      "category": "SCI Knowledge",
+      "source": "author-original",
+      "tip": "Think \"Antagonist\" = \"Anti-agonist\" = \"Blocks.\" It's the \"wrong key\" that fits in the lock but won't turn, preventing the right key from getting in. (Example: Narcan)."
+    },
+    {
+      "term": "Therapeutic Range",
+      "definition": "The plasma medication level that is effective but not toxic.",
+      "category": "SCI Knowledge",
+      "source": "author-original",
+      "tip": "This is the \"sweet spot\" or the \"Goldilocks zone.\" Below it, the drug doesn't work. Above it, it's poison."
+    },
+    {
+      "term": "Half-Life (T1/2)",
+      "definition": "The time it takes for the medication concentration in the body to drop by 50%.",
+      "category": "SCI Knowledge",
+      "source": "author-original",
+      "tip": "A short half-life = drug leaves fast (needs frequent dosing). A long half-life = drug stays long (less frequent dosing, higher risk of toxicity)."
+    },
+    {
+      "term": "Chemical Name",
+      "definition": "Provides the exact chemical composition (e.g., N-acetyl-para-aminophenol).",
+      "category": "SCI Knowledge",
+      "source": "author-original",
+      "tip": "This is the \"chemist's name.\" You'll rarely use it, but know it's the most complex one."
+    },
+    {
+      "term": "Generic Name",
+      "definition": "The official name, with only one per drug (e.g., acetaminophen).",
+      "category": "SCI Knowledge",
+      "source": "author-original",
+      "tip": "This is the \"universal\" name (always lowercase). It's the only name you should use in clinicals and on the NCLEX."
+    },
+    {
+      "term": "Trade/Brand Name",
+      "definition": "The name under which a manufacturer markets the medication (e.g., Tylenol).",
+      "category": "SCI Knowledge",
+      "source": "author-original",
+      "tip": "This is the \"marketing\" name (Capitalized, ® symbol). Think \"T\" for \"Trade\" and \"T\" for \"Tylenol.\""
+    },
+    {
+      "term": "Components of a Prescription",
+      "definition": "A valid prescription must include: Client's full name, Date/time, Med name, Strength/dosage, Route, Time/frequency, Quantity/refills, Provider's signature.",
+      "category": "Prescriptions Safety",
+      "source": "author-original",
+      "tip": "If any of these are missing, the order is incomplete and unsafe. You must call the prescriber for clarification."
+    },
+    {
+      "term": "Routine/Standing Order",
+      "definition": "Administered on a regular schedule (e.g., \"once every day\").",
+      "category": "Prescriptions Safety",
+      "source": "author-original",
+      "tip": "This is the \"default\" order. It stands until it's canceled."
+    },
+    {
+      "term": "Single (One-Time) Order",
+      "definition": "To be given only once at a specific time.",
+      "category": "Prescriptions Safety",
+      "source": "author-original",
+      "tip": "Exactly what it sounds like: one time and done. (e.g., a pre-operative antibiotic)."
+    },
+    {
+      "term": "Stat Order",
+      "definition": "To be given once and immediately.",
+      "category": "Prescriptions Safety",
+      "source": "author-original",
+      "tip": "Think \"Stat\" = \"Immediately!\" This is the highest priority. Drop everything (safely) and give this med."
+    },
+    {
+      "term": "Now Order",
+      "definition": "To be given once, but up to 90 minutes from when the order was received.",
+      "category": "Prescriptions Safety",
+      "source": "author-original",
+      "tip": "It's urgent, but not a \"drop everything\" emergency like 'Stat'. Think \"Now-ish.\""
+    },
+    {
+      "term": "PRN (pro re nata) Order",
+      "definition": "Given as needed, based on specific conditions (e.g., \"PRN pain\") and the nurse's clinical judgment.",
+      "category": "Prescriptions Safety",
+      "source": "author-original",
+      "tip": "\"PRN\" = \"Patient Requires N-something.\" The patient's symptoms and the nurse's assessment trigger the med. You must document why you gave it (e.g., \"patient reports 8/10 pain\")."
+    },
+    {
+      "term": "Telephone Order (T.O.)",
+      "definition": "An order received over the phone; must be \"read back\" to the provider to verify. The provider must sign it, typically within 24 hours.",
+      "category": "Prescriptions Safety",
+      "source": "author-original",
+      "tip": "The key safety step is \"Read Back and Verify.\" This closes the communication loop and prevents errors."
+    },
+    {
+      "term": "The \"Six Rights\" of Medication Administration",
+      "definition": "The standard for ensuring medication safety: Right Patient, Right Medication, Right Dose, Right Route, Right Time, Right Documentation.",
+      "category": "Prescriptions Safety",
+      "source": "author-original",
+      "tip": "Memorize these. They are your foundational safety net. Some agencies add more (Right to Refuse, Right Education)."
+    },
+    {
+      "term": "Right Patient",
+      "definition": "Use at least two client identifiers (e.g., name, date of birth, assigned ID number) and check for allergies.",
+      "category": "Prescriptions Safety",
+      "source": "author-original",
+      "tip": "Two identifiers every single time. Asking \"Are you Mr. Smith?\" is not enough (it's a yes/no question). Ask them to state their name and DOB."
+    },
+    {
+      "term": "Right Medication",
+      "definition": "Perform three checks of the medication label against the Medication Administration Record (MAR) and check the expiration date.",
+      "category": "Prescriptions Safety",
+      "source": "author-original",
+      "tip": "This right involves two key actions: the Three Checks and checking the Expiration Date."
+    },
+    {
+      "term": "Three Checks (of Right Medication)",
+      "definition": "1. When removing the drug from storage. 2. When preparing the drug. 3. At the patient's bedside before administering.",
+      "category": "Prescriptions Safety",
+      "source": "author-original",
+      "tip": "This three-step habit is your single best tool to prevent giving the wrong med."
+    },
+    {
+      "term": "Right Dose",
+      "definition": "Confirm the dose is appropriate for the patient, perform any necessary calculations, and check if the medication can be cut or crushed.",
+      "category": "Prescriptions Safety",
+      "source": "author-original",
+      "tip": "Always double-check your math, especially for high-alert meds. If a pill isn't scored, you can't cut it. If an order seems unusual (e.g., 5 tablets), stop and question it."
+    },
+    {
+      "term": "Right Route",
+      "definition": "Confirm the medication can be given by the ordered route.",
+      "category": "Prescriptions Safety",
+      "source": "author-original",
+      "tip": "Never assume. A PO (oral) med cannot be given IV. A \"liquid\" med for a G-tube is not the same as a sterile \"liquid\" for injection."
+    },
+    {
+      "term": "Right Time",
+      "definition": "Administer on time to maintain therapeutic blood levels.",
+      "category": "Prescriptions Safety",
+      "source": "author-original",
+      "tip": "This isn't just about convenience; it's about keeping the drug in its Therapeutic Range. See \"Time-critical\" vs. \"Non-time-critical.\""
+    },
+    {
+      "term": "Time-critical medications",
+      "definition": "Medications (e.g., antibiotics) that should be given within 30 minutes (before or after) of the scheduled time.",
+      "category": "Prescriptions Safety",
+      "source": "author-original",
+      "tip": "30-minute rule is key for meds where levels matter, like antibiotics (to prevent resistance) and insulin (to match meals)."
+    },
+    {
+      "term": "Non-time-critical medications",
+      "definition": "Medications (e.g., once daily) that can be given within 1 to 2 hours (before or after) of the scheduled time.",
+      "category": "Prescriptions Safety",
+      "source": "author-original",
+      "tip": "These are generally maintenance meds, like a daily vitamin or stool softener, where exact timing is less crucial."
+    },
+    {
+      "term": "Right Documentation",
+      "definition": "Document immediately after administration, never before. Document any refusals or omissions.",
+      "category": "Prescriptions Safety",
+      "source": "author-original",
+      "tip": "If you didn't chart it, you didn't do it. If you chart it before you do it, and the patient refuses, you've falsified a record. Document after."
+    },
+    {
+      "term": "Patient Right to be Informed",
+      "definition": "Patients have the right to be informed about a medication, including its purpose, effects, etc.",
+      "category": "Prescriptions Safety",
+      "source": "author-original",
+      "tip": "This is the \"why\" you give a med. It's the core of informed consent."
+    },
+    {
+      "term": "Patient Right to Refuse",
+      "definition": "Patients have the right to refuse a medication, even after being informed.",
+      "category": "Prescriptions Safety",
+      "source": "author-original",
+      "tip": "This is a key autonomy right. Your job is to educate them on the risks of refusal, notify the provider, and document the refusal and all actions taken."
+    },
+    {
+      "term": "Patient Right to Medication History",
+      "definition": "Patients have the right to have a thorough medication history taken by a qualified person.",
+      "category": "Prescriptions Safety",
+      "source": "author-original",
+      "tip": "This is the foundation for Medication Reconciliation."
+    },
+    {
+      "term": "Patient Right to Not Receive Unnecessary Medications",
+      "definition": "Patients have the right to not be given medications that are not needed.",
+      "category": "Prescriptions Safety",
+      "source": "author-original",
+      "tip": "This protects patients from overuse of meds, chemical restraints, or redundant drugs."
+    },
+    {
+      "term": "Medication Reconciliation",
+      "definition": "The process of compiling a complete list of all medications a patient is taking (prescription, OTC, herbal) and comparing it against new orders to resolve discrepancies.",
+      "category": "Prescriptions Safety",
+      "source": "author-original",
+      "tip": "This is a \"med detective\" process. It must be done at every transition of care (admission, transfer, and discharge) to prevent errors."
+    },
+    {
+      "term": "Common Causes of Med Errors",
+      "definition": "Frequent causes include a rushed/busy environment, poor/illegible handwriting, missed orders, and similar drug names.",
+      "category": "Prescriptions Safety",
+      "source": "author-original",
+      "tip": "Notice most causes are system failures, not just individual failures. A \"culture of safety\" (like avoiding distractions) is the best prevention."
+    },
+    {
+      "term": "Error-Prone Abbreviations (Do Not Use List)",
+      "definition": "A list of banned abbreviations, including \"U\" (use \"units\"), \"IU\" (use \"International Units\"), \"Q.D.\" (use \"daily\"), and \"Q.O.D.\" (use \"every other day\"), \"MS\", \"MgSO4\".",
+      "category": "Prescriptions Safety",
+      "source": "author-original",
+      "tip": "Just memorize them. They are always wrong. Always write out the full word."
+    },
+    {
+      "term": "Leading vs. Trailing Zeros",
+      "definition": "Always use a leading zero before a decimal (e.g., 0.5 mg). Never use a trailing zero (e.g., 1 mg, not 1.0 mg).",
+      "category": "Prescriptions Safety",
+      "source": "author-original",
+      "tip": "Mnemonic: \"Lead, don't trail.\" A leading zero (0.5) prevents it from being read as .5 or 5. A trailing zero (1.0) causes it to be read as 10."
+    },
+    {
+      "term": "Look-Alike, Sound-Alike (LASA) Drugs",
+      "definition": "Drugs that have similar names, which can cause errors (e.g., hydrOXYzine and hydrALAzine).",
+      "category": "Prescriptions Safety",
+      "source": "author-original",
+      "tip": "Always pause when you see one. Using \"Tall Man Letters\" helps distinguish them."
+    },
+    {
+      "term": "\"Tall Man Letters\"",
+      "definition": "A strategy to distinguish LASA drugs by capitalizing the parts of the names that are different (e.g., hydrOXYzine vs. hydrALAzine).",
+      "category": "Prescriptions Safety",
+      "source": "author-original",
+      "tip": "The capital letters are your visual \"Stop!\" sign to double-check you have the right drug."
+    },
+    {
+      "term": "Med Error Prevention Strategies",
+      "definition": "Includes following the Six Rights, avoiding distractions, preparing meds for one patient at a time, and not administering meds prepared by others.",
+      "category": "Prescriptions Safety",
+      "source": "author-original",
+      "tip": "The \"no distraction zone\" (e.g., a red sash) and \"one patient at a time\" are key workflow habits to build."
+    },
+    {
+      "term": "\"Never administer a medication you did not prepare.\"",
+      "definition": "A cardinal rule of med safety. You are responsible for what you give, so you must be the one to prepare it.",
+      "category": "Prescriptions Safety",
+      "source": "author-original",
+      "tip": "The only exception is in a true code/emergency situation where meds are drawn up and handed to you and you verbally confirm the drug and dose."
+    },
+    {
+      "term": "High-Alert Medications",
+      "definition": "Medications (e.g., insulin, heparin) that have a high risk of causing significant patient harm when used in error.",
+      "category": "Prescriptions Safety",
+      "source": "author-original",
+      "tip": "These always require an independent double-check with another nurse."
+    },
+    {
+      "term": "What to Do If an Error Occurs",
+      "definition": "1. Assess the patient immediately (patient safety is the first priority). 2. Notify the provider and charge nurse. 3. Complete an incident report.",
+      "category": "Prescriptions Safety",
+      "source": "author-original",
+      "tip": "Assess first! Your priority is the patient, not the paperwork."
+    },
+    {
+      "term": "Incident Report (Occurrence Report)",
+      "definition": "A confidential report completed after an error, per facility policy (usually within 24 hours).",
+      "category": "Prescriptions Safety",
+      "source": "author-original",
+      "tip": "Two rules: 1. Patient first! Assess, then report. 2. Never document \"incident report completed\" in the patient's chart. The chart is for patient care; the report is for facility quality improvement."
+    },
+    {
+      "term": "Oral (PO)",
+      "definition": "The easiest and most common route of administration (by mouth).",
+      "category": "Routes Admin",
+      "source": "author-original",
+      "tip": "Subject to the First-Pass Effect."
+    },
+    {
+      "term": "Sublingual (SL)",
+      "definition": "Placed under the tongue. Bypasses the first-pass effect. Do not eat or drink until dissolved.",
+      "category": "Routes Admin",
+      "source": "author-original",
+      "tip": "\"Sub\" = under, \"Lingual\" = tongue. It's fast because it absorbs directly into the rich blood supply there (e.g., nitroglycerin)."
+    },
+    {
+      "term": "Buccal",
+      "definition": "Placed between the cheek and the gum. Bypasses the first-pass effect.",
+      "category": "Routes Admin",
+      "source": "author-original",
+      "tip": "Think \"Buccal\" = \"Bubblegum\" (in the cheek)."
+    },
+    {
+      "term": "Enteral (NG/G-Tube) Administration",
+      "definition": "Administering meds through a feeding tube.",
+      "category": "Routes Admin",
+      "source": "author-original",
+      "tip": "Key rules: 1. Elevate head of bed (aspiration risk). 2. Never crush enteric-coated or time-release meds. 3. Flush (15-30mL), Med, Flush (15-30mL). 4. Give each med separately."
+    },
+    {
+      "term": "Transdermal Patch",
+      "definition": "Apply to clean, dry, hairless skin. Remove the old patch, rotate sites, and document the location of the new patch.",
+      "category": "Routes Admin",
+      "source": "author-original",
+      "tip": "Remove the old before applying the new! A common error is leaving the old one on, leading to overdose. Always write the date/time/initials on the new patch."
+    },
+    {
+      "term": "Eye (Ophthalmic) Administration",
+      "definition": "Drop medication into the conjunctival sac. Apply gentle pressure to the nasolacrimal duct for 30-60 seconds. Wait 5 minutes between different eye meds.",
+      "category": "Routes Admin",
+      "source": "author-original",
+      "tip": "Pull down the lower lid to make a \"sac.\" Pressure on the duct (inner corner of the eye) prevents the med from going systemic (and causing a bad taste)."
+    },
+    {
+      "term": "Ear (Otic) Administration",
+      "definition": "Use sterile solutions at room temperature (cold drops cause dizziness). Straighten the ear canal.",
+      "category": "Routes Admin",
+      "source": "author-original",
+      "tip": "Mnemonic for pulling the ear: Adult = Pull auricle upward and outward (Adults are \"grown up\"). Child (< 3 years) = Pull auricle down and back."
+    },
+    {
+      "term": "Rectal (PR) Administration",
+      "definition": "Position patient in left lateral or Sims' position. Insert suppository just past the internal sphincter.",
+      "category": "Routes Admin",
+      "source": "author-original",
+      "tip": "Sims' position (left side, right knee up) is best. The suppository must go past the internal sphincter, or it will just be pushed back out."
+    },
+    {
+      "term": "Metered-Dose Inhaler (MDI)",
+      "definition": "Shake the inhaler 5-6 times. Press the inhaler while taking a slow, deep breath. Hold breath for 10 seconds.",
+      "category": "Routes Admin",
+      "source": "author-original",
+      "tip": "Shake, Spacer, Slow breath. The spacer is not optional for many; it ensures the med gets to the lungs, not the back of the throat."
+    },
+    {
+      "term": "Spacer (Inhaler)",
+      "definition": "A device used with an MDI to increase the amount of medication delivered to the lungs.",
+      "category": "Routes Admin",
+      "source": "author-original",
+      "tip": "A spacer \"holds\" the medication cloud, making it easier to inhale. It's essential for kids and anyone with poor coordination."
+    },
+    {
+      "term": "Dry-Powder Inhaler (DPI)",
+      "definition": "Do not shake. Inhale deeply and forcefully.",
+      "category": "Routes Admin",
+      "source": "author-original",
+      "tip": "Don't shake, Fast breath. The patient's own breath activates the powder. (MDI is slow, DPI is fast)."
+    },
+    {
+      "term": "Inhaled Corticosteroids",
+      "definition": "Instruct the patient to rinse their mouth with water after use.",
+      "category": "Routes Admin",
+      "source": "author-original",
+      "tip": "Rinse to prevent thrush! The steroid can cause a fungal infection (oral candidiasis) if left in the mouth."
+    },
+    {
+      "term": "Preparing from a Vial",
+      "definition": "A container with a self-sealing stopper. To withdraw liquid, first inject an equal amount of air into the vial.",
+      "category": "Injections",
+      "source": "author-original",
+      "tip": "Air in, med out. You're replacing the volume you're taking to prevent a vacuum from forming."
+    },
+    {
+      "term": "Reconstitution",
+      "definition": "The process of adding a sterile diluent (like sterile water or normal saline) to a powder to create a liquid medication.",
+      "category": "Injections",
+      "source": "author-original",
+      "tip": "Think \"re-constitute\" = \"re-build.\" You are rebuilding the liquid medication from the powder."
+    },
+    {
+      "term": "Removing Air Bubbles",
+      "definition": "Tap the syringe barrel so bubbles rise to the top. Pull back slightly on the plunger, then push forward to eject the air.",
+      "category": "Injections",
+      "source": "author-original",
+      "tip": "Tapping the barrel is key. Small bubbles aren't dangerous in an IM/Sub-Q shot, but large ones waste medication and affect dose accuracy."
+    },
+    {
+      "term": "Ampule",
+      "definition": "A glass, single-use container.",
+      "category": "Injections",
+      "source": "author-original",
+      "tip": "Safety steps: 1. Tap the top. 2. Break it away from you. 3. Use a filter needle to draw up (to prevent glass shards). 4. Change the needle before injecting."
+    },
+    {
+      "term": "Filter Needle",
+      "definition": "A needle with a built-in filter used to draw medication from an ampule.",
+      "category": "Injections",
+      "source": "author-original",
+      "tip": "Ampule = Filter Needle. You must use a filter needle to draw up, then discard it and put on a new, sterile needle for the injection."
+    },
+    {
+      "term": "Criteria for Needle/Syringe Selection",
+      "definition": "Depends on the route, viscosity of the solution, quantity (volume), patient's body size, and type of medication.",
+      "category": "Injections",
+      "source": "author-original",
+      "tip": "Example: Thick, oily med (viscosity) needs a large gauge (like 18g). A large volume (3mL) needs an IM route, not Sub-Q."
+    },
+    {
+      "term": "Parts of a Syringe",
+      "definition": "Plunger (used to push medication), Barrel (holds the medication and has markings), and Tip (where the needle connects).",
+      "category": "Injections",
+      "source": "author-original",
+      "tip": "The inside of the barrel, the plunger shaft, and the tip must all remain sterile."
+    },
+    {
+      "term": "Parts of a Needle",
+      "definition": "Hub (fits onto the syringe), Shaft (the long part), Bevel (the slanted tip), and Lumen (the hollow inside).",
+      "category": "Injections",
+      "source": "author-original",
+      "tip": "The bevel should always be up for ID injections and IV starts."
+    },
+    {
+      "term": "Needle Gauge",
+      "definition": "The diameter of the needle. It is an inverse relationship: the smaller the gauge number, the larger the needle diameter.",
+      "category": "Injections",
+      "source": "author-original",
+      "tip": "Gauge is Girth. An 18-gauge is a large needle (for trauma/blood). A 25-gauge is a small needle (for Sub-Q)."
+    },
+    {
+      "term": "Parenteral Routes",
+      "definition": "Includes all routes other than the GI tract (e.g., Sub-Q, IM, ID, IV).",
+      "category": "Injections",
+      "source": "author-original",
+      "tip": "\"Para-\" = beside, \"enteral\" = intestine. It's a route beside the intestine."
+    },
+    {
+      "term": "Intradermal (ID)",
+      "definition": "Injection into the dermis. Used for TB/allergy tests. Volume: 0.01-0.1 mL. Angle: 5° to 15°, bevel up. Has the longest absorption time.",
+      "category": "Injections",
+      "source": "author-original",
+      "tip": "ID = Bleb. It's the shallowest injection. A small \"bleb\" (blister) should form. Do not massage the site."
+    },
+    {
+      "term": "Bleb",
+      "definition": "A small blister or wheal that should form under the skin during an Intradermal (ID) injection.",
+      "category": "Injections",
+      "source": "author-original",
+      "tip": "If a bleb does not form, you likely went too deep (into the Sub-Q tissue), and the test may be inaccurate."
+    },
+    {
+      "term": "Subcutaneous (Sub-Q)",
+      "definition": "Injection into the adipose (fat) tissue. Used for insulin/heparin. Volume: No more than 1.5 mL. Angle: 45° to 90°.",
+      "category": "Injections",
+      "source": "author-original",
+      "tip": "Sub-Q = Fat. Think of \"pinching an inch.\" If you can pinch 2 inches, go in at 90°. If you can only pinch 1 inch, go at 45°. Common sites: abdomen, back of arm, thighs."
+    },
+    {
+      "term": "Insulin Syringe",
+      "definition": "A dedicated syringe (e.g., U-100) that is measured in units, not mL.",
+      "category": "Injections",
+      "source": "author-original",
+      "tip": "Never use any other syringe (like a TB syringe) to measure insulin. This is a major cause of dosing errors."
+    },
+    {
+      "term": "Mixing Insulins",
+      "definition": "When mixing Regular (short-acting) and NPH (intermediate-acting) insulin.",
+      "category": "Injections",
+      "source": "author-original",
+      "tip": "Mnemonic: \"Clear day (Clear) before cloudy night (Cloudy).\" Draw up the clear (Regular) insulin first, then the cloudy (NPH) second. (You don't want to get cloudy NPH into the clear Regular vial)."
+    },
+    {
+      "term": "Long-Acting Insulin",
+      "definition": "Insulins glargine (Lantus) and detemir (Levemir).",
+      "category": "Injections",
+      "source": "author-original",
+      "tip": "They are \"long-acting\" and lonely. They cannot be mixed with any other insulin in the same syringe."
+    },
+    {
+      "term": "Intramuscular (IM)",
+      "definition": "Injection into the muscle. Faster absorption than Sub-Q. Used for irritating meds/larger volumes. Angle: 90°.",
+      "category": "Injections",
+      "source": "author-original",
+      "tip": "IM = Muscle. Goes straight in at 90°. This is for vaccines, hormones, and irritating meds."
+    },
+    {
+      "term": "Ventrogluteal Site",
+      "definition": "The preferred and safest IM site for adults (up to 3 mL). Located on the hip (gluteus medius).",
+      "category": "Injections",
+      "source": "author-original",
+      "tip": "Landmark: Palm on greater trochanter, index finger on anterior superior iliac crest (ASIS), middle finger spread back. Inject in the \"V\" formed by your fingers."
+    },
+    {
+      "term": "Vastus Lateralis Site",
+      "definition": "The preferred IM site for infants 1 year and younger.",
+      "category": "Injections",
+      "source": "author-original",
+      "tip": "This is the large outer thigh muscle. \"Vastus\" = \"Vast\" (large). It's the most developed muscle on a baby."
+    },
+    {
+      "term": "Deltoid Site",
+      "definition": "IM site in the upper arm. Used for smaller volumes (1-2 mL max).",
+      "category": "Injections",
+      "source": "author-original",
+      "tip": "Easy to access, but small. Think vaccines (like flu shot). Not for large or irritating meds."
+    },
+    {
+      "term": "Dorsogluteal Site",
+      "definition": "The \"buttocks\" site. NO LONGER RECOMMENDED.",
+      "category": "Injections",
+      "source": "author-original",
+      "tip": "Don't use it! This is the site you see in old movies. It has a high risk of hitting the sciatic nerve. Use Ventrogluteal instead."
+    },
+    {
+      "term": "IM Volume Guidelines",
+      "definition": "Max volumes: Adults (2-3 mL), Children/Older/Thin (up to 2 mL), Small Children/Older Infants (up to 1 mL), Smaller Infants (up to 0.5 mL).",
+      "category": "Injections",
+      "source": "author-original",
+      "tip": "Just remember 3 mL is the general max for a large adult muscle (ventrogluteal), and it gets smaller from there."
+    },
+    {
+      "term": "Z-Track Method",
+      "definition": "An IM technique for irritating or staining medications (e.g., iron). Pull the skin laterally, inject, wait 10 sec, withdraw needle, then release skin.",
+      "category": "Injections",
+      "source": "author-original",
+      "tip": "Think of the letter \"Z\". You pull the skin, inject, and when you let go, the \"track\" seals itself in a \"Z\" pattern, trapping the med in the muscle."
+    },
+    {
+      "term": "Needlestick Safety and Prevention Act",
+      "definition": "A law that addresses the problem of needlestick injuries (600k-1M annually) by mandating safety devices.",
+      "category": "Injections",
+      "source": "author-original",
+      "tip": "This is why all your needles have safety guards, and sharps containers are required."
+    },
+    {
+      "term": "Needlestick Prevention",
+      "definition": "Safety measures including NEVER recapping a used needle, engaging safety guards, and using sharps containers.",
+      "category": "Injections",
+      "source": "author-original",
+      "tip": "Never, ever, ever recap a dirty needle. \"Scoop\" method is only for a clean, unused needle (e.g., when preparing)."
+    },
+    {
+      "term": "Patient Comfort (Injections)",
+      "definition": "Techniques like using the smallest suitable needle, diverting attention, inserting quickly, and injecting slowly.",
+      "category": "Injections",
+      "source": "author-original",
+      "tip": "\"Insert quickly, inject slowly\" is the key motion. A quick \"dart-like\" motion for IM is less painful than a slow push."
+    },
+    {
+      "term": "Documentation (Injections)",
+      "definition": "Must document the medication, dosage, route, time, administrator, and the site used.",
+      "category": "Injections",
+      "source": "author-original",
+      "tip": "Documenting the site is critical for rotation (like with insulin) and for assessing adverse reactions."
+    },
+    {
+      "term": "Purpose of IV Therapy",
+      "definition": "To administer medications, blood products, supplemental fluids, fluid replacement, electrolytes, and nutrients (parenteral nutrition).",
+      "category": "IV Therapy",
+      "source": "author-original",
+      "tip": "Think of the IV as a \"direct highway\" into the body for anything that needs to work fast, is in a large volume, or would be destroyed by the gut."
+    },
+    {
+      "term": "IV Advantages",
+      "definition": "Rapid absorption and onset, constant therapeutic blood levels, and less irritation to tissue.",
+      "category": "IV Therapy",
+      "source": "author-original",
+      "tip": "It's the fastest route. Straight into the \"venous\" highway."
+    },
+    {
+      "term": "IV Disadvantages",
+      "definition": "Risk of circulatory fluid overload, rapid onset of adverse reactions, and high risk of infection.",
+      "category": "IV Therapy",
+      "source": "author-original",
+      "tip": "It's the fastest route, which means there's no recall. Once it's in, it's in. Errors are immediate and dangerous."
+    },
+    {
+      "term": "Continuous Infusion",
+      "definition": "The infusion runs without interruption (e.g., LR at 75 mL/hr).",
+      "category": "IV Therapy",
+      "source": "author-original",
+      "tip": "This is the \"drip\" that runs all day, often called \"maintenance fluids.\""
+    },
+    {
+      "term": "IV Bolus",
+      "definition": "A large volume of fluid given in a short time (e.g., 1000 mL over 1 hr) to rapidly replace fluid loss.",
+      "category": "IV Therapy",
+      "source": "author-original",
+      "tip": "Think \"Bolus\" = \"Big Gulp.\" Giving 500mL or 1L quickly to \"fill the tank\" (e.g., for dehydration or shock)."
+    },
+    {
+      "term": "IV Push (IVP)",
+      "definition": "A single dose of medication injected over a short time directly into the IV line.",
+      "category": "IV Therapy",
+      "source": "author-original",
+      "tip": "You are \"pushing\" the med from a syringe. Crucial to check the correct push rate. Pushing too fast (e.g., Lasix) can be fatal."
+    },
+    {
+      "term": "IV Piggyback (IVPB)",
+      "definition": "An intermittent infusion of a smaller volume (e.g., antibiotics in 100 mL).",
+      "category": "IV Therapy",
+      "source": "author-original",
+      "tip": "The smaller bag \"piggybacks\" on the main line. Hang the IVPB higher than the primary fluid bag so gravity makes it infuse first."
+    },
+    {
+      "term": "IV Flow Rate Calculation (mL/hr)",
+      "definition": "The formula for an infusion pump: Total Volume (mL) ÷ Total Time (hr) = Rate (mL/hr).",
+      "category": "IV Therapy",
+      "source": "author-original",
+      "tip": "Always convert minutes to hours! 30 minutes = 0.5 hours. 15 minutes = 0.25 hours. (e.g., 100 mL / 0.5 hr = 200 mL/hr)."
+    },
+    {
+      "term": "Peripheral IV (PIV)",
+      "definition": "A short (0.75-2.0 inch) catheter placed in a peripheral vein (e.g., hand or arm).",
+      "category": "IV Therapy",
+      "source": "author-original",
+      "tip": "This is the standard, \"regular\" IV you'll place most often."
+    },
+    {
+      "term": "IV Catheter Gauge Selection",
+      "definition": "16-Gauge (Trauma/Rapid Volume), 18-Gauge (Surgery/Blood Transfusions), 20- to 24-Gauge (Short-term/Children/Older Adults).",
+      "category": "IV Therapy",
+      "source": "author-original",
+      "tip": "\"The smaller the number, the bigger the straw.\" 18g (green) is large. 20g (pink) is standard. 22g (blue) is small."
+    },
+    {
+      "term": "Central Venous Access Devices (CVADs)",
+      "definition": "A catheter where the tip terminates in a large central vein (e.g., superior vena cava).",
+      "category": "IV Therapy",
+      "source": "author-original",
+      "tip": "\"Central\" means the tip is in a central vein near the heart."
+    },
+    {
+      "term": "Indications for CVAD",
+      "definition": "Used for long-term therapy, vesicants (like chemotherapy), parenteral nutrition (TPN), or central venous pressure monitoring.",
+      "category": "IV Therapy",
+      "source": "author-original",
+      "tip": "Use a CVAD when the peripheral veins can't handle it (long-term use) or the drug is too harsh (vesicant)."
+    },
+    {
+      "term": "Non-tunneled CVAD",
+      "definition": "A CVAD used for short-term therapy, inserted directly into a large vein (like the internal jugular or subclavian).",
+      "category": "IV Therapy",
+      "source": "author-original",
+      "tip": "These are often placed at the bedside in an emergency or ICU. They have a higher infection risk than tunneled lines."
+    },
+    {
+      "term": "Peripherally Inserted Central Catheter (PICC)",
+      "definition": "A long catheter inserted into a peripheral vein in the arm (e.g., basilic) and threaded all the way to the central vein.",
+      "category": "IV Therapy",
+      "source": "author-original",
+      "tip": "It's \"Peripherally Inserted\" (in the arm) but it's a \"Central Catheter\" (tip is in the vena cava)."
+    },
+    {
+      "term": "Tunneled CVAD",
+      "definition": "A CVAD used for long-term therapy; a portion of the catheter is \"tunneled\" under the skin to reduce infection risk.",
+      "category": "IV Therapy",
+      "source": "author-original",
+      "tip": "The \"tunnel\" under the skin acts as a barrier against bacteria."
+    },
+    {
+      "term": "Implanted Port (Port-a-Cath)",
+      "definition": "A surgically implanted device under the skin.",
+      "category": "IV Therapy",
+      "source": "author-original",
+      "tip": "This is the one you can't see, only feel. It requires a special non-coring (Huber) needle to access."
+    },
+    {
+      "term": "Non-coring (Huber) needle",
+      "definition": "The special needle used to access an implanted port. It has a deflected tip that slices the port's septum without \"coring\" out a piece, allowing it to reseal.",
+      "category": "IV Therapy",
+      "source": "author-original",
+      "tip": "Port = Huber Needle. Using a regular needle will destroy the port."
+    },
+    {
+      "term": "CVAD Lumens",
+      "definition": "CVADs can be single or multi-lumen. Solutions in multi-lumen ports do not mix.",
+      "category": "IV Therapy",
+      "source": "author-original",
+      "tip": "A triple-lumen catheter is like a 3-lane highway. You can run incompatible drugs (like TPN and blood) at the same time because they exit at different points."
+    },
+    {
+      "term": "IV Start Kit (Equipment)",
+      "definition": "Includes a tourniquet, antiseptic swabs, transparent dressing, tape, gauze, IV catheter, saline flush, tubing, and gloves.",
+      "category": "IV Therapy",
+      "source": "author-original",
+      "tip": "Gather all your supplies before you stick the patient."
+    },
+    {
+      "term": "IV Vein Selection",
+      "definition": "Start with distal veins first on the non-dominant hand. Choose a vein that is soft, bouncy, and resilient.",
+      "category": "IV Therapy",
+      "source": "author-original",
+      "tip": "\"Start low, go high.\" Save the \"good\" veins in the AC (antecubital) for blood draws. Never use an arm with a fistula, PICC, or history of mastectomy/lymph node removal."
+    },
+    {
+      "term": "IV Vein Selection (Special Populations)",
+      "definition": "Older Adults: Use a BP cuff (not tourniquet), avoid slapping, use 22-24g. Obese Clients: Use anatomical landmarks.",
+      "category": "IV Therapy",
+      "source": "author-original",
+      "tip": "For older adults, be gentle! Their veins are fragile and \"roll.\" Using a BP cuff inflated to just below diastolic pressure is a great trick."
+    },
+    {
+      "term": "IV Insertion Procedure Steps",
+      "definition": "Apply tourniquet → Select vein → Release tourniquet → Cleanse site (let air dry) → Reapply tourniquet → Anchor vein → Insert at 10-30° (bevel up) → Look for \"flashback\" → Lower angle & advance catheter → Release tourniquet → Apply pressure above site → Remove needle → Connect tubing → Secure.",
+      "category": "IV Therapy",
+      "source": "author-original",
+      "tip": "The key moment: Once you see flashback, STOP pushing the needle. LOWER your angle (almost flat). ADVANCE the plastic catheter off the needle."
+    },
+    {
+      "term": "IV Insertion Flashback",
+      "definition": "The \"flashback\" of blood into the catheter chamber seen when the needle enters the vein.",
+      "category": "IV Therapy",
+      "source": "author-original",
+      "tip": "This is your \"green light\" that you're in the vein."
+    },
+    {
+      "term": "Documentation (IV Initiation)",
+      "definition": "Record the date/time, insertion site, catheter size (gauge), type of dressing, fluid/rate (if any), number of attempts, and the client's response.",
+      "category": "IV Therapy",
+      "source": "author-original",
+      "tip": "\"Two attempts\" is the standard policy. After two misses, you should get another nurse to try."
+    },
+    {
+      "term": "Discontinuing an IV",
+      "definition": "Clamp tubing → Remove dressing (stabilize catheter) → Place gauze over site (no pressure yet) → Withdraw catheter (pull straight back, parallel) → Apply pressure (2-3 min) → Examine catheter tip to ensure it is intact.",
+      "category": "IV Therapy",
+      "source": "author-original",
+      "tip": "The most important safety step: Check the catheter tip to make sure it's intact and no piece broke off (catheter embolus)."
+    },
+    {
+      "term": "Infiltration",
+      "definition": "Leak of a non-vesicant (non-damaging) fluid into the surrounding tissue. Findings: Cool skin, pallor (pale), local swelling, damp dressing, slowed infusion.",
+      "category": "IV Complications",
+      "source": "author-original",
+      "tip": "\"Infiltration\" = \"Escaped.\" The IV is outside the vein. Think \"Infiltration\" = \"Cool\" (like a cool, damp cave). Treatment: Stop, remove, elevate, apply warm or cool compress."
+    },
+    {
+      "term": "Extravasation",
+      "definition": "Leak of a vesicant (tissue-damaging) solution (e.g., chemotherapy, vancomycin) into the tissue. Findings: Pain, burning, redness, blistering, and potential tissue necrosis.",
+      "category": "IV Complications",
+      "source": "author-original",
+      "tip": "This is infiltration with a dangerous drug. It's an emergency. Think \"Extra\" = \"Extreme\" damage. Stop the infusion immediately and may need to aspirate/give an antidote before removing the IV."
+    },
+    {
+      "term": "Phlebitis / Thrombophlebitis",
+      "definition": "Inflammation of the vein, often with a clot. Findings: Warmth, erythema (redness), pain/burning, edema, and often a palpable red line (cord) up the arm.",
+      "category": "IV Complications",
+      "source": "author-original",
+      "tip": "\"Phlebitis\" = \"Inflammation.\" Think \"Phlebitis\" = \"Fire\" (hot, red, painful). Treatment: Stop, remove, elevate, apply warm compress."
+    },
+    {
+      "term": "Cellulitis (IV complication)",
+      "definition": "Infection of the skin/tissue at the IV site. Findings: Pain, warmth, edema, induration, red streaking, fever, chills.",
+      "category": "IV Complications",
+      "source": "author-original",
+      "tip": "This is phlebitis + systemic infection. The key difference is the systemic signs (fever/chills) and streaking."
+    },
+    {
+      "term": "CLABSI",
+      "definition": "Central Line-Associated Bloodstream Infection.",
+      "category": "IV Complications",
+      "source": "author-original",
+      "tip": "A major, preventable hospital-acquired infection. Prevention is key (see CLABSI Bundle, \"Scrub the Hub\")."
+    },
+    {
+      "term": "CLABSI Bundle",
+      "definition": "A set of prevention steps: strict hand hygiene, chlorhexidine skin prep, full-barrier precautions during insertion, avoiding the femoral vein, and removing unnecessary lines.",
+      "category": "IV Complications",
+      "source": "author-original",
+      "tip": "This \"bundle\" of steps, when used together, dramatically reduces CLABSI rates."
+    },
+    {
+      "term": "IV Site Maintenance (Tubing Changes)",
+      "definition": "Change continuous tubing q96h (every 4 days) and intermittent tubing (IVPB) q24h (every day). Change IV sites per policy (usually q72-96h).",
+      "category": "IV Complications",
+      "source": "author-original",
+      "tip": "Intermittent tubing is a higher infection risk because it's being connected/disconnected, so it's changed daily."
+    },
+    {
+      "term": "\"Scrub the Hub\"",
+      "definition": "The practice of wiping all IV ports (hubs) with an alcohol or antiseptic swab before every access.",
+      "category": "IV Complications",
+      "source": "author-original",
+      "tip": "This is the single most important action a nurse can take to prevent CLABSI."
+    },
+    {
+      "term": "Fluid Overload (Hypervolemia)",
+      "definition": "Systemic complication from infusing too much fluid too rapidly. Findings: Distended neck veins (JVD), increased blood pressure, tachycardia (bounding), shortness of breath, and crackles in the lungs.",
+      "category": "IV Complications",
+      "source": "author-original",
+      "tip": "The patient is \"drowning\" in fluid. Think of a \"water-logged\" person. First action: Slow the IV and raise the head of the bed."
+    },
+    {
+      "term": "Catheter Embolus",
+      "definition": "A systemic complication where a piece of the IV catheter breaks off and travels in the bloodstream. Findings: Missing catheter tip on removal, severe pain at the site.",
+      "category": "IV Complications",
+      "source": "author-original",
+      "tip": "A medical emergency. Apply a tourniquet high on the arm to trap the piece and call for help. This is why you always check the tip after removal."
+    },
+    {
+      "term": "Medication Category/Classification",
+      "definition": "A medication's group, which can be based on its pharmacological action, therapeutic use, body system target, or chemical makeup.",
+      "category": "SCI Knowledge",
+      "source": "author-original",
+      "tip": "Think of this as the \"family\" the drug belongs to. Example: Lisinopril is in the antihypertensive family (therapeutic use) and the ACE inhibitor family (pharmacological action)."
+    },
+    {
+      "term": "Mechanism of Action",
+      "definition": "How the medication produces its therapeutic (expected) effect in the body.",
+      "category": "SCI Knowledge",
+      "source": "author-original",
+      "tip": "This is the \"how it works\" card. Example: Glipizide stimulates the pancreas to release insulin."
+    },
+    {
+      "term": "Therapeutic Effect",
+      "definition": "The expected or predicted physiological response for which a medication is administered.",
+      "category": "SCI Knowledge",
+      "source": "author-original",
+      "tip": "This is the \"what it's supposed to do.\" One drug can have multiple therapeutic effects (e.g., diphenhydramine for allergies or for sleep)."
+    },
+    {
+      "term": "Side Effect",
+      "definition": "A predictable and often unavoidable secondary effect produced by a medication at a usual therapeutic dose.",
+      "category": "SCI Knowledge",
+      "source": "author-original",
+      "tip": "This is the \"nuisance\" effect that's expected. Example: Drowsiness from an antihistamine."
+    },
+    {
+      "term": "Adverse Effect",
+      "definition": "An undesirable, inadvertent, and potentially dangerous response to a medication.",
+      "category": "SCI Knowledge",
+      "source": "author-original",
+      "tip": "This is worse than a side effect. It's the \"uh-oh\" effect. Example: An antibiotic (gentamicin) causing hearing loss."
+    },
+    {
+      "term": "Toxic Effect",
+      "definition": "A cumulative effect of a medication that can develop due to prolonged intake or impaired metabolism/excretion.",
+      "category": "SCI Knowledge",
+      "source": "author-original",
+      "tip": "This is the \"poison\" level. It's what happens when the drug accumulates (e.g., from kidney failure)."
+    },
+    {
+      "term": "Medication Interactions",
+      "definition": "When one medication modifies the action of another, resulting in beneficial or harmful effects.",
+      "category": "SCI Knowledge",
+      "source": "author-original",
+      "tip": "This is the \"teamwork\" (or \"sabotage\") card. Drugs can interact with other drugs or even food (like grapefruit juice)."
+    },
+    {
+      "term": "Precautions/Contraindications",
+      "definition": "Conditions (diseases, age, pregnancy) that make it risky or completely unsafe for clients to take a specific medication.",
+      "category": "SCI Knowledge",
+      "source": "author-original",
+      "tip": "Precaution = \"Be careful.\" Contraindication = \"Stop! Do not give.\" (e.g., Tetracycline is contraindicated in children <8 due to teeth staining)."
+    },
+    {
+      "term": "Partial Agonist",
+      "definition": "A medication that acts as both an agonist and an antagonist; it binds to a receptor and causes a limited response.",
+      "category": "SCI Knowledge",
+      "source": "author-original",
+      "tip": "Think of it as a \"dimmer switch\" instead of an \"on/off\" switch. It partially activates a receptor."
+    },
+    {
+      "term": "Minimum Effective Concentration (MEC)",
+      "definition": "The plasma medication level below which therapeutic effects will not occur.",
+      "category": "SCI Knowledge",
+      "source": "author-original",
+      "tip": "This is the \"bare minimum.\" The drug level must be above the MEC to work."
+    },
+    {
+      "term": "Toxic Concentration",
+      "definition": "The plasma medication level at which toxic effects begin to appear.",
+      "category": "SCI Knowledge",
+      "source": "author-original",
+      "tip": "This is the \"toxic ceiling.\" The drug level must stay below this to be safe. The \"Therapeutic Range\" is the sweet spot between the MEC and Toxic Concentration."
+    },
+    {
+      "term": "Therapeutic Index (TI)",
+      "definition": "A safety gauge of a medication; medications with a high TI have a wide safety margin, while those with a low TI require close monitoring.",
+      "category": "SCI Knowledge",
+      "source": "author-original",
+      "tip": "High TI = Safe (like ibuprofen). Low TI = Dangerous (like warfarin or digoxin), requiring frequent blood-level checks."
+    },
+    {
+      "term": "Peak Level",
+      "definition": "The highest plasma level of a medication, which occurs when absorption equals elimination.",
+      "category": "SCI Knowledge",
+      "source": "author-original",
+      "tip": "This is the \"mountain peak.\" Blood is drawn at a specific time after the drug is given (e.g., 10 min for IV, 1-3 hr for PO) to check for toxicity."
+    },
+    {
+      "term": "Trough Level",
+      "definition": "The lowest plasma level of a medication, obtained in a blood sample immediately before the next scheduled dose.",
+      "category": "SCI Knowledge",
+      "source": "author-original",
+      "tip": "This is the \"valley low.\" It's drawn before the next dose to ensure the drug is still at a therapeutic level (above the MEC)."
+    },
+    {
+      "term": "Plateau (Medication)",
+      "definition": "A medication concentration in plasma that is maintained during a series of fixed doses.",
+      "category": "SCI Knowledge",
+      "source": "author-original",
+      "tip": "This is the \"steady state\" or \"cruise control\" you reach after about four to five half-lives."
+    },
+    {
+      "term": "Metric System (Med Admin)",
+      "definition": "The most logically organized and most common system of medication measurement, using units like meter, liter, and gram.",
+      "category": "Systems Legal",
+      "source": "author-original",
+      "tip": "This is the standard in healthcare. Remember the conversions: 1 g = 1000 mg; 1 L = 1000 mL."
+    },
+    {
+      "term": "Household System (Med Admin)",
+      "definition": "A system of measurement familiar to individuals (e.g., teaspoons, tablespoons, cups) that is less accurate than the metric system.",
+      "category": "Systems Legal",
+      "source": "author-original",
+      "tip": "Used for patient teaching at home, but avoided in the clinical setting due to its inaccuracy."
+    },
+    {
+      "term": "Over-the-counter (OTC) Medications",
+      "definition": "Medications that can be obtained without a prescription.",
+      "category": "Systems Legal",
+      "source": "author-original",
+      "tip": "Just because it's OTC doesn't mean it's \"safe.\" OTC meds (like Tylenol) can have serious side effects and interactions."
+    },
+    {
+      "term": "Prescription Medications",
+      "definition": "Medications that require supervision from a provider and can be habit-forming, have harmful effects, or require monitoring.",
+      "category": "Systems Legal",
+      "source": "author-original",
+      "tip": "These are \"prescribed\" and dispensed by a pharmacist."
+    },
+    {
+      "term": "Uncontrolled Substances",
+      "definition": "Prescription medications that require monitoring by a provider but do not generally pose a risk of misuse or addiction (e.g., antibiotics).",
+      "category": "Systems Legal",
+      "source": "author-original",
+      "tip": "This is a \"regular\" prescription medication."
+    },
+    {
+      "term": "Controlled Substances",
+      "definition": "Medications that have a potential for misuse and dependence and are categorized by \"schedule\" (Schedule I-V).",
+      "category": "Systems Legal",
+      "source": "author-original",
+      "tip": "These require strict tracking, secure storage (double lock), and witnessed \"wasting.\" Schedule I (heroin) has no medical use, while Schedules II-V have decreasing risks of dependence (e.g., Morphine is Schedule II)."
+    },
+    {
+      "term": "Institute for Safe Medication Practices (ISMP)",
+      "definition": "A nonprofit organization that educates healthcare providers and consumers about safe medication practices.",
+      "category": "Systems Legal",
+      "source": "author-original",
+      "tip": "They are famous for publishing the \"Do Not Use\" abbreviation list and \"Look-Alike, Sound-Alike\" drug list."
+    },
+    {
+      "term": "Assessment/Data Collection (Nursing Process)",
+      "definition": "Gathering necessary information before initiating medication therapy, including health history, allergies, current condition, and pre-administration data (vitals, labs).",
+      "category": "Nursing Process",
+      "source": "author-original",
+      "tip": "This is the \"look before you leap\" step. Example: You must check the apical heart rate before giving digoxin."
+    },
+    {
+      "term": "Planning (Nursing Process)",
+      "definition": "Organizing care activities to ensure safe administration, setting goals, and prioritizing which medications to give first (e.g., critical meds).",
+      "category": "Nursing Process",
+      "source": "author-original",
+      "tip": "This is the \"what's my game plan?\" step. You plan to give pain meds before a painful dressing change or antibiotics on time."
+    },
+    {
+      "term": "Evaluation (Nursing Process)",
+      "definition": "Following up with the client to verify therapeutic effects (Did the pain med work?) and detect adverse effects.",
+      "category": "Nursing Process",
+      "source": "author-original",
+      "tip": "This is the \"did it work and is the patient safe?\" step. It involves checking vital signs, rating scales, and patient statements."
+    },
+    {
+      "term": "Right Client Education",
+      "definition": "A patient right. Inform clients about the medication: its purpose, what to expect, how to take it, and what to report.",
+      "category": "Nursing Process",
+      "source": "author-original",
+      "tip": "This is a key \"Right\" of med admin. Teaching should be individualized to what the patient needs to know."
+    },
+    {
+      "term": "Right Assessment",
+      "definition": "A patient right. Collecting essential data before and after administering any medication.",
+      "category": "Nursing Process",
+      "source": "author-original",
+      "tip": "This is a \"Right\" that protects the patient. Example: Assessing respiratory rate before giving morphine."
+    },
+    {
+      "term": "Right Evaluation",
+      "definition": "A patient right. Following up with clients to verify therapeutic effects as well as adverse effects.",
+      "category": "Nursing Process",
+      "source": "author-original",
+      "tip": "This \"Right\" ensures you follow through. Example: Evaluating the patient's pain level 30 minutes after giving an analgesic."
+    },
+    {
+      "term": "Right to be advised about experimental medication",
+      "definition": "A patient's right to be properly advised about the experimental nature of a medication.",
+      "category": "Nursing Process",
+      "source": "author-original",
+      "tip": "This is a core component of informed consent for research."
+    },
+    {
+      "term": "Right to receive labeled medications safely",
+      "definition": "A patient's right to have all medications labeled, and for them to be administered following safety protocols.",
+      "category": "Nursing Process",
+      "source": "author-original",
+      "tip": "This is why you never leave unlabeled meds at a bedside."
+    },
+    {
+      "term": "Right to receive appropriate supportive therapy",
+      "definition": "A patient's right to receive therapies that support them during medication administration.",
+      "category": "Nursing Process",
+      "source": "author-original",
+      "tip": "Example: Receiving an anti-nausea medication (supportive therapy) along with chemotherapy."
+    },
+    {
+      "term": "Right to be informed if meds are part of a research study",
+      "definition": "A patient's right to know if a medication they are receiving is part of a research study.",
+      "category": "Nursing Process",
+      "source": "author-original",
+      "tip": "This is another key part of informed consent and patient autonomy."
+    },
+    {
+      "term": "Common Medication Errors (Types)",
+      "definition": "The most common types of errors include giving the wrong medication, incorrect dose, wrong client, wrong route, or wrong time.",
+      "category": "Nursing Process",
+      "source": "author-original",
+      "tip": "This is different from the causes (like being rushed). This is the what that went wrong."
+    },
+    {
+      "term": "Patient Teaching (Med Admin)",
+      "definition": "Instructing the patient to take medication as prescribed, not to alter dosages, and not to share medications.",
+      "category": "Nursing Process",
+      "source": "author-original",
+      "tip": "This is a key nursing responsibility, especially for discharge."
+    },
+    {
+      "term": "Aspiration Precautions",
+      "definition": "Safety measures for oral administration, such as having the client sit upright at a 90° angle to facilitate swallowing and reduce choking risk.",
+      "category": "Routes Admin",
+      "source": "author-original",
+      "tip": "Always check the gag reflex and level of consciousness before giving PO meds."
+    },
+    {
+      "term": "Enteral Feeding (Med Admin Guidelines)",
+      "definition": "Guidelines for G-tubes: Use liquids when possible , flush with 15-30mL of water before and after each med, and do not mix meds with feedings.",
+      "category": "Routes Admin",
+      "source": "author-original",
+      "tip": "Remember: Flush, Med, Flush. If med is given on an empty stomach, stop the feeding for at least 30 minutes before and after."
+    },
+    {
+      "term": "Topical Administration (General)",
+      "definition": "Applying medications to skin or mucous membranes; requires using gloves and sterile technique for open wounds.",
+      "category": "Routes Admin",
+      "source": "author-original",
+      "tip": "Always wear gloves! Clean the skin first to remove old medication."
+    },
+    {
+      "term": "Nasal Instillation",
+      "definition": "Administering drops or sprays into the nares.",
+      "category": "Routes Admin",
+      "source": "author-original",
+      "tip": "Patient should be supine. For sprays, point the nozzle away from the center (septum). Instruct the patient not to blow their nose for 5 minutes."
+    },
+    {
+      "term": "Intraocular Instillation",
+      "definition": "Administering a medication disk (resembling a contact lens) into the patient's eye.",
+      "category": "Routes Admin",
+      "source": "author-original",
+      "tip": "This is different from eye drops. The disk remains in the eye and provides continuous medication."
+    },
+    {
+      "term": "Vaginal Instillation",
+      "definition": "Administering a suppository, cream, or foam into the vagina.",
+      "category": "Routes Admin",
+      "source": "author-original",
+      "tip": "Patient should be in a supine or dorsal recumbent position. Instruct them to remain supine for at least 5 minutes after."
+    },
+    {
+      "term": "Prefilled Cartridge/Syringe",
+      "definition": "A single-dose medication cartridge that is placed into a reusable holder (like a Carpuject) for administration.",
+      "category": "Injections",
+      "source": "author-original",
+      "tip": "This is a common system for IV push or IM narcotics. It reduces preparation errors."
+    },
+    {
+      "term": "Insulin Classification (Onset, Peak, Duration)",
+      "definition": "Insulins are classified by their rate of action: Rapid, Short, Intermediate, and Long-acting. The nurse must know the onset (when it starts), peak (when it's strongest), and duration (how long it lasts).",
+      "category": "Injections",
+      "source": "author-original",
+      "tip": "Peak time is the most dangerous time for hypoglycemia (low blood sugar)."
+    },
+    {
+      "term": "Minimizing Patient Discomfort (Injections)",
+      "definition": "Using techniques like a sharp, small-gauge needle, applying vapocoolant spray, diverting attention, inserting quickly, and injecting slowly.",
+      "category": "Injections",
+      "source": "author-original",
+      "tip": "Mnemonic: \"Insert fast, inject slow.\""
+    },
+    {
+      "term": "Medical Record Documentation (Injections)",
+      "definition": "Must include the name of the medication, dosage, route, time, administrator, and the specific site used for the injection.",
+      "category": "Injections",
+      "source": "author-original",
+      "tip": "Documenting the site (e.g., \"Left deltoid\") is crucial for site rotation and assessing for complications."
+    },
+    {
+      "term": "CLABSI Bundle (Specific Steps)",
+      "definition": "A set of 5 evidence-based practices to prevent CLABSI: 1. Appropriate hand hygiene , 2. Chlorhexidine skin preparation , 3. Full-barrier precautions during insertion , 4. Avoid using the femoral vein , 5. Remove unnecessary lines.",
+      "category": "IV Complications",
+      "source": "author-original",
+      "tip": "This is a key safety bundle. Every step is critical for preventing bloodstream infections."
+    },
+    {
+      "term": "Intermittent Infusion",
+      "definition": "An infusion of a small amount of solution (e.g., 25-250 mL) given \"intermittently\" or on a schedule (like an IV Piggyback).",
+      "category": "IV Therapy",
+      "source": "author-original",
+      "tip": "This is in contrast to a continuous (\"maintenance\") infusion."
+    },
+    {
+      "term": "Maintaining IV Patency",
+      "definition": "Keeping the IV line open and flowing. This involves not stopping continuous infusions, flushing intermittent catheters (e.g., every 8-12 hours), and instructing the patient not to lie on the tubing.",
+      "category": "IV Therapy",
+      "source": "author-original",
+      "tip": "\"Patency\" = \"Open.\" A clotted line is no longer patent."
+    },
+    {
+      "term": "Safe IV Medication Administration (Guidelines)",
+      "definition": "Key rules for IV meds: Use an infusion pump for high-alert meds (like Potassium), never give them IV bolus, and always check compatibility with IV fluids.",
+      "category": "IV Therapy",
+      "source": "author-original",
+      "tip": "Never IV push Potassium! This is a fatal error. Always check compatibility—you don't want to turn the IV fluid into \"milk.\""
+    },
+    {
+      "term": "Fluid Volume Deficit (FVD) / Hypovolemia",
+      "definition": "A lack of both water and electrolytes, causing a decrease in circulating blood volume. Can lead to hypovolemic shock.",
+      "category": "Fluid Imbalances",
+      "source": "author-original",
+      "tip": "Think \"Deficit\" = \"Down.\" Everything is low and depleted. Caused by vomiting, diarrhea, hemorrhage, etc.."
+    },
+    {
+      "term": "FVD/Hypovolemia (Expected Findings)",
+      "definition": "Tachycardia (fast heart rate), thready pulse, hypotension (low BP), orthostatic hypotension, tachypnea (fast breathing), dizziness, weakness, thirst, dry mucous membranes, and decreased skin turgor.",
+      "category": "Fluid Imbalances",
+      "source": "author-original",
+      "tip": "The body is \"dry.\" The heart beats fast (tachycardia) to compensate for the low volume/pressure (hypotension)."
+    },
+    {
+      "term": "FVD/Hypovolemia (Lab Tests)",
+      "definition": "Lab results show hemoconcentration: Increased Hct, Increased blood osmolarity (>295), Increased urine specific gravity (>1.030), and Increased blood sodium (>145).",
+      "category": "Fluid Imbalances",
+      "source": "author-original",
+      "tip": "Think of it like \"dried-out soup.\" There's less water (plasma), so the \"stuff\" (Hct, sodium) is more concentrated."
+    },
+    {
+      "term": "Dehydration",
+      "definition": "A lack of fluid in the body from insufficient intake or excessive loss; can be \"actual\" (lack of fluid) or \"relative\" (a shift of water from plasma to interstitial space).",
+      "category": "Fluid Imbalances",
+      "source": "author-original",
+      "tip": "This is often used interchangeably with FVD, but FVD (hypovolemia) specifically means a lack of both water and electrolytes."
+    },
+    {
+      "term": "Fluid Volume Excess (FVE) / Hypervolemia",
+      "definition": "An excess of water and electrolytes (still in the right proportion), leading to an increased circulating blood volume. Can lead to pulmonary edema and heart failure.",
+      "category": "Fluid Imbalances",
+      "source": "author-original",
+      "tip": "Think \"Excess\" = \"Elevated.\" The patient is \"water-logged.\" Caused by heart failure, kidney failure, or excessive sodium intake."
+    },
+    {
+      "term": "FVE/Hypervolemia (Expected Findings)",
+      "definition": "Tachycardia (fast heart rate), bounding pulse, hypertension (high BP), tachypnea, confusion, muscle weakness, dyspnea (shortness of breath), crackles in lungs, JVD (distended neck veins), and pitting edema.",
+      "category": "Fluid Imbalances",
+      "source": "author-original",
+      "tip": "The body is \"drowning.\" The key signs are JVD, crackles, and edema—all signs of too much fluid in the system."
+    },
+    {
+      "term": "FVE/Hypervolemia (Lab Tests)",
+      "definition": "Lab results show hemodilution: Decreased Hct, Decreased blood osmolarity (<280), and Decreased urine specific gravity (<1.010).",
+      "category": "Fluid Imbalances",
+      "source": "author-original",
+      "tip": "Think of it like \"watered-down soup.\" There's too much water (plasma), so the \"stuff\" (Hct) is more dilute."
+    }
+  ]
+}

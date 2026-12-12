@@ -1,0 +1,1882 @@
+{
+ "schema": "mnu-hub-objective-map/1",
+ "classSlug": "maternal-health",
+ "examSlug": "exam-3",
+ "course": "Maternal Health",
+ "exam": "Exam 3",
+ "status": "aligned-pending",
+ "method": "coverage-crosswalk",
+ "methodNote": "Uses maternal-exam-3-coverage.json. The published OB Exam 3 bank was not changed.",
+ "generated": "2026-11-23",
+ "objectives": [
+  {
+   "code": "PP01",
+   "text": "Describe the systemic physiological changes occurring in the woman after childbirth.",
+   "source": "Maternal Exam 3 pasted course objectives (pilot intake)",
+   "itemCount": 10
+  },
+  {
+   "code": "PP02",
+   "text": "Describe psychological changes that occur in women in the postpartum period.",
+   "source": "Maternal Exam 3 pasted course objectives (pilot intake)",
+   "itemCount": 7
+  },
+  {
+   "code": "PP03",
+   "text": "Understand the phases of maternal role attainment.",
+   "source": "Maternal Exam 3 pasted course objectives (pilot intake)",
+   "itemCount": 4
+  },
+  {
+   "code": "PP04",
+   "text": "Organize the nursing assessments of the postpartum woman.",
+   "source": "Maternal Exam 3 pasted course objectives (pilot intake)",
+   "itemCount": 8
+  },
+  {
+   "code": "PP05",
+   "text": "Outline various pharmacological and non-pharmacological interventions for managing common postpartum discomforts.",
+   "source": "Maternal Exam 3 pasted course objectives (pilot intake)",
+   "itemCount": 4
+  },
+  {
+   "code": "PP06",
+   "text": "Plan postpartum nursing care with interventions to foster maternal/infant bonding.",
+   "source": "Maternal Exam 3 pasted course objectives (pilot intake)",
+   "itemCount": 3
+  },
+  {
+   "code": "PP07",
+   "text": "Evaluate lacerations/incisions with REEDA assessment.",
+   "source": "Maternal Exam 3 pasted course objectives (pilot intake)",
+   "itemCount": 5
+  },
+  {
+   "code": "PP08",
+   "text": "Plan areas of health education needed for discharge planning, home care, and follow-up.",
+   "source": "Maternal Exam 3 pasted course objectives (pilot intake)",
+   "itemCount": 9
+  },
+  {
+   "code": "PC01",
+   "text": "Examine the conditions and care of maternal clients experiencing postpartum hemorrhage.",
+   "source": "Maternal Exam 3 pasted course objectives (pilot intake)",
+   "itemCount": 13
+  },
+  {
+   "code": "PC02",
+   "text": "Assess the differences between a postpartum client experiencing retained placenta, inversion of the uterus, and subinvolution of the uterus.",
+   "source": "Maternal Exam 3 pasted course objectives (pilot intake)",
+   "itemCount": 7
+  },
+  {
+   "code": "PC03",
+   "text": "Devise a plan of intervention to assess and care for a postpartum client with a genital tract laceration.",
+   "source": "Maternal Exam 3 pasted course objectives (pilot intake)",
+   "itemCount": 4
+  },
+  {
+   "code": "PC04",
+   "text": "Evaluate the major conditions that place the postpartum woman at risk.",
+   "source": "Maternal Exam 3 pasted course objectives (pilot intake)",
+   "itemCount": 4
+  },
+  {
+   "code": "PC05",
+   "text": "Outline the nursing management of a woman who develops a postpartum infection.",
+   "source": "Maternal Exam 3 pasted course objectives (pilot intake)",
+   "itemCount": 5
+  },
+  {
+   "code": "PC06",
+   "text": "Compare the interventions between ITP and Von Willebrand disease.",
+   "source": "Maternal Exam 3 pasted course objectives (pilot intake)",
+   "itemCount": 4
+  },
+  {
+   "code": "NA01",
+   "text": "Analyze the major physiological adaptations (body systems) required for the newborn to transition from intrauterine to extrauterine life.",
+   "source": "Maternal Exam 3 pasted course objectives (pilot intake)",
+   "itemCount": 9
+  },
+  {
+   "code": "NA02",
+   "text": "Analyze newborn thermoregulation, mechanisms of heat loss, and the effectiveness of nursing interventions to maintain a stable body temperature.",
+   "source": "Maternal Exam 3 pasted course objectives (pilot intake)",
+   "itemCount": 10
+  },
+  {
+   "code": "NA03",
+   "text": "Differentiate expected newborn physical assessment findings from abnormal findings that require further evaluation or intervention.",
+   "source": "Maternal Exam 3 pasted course objectives (pilot intake)",
+   "itemCount": 11
+  },
+  {
+   "code": "NA04",
+   "text": "Analyze clinical cues of ineffective newborn transition, including respiratory distress, temperature instability, and impaired cardiovascular adaptation, to prioritize appropriate nursing interventions.",
+   "source": "Maternal Exam 3 pasted course objectives (pilot intake)",
+   "itemCount": 7
+  },
+  {
+   "code": "NA05",
+   "text": "Interpret and evaluate Apgar scores in the context of the newborn's overall clinical condition, including the purpose and limitations of Apgar scoring.",
+   "source": "Maternal Exam 3 pasted course objectives (pilot intake)",
+   "itemCount": 7
+  },
+  {
+   "code": "NA06",
+   "text": "Formulate a plan of care for routine newborn management that incorporates thermoregulation, feeding support, prophylactic medications, and evidence-based preventive care.",
+   "source": "Maternal Exam 3 pasted course objectives (pilot intake)",
+   "itemCount": 6
+  },
+  {
+   "code": "NA07",
+   "text": "Develop and evaluate a newborn safety and family education plan addressing safe sleep, injury prevention, newborn identification, safe transportation, and indications for seeking medical attention.",
+   "source": "Maternal Exam 3 pasted course objectives (pilot intake)",
+   "itemCount": 4
+  },
+  {
+   "code": "NC01",
+   "text": "Analyze the pathophysiology, clinical manifestations, assessment findings, potential complications, and nursing management of neonatal respiratory distress syndrome.",
+   "source": "Maternal Exam 3 pasted course objectives (pilot intake)",
+   "itemCount": 5
+  },
+  {
+   "code": "NC02",
+   "text": "Interpret and evaluate newborn assessment findings and bilirubin results to determine the risk of hyperbilirubinemia and prioritize appropriate monitoring, treatment, and parent education.",
+   "source": "Maternal Exam 3 pasted course objectives (pilot intake)",
+   "itemCount": 11
+  },
+  {
+   "code": "NC03",
+   "text": "Evaluate therapeutic communication strategies and family-centered nursing interventions that support parents experiencing perinatal grief or loss.",
+   "source": "Maternal Exam 3 pasted course objectives (pilot intake)",
+   "itemCount": 5
+  },
+  {
+   "code": "NC04",
+   "text": "Analyze the effects of maternal diabetes on newborn transition and prioritize assessments and interventions related to glucose regulation, thermoregulation, and feeding.",
+   "source": "Maternal Exam 3 pasted course objectives (pilot intake)",
+   "itemCount": 4
+  },
+  {
+   "code": "NC05",
+   "text": "Evaluate clinical findings associated with prenatal substance exposure and neonatal withdrawal to determine appropriate monitoring, supportive interventions, and family education.",
+   "source": "Maternal Exam 3 pasted course objectives (pilot intake)",
+   "itemCount": 6
+  },
+  {
+   "code": "NC06",
+   "text": "Analyze assessment findings, potential complications, and nursing interventions for newborns experiencing birth trauma or birth injuries.",
+   "source": "Maternal Exam 3 pasted course objectives (pilot intake)",
+   "itemCount": 9
+  },
+  {
+   "code": "NC07",
+   "text": "Differentiate and evaluate common acquired newborn conditions based on etiology, clinical manifestations, potential complications, and appropriate nursing management. Examples include TTN, RDS, MAS.",
+   "source": "Maternal Exam 3 pasted course objectives (pilot intake)",
+   "itemCount": 6
+  },
+  {
+   "code": "NC08",
+   "text": "Analyze clinical cues suggestive of neonatal sepsis to prioritize assessment. Recognize risk factors and nursing interventions.",
+   "source": "Maternal Exam 3 pasted course objectives (pilot intake)",
+   "itemCount": 8
+  },
+  {
+   "code": "NC09",
+   "text": "Analyze the effects of maternal hypertensive disorders on newborn outcomes and prioritize appropriate newborn assessments, interventions, and monitoring.",
+   "source": "Maternal Exam 3 pasted course objectives (pilot intake)",
+   "itemCount": 7
+  },
+  {
+   "code": "NC10",
+   "text": "Evaluate the purpose, timing, and clinical significance of routine newborn screening tests and determine appropriate nursing responsibilities for specimen collection, parent education, result follow-up, and referral.",
+   "source": "Maternal Exam 3 pasted course objectives (pilot intake)",
+   "itemCount": 6
+  }
+ ],
+ "uncoveredObjectives": [],
+ "files": {
+  "exam": {
+   "items": 120,
+   "mapped": 120,
+   "unmapped": 0,
+   "unmappedIds": [],
+   "map": [
+    {
+     "id": "EX-MCQ-001",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PP01"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-002",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PP01"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-003",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PP01"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-004",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PP01"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-005",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PP02"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-006",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PP02"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-007",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PP03"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-008",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PP03"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-009",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PP04"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-010",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PP04"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-011",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PP04"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-012",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PP05"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-013",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PP05"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-014",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PP06"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-015",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PP07"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-016",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PP08"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-017",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PP08"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-018",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PP08"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-019",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PC01"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-020",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PC01"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-021",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PC01"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-022",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PC01"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-023",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PC02"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-024",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PC02"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-025",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PC03"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-026",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PC03"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-027",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PC04"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-028",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PC04"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-029",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PC05"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-030",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PC05"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-031",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PC06"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-032",
+     "kind": "exam-mcq",
+     "objectives": [
+      "NA01"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-033",
+     "kind": "exam-mcq",
+     "objectives": [
+      "NA01"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-034",
+     "kind": "exam-mcq",
+     "objectives": [
+      "NA01"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-035",
+     "kind": "exam-mcq",
+     "objectives": [
+      "NA02"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-036",
+     "kind": "exam-mcq",
+     "objectives": [
+      "NA02"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-037",
+     "kind": "exam-mcq",
+     "objectives": [
+      "NA02"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-038",
+     "kind": "exam-mcq",
+     "objectives": [
+      "NA03"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-039",
+     "kind": "exam-mcq",
+     "objectives": [
+      "NA03"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-040",
+     "kind": "exam-mcq",
+     "objectives": [
+      "NA04"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-041",
+     "kind": "exam-mcq",
+     "objectives": [
+      "NA05"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-042",
+     "kind": "exam-mcq",
+     "objectives": [
+      "NA06"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-043",
+     "kind": "exam-mcq",
+     "objectives": [
+      "NA06"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-044",
+     "kind": "exam-mcq",
+     "objectives": [
+      "NA07"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-045",
+     "kind": "exam-mcq",
+     "objectives": [
+      "NA07"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-046",
+     "kind": "exam-mcq",
+     "objectives": [
+      "NC01"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-047",
+     "kind": "exam-mcq",
+     "objectives": [
+      "NC02"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-048",
+     "kind": "exam-mcq",
+     "objectives": [
+      "NC02"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-049",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PP02"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-050",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PP03"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-051",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PP04"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-052",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PP05"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-053",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PP06"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-054",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PP07"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-055",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PP08"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-056",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PC01"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-057",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PC01"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-058",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PC01"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-059",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PC02"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-060",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PC02"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-061",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PC03"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-062",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PC04"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-063",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PC05"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-064",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PC06"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-065",
+     "kind": "exam-mcq",
+     "objectives": [
+      "NA01"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-066",
+     "kind": "exam-mcq",
+     "objectives": [
+      "NA02"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-067",
+     "kind": "exam-mcq",
+     "objectives": [
+      "NA03"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-068",
+     "kind": "exam-mcq",
+     "objectives": [
+      "NA04"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-069",
+     "kind": "exam-mcq",
+     "objectives": [
+      "NA05"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-070",
+     "kind": "exam-mcq",
+     "objectives": [
+      "NA05"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-071",
+     "kind": "exam-mcq",
+     "objectives": [
+      "NA06"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-072",
+     "kind": "exam-mcq",
+     "objectives": [
+      "NC10"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-073",
+     "kind": "exam-mcq",
+     "objectives": [
+      "NC01"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-074",
+     "kind": "exam-mcq",
+     "objectives": [
+      "NC02"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-075",
+     "kind": "exam-mcq",
+     "objectives": [
+      "NC03"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-076",
+     "kind": "exam-mcq",
+     "objectives": [
+      "NC04"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-077",
+     "kind": "exam-mcq",
+     "objectives": [
+      "NC05"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-078",
+     "kind": "exam-mcq",
+     "objectives": [
+      "NC06"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-079",
+     "kind": "exam-mcq",
+     "objectives": [
+      "NC07"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-MCQ-080",
+     "kind": "exam-mcq",
+     "objectives": [
+      "NC08"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-SATA-001",
+     "kind": "exam-sata",
+     "objectives": [
+      "NC03"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-SATA-002",
+     "kind": "exam-sata",
+     "objectives": [
+      "NC03"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-SATA-003",
+     "kind": "exam-sata",
+     "objectives": [
+      "NC04"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-SATA-004",
+     "kind": "exam-sata",
+     "objectives": [
+      "NC04"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-SATA-005",
+     "kind": "exam-sata",
+     "objectives": [
+      "NC05"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-SATA-006",
+     "kind": "exam-sata",
+     "objectives": [
+      "NC05"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-SATA-007",
+     "kind": "exam-sata",
+     "objectives": [
+      "NC06"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-SATA-009",
+     "kind": "exam-sata",
+     "objectives": [
+      "NC07"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-SATA-010",
+     "kind": "exam-sata",
+     "objectives": [
+      "NC08"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-SATA-011",
+     "kind": "exam-sata",
+     "objectives": [
+      "NC09"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-SATA-013",
+     "kind": "exam-sata",
+     "objectives": [
+      "NA04"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-SATA-014",
+     "kind": "exam-sata",
+     "objectives": [
+      "NC02"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-SATA-015",
+     "kind": "exam-sata",
+     "objectives": [
+      "NA05"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-SATA-016",
+     "kind": "exam-sata",
+     "objectives": [
+      "NC06"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-SATA-017",
+     "kind": "exam-sata",
+     "objectives": [
+      "NC08"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-SATA-018",
+     "kind": "exam-sata",
+     "objectives": [
+      "NC09"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-SATA-019",
+     "kind": "exam-sata",
+     "objectives": [
+      "PC06"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-SATA-020",
+     "kind": "exam-sata",
+     "objectives": [
+      "PP08"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-SATA-021",
+     "kind": "exam-sata",
+     "objectives": [
+      "NA03"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-SATA-022",
+     "kind": "exam-sata",
+     "objectives": [
+      "NC07"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-SATA-023",
+     "kind": "exam-sata",
+     "objectives": [
+      "NC05"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-SATA-024",
+     "kind": "exam-sata",
+     "objectives": [
+      "NC01"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-SATA-025",
+     "kind": "exam-sata",
+     "objectives": [
+      "NC10"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "EX-SATA-026",
+     "kind": "exam-sata",
+     "objectives": [
+      "PP02"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "MTCH-001",
+     "kind": "matching-pair",
+     "objectives": [
+      "NA02"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "MTCH-002",
+     "kind": "matching-pair",
+     "objectives": [
+      "NA02"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "MTCH-003",
+     "kind": "matching-pair",
+     "objectives": [
+      "NA01"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "MTCH-004",
+     "kind": "matching-pair",
+     "objectives": [
+      "NA03"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "MTCH-005",
+     "kind": "matching-pair",
+     "objectives": [
+      "NA03"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "MTCH-006",
+     "kind": "matching-pair",
+     "objectives": [
+      "NA03"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "MTCH-007",
+     "kind": "matching-pair",
+     "objectives": [
+      "NA03"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "MTCH-008",
+     "kind": "matching-pair",
+     "objectives": [
+      "NA03"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "MTCH-009",
+     "kind": "matching-pair",
+     "objectives": [
+      "PP07"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "MTCH-010",
+     "kind": "matching-pair",
+     "objectives": [
+      "PP04"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "MTCH-011",
+     "kind": "matching-pair",
+     "objectives": [
+      "PC01"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "MTCH-012",
+     "kind": "matching-pair",
+     "objectives": [
+      "PC01"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "MTCH-013",
+     "kind": "matching-pair",
+     "objectives": [
+      "NC01"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "MTCH-014",
+     "kind": "matching-pair",
+     "objectives": [
+      "NC07"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "MTCH-015",
+     "kind": "matching-pair",
+     "objectives": [
+      "NC02"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "MTCH-016",
+     "kind": "matching-pair",
+     "objectives": [
+      "NC10"
+     ],
+     "method": "coverage-crosswalk"
+    }
+   ]
+  },
+  "terms": {
+   "items": 88,
+   "mapped": 88,
+   "unmapped": 0,
+   "unmappedIds": [],
+   "map": [
+    {
+     "id": "FC-001",
+     "kind": "flashcard",
+     "objectives": [
+      "PP01"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "FC-002",
+     "kind": "flashcard",
+     "objectives": [
+      "PP01"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "FC-003",
+     "kind": "flashcard",
+     "objectives": [
+      "PP01"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "FC-004",
+     "kind": "flashcard",
+     "objectives": [
+      "PP01"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "FC-005",
+     "kind": "flashcard",
+     "objectives": [
+      "PP01"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "FC-006",
+     "kind": "flashcard",
+     "objectives": [
+      "PP02"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "FC-007",
+     "kind": "flashcard",
+     "objectives": [
+      "PP02"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "FC-008",
+     "kind": "flashcard",
+     "objectives": [
+      "PP03"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "FC-009",
+     "kind": "flashcard",
+     "objectives": [
+      "PP04"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "FC-010",
+     "kind": "flashcard",
+     "objectives": [
+      "PP04"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "FC-011",
+     "kind": "flashcard",
+     "objectives": [
+      "PP05"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "FC-012",
+     "kind": "flashcard",
+     "objectives": [
+      "PP06"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "FC-013",
+     "kind": "flashcard",
+     "objectives": [
+      "PP07"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "FC-014",
+     "kind": "flashcard",
+     "objectives": [
+      "PP08"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "FC-015",
+     "kind": "flashcard",
+     "objectives": [
+      "PP08"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "FC-016",
+     "kind": "flashcard",
+     "objectives": [
+      "PC01"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "FC-017",
+     "kind": "flashcard",
+     "objectives": [
+      "PC01"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "FC-018",
+     "kind": "flashcard",
+     "objectives": [
+      "PC01"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "FC-019",
+     "kind": "flashcard",
+     "objectives": [
+      "PC02"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "FC-020",
+     "kind": "flashcard",
+     "objectives": [
+      "PC02"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "FC-021",
+     "kind": "flashcard",
+     "objectives": [
+      "PC03"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "FC-022",
+     "kind": "flashcard",
+     "objectives": [
+      "PC04"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "FC-023",
+     "kind": "flashcard",
+     "objectives": [
+      "PC05"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "FC-024",
+     "kind": "flashcard",
+     "objectives": [
+      "PC06"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "FC-025",
+     "kind": "flashcard",
+     "objectives": [
+      "NA01"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "FC-026",
+     "kind": "flashcard",
+     "objectives": [
+      "NA01"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "FC-027",
+     "kind": "flashcard",
+     "objectives": [
+      "NA02"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "FC-028",
+     "kind": "flashcard",
+     "objectives": [
+      "NA02"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "FC-029",
+     "kind": "flashcard",
+     "objectives": [
+      "NA05"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "FC-030",
+     "kind": "flashcard",
+     "objectives": [
+      "NA06"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "FC-031",
+     "kind": "flashcard",
+     "objectives": [
+      "NA07"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "FC-032",
+     "kind": "flashcard",
+     "objectives": [
+      "NC03"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "FC-033",
+     "kind": "flashcard",
+     "objectives": [
+      "NA04"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "FC-034",
+     "kind": "flashcard",
+     "objectives": [
+      "NA04"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "FC-035",
+     "kind": "flashcard",
+     "objectives": [
+      "NA05"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "FC-036",
+     "kind": "flashcard",
+     "objectives": [
+      "NC02"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "FC-037",
+     "kind": "flashcard",
+     "objectives": [
+      "NC02"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "FC-038",
+     "kind": "flashcard",
+     "objectives": [
+      "NC02"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "FC-039",
+     "kind": "flashcard",
+     "objectives": [
+      "NC06"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "FC-040",
+     "kind": "flashcard",
+     "objectives": [
+      "NC06"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "FC-041",
+     "kind": "flashcard",
+     "objectives": [
+      "NC06"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "FC-042",
+     "kind": "flashcard",
+     "objectives": [
+      "NC08"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "FC-043",
+     "kind": "flashcard",
+     "objectives": [
+      "NC08"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "FC-045",
+     "kind": "flashcard",
+     "objectives": [
+      "NC09"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "FC-046",
+     "kind": "flashcard",
+     "objectives": [
+      "NC09"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "FC-047",
+     "kind": "flashcard",
+     "objectives": [
+      "PP02"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "FC-048",
+     "kind": "flashcard",
+     "objectives": [
+      "NC10"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "FC-049",
+     "kind": "flashcard",
+     "objectives": [
+      "NC07"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "FC-050",
+     "kind": "flashcard",
+     "objectives": [
+      "NA03"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "FC-051",
+     "kind": "flashcard",
+     "objectives": [
+      "NA06"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "FC-052",
+     "kind": "flashcard",
+     "objectives": [
+      "NA01"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "FC-053",
+     "kind": "flashcard",
+     "objectives": [
+      "NC05"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "TQ-MCQ-001",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "NA02"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "TQ-MCQ-002",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "NA01"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "TQ-MCQ-003",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "PP07"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "TQ-MCQ-004",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "PC01"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "TQ-MCQ-005",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "PP08"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "TQ-MCQ-006",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "NA05"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "TQ-MCQ-007",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "PC02"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "TQ-MCQ-008",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "NC07"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "TQ-MCQ-009",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "NA03"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "TQ-MCQ-010",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "PP01"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "TQ-MCQ-011",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "PC05"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "TQ-MCQ-012",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "NC10"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "TQ-MCQ-013",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "NA06"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "TQ-MCQ-014",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "PP04"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "TQ-MCQ-015",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "NC01"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "TQ-MCQ-016",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "NA07"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "TQ-MCQ-017",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "NA04"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "TQ-MCQ-018",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "NA04"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "TQ-MCQ-019",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "NC02"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "TQ-MCQ-020",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "NC02"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "TQ-MCQ-021",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "NC06"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "TQ-MCQ-022",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "NC06"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "TQ-MCQ-023",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "NC08"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "TQ-MCQ-024",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "NC08"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "TQ-MCQ-025",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "NC09"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "TQ-MCQ-026",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "NC09"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "TQ-MCQ-027",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "NC03"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "TQ-MCQ-028",
+     "kind": "term-quiz-mcq",
+     "objectives": [
+      "NC10"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "TQ-SATA-001",
+     "kind": "term-quiz-sata",
+     "objectives": [
+      "NA02"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "TQ-SATA-002",
+     "kind": "term-quiz-sata",
+     "objectives": [
+      "PP08"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "TQ-SATA-003",
+     "kind": "term-quiz-sata",
+     "objectives": [
+      "NC04"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "TQ-SATA-004",
+     "kind": "term-quiz-sata",
+     "objectives": [
+      "NC05"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "TQ-SATA-005",
+     "kind": "term-quiz-sata",
+     "objectives": [
+      "NC02"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "TQ-SATA-006",
+     "kind": "term-quiz-sata",
+     "objectives": [
+      "NC06"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "TQ-SATA-007",
+     "kind": "term-quiz-sata",
+     "objectives": [
+      "NC08"
+     ],
+     "method": "coverage-crosswalk"
+    },
+    {
+     "id": "TQ-SATA-008",
+     "kind": "term-quiz-sata",
+     "objectives": [
+      "NC09"
+     ],
+     "method": "coverage-crosswalk"
+    }
+   ]
+  }
+ }
+}

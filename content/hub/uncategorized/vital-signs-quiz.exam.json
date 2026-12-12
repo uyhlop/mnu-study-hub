@@ -1,0 +1,466 @@
+{
+ "schema": "mnu-hub/exam@1",
+ "id": "uncategorized/vital-signs-quiz",
+ "class": "Uncategorized",
+ "classSlug": "uncategorized",
+ "examTitle": "Vital signs quiz",
+ "examSlug": "vital-signs-quiz",
+ "title": "Uncategorized Vital signs quiz",
+ "status": "not-updated",
+ "disclaimer": "Built from this course's class materials. These questions have not been updated against current course objectives.",
+ "sources": [
+  "pens/Uncategorized/Untitled (ByoveVb)"
+ ],
+ "exam": {
+  "mcq": [
+   {
+    "id": "MISC-VITAL-SIGNS-QUIZ-MCQ-001",
+    "type": "MCQ",
+    "stem": "A nurse is assessing the vital signs of a healthy adult at rest. Which of the following pulse rates is considered within the normal range?",
+    "options": [
+     {
+      "id": "MISC-VITAL-SIGNS-QUIZ-MCQ-001-O1",
+      "letter": "A",
+      "text": "110 beats per minute",
+      "why": "This heart rate is considered tachycardia (a fast heart rate) for a resting adult.",
+      "correct": false
+     },
+     {
+      "id": "MISC-VITAL-SIGNS-QUIZ-MCQ-001-O2",
+      "letter": "B",
+      "text": "72 beats per minute",
+      "why": "This value falls squarely within the typical resting heart rate range for a healthy adult (60-100 bpm).",
+      "correct": true
+     },
+     {
+      "id": "MISC-VITAL-SIGNS-QUIZ-MCQ-001-O3",
+      "letter": "C",
+      "text": "45 beats per minute",
+      "why": "This heart rate is considered bradycardia (a slow heart rate) for a typical resting adult, though it may be normal for well-conditioned athletes.",
+      "correct": false
+     },
+     {
+      "id": "MISC-VITAL-SIGNS-QUIZ-MCQ-001-O4",
+      "letter": "D",
+      "text": "55 beats per minute",
+      "why": "While on the lower end, this is still considered within the normal limits for a resting adult.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "MISC-VITAL-SIGNS-QUIZ-MCQ-001-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "hint": "Think about the average resting heart rate for an adult. It shouldn't be too fast or too slow.",
+    "rationale": null,
+    "origin": {
+     "source": "pens/Uncategorized/Untitled (ByoveVb)",
+     "sourceId": "1"
+    }
+   },
+   {
+    "id": "MISC-VITAL-SIGNS-QUIZ-MCQ-002",
+    "type": "MCQ",
+    "stem": "Which of the following terms describes a respiratory rate that is significantly slower than normal?",
+    "options": [
+     {
+      "id": "MISC-VITAL-SIGNS-QUIZ-MCQ-002-O1",
+      "letter": "A",
+      "text": "Tachypnea",
+      "why": "This term refers to breathing that is abnormally rapid.",
+      "correct": false
+     },
+     {
+      "id": "MISC-VITAL-SIGNS-QUIZ-MCQ-002-O2",
+      "letter": "B",
+      "text": "Dyspnea",
+      "why": "This term describes the sensation of difficult or labored breathing.",
+      "correct": false
+     },
+     {
+      "id": "MISC-VITAL-SIGNS-QUIZ-MCQ-002-O3",
+      "letter": "C",
+      "text": "Apnea",
+      "why": "This term refers to the temporary cessation of breathing.",
+      "correct": false
+     },
+     {
+      "id": "MISC-VITAL-SIGNS-QUIZ-MCQ-002-O4",
+      "letter": "D",
+      "text": "Bradypnea",
+      "why": "This term is used to describe an abnormally slow breathing rate.",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "MISC-VITAL-SIGNS-QUIZ-MCQ-002-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "hint": "The prefix 'brady-' is often used in medical terminology to mean 'slow'.",
+    "rationale": null,
+    "origin": {
+     "source": "pens/Uncategorized/Untitled (ByoveVb)",
+     "sourceId": "2"
+    }
+   },
+   {
+    "id": "MISC-VITAL-SIGNS-QUIZ-MCQ-003",
+    "type": "MCQ",
+    "stem": "When measuring blood pressure, the systolic pressure represents which of the following?",
+    "options": [
+     {
+      "id": "MISC-VITAL-SIGNS-QUIZ-MCQ-003-O1",
+      "letter": "A",
+      "text": "The pressure in the arteries when the heart is at rest between beats.",
+      "why": "This describes the diastolic pressure, the bottom number in a blood pressure reading.",
+      "correct": false
+     },
+     {
+      "id": "MISC-VITAL-SIGNS-QUIZ-MCQ-003-O2",
+      "letter": "B",
+      "text": "The peak pressure in the arteries during ventricular contraction.",
+      "why": "This correctly defines systolic pressure, which is the force exerted when the heart muscle contracts.",
+      "correct": true
+     },
+     {
+      "id": "MISC-VITAL-SIGNS-QUIZ-MCQ-003-O3",
+      "letter": "C",
+      "text": "The average pressure in the arteries over one cardiac cycle.",
+      "why": "This describes the Mean Arterial Pressure (MAP), which is a calculated value, not directly measured as systolic pressure.",
+      "correct": false
+     },
+     {
+      "id": "MISC-VITAL-SIGNS-QUIZ-MCQ-003-O4",
+      "letter": "D",
+      "text": "The amount of blood ejected from the heart with each beat.",
+      "why": "This describes stroke volume, which is a factor in blood pressure but not what systolic pressure measures.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "MISC-VITAL-SIGNS-QUIZ-MCQ-003-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "hint": "Think about the work phase of the heart's pumping action. Is it contracting or relaxing?",
+    "rationale": null,
+    "origin": {
+     "source": "pens/Uncategorized/Untitled (ByoveVb)",
+     "sourceId": "3"
+    }
+   },
+   {
+    "id": "MISC-VITAL-SIGNS-QUIZ-MCQ-004",
+    "type": "MCQ",
+    "stem": "A patient is described as 'afebrile'. What does this mean?",
+    "options": [
+     {
+      "id": "MISC-VITAL-SIGNS-QUIZ-MCQ-004-O1",
+      "letter": "A",
+      "text": "The patient has a high fever.",
+      "why": "This would be described as 'febrile' or 'pyrexic'.",
+      "correct": false
+     },
+     {
+      "id": "MISC-VITAL-SIGNS-QUIZ-MCQ-004-O2",
+      "letter": "B",
+      "text": "The patient has a normal body temperature.",
+      "why": "The prefix 'a-' means 'without,' so afebrile means without a fever.",
+      "correct": true
+     },
+     {
+      "id": "MISC-VITAL-SIGNS-QUIZ-MCQ-004-O3",
+      "letter": "C",
+      "text": "The patient's temperature is dangerously low.",
+      "why": "This condition is known as hypothermia.",
+      "correct": false
+     },
+     {
+      "id": "MISC-VITAL-SIGNS-QUIZ-MCQ-004-O4",
+      "letter": "D",
+      "text": "The patient's temperature is fluctuating.",
+      "why": "This describes an intermittent or remittent fever, not the absence of one.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "MISC-VITAL-SIGNS-QUIZ-MCQ-004-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "hint": "Consider the meaning of the prefix 'a-' in medical terms.",
+    "rationale": null,
+    "origin": {
+     "source": "pens/Uncategorized/Untitled (ByoveVb)",
+     "sourceId": "4"
+    }
+   },
+   {
+    "id": "MISC-VITAL-SIGNS-QUIZ-MCQ-005",
+    "type": "MCQ",
+    "stem": "What is the normal range for oxygen saturation (SpO2) in a healthy individual?",
+    "options": [
+     {
+      "id": "MISC-VITAL-SIGNS-QUIZ-MCQ-005-O1",
+      "letter": "A",
+      "text": "85-90%",
+      "why": "This range indicates mild hypoxia and would typically require further assessment or intervention.",
+      "correct": false
+     },
+     {
+      "id": "MISC-VITAL-SIGNS-QUIZ-MCQ-005-O2",
+      "letter": "B",
+      "text": "90-94%",
+      "why": "This range can be acceptable for some patients, particularly those with chronic respiratory conditions, but is low for a healthy individual.",
+      "correct": false
+     },
+     {
+      "id": "MISC-VITAL-SIGNS-QUIZ-MCQ-005-O3",
+      "letter": "C",
+      "text": "95-100%",
+      "why": "This range represents adequate oxygenation of the blood for a person without underlying lung disease.",
+      "correct": true
+     },
+     {
+      "id": "MISC-VITAL-SIGNS-QUIZ-MCQ-005-O4",
+      "letter": "D",
+      "text": "Below 85%",
+      "why": "This level indicates severe hypoxia and is a medical emergency.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "MISC-VITAL-SIGNS-QUIZ-MCQ-005-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "hint": "A healthy person's red blood cells should be almost fully saturated with oxygen.",
+    "rationale": null,
+    "origin": {
+     "source": "pens/Uncategorized/Untitled (ByoveVb)",
+     "sourceId": "5"
+    }
+   },
+   {
+    "id": "MISC-VITAL-SIGNS-QUIZ-MCQ-006",
+    "type": "MCQ",
+    "stem": "A nurse documents a patient's blood pressure as 145/92 mmHg. This reading would be classified as:",
+    "options": [
+     {
+      "id": "MISC-VITAL-SIGNS-QUIZ-MCQ-006-O1",
+      "letter": "A",
+      "text": "Normal Blood Pressure",
+      "why": "A normal blood pressure reading is typically below 120/80 mmHg.",
+      "correct": false
+     },
+     {
+      "id": "MISC-VITAL-SIGNS-QUIZ-MCQ-006-O2",
+      "letter": "B",
+      "text": "Hypotension",
+      "why": "Hypotension refers to low blood pressure, typically below 90/60 mmHg.",
+      "correct": false
+     },
+     {
+      "id": "MISC-VITAL-SIGNS-QUIZ-MCQ-006-O3",
+      "letter": "C",
+      "text": "Hypertension",
+      "why": "This reading falls into the category of high blood pressure, or hypertension.",
+      "correct": true
+     },
+     {
+      "id": "MISC-VITAL-SIGNS-QUIZ-MCQ-006-O4",
+      "letter": "D",
+      "text": "Elevated Blood Pressure",
+      "why": "Elevated blood pressure is a category below stage 1 hypertension, typically with a systolic pressure of 120-129 mmHg and diastolic less than 80 mmHg.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "MISC-VITAL-SIGNS-QUIZ-MCQ-006-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "hint": "Consider the standard guidelines for classifying blood pressure in adults.",
+    "rationale": null,
+    "origin": {
+     "source": "pens/Uncategorized/Untitled (ByoveVb)",
+     "sourceId": "6"
+    }
+   },
+   {
+    "id": "MISC-VITAL-SIGNS-QUIZ-MCQ-007",
+    "type": "MCQ",
+    "stem": "Which site is generally considered the most accurate for measuring core body temperature?",
+    "options": [
+     {
+      "id": "MISC-VITAL-SIGNS-QUIZ-MCQ-007-O1",
+      "letter": "A",
+      "text": "Axillary (under the arm)",
+      "why": "The axillary site is convenient but is considered the least accurate as it measures skin surface temperature.",
+      "correct": false
+     },
+     {
+      "id": "MISC-VITAL-SIGNS-QUIZ-MCQ-007-O2",
+      "letter": "B",
+      "text": "Oral (by mouth)",
+      "why": "The oral site is common and reliable, but it can be affected by recent intake of food or drink.",
+      "correct": false
+     },
+     {
+      "id": "MISC-VITAL-SIGNS-QUIZ-MCQ-007-O3",
+      "letter": "C",
+      "text": "Tympanic (in the ear)",
+      "why": "The tympanic membrane shares a blood supply with the hypothalamus, making it a good reflection of core temperature, though technique is important.",
+      "correct": false
+     },
+     {
+      "id": "MISC-VITAL-SIGNS-QUIZ-MCQ-007-O4",
+      "letter": "D",
+      "text": "Rectal",
+      "why": "The rectal site is considered the gold standard for obtaining a core body temperature reading due to its high vascularity and insulation from external factors.",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "MISC-VITAL-SIGNS-QUIZ-MCQ-007-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "hint": "Think about which location is least affected by the external environment and closest to the body's internal organs.",
+    "rationale": null,
+    "origin": {
+     "source": "pens/Uncategorized/Untitled (ByoveVb)",
+     "sourceId": "7"
+    }
+   },
+   {
+    "id": "MISC-VITAL-SIGNS-QUIZ-MCQ-008",
+    "type": "MCQ",
+    "stem": "A nurse is unable to palpate a pedal pulse in a patient's foot. What is the best next step?",
+    "options": [
+     {
+      "id": "MISC-VITAL-SIGNS-QUIZ-MCQ-008-O1",
+      "letter": "A",
+      "text": "Document the pulse as absent.",
+      "why": "Before documenting it as absent, other methods should be used to confirm the finding.",
+      "correct": false
+     },
+     {
+      "id": "MISC-VITAL-SIGNS-QUIZ-MCQ-008-O2",
+      "letter": "B",
+      "text": "Use a Doppler ultrasound device.",
+      "why": "A Doppler device can detect blood flow and find a pulse that is too weak to be palpated manually.",
+      "correct": true
+     },
+     {
+      "id": "MISC-VITAL-SIGNS-QUIZ-MCQ-008-O3",
+      "letter": "C",
+      "text": "Immediately notify the physician.",
+      "why": "While the physician may need to be notified, a further assessment should be performed first to confirm the absence of the pulse.",
+      "correct": false
+     },
+     {
+      "id": "MISC-VITAL-SIGNS-QUIZ-MCQ-008-O4",
+      "letter": "D",
+      "text": "Check the pulse on the opposite foot.",
+      "why": "This is a good assessment step, but using a more sensitive device is the best way to confirm the initial finding.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "MISC-VITAL-SIGNS-QUIZ-MCQ-008-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "hint": "If you can't feel a pulse, what tool could you use to 'hear' the blood flow instead?",
+    "rationale": null,
+    "origin": {
+     "source": "pens/Uncategorized/Untitled (ByoveVb)",
+     "sourceId": "8"
+    }
+   },
+   {
+    "id": "MISC-VITAL-SIGNS-QUIZ-MCQ-009",
+    "type": "MCQ",
+    "stem": "What is often referred to as the 'fifth vital sign'?",
+    "options": [
+     {
+      "id": "MISC-VITAL-SIGNS-QUIZ-MCQ-009-O1",
+      "letter": "A",
+      "text": "Pain level",
+      "why": "Pain is considered a subjective but critical component of a patient assessment, hence its designation as the fifth vital sign.",
+      "correct": true
+     },
+     {
+      "id": "MISC-VITAL-SIGNS-QUIZ-MCQ-009-O2",
+      "letter": "B",
+      "text": "Blood glucose level",
+      "why": "While important, blood glucose is a metabolic measure, not universally considered a standard vital sign.",
+      "correct": false
+     },
+     {
+      "id": "MISC-VITAL-SIGNS-QUIZ-MCQ-009-O3",
+      "letter": "C",
+      "text": "Pupil response",
+      "why": "Pupil response is a key part of a neurological assessment, but not typically grouped with the cardinal vital signs.",
+      "correct": false
+     },
+     {
+      "id": "MISC-VITAL-SIGNS-QUIZ-MCQ-009-O4",
+      "letter": "D",
+      "text": "Capillary refill time",
+      "why": "Capillary refill is an important indicator of perfusion but is considered part of a circulatory assessment rather than a primary vital sign.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "MISC-VITAL-SIGNS-QUIZ-MCQ-009-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "hint": "This vital sign is a subjective experience reported by the patient.",
+    "rationale": null,
+    "origin": {
+     "source": "pens/Uncategorized/Untitled (ByoveVb)",
+     "sourceId": "9"
+    }
+   },
+   {
+    "id": "MISC-VITAL-SIGNS-QUIZ-MCQ-010",
+    "type": "MCQ",
+    "stem": "What is the normal range for respirations in a resting adult?",
+    "options": [
+     {
+      "id": "MISC-VITAL-SIGNS-QUIZ-MCQ-010-O1",
+      "letter": "A",
+      "text": "6-10 breaths per minute",
+      "why": "This rate would be considered bradypnea, or abnormally slow breathing.",
+      "correct": false
+     },
+     {
+      "id": "MISC-VITAL-SIGNS-QUIZ-MCQ-010-O2",
+      "letter": "B",
+      "text": "22-28 breaths per minute",
+      "why": "This rate would be considered tachypnea, or abnormally rapid breathing.",
+      "correct": false
+     },
+     {
+      "id": "MISC-VITAL-SIGNS-QUIZ-MCQ-010-O3",
+      "letter": "C",
+      "text": "12-20 breaths per minute",
+      "why": "This is the accepted standard range for a normal respiratory rate in a healthy, resting adult.",
+      "correct": true
+     },
+     {
+      "id": "MISC-VITAL-SIGNS-QUIZ-MCQ-010-O4",
+      "letter": "D",
+      "text": "2-8 breaths per minute",
+      "why": "This rate is dangerously low and would indicate severe respiratory depression.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "MISC-VITAL-SIGNS-QUIZ-MCQ-010-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "hint": "Think about how many times you might breathe in one minute without exerting yourself.",
+    "rationale": null,
+    "origin": {
+     "source": "pens/Uncategorized/Untitled (ByoveVb)",
+     "sourceId": "10"
+    }
+   }
+  ],
+  "sata": [],
+  "bowtie": [],
+  "match": [],
+  "fill": [],
+  "numeric": []
+ },
+ "matching": {
+  "pairs": []
+ }
+}

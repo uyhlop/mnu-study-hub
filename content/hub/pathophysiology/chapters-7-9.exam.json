@@ -1,0 +1,2653 @@
+{
+ "schema": "mnu-hub/exam@1",
+ "id": "pathophysiology/chapters-7-9",
+ "class": "Pathophysiology",
+ "classSlug": "pathophysiology",
+ "examTitle": "Chapters 7 to 9 (week 6 exam)",
+ "examSlug": "chapters-7-9",
+ "title": "Pathophysiology Chapters 7 to 9 (week 6 exam)",
+ "status": "not-updated",
+ "disclaimer": "Built from this course's class materials. These questions have not been updated against current course objectives.",
+ "sources": [
+  "pens/Pathophysiology/patho chapter 7",
+  "pens/Pathophysiology/patho chapters 7,8,9 study",
+  "pens/Pathophysiology/patho revised week 6 exam"
+ ],
+ "exam": {
+  "mcq": [
+   {
+    "id": "PATHO-CHAPTERS-7-9-MCQ-001",
+    "type": "MCQ",
+    "scenario": "A 68-year-old male with a 40-pack-year smoking history presents with a persistent cough and hemoptysis. A chest X-ray reveals a large central mass.",
+    "stem": "Based on the patient's history, which histological subtype of lung cancer is most strongly suspected?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-001-O1",
+      "letter": "A",
+      "text": "Adenocarcinoma",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-001-O2",
+      "letter": "B",
+      "text": "Mesothelioma",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-001-O3",
+      "letter": "C",
+      "text": "Small Cell Carcinoma",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-001-O4",
+      "letter": "D",
+      "text": "Carcinoid tumor",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTERS-7-9-MCQ-001-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Small Cell Carcinoma is a highly aggressive cancer that is strongly associated with a history of smoking and typically originates in the central bronchi, consistent with a central mass finding.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 7",
+     "sourceId": "1"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTERS-7-9-MCQ-002",
+    "type": "MCQ",
+    "scenario": "During a routine colonoscopy on a 55-year-old male, a 1.5 cm polyp is found and removed. The pathology report identifies it as a neoplastic polyp (tubular adenoma).",
+    "stem": "What is the clinical significance of this finding?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-002-O1",
+      "letter": "A",
+      "text": "It is a benign growth with no risk of cancer.",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-002-O2",
+      "letter": "B",
+      "text": "It is a precancerous lesion that could have developed into adenocarcinoma.",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-002-O3",
+      "letter": "C",
+      "text": "It confirms the patient has metastatic colon cancer.",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-002-O4",
+      "letter": "D",
+      "text": "It is an expected finding and requires no follow-up.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTERS-7-9-MCQ-002-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Neoplastic polyps, specifically adenomas, are the precursor lesions for most colorectal adenocarcinomas. Their removal is a key step in cancer prevention.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 7",
+     "sourceId": "2"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTERS-7-9-MCQ-003",
+    "type": "MCQ",
+    "scenario": "A 45-year-old female with no significant past medical history presents with new-onset seizures and a progressive, severe morning headache accompanied by projectile vomiting.",
+    "stem": "These clinical manifestations are most concerning for which condition?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-003-O1",
+      "letter": "A",
+      "text": "Migraine with aura",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-003-O2",
+      "letter": "B",
+      "text": "Acute stroke",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-003-O3",
+      "letter": "C",
+      "text": "Brain Cancer",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-003-O4",
+      "letter": "D",
+      "text": "Meningitis",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTERS-7-9-MCQ-003-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "The combination of new-onset seizures in an adult, a progressive headache, and vomiting (especially projectile) are classic signs of increased intracranial pressure, which is highly suspicious for a brain tumor.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 7",
+     "sourceId": "3"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTERS-7-9-MCQ-004",
+    "type": "MCQ",
+    "scenario": "A 7-year-old child presents with severe fatigue, pallor, and multiple bruises over his legs. A complete blood count (CBC) shows anemia, thrombocytopenia, and a very high white blood cell count with numerous blast cells.",
+    "stem": "Which diagnosis is most likely?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-004-O1",
+      "letter": "A",
+      "text": "Chronic Myelogenous Leukemia (CML)",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-004-O2",
+      "letter": "B",
+      "text": "Acute Lymphocytic Leukemia (ALL)",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-004-O3",
+      "letter": "C",
+      "text": "Non-Hodgkin Lymphoma",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-004-O4",
+      "letter": "D",
+      "text": "Iron deficiency anemia",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTERS-7-9-MCQ-004-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "ALL is the most common childhood leukemia. The presentation of anemia (fatigue, pallor), thrombocytopenia (bruising), and a high number of blast cells in the blood is the classic picture of acute leukemia.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 7",
+     "sourceId": "4"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTERS-7-9-MCQ-005",
+    "type": "MCQ",
+    "scenario": "A 25-year-old male complains of a painless, enlarging lump on the side of his neck for the past three months. He also reports experiencing drenching night sweats and a 15-pound unintentional weight loss.",
+    "stem": "The presence of a specific cell type is required for diagnosis. A biopsy of the lymph node is performed. Which pathognomonic cell would confirm a diagnosis of Hodgkin Lymphoma?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-005-O1",
+      "letter": "A",
+      "text": "Blast cells",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-005-O2",
+      "letter": "B",
+      "text": "Plasma cells",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-005-O3",
+      "letter": "C",
+      "text": "Myeloid cells",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-005-O4",
+      "letter": "D",
+      "text": "Reed-Sternberg cells",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTERS-7-9-MCQ-005-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "The presence of Reed-Sternberg cells is the definitive diagnostic marker for Hodgkin Lymphoma. The patient's presentation with painless cervical lymphadenopathy and 'B symptoms' (night sweats, weight loss) is classic for this disease.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 7",
+     "sourceId": "5"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTERS-7-9-MCQ-006",
+    "type": "MCQ",
+    "scenario": "A patient diagnosed with colon cancer undergoes surgery. A post-operative blood test for Carcinoembryonic Antigen (CEA) is ordered.",
+    "stem": "What is the primary purpose of monitoring the CEA level in this patient?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-006-O1",
+      "letter": "A",
+      "text": "To provide a definitive diagnosis of colon cancer.",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-006-O2",
+      "letter": "B",
+      "text": "To screen for other types of cancer.",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-006-O3",
+      "letter": "C",
+      "text": "To monitor for disease recurrence after treatment.",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-006-O4",
+      "letter": "D",
+      "text": "To determine the effectiveness of the patient's diet.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTERS-7-9-MCQ-006-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "CEA is a tumor marker, not a diagnostic or screening tool. Its primary utility in established colon cancer is to monitor the patient's response to therapy and to detect early recurrence if the levels begin to rise after an initial drop post-treatment.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 7",
+     "sourceId": "6"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTERS-7-9-MCQ-007",
+    "type": "MCQ",
+    "scenario": "A patient with advanced lung cancer has experienced significant unintentional weight loss, muscle atrophy, and profound weakness. The patient's family says, 'He's just not eating enough.'",
+    "stem": "The nurse recognizes this condition as which syndrome?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-007-O1",
+      "letter": "A",
+      "text": "Anorexia nervosa",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-007-O2",
+      "letter": "B",
+      "text": "Anaplasia",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-007-O3",
+      "letter": "C",
+      "text": "Cachexia",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-007-O4",
+      "letter": "D",
+      "text": "Dysgeusia",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTERS-7-9-MCQ-007-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Cachexia, or cancer wasting syndrome, is a complex metabolic condition characterized by involuntary weight loss, muscle wasting, and weakness. It is not simply due to decreased appetite but is driven by tumor factors and systemic inflammation.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 7",
+     "sourceId": "7"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTERS-7-9-MCQ-008",
+    "type": "MCQ",
+    "scenario": "A pathologist describes a tumor as 'highly anaplastic'.",
+    "stem": "What does this term imply about the cancer cells?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-008-O1",
+      "letter": "A",
+      "text": "The cells are growing slowly.",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-008-O2",
+      "letter": "B",
+      "text": "The cells are well-contained within a capsule.",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-008-O3",
+      "letter": "C",
+      "text": "The cells have lost differentiation and no longer resemble the parent tissue.",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-008-O4",
+      "letter": "D",
+      "text": "The cells are benign and unlikely to spread.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTERS-7-9-MCQ-008-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Anaplasia is the loss of cellular differentiation. A highly anaplastic tumor is composed of primitive, disorganized cells that have lost their specialized functions and do not look like the original tissue, which is a hallmark of aggressive, malignant tumors.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapter 7",
+     "sourceId": "8"
+    }
+   },
+   {
+    "id": "PATHO-CHAPTERS-7-9-MCQ-009",
+    "type": "MCQ",
+    "scenario": "When reading a pathology report, a finding is described as 'loss of cellular differentiation with pleomorphic nuclei and high mitotic activity.'",
+    "stem": "Which term best matches this description?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-009-O1",
+      "letter": "A",
+      "text": "Well-differentiated tumor",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-009-O2",
+      "letter": "B",
+      "text": "Anaplasia",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-009-O3",
+      "letter": "C",
+      "text": "Benign encapsulated growth",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-009-O4",
+      "letter": "D",
+      "text": "Carcinoma in situ",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTERS-7-9-MCQ-009-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Anaplasia refers to loss of cell differentiation, pleomorphism, abnormal nuclei, and increased mitoses — pathologic features of high-grade malignancy.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+     "sourceId": "1",
+     "mergedFrom": [
+      {
+       "source": "pens/Pathophysiology/patho revised week 6 exam",
+       "sourceId": "1"
+      }
+     ]
+    }
+   },
+   {
+    "id": "PATHO-CHAPTERS-7-9-MCQ-010",
+    "type": "MCQ",
+    "scenario": "A patient with small-cell lung cancer develops hyponatremia and confusion.",
+    "stem": "Which paraneoplastic syndrome most likely explains this presentation?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-010-O1",
+      "letter": "A",
+      "text": "Tumor lysis syndrome (TLS)",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-010-O2",
+      "letter": "B",
+      "text": "Syndrome of inappropriate antidiuretic hormone (SIADH)",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-010-O3",
+      "letter": "C",
+      "text": "Ectopic erythropoietin production",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-010-O4",
+      "letter": "D",
+      "text": "Paraneoplastic hypercalcemia",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTERS-7-9-MCQ-010-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Small-cell lung cancer frequently causes SIADH via ectopic ADH production, leading to water retention, hyponatremia, and confusion.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+     "sourceId": "2",
+     "mergedFrom": [
+      {
+       "source": "pens/Pathophysiology/patho revised week 6 exam",
+       "sourceId": "2"
+      }
+     ]
+    }
+   },
+   {
+    "id": "PATHO-CHAPTERS-7-9-MCQ-011",
+    "type": "MCQ",
+    "scenario": "A patient's lab report shows a translocation between chromosomes 9 and 22.",
+    "stem": "Which of the following best describes this finding?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-011-O1",
+      "letter": "A",
+      "text": "A germline BRCA1 mutation",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-011-O2",
+      "letter": "B",
+      "text": "The Philadelphia chromosome (BCR-ABL)",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-011-O3",
+      "letter": "C",
+      "text": "An amplification of HER2/neu",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-011-O4",
+      "letter": "D",
+      "text": "A p53 point mutation",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTERS-7-9-MCQ-011-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "The Philadelphia chromosome is the t(9;22) translocation that creates the BCR-ABL fusion gene, which is the classic driver of Chronic Myelogenous Leukemia (CML).",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+     "sourceId": "3",
+     "mergedFrom": [
+      {
+       "source": "pens/Pathophysiology/patho revised week 6 exam",
+       "sourceId": "3"
+      }
+     ]
+    }
+   },
+   {
+    "id": "PATHO-CHAPTERS-7-9-MCQ-012",
+    "type": "MCQ",
+    "scenario": "A patient with colon adenocarcinoma has a staging of T3 N1 M0.",
+    "stem": "Which statement best interprets this TNM stage?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-012-O1",
+      "letter": "A",
+      "text": "Small primary tumor, no nodes, distant metastasis present.",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-012-O2",
+      "letter": "B",
+      "text": "Tumor invades through muscularis, 1-3 regional lymph nodes involved, no distant metastasis.",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-012-O3",
+      "letter": "C",
+      "text": "Tumor confined to mucosa, many nodes involved, distant metastasis.",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-012-O4",
+      "letter": "D",
+      "text": "The tumor is metastatic to the liver.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTERS-7-9-MCQ-012-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "T3 indicates the tumor invades through the muscularis propria; N1 signifies involvement of 1-3 regional lymph nodes; M0 means no distant metastasis. This describes locally advanced disease.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+     "sourceId": "4",
+     "mergedFrom": [
+      {
+       "source": "pens/Pathophysiology/patho revised week 6 exam",
+       "sourceId": "4"
+      }
+     ]
+    }
+   },
+   {
+    "id": "PATHO-CHAPTERS-7-9-MCQ-013",
+    "type": "MCQ",
+    "scenario": "A patient with a history of alcoholism is admitted with confusion and a flapping hand tremor.",
+    "stem": "Which clinical sign is being demonstrated?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-013-O1",
+      "letter": "A",
+      "text": "Chvostek's sign",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-013-O2",
+      "letter": "B",
+      "text": "Trousseau's sign",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-013-O3",
+      "letter": "C",
+      "text": "Asterixis",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-013-O4",
+      "letter": "D",
+      "text": "Kussmaul respirations",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTERS-7-9-MCQ-013-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Asterixis, the flapping tremor, is a classic sign of metabolic encephalopathy, often seen in liver failure due to high ammonia levels, which is common in alcoholism.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+     "sourceId": "6",
+     "mergedFrom": [
+      {
+       "source": "pens/Pathophysiology/patho revised week 6 exam",
+       "sourceId": "6"
+      }
+     ]
+    }
+   },
+   {
+    "id": "PATHO-CHAPTERS-7-9-MCQ-014",
+    "type": "MCQ",
+    "scenario": "An ECG for a patient on a loop diuretic shows flattened T waves and the presence of U waves.",
+    "stem": "Which electrolyte imbalance is most likely responsible for these changes?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-014-O1",
+      "letter": "A",
+      "text": "Hyperkalemia",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-014-O2",
+      "letter": "B",
+      "text": "Hypokalemia",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-014-O3",
+      "letter": "C",
+      "text": "Hypercalcemia",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-014-O4",
+      "letter": "D",
+      "text": "Hyponatremia",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTERS-7-9-MCQ-014-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Loop diuretics are a common cause of potassium loss. Flattened T waves and the appearance of a U wave are classic ECG findings for hypokalemia.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+     "sourceId": "7",
+     "mergedFrom": [
+      {
+       "source": "pens/Pathophysiology/patho revised week 6 exam",
+       "sourceId": "7"
+      }
+     ]
+    }
+   },
+   {
+    "id": "PATHO-CHAPTERS-7-9-MCQ-015",
+    "type": "MCQ",
+    "scenario": "A patient with end-stage renal disease (ESRD) has a potassium level of 6.8 mEq/L.",
+    "stem": "What is the priority intervention to stabilize the heart?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-015-O1",
+      "letter": "A",
+      "text": "Administer sodium polystyrene sulfonate (Kayexalate)",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-015-O2",
+      "letter": "B",
+      "text": "Prepare for emergent dialysis",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-015-O3",
+      "letter": "C",
+      "text": "Administer intravenous calcium gluconate",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-015-O4",
+      "letter": "D",
+      "text": "Administer a dose of furosemide",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTERS-7-9-MCQ-015-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "In severe hyperkalemia, the immediate priority is to antagonize the cardiotoxic effects of potassium to prevent lethal arrhythmias. Calcium gluconate stabilizes the cardiac membrane. While other options remove potassium, they do not act as quickly to protect the heart.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+     "sourceId": "8",
+     "mergedFrom": [
+      {
+       "source": "pens/Pathophysiology/patho revised week 6 exam",
+       "sourceId": "8"
+      }
+     ]
+    }
+   },
+   {
+    "id": "PATHO-CHAPTERS-7-9-MCQ-016",
+    "type": "MCQ",
+    "scenario": "A nurse taps on a patient's cheek, and the facial muscles on that side contract.",
+    "stem": "This finding, known as Chvostek's sign, is indicative of which imbalance?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-016-O1",
+      "letter": "A",
+      "text": "Hypomagnesemia",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-016-O2",
+      "letter": "B",
+      "text": "Hypocalcemia",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-016-O3",
+      "letter": "C",
+      "text": "Hyperkalemia",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-016-O4",
+      "letter": "D",
+      "text": "Hypernatremia",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTERS-7-9-MCQ-016-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Chvostek's sign is a classic indicator of increased neuromuscular excitability caused by hypocalcemia. While severe hypomagnesemia can also cause it, hypocalcemia is the most direct answer.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+     "sourceId": "9",
+     "mergedFrom": [
+      {
+       "source": "pens/Pathophysiology/patho revised week 6 exam",
+       "sourceId": "9"
+      }
+     ]
+    }
+   },
+   {
+    "id": "PATHO-CHAPTERS-7-9-MCQ-017",
+    "type": "MCQ",
+    "scenario": "A patient with Diabetic Ketoacidosis (DKA) is breathing deeply and rapidly.",
+    "stem": "What is the term for this respiratory pattern and why does it occur?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-017-O1",
+      "letter": "A",
+      "text": "Cheyne-Stokes breathing due to neurologic impairment",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-017-O2",
+      "letter": "B",
+      "text": "Apneustic breathing due to brainstem injury",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-017-O3",
+      "letter": "C",
+      "text": "Kussmaul respirations to compensate for metabolic acidosis",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-017-O4",
+      "letter": "D",
+      "text": "Bradypnea due to opioid overdose",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTERS-7-9-MCQ-017-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "DKA causes a severe high anion gap metabolic acidosis. The body compensates by trying to eliminate CO2 (an acid) through deep, rapid breathing, known as Kussmaul respirations.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+     "sourceId": "10",
+     "mergedFrom": [
+      {
+       "source": "pens/Pathophysiology/patho revised week 6 exam",
+       "sourceId": "10"
+      }
+     ]
+    }
+   },
+   {
+    "id": "PATHO-CHAPTERS-7-9-MCQ-018",
+    "type": "MCQ",
+    "stem": "A patient who has had severe diarrhea for several days is most at risk for which acid-base imbalance?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-018-O1",
+      "letter": "A",
+      "text": "Normal anion gap metabolic acidosis",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-018-O2",
+      "letter": "B",
+      "text": "High anion gap metabolic acidosis",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-018-O3",
+      "letter": "C",
+      "text": "Metabolic alkalosis",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-018-O4",
+      "letter": "D",
+      "text": "Respiratory acidosis",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTERS-7-9-MCQ-018-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Diarrhea causes the loss of bicarbonate-rich fluid from the gut. This leads to a metabolic acidosis where the loss of bicarbonate is offset by a gain in chloride, resulting in a normal anion gap.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+     "sourceId": "11",
+     "mergedFrom": [
+      {
+       "source": "pens/Pathophysiology/patho revised week 6 exam",
+       "sourceId": "11"
+      }
+     ]
+    }
+   },
+   {
+    "id": "PATHO-CHAPTERS-7-9-MCQ-019",
+    "type": "MCQ",
+    "scenario": "A patient with congestive heart failure (CHF) has bilateral pitting edema in the lower extremities and crackles in the lungs.",
+    "stem": "Which hemodynamic force is primarily responsible for this edema?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-019-O1",
+      "letter": "A",
+      "text": "Decreased plasma oncotic pressure",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-019-O2",
+      "letter": "B",
+      "text": "Increased capillary hydrostatic pressure",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-019-O3",
+      "letter": "C",
+      "text": "Lymphatic obstruction",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-019-O4",
+      "letter": "D",
+      "text": "Increased interstitial oncotic pressure",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTERS-7-9-MCQ-019-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "In heart failure, the heart's inability to pump effectively leads to a backup of blood in the venous system, which increases capillary hydrostatic pressure. This 'pushing' force drives fluid out of the capillaries and into the interstitial spaces, causing edema.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+     "sourceId": "13",
+     "mergedFrom": [
+      {
+       "source": "pens/Pathophysiology/patho revised week 6 exam",
+       "sourceId": "13"
+      }
+     ]
+    }
+   },
+   {
+    "id": "PATHO-CHAPTERS-7-9-MCQ-020",
+    "type": "MCQ",
+    "scenario": "A patient is admitted after a large full-thickness burn.",
+    "stem": "In the first 24 hours, which fluid and electrolyte problem is most common?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-020-O1",
+      "letter": "A",
+      "text": "Capillary leak and hypovolemia",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-020-O2",
+      "letter": "B",
+      "text": "Early hypervolemia and low hematocrit",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-020-O3",
+      "letter": "C",
+      "text": "Intracellular potassium deficiency",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-020-O4",
+      "letter": "D",
+      "text": "Hypercalcemia",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTERS-7-9-MCQ-020-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Major burns cause a massive inflammatory response that increases capillary permeability, leading to a significant fluid and protein shift from the intravascular space into the interstitium ('third-spacing'). This results in intravascular hypovolemia and shock.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+     "sourceId": "14",
+     "mergedFrom": [
+      {
+       "source": "pens/Pathophysiology/patho revised week 6 exam",
+       "sourceId": "14"
+      }
+     ]
+    }
+   },
+   {
+    "id": "PATHO-CHAPTERS-7-9-MCQ-021",
+    "type": "MCQ",
+    "scenario": "A patient with prolonged vomiting has the following ABG: pH 7.55, PaCO2 48 mmHg, HCO3- 38 mEq/L.",
+    "stem": "Which acid-base disturbance is present?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-021-O1",
+      "letter": "A",
+      "text": "Metabolic acidosis with respiratory compensation",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-021-O2",
+      "letter": "B",
+      "text": "Respiratory alkalosis without compensation",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-021-O3",
+      "letter": "C",
+      "text": "Metabolic alkalosis with respiratory compensation",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-021-O4",
+      "letter": "D",
+      "text": "Respiratory acidosis with metabolic compensation",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTERS-7-9-MCQ-021-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Prolonged vomiting causes a loss of gastric acid (H+), leading to metabolic alkalosis (high pH, high HCO3-). The body's compensatory response is to hypoventilate to retain CO2 (an acid), which is reflected in the elevated PaCO2.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+     "sourceId": "16",
+     "mergedFrom": [
+      {
+       "source": "pens/Pathophysiology/patho revised week 6 exam",
+       "sourceId": "16"
+      }
+     ]
+    }
+   },
+   {
+    "id": "PATHO-CHAPTERS-7-9-MCQ-022",
+    "type": "MCQ",
+    "scenario": "A patient with an anxiety attack is hyperventilating.",
+    "stem": "The nurse anticipates which initial ABG results?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-022-O1",
+      "letter": "A",
+      "text": "Low pH, high PaCO2",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-022-O2",
+      "letter": "B",
+      "text": "High pH, low PaCO2",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-022-O3",
+      "letter": "C",
+      "text": "Low pH, low HCO3-",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-022-O4",
+      "letter": "D",
+      "text": "High pH, high HCO3-",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTERS-7-9-MCQ-022-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Hyperventilation causes an excessive loss of CO2 (an acid). This leads to a decrease in PaCO2 and a corresponding increase in pH, resulting in respiratory alkalosis.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+     "sourceId": "17",
+     "mergedFrom": [
+      {
+       "source": "pens/Pathophysiology/patho revised week 6 exam",
+       "sourceId": "17"
+      }
+     ]
+    }
+   },
+   {
+    "id": "PATHO-CHAPTERS-7-9-MCQ-023",
+    "type": "MCQ",
+    "stem": "A patient with chronic COPD is likely to have which of the following baseline ABG patterns?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-023-O1",
+      "letter": "A",
+      "text": "Chronic respiratory alkalosis with low HCO3-",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-023-O2",
+      "letter": "B",
+      "text": "Chronic respiratory acidosis with elevated HCO3-",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-023-O3",
+      "letter": "C",
+      "text": "Acute metabolic acidosis with low PaCO2",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-023-O4",
+      "letter": "D",
+      "text": "Normal ABG at all times",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTERS-7-9-MCQ-023-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Patients with COPD chronically retain CO2 (respiratory acidosis). Over time, the kidneys compensate by retaining bicarbonate (a base) to normalize the pH. Therefore, they will have a high PaCO2 and a high HCO3-.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+     "sourceId": "18",
+     "mergedFrom": [
+      {
+       "source": "pens/Pathophysiology/patho revised week 6 exam",
+       "sourceId": "18"
+      }
+     ]
+    }
+   },
+   {
+    "id": "PATHO-CHAPTERS-7-9-MCQ-024",
+    "type": "MCQ",
+    "scenario": "A patient with lung cancer presents with facial swelling, distended neck veins, and dyspnea.",
+    "stem": "Which oncologic emergency is the most likely cause?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-024-O1",
+      "letter": "A",
+      "text": "Tumor Lysis Syndrome",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-024-O2",
+      "letter": "B",
+      "text": "Superior Vena Cava (SVC) Syndrome",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-024-O3",
+      "letter": "C",
+      "text": "Spinal Cord Compression",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-024-O4",
+      "letter": "D",
+      "text": "Hypercalcemia of Malignancy",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTERS-7-9-MCQ-024-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "SVC syndrome is caused by obstruction of the superior vena cava, leading to impaired venous drainage from the head, neck, and upper extremities. This classic triad of symptoms is pathognomonic.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+     "sourceId": "19",
+     "mergedFrom": [
+      {
+       "source": "pens/Pathophysiology/patho revised week 6 exam",
+       "sourceId": "19"
+      }
+     ]
+    }
+   },
+   {
+    "id": "PATHO-CHAPTERS-7-9-MCQ-025",
+    "type": "MCQ",
+    "scenario": "A patient with prostate cancer and bone metastases reports new, severe back pain and leg weakness.",
+    "stem": "What is the priority nursing action?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-025-O1",
+      "letter": "A",
+      "text": "Administer a scheduled dose of bisphosphonates",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-025-O2",
+      "letter": "B",
+      "text": "Notify the provider immediately for suspected spinal cord compression",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-025-O3",
+      "letter": "C",
+      "text": "Reposition the patient for comfort",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-025-O4",
+      "letter": "D",
+      "text": "Request a consult with physical therapy",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTERS-7-9-MCQ-025-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "This is a classic presentation of metastatic spinal cord compression, a neurologic emergency requiring immediate imaging and intervention (steroids, radiation) to prevent permanent paralysis.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+     "sourceId": "20",
+     "mergedFrom": [
+      {
+       "source": "pens/Pathophysiology/patho revised week 6 exam",
+       "sourceId": "20"
+      }
+     ]
+    }
+   },
+   {
+    "id": "PATHO-CHAPTERS-7-9-MCQ-026",
+    "type": "MCQ",
+    "scenario": "A severely malnourished patient begins receiving total parenteral nutrition (TPN). Two days later, they develop weakness, shallow respirations, and confusion.",
+    "stem": "Which electrolyte abnormality is the hallmark of refeeding syndrome?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-026-O1",
+      "letter": "A",
+      "text": "Hyperkalemia",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-026-O2",
+      "letter": "B",
+      "text": "Hyponatremia",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-026-O3",
+      "letter": "C",
+      "text": "Hypophosphatemia",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-026-O4",
+      "letter": "D",
+      "text": "Hypercalcemia",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTERS-7-9-MCQ-026-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Refeeding syndrome is characterized by a rapid shift of electrolytes into the cells as they begin to produce ATP. Severe hypophosphatemia is the hallmark and causes the primary symptoms of muscle weakness and respiratory failure.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+     "sourceId": "21",
+     "mergedFrom": [
+      {
+       "source": "pens/Pathophysiology/patho revised week 6 exam",
+       "sourceId": "21"
+      }
+     ]
+    }
+   },
+   {
+    "id": "PATHO-CHAPTERS-7-9-MCQ-027",
+    "type": "MCQ",
+    "scenario": "A patient presents with tinnitus, fever, and tachypnea after ingesting a bottle of aspirin.",
+    "stem": "Which mixed acid-base disorder is expected?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-027-O1",
+      "letter": "A",
+      "text": "Metabolic acidosis and metabolic alkalosis",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-027-O2",
+      "letter": "B",
+      "text": "Respiratory acidosis and metabolic alkalosis",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-027-O3",
+      "letter": "C",
+      "text": "Respiratory alkalosis and high anion gap metabolic acidosis",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-027-O4",
+      "letter": "D",
+      "text": "Respiratory acidosis and normal anion gap metabolic acidosis",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTERS-7-9-MCQ-027-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Salicylate toxicity classically causes a mixed disorder. Initially, it directly stimulates the respiratory center, causing hyperventilation and respiratory alkalosis. Later, it uncouples oxidative phosphorylation, leading to a high anion gap metabolic acidosis.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+     "sourceId": "22",
+     "mergedFrom": [
+      {
+       "source": "pens/Pathophysiology/patho revised week 6 exam",
+       "sourceId": "22"
+      }
+     ]
+    }
+   },
+   {
+    "id": "PATHO-CHAPTERS-7-9-MCQ-028",
+    "type": "MCQ",
+    "scenario": "A patient is admitted with DKA, a blood glucose of 650 mg/dL, and a potassium of 5.8 mEq/L. After insulin and fluid resuscitation, the potassium is 3.1 mEq/L.",
+    "stem": "What is the primary reason for this sharp drop in potassium?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-028-O1",
+      "letter": "A",
+      "text": "Insulin drives potassium from the ECF into the ICF",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-028-O2",
+      "letter": "B",
+      "text": "The kidneys began rapidly excreting potassium",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-028-O3",
+      "letter": "C",
+      "text": "The initial high potassium was a lab error",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-028-O4",
+      "letter": "D",
+      "text": "Rehydration diluted the serum potassium",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTERS-7-9-MCQ-028-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "In DKA, acidosis and lack of insulin cause potassium to shift out of cells, leading to a normal or high serum K+ despite a total body deficit. Insulin therapy reverses this shift, driving K+ back into cells and often causing severe hypokalemia.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+     "sourceId": "23",
+     "mergedFrom": [
+      {
+       "source": "pens/Pathophysiology/patho revised week 6 exam",
+       "sourceId": "23"
+      }
+     ]
+    }
+   },
+   {
+    "id": "PATHO-CHAPTERS-7-9-MCQ-029",
+    "type": "MCQ",
+    "scenario": "A patient with a T4 spinal cord injury has a blood pressure of 80/40 mmHg and a heart rate of 55 bpm.",
+    "stem": "Which type of shock is most consistent with these findings?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-029-O1",
+      "letter": "A",
+      "text": "Hypovolemic shock",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-029-O2",
+      "letter": "B",
+      "text": "Cardiogenic shock",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-029-O3",
+      "letter": "C",
+      "text": "Septic shock",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-029-O4",
+      "letter": "D",
+      "text": "Neurogenic shock",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTERS-7-9-MCQ-029-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "Neurogenic shock results from a loss of sympathetic tone below the level of spinal injury. This leads to unopposed vagal activity, causing profound vasodilation (hypotension) and bradycardia, a unique feature distinguishing it from other shock states.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+     "sourceId": "24",
+     "mergedFrom": [
+      {
+       "source": "pens/Pathophysiology/patho revised week 6 exam",
+       "sourceId": "24"
+      }
+     ]
+    }
+   },
+   {
+    "id": "PATHO-CHAPTERS-7-9-MCQ-030",
+    "type": "MCQ",
+    "scenario": "A patient receiving chemotherapy for breast cancer with doxorubicin develops new-onset dyspnea on exertion and bilateral lower extremity edema.",
+    "stem": "Which diagnostic test is most important to evaluate for a known complication of this drug?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-030-O1",
+      "letter": "A",
+      "text": "Chest X-ray",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-030-O2",
+      "letter": "B",
+      "text": "Echocardiogram",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-030-O3",
+      "letter": "C",
+      "text": "Pulmonary function tests",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-030-O4",
+      "letter": "D",
+      "text": "Spiral CT scan",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTERS-7-9-MCQ-030-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Doxorubicin (an anthracycline) is well-known for causing dose-dependent cardiotoxicity, leading to heart failure. An echocardiogram is essential to assess the left ventricular ejection fraction and cardiac function.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+     "sourceId": "25",
+     "mergedFrom": [
+      {
+       "source": "pens/Pathophysiology/patho revised week 6 exam",
+       "sourceId": "25"
+      }
+     ]
+    }
+   },
+   {
+    "id": "PATHO-CHAPTERS-7-9-MCQ-031",
+    "type": "MCQ",
+    "scenario": "A patient on chemotherapy develops a fever of 101.5°F and has an absolute neutrophil count (ANC) of 400/µL.",
+    "stem": "What is the priority intervention?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-031-O1",
+      "letter": "A",
+      "text": "Administer antipyretics and monitor",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-031-O2",
+      "letter": "B",
+      "text": "Obtain blood cultures and administer broad-spectrum antibiotics promptly",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-031-O3",
+      "letter": "C",
+      "text": "Place the patient in reverse isolation",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-031-O4",
+      "letter": "D",
+      "text": "Administer a fluid bolus",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTERS-7-9-MCQ-031-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "This is neutropenic fever, a medical emergency. The risk of overwhelming sepsis is extremely high, and empiric broad-spectrum antibiotics must be given within the hour, after blood cultures are drawn.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+     "sourceId": "26",
+     "mergedFrom": [
+      {
+       "source": "pens/Pathophysiology/patho revised week 6 exam",
+       "sourceId": "26"
+      }
+     ]
+    }
+   },
+   {
+    "id": "PATHO-CHAPTERS-7-9-MCQ-032",
+    "type": "MCQ",
+    "scenario": "A patient with an ABG of pH 7.25, PaCO₂ 60, HCO₃⁻ 28 is admitted.",
+    "stem": "How would you interpret this?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-032-O1",
+      "letter": "A",
+      "text": "Fully compensated respiratory acidosis",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-032-O2",
+      "letter": "B",
+      "text": "Partially compensated metabolic alkalosis",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-032-O3",
+      "letter": "C",
+      "text": "Partially compensated respiratory acidosis",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-032-O4",
+      "letter": "D",
+      "text": "Uncompensated respiratory acidosis",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTERS-7-9-MCQ-032-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "The pH is acidotic (<7.35) and the PaCO₂ is high (>45), indicating a respiratory acidosis. The HCO₃⁻ is elevated (>26), showing that the kidneys have begun to compensate by retaining bicarbonate, but the pH is not yet back in the normal range, so it is 'partially' compensated.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+     "sourceId": "27",
+     "mergedFrom": [
+      {
+       "source": "pens/Pathophysiology/patho revised week 6 exam",
+       "sourceId": "27"
+      }
+     ]
+    }
+   },
+   {
+    "id": "PATHO-CHAPTERS-7-9-MCQ-033",
+    "type": "MCQ",
+    "stem": "What is the primary purpose of using Winter's formula (Expected PaCO₂ = 1.5 * HCO₃⁻ + 8 ± 2)?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-033-O1",
+      "letter": "A",
+      "text": "To calculate the anion gap",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-033-O2",
+      "letter": "B",
+      "text": "To assess for appropriate respiratory compensation in metabolic acidosis",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-033-O3",
+      "letter": "C",
+      "text": "To determine the cause of respiratory alkalosis",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-033-O4",
+      "letter": "D",
+      "text": "To guide fluid resuscitation",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTERS-7-9-MCQ-033-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Winter's formula predicts the expected PaCO₂ level if the respiratory system is compensating correctly for a metabolic acidosis. If the actual PaCO₂ is higher than the formula predicts, a concurrent respiratory acidosis is present.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+     "sourceId": "29",
+     "mergedFrom": [
+      {
+       "source": "pens/Pathophysiology/patho revised week 6 exam",
+       "sourceId": "29"
+      }
+     ]
+    }
+   },
+   {
+    "id": "PATHO-CHAPTERS-7-9-MCQ-034",
+    "type": "MCQ",
+    "scenario": "A patient with a low serum albumin of 2.0 g/dL has a total calcium level of 8.0 mg/dL.",
+    "stem": "Which statement is most accurate regarding this patient's calcium status?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-034-O1",
+      "letter": "A",
+      "text": "The patient has severe hypercalcemia",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-034-O2",
+      "letter": "B",
+      "text": "The patient's physiologically active calcium level is likely normal or low-normal",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-034-O3",
+      "letter": "C",
+      "text": "The total calcium is the only value that matters",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-034-O4",
+      "letter": "D",
+      "text": "Albumin levels do not affect calcium interpretation",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTERS-7-9-MCQ-034-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "About half of serum calcium is bound to albumin. In hypoalbuminemia, the total calcium level will be artificially low. The corrected calcium [(4.0 - albumin) * 0.8 + total calcium] would be approximately 9.6 mg/dL, which is normal. Ionized calcium is the active form.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+     "sourceId": "30",
+     "mergedFrom": [
+      {
+       "source": "pens/Pathophysiology/patho revised week 6 exam",
+       "sourceId": "30"
+      }
+     ]
+    }
+   },
+   {
+    "id": "PATHO-CHAPTERS-7-9-MCQ-035",
+    "type": "MCQ",
+    "scenario": "A patient is being treated for severe hypernatremia (Na+ 165 mEq/L).",
+    "stem": "Which IV fluid is most appropriate for correction, and why must it be done slowly?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-035-O1",
+      "letter": "A",
+      "text": "3% Saline, to prevent seizures",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-035-O2",
+      "letter": "B",
+      "text": "0.9% Normal Saline, to rapidly expand volume",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-035-O3",
+      "letter": "C",
+      "text": "D5W (a hypotonic fluid), to prevent cerebral edema",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-035-O4",
+      "letter": "D",
+      "text": "Lactated Ringer's, to provide electrolytes",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTERS-7-9-MCQ-035-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Hypernatremia is a free water deficit, corrected with a hypotonic fluid like D5W. If corrected too quickly, the rapid decrease in serum osmolality can cause a fluid shift into brain cells, leading to cerebral edema.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+     "sourceId": "31",
+     "mergedFrom": [
+      {
+       "source": "pens/Pathophysiology/patho revised week 6 exam",
+       "sourceId": "31"
+      }
+     ]
+    }
+   },
+   {
+    "id": "PATHO-CHAPTERS-7-9-MCQ-036",
+    "type": "MCQ",
+    "scenario": "An ECG shows a shortened QT interval.",
+    "stem": "This finding is most characteristic of which electrolyte disturbance?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-036-O1",
+      "letter": "A",
+      "text": "Hypokalemia",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-036-O2",
+      "letter": "B",
+      "text": "Hyperkalemia",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-036-O3",
+      "letter": "C",
+      "text": "Hypocalcemia",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-036-O4",
+      "letter": "D",
+      "text": "Hypercalcemia",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTERS-7-9-MCQ-036-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "Hypercalcemia accelerates cardiac repolarization, which manifests as a shortened QT interval on the ECG. Hypocalcemia does the opposite, prolonging the QT interval.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+     "sourceId": "32",
+     "mergedFrom": [
+      {
+       "source": "pens/Pathophysiology/patho revised week 6 exam",
+       "sourceId": "32"
+      }
+     ]
+    }
+   },
+   {
+    "id": "PATHO-CHAPTERS-7-9-MCQ-037",
+    "type": "MCQ",
+    "scenario": "A patient receiving large volumes of 0.9% Normal Saline for resuscitation develops a new acidosis with a pH of 7.28, HCO₃⁻ of 18, and a normal anion gap.",
+    "stem": "What is the most likely cause of this acidosis?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-037-O1",
+      "letter": "A",
+      "text": "Lactic acidosis from shock",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-037-O2",
+      "letter": "B",
+      "text": "Dilutional effect of the saline",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-037-O3",
+      "letter": "C",
+      "text": "Hyperchloremic metabolic acidosis",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-037-O4",
+      "letter": "D",
+      "text": "Concurrent respiratory failure",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTERS-7-9-MCQ-037-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "0.9% NS contains a high concentration of chloride (154 mEq/L). Large-volume infusions can overwhelm the kidney's ability to excrete chloride, leading to hyperchloremia. This excess Cl- forces the kidneys to excrete HCO3- to maintain neutrality, causing a normal anion gap metabolic acidosis.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+     "sourceId": "33",
+     "mergedFrom": [
+      {
+       "source": "pens/Pathophysiology/patho revised week 6 exam",
+       "sourceId": "33"
+      }
+     ]
+    }
+   },
+   {
+    "id": "PATHO-CHAPTERS-7-9-MCQ-038",
+    "type": "MCQ",
+    "scenario": "A patient with end-stage renal disease is given milk of magnesia for constipation and becomes hypotensive, weak, and loses deep tendon reflexes.",
+    "stem": "What is the immediate antidote for this condition?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-038-O1",
+      "letter": "A",
+      "text": "Intravenous magnesium sulfate",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-038-O2",
+      "letter": "B",
+      "text": "Intravenous calcium gluconate",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-038-O3",
+      "letter": "C",
+      "text": "Emergent hemodialysis",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-038-O4",
+      "letter": "D",
+      "text": "Sodium polystyrene sulfonate",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTERS-7-9-MCQ-038-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "This is symptomatic hypermagnesemia. Calcium directly antagonizes the neuromuscular and cardiovascular effects of magnesium and should be given immediately while preparing for definitive removal with dialysis.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+     "sourceId": "34",
+     "mergedFrom": [
+      {
+       "source": "pens/Pathophysiology/patho revised week 6 exam",
+       "sourceId": "34"
+      }
+     ]
+    }
+   },
+   {
+    "id": "PATHO-CHAPTERS-7-9-MCQ-039",
+    "type": "MCQ",
+    "scenario": "A lab calls a critical potassium value of 6.5 mEq/L on an asymptomatic patient. The ECG is normal. A redraw of the lab shows a potassium of 4.5 mEq/L.",
+    "stem": "What is the most likely explanation for the initial result?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-039-O1",
+      "letter": "A",
+      "text": "The patient consumed a banana",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-039-O2",
+      "letter": "B",
+      "text": "The lab machine was broken",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-039-O3",
+      "letter": "C",
+      "text": "Pseudohyperkalemia from hemolysis",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-039-O4",
+      "letter": "D",
+      "text": "The patient has renal failure",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTERS-7-9-MCQ-039-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Pseudohyperkalemia is a falsely elevated potassium level due to the release of potassium from red blood cells during a difficult blood draw (hemolysis). The lack of symptoms or ECG changes strongly suggests the value is not physiologically real.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+     "sourceId": "36",
+     "mergedFrom": [
+      {
+       "source": "pens/Pathophysiology/patho revised week 6 exam",
+       "sourceId": "36"
+      }
+     ]
+    }
+   },
+   {
+    "id": "PATHO-CHAPTERS-7-9-MCQ-040",
+    "type": "MCQ",
+    "scenario": "A patient on digoxin and furosemide complains of nausea and seeing yellow halos around lights.",
+    "stem": "The nurse should be most concerned about the interaction between these drugs causing which condition?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-040-O1",
+      "letter": "A",
+      "text": "Hyperkalemia increasing digoxin's effect",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-040-O2",
+      "letter": "B",
+      "text": "Hypokalemia potentiating digoxin toxicity",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-040-O3",
+      "letter": "C",
+      "text": "Hypercalcemia from the diuretic",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-040-O4",
+      "letter": "D",
+      "text": "Hyponatremia causing neurologic symptoms",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTERS-7-9-MCQ-040-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Furosemide is a loop diuretic that wastes potassium. Hypokalemia increases the binding of digoxin to the Na+/K+ ATPase pump, enhancing its effects and greatly increasing the risk of toxicity, which presents with these classic symptoms.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+     "sourceId": "37",
+     "mergedFrom": [
+      {
+       "source": "pens/Pathophysiology/patho revised week 6 exam",
+       "sourceId": "37"
+      }
+     ]
+    }
+   },
+   {
+    "id": "PATHO-CHAPTERS-7-9-MCQ-041",
+    "type": "MCQ",
+    "scenario": "A patient with a history of chronic alcoholism presents with a high anion gap metabolic acidosis but a normal blood glucose level.",
+    "stem": "Which diagnosis is most likely?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-041-O1",
+      "letter": "A",
+      "text": "Diabetic ketoacidosis",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-041-O2",
+      "letter": "B",
+      "text": "Alcoholic ketoacidosis",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-041-O3",
+      "letter": "C",
+      "text": "Starvation ketosis",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-041-O4",
+      "letter": "D",
+      "text": "Lactic acidosis",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTERS-7-9-MCQ-041-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Alcoholic ketoacidosis (AKA) occurs in patients with chronic alcohol use, particularly after a binge, due to altered metabolism. It presents with a high anion gap acidosis and ketosis, but unlike DKA, the glucose is typically normal or low.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+     "sourceId": "38",
+     "mergedFrom": [
+      {
+       "source": "pens/Pathophysiology/patho revised week 6 exam",
+       "sourceId": "38"
+      }
+     ]
+    }
+   },
+   {
+    "id": "PATHO-CHAPTERS-7-9-MCQ-042",
+    "type": "MCQ",
+    "scenario": "A patient who was found in a house fire has a severe, high anion gap metabolic acidosis that is out of proportion to their lactate level.",
+    "stem": "Besides carbon monoxide, what other toxin should be suspected?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-042-O1",
+      "letter": "A",
+      "text": "Methanol",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-042-O2",
+      "letter": "B",
+      "text": "Ethylene Glycol",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-042-O3",
+      "letter": "C",
+      "text": "Cyanide",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-042-O4",
+      "letter": "D",
+      "text": "Salicylates",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTERS-7-9-MCQ-042-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "The combustion of synthetic materials (plastics, upholstery) in house fires releases cyanide gas. Cyanide poisoning causes a profound metabolic acidosis by inhibiting cellular respiration, and it should always be suspected in fire victims with severe acidosis.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+     "sourceId": "39",
+     "mergedFrom": [
+      {
+       "source": "pens/Pathophysiology/patho revised week 6 exam",
+       "sourceId": "39"
+      }
+     ]
+    }
+   },
+   {
+    "id": "PATHO-CHAPTERS-7-9-MCQ-043",
+    "type": "MCQ",
+    "scenario": "A patient with end-stage renal disease (ESRD) and a BUN of 120 mg/dL is confused and has asterixis.",
+    "stem": "This clinical picture is most consistent with which complication?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-043-O1",
+      "letter": "A",
+      "text": "Hepatic encephalopathy",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-043-O2",
+      "letter": "B",
+      "text": "Uremic encephalopathy",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-043-O3",
+      "letter": "C",
+      "text": "Wernicke's encephalopathy",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-043-O4",
+      "letter": "D",
+      "text": "Hypercalcemia",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTERS-7-9-MCQ-043-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Uremia, the buildup of nitrogenous waste products due to kidney failure, is toxic to the central nervous system. It presents with altered mental status, confusion, and asterixis, mimicking hepatic encephalopathy.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+     "sourceId": "40",
+     "mergedFrom": [
+      {
+       "source": "pens/Pathophysiology/patho revised week 6 exam",
+       "sourceId": "40"
+      }
+     ]
+    }
+   },
+   {
+    "id": "PATHO-CHAPTERS-7-9-MCQ-044",
+    "type": "MCQ",
+    "scenario": "A post-operative neurosurgery patient develops hyponatremia (Na+ 125) and is producing large volumes of urine.",
+    "stem": "Which condition is more likely, given the high urine output?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-044-O1",
+      "letter": "A",
+      "text": "SIADH",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-044-O2",
+      "letter": "B",
+      "text": "Cerebral Salt Wasting (CSW)",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-044-O3",
+      "letter": "C",
+      "text": "Dehydration",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-044-O4",
+      "letter": "D",
+      "text": "Diabetes Insipidus",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTERS-7-9-MCQ-044-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Both SIADH and CSW can follow neurosurgery and cause hyponatremia. However, SIADH is a state of volume retention with low urine output. CSW is a state of volume depletion caused by renal salt wasting, leading to high urine output. Diabetes Insipidus would cause hypernatremia, not hyponatremia.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+     "sourceId": "41",
+     "mergedFrom": [
+      {
+       "source": "pens/Pathophysiology/patho revised week 6 exam",
+       "sourceId": "41"
+      }
+     ]
+    }
+   },
+   {
+    "id": "PATHO-CHAPTERS-7-9-MCQ-045",
+    "type": "MCQ",
+    "scenario": "An ABG result is: pH 7.50, PaCO₂ 48, HCO₃⁻ 38.",
+    "stem": "What is the primary disorder?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-045-O1",
+      "letter": "A",
+      "text": "Respiratory Acidosis",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-045-O2",
+      "letter": "B",
+      "text": "Metabolic Acidosis",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-045-O3",
+      "letter": "C",
+      "text": "Respiratory Alkalosis",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-045-O4",
+      "letter": "D",
+      "text": "Metabolic Alkalosis",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTERS-7-9-MCQ-045-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "The pH is high (alkalosis) and the HCO3- is high, which is the primary metabolic signature for alkalosis. The PaCO2 is also high, indicating a compensatory respiratory acidosis (hypoventilation).",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+     "sourceId": "42",
+     "mergedFrom": [
+      {
+       "source": "pens/Pathophysiology/patho revised week 6 exam",
+       "sourceId": "42"
+      }
+     ]
+    }
+   },
+   {
+    "id": "PATHO-CHAPTERS-7-9-MCQ-046",
+    "type": "MCQ",
+    "stem": "What is the primary pathophysiologic cause of edema in a patient with nephrotic syndrome?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-046-O1",
+      "letter": "A",
+      "text": "Increased capillary hydrostatic pressure",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-046-O2",
+      "letter": "B",
+      "text": "Massive loss of protein (albumin) in the urine",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-046-O3",
+      "letter": "C",
+      "text": "Sodium and water retention from heart failure",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-046-O4",
+      "letter": "D",
+      "text": "Obstruction of lymphatic drainage",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTERS-7-9-MCQ-046-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Nephrotic syndrome is characterized by significant proteinuria, leading to hypoalbuminemia. This drastically lowers the plasma colloid osmotic pressure, causing a massive fluid shift into the interstitial space and resulting in anasarca (severe generalized edema).",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+     "sourceId": "44",
+     "mergedFrom": [
+      {
+       "source": "pens/Pathophysiology/patho revised week 6 exam",
+       "sourceId": "44"
+      }
+     ]
+    }
+   },
+   {
+    "id": "PATHO-CHAPTERS-7-9-MCQ-047",
+    "type": "MCQ",
+    "stem": "A patient is admitted with an adrenal crisis after abruptly stopping long-term steroid therapy. Which set of electrolyte abnormalities is expected?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-047-O1",
+      "letter": "A",
+      "text": "Hypernatremia, Hypokalemia, Hypoglycemia",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-047-O2",
+      "letter": "B",
+      "text": "Hyponatremia, Hyperkalemia, Hypoglycemia",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-047-O3",
+      "letter": "C",
+      "text": "Hypernatremia, Hyperkalemia, Hyperglycemia",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-047-O4",
+      "letter": "D",
+      "text": "Hyponatremia, Hypokalemia, Hyperglycemia",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTERS-7-9-MCQ-047-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Adrenal crisis involves a lack of cortisol and aldosterone. Aldosterone deficiency leads to sodium wasting (hyponatremia) and potassium retention (hyperkalemia). Cortisol deficiency contributes to hypoglycemia.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+     "sourceId": "45",
+     "mergedFrom": [
+      {
+       "source": "pens/Pathophysiology/patho revised week 6 exam",
+       "sourceId": "45"
+      }
+     ]
+    }
+   },
+   {
+    "id": "PATHO-CHAPTERS-7-9-MCQ-048",
+    "type": "MCQ",
+    "scenario": "A patient's ABG shows a pH of 7.30, PaCO₂ of 25 mmHg, and HCO₃⁻ of 12 mEq/L. Winter's formula (1.5 * 12 + 8 = 26) predicts an expected PaCO₂ of 24-28.",
+    "stem": "How should this be interpreted?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-048-O1",
+      "letter": "A",
+      "text": "Pure metabolic acidosis with appropriate compensation",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-048-O2",
+      "letter": "B",
+      "text": "A mixed metabolic acidosis and respiratory acidosis",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-048-O3",
+      "letter": "C",
+      "text": "A mixed metabolic acidosis and respiratory alkalosis",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-048-O4",
+      "letter": "D",
+      "text": "The formula cannot be used in this case",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTERS-7-9-MCQ-048-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "The patient has a metabolic acidosis (low pH, low HCO3-). The actual PaCO2 of 25 falls within the range predicted by Winter's formula (24-28), indicating that the respiratory compensation is appropriate and there is no second primary respiratory disorder.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+     "sourceId": "46",
+     "mergedFrom": [
+      {
+       "source": "pens/Pathophysiology/patho revised week 6 exam",
+       "sourceId": "46"
+      }
+     ]
+    }
+   },
+   {
+    "id": "PATHO-CHAPTERS-7-9-MCQ-049",
+    "type": "MCQ",
+    "scenario": "A patient with multiple myeloma presents with confusion, lethargy, and a calcium level of 15 mg/dL.",
+    "stem": "What is the immediate priority in managing this hypercalcemia of malignancy?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-049-O1",
+      "letter": "A",
+      "text": "Start bisphosphonate therapy",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-049-O2",
+      "letter": "B",
+      "text": "Administer calcitonin",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-049-O3",
+      "letter": "C",
+      "text": "Initiate aggressive intravenous fluid hydration",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-049-O4",
+      "letter": "D",
+      "text": "Arrange for urgent dialysis",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTERS-7-9-MCQ-049-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "The cornerstone and first step in treating severe hypercalcemia is aggressive volume expansion with normal saline. This restores renal perfusion, which increases the glomerular filtration rate and thereby enhances calcium excretion. Other treatments are secondary.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+     "sourceId": "47",
+     "mergedFrom": [
+      {
+       "source": "pens/Pathophysiology/patho revised week 6 exam",
+       "sourceId": "47"
+      }
+     ]
+    }
+   },
+   {
+    "id": "PATHO-CHAPTERS-7-9-MCQ-050",
+    "type": "MCQ",
+    "scenario": "A patient has a serum osmolality of 320 mOsm/kg and a calculated osmolality of 290 mOsm/kg.",
+    "stem": "What does the presence of this osmolal gap suggest?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-050-O1",
+      "letter": "A",
+      "text": "The presence of an unmeasured osmole, like a toxic alcohol",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-050-O2",
+      "letter": "B",
+      "text": "Severe dehydration",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-050-O3",
+      "letter": "C",
+      "text": "A normal finding",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-050-O4",
+      "letter": "D",
+      "text": "SIADH",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTERS-7-9-MCQ-050-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "An osmolal gap (measured - calculated osmolality) greater than 10-15 suggests the presence of an osmotically active substance not accounted for in the standard calculation (Na, Glucose, BUN), such as methanol, ethylene glycol, or isopropyl alcohol.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+     "sourceId": "48",
+     "mergedFrom": [
+      {
+       "source": "pens/Pathophysiology/patho revised week 6 exam",
+       "sourceId": "48"
+      }
+     ]
+    }
+   },
+   {
+    "id": "PATHO-CHAPTERS-7-9-MCQ-051",
+    "type": "MCQ",
+    "stem": "Which fluid is considered isotonic relative to human plasma?",
+    "options": [
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-051-O1",
+      "letter": "A",
+      "text": "0.45% NaCl",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-051-O2",
+      "letter": "B",
+      "text": "Lactated Ringer's",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-051-O3",
+      "letter": "C",
+      "text": "Dextrose 5% in water (D5W)",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-MCQ-051-O4",
+      "letter": "D",
+      "text": "3% NaCl",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CHAPTERS-7-9-MCQ-051-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Both Lactated Ringer's and 0.9% NaCl are isotonic crystalloids. 0.45% NaCl is hypotonic, 3% NaCl is hypertonic, and D5W is isotonic in the bag but becomes hypotonic in the body as the dextrose is metabolized, leaving free water.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+     "sourceId": "50",
+     "mergedFrom": [
+      {
+       "source": "pens/Pathophysiology/patho revised week 6 exam",
+       "sourceId": "50"
+      }
+     ]
+    }
+   }
+  ],
+  "sata": [
+   {
+    "id": "PATHO-CHAPTERS-7-9-SATA-001",
+    "type": "SATA",
+    "scenario": "A patient is at high risk for tumor lysis syndrome (TLS) after starting chemotherapy.",
+    "stem": "Which electrolyte abnormalities should the nurse monitor for? (Select all that apply)",
+    "options": [
+     {
+      "id": "PATHO-CHAPTERS-7-9-SATA-001-O1",
+      "letter": "A",
+      "text": "Hyperkalemia",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-SATA-001-O2",
+      "letter": "B",
+      "text": "Hyperphosphatemia",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-SATA-001-O3",
+      "letter": "C",
+      "text": "Hypocalcemia",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-SATA-001-O4",
+      "letter": "D",
+      "text": "Hyperuricemia",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "PATHO-CHAPTERS-7-9-SATA-001-O1",
+     "PATHO-CHAPTERS-7-9-SATA-001-O2",
+     "PATHO-CHAPTERS-7-9-SATA-001-O3",
+     "PATHO-CHAPTERS-7-9-SATA-001-O4"
+    ],
+    "rationale": "TLS is caused by the rapid breakdown of tumor cells, which releases large amounts of intracellular contents into the bloodstream, leading to high potassium, high phosphate, high uric acid (from nucleic acid breakdown), and low calcium (as phosphate binds it).",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+     "sourceId": "5",
+     "mergedFrom": [
+      {
+       "source": "pens/Pathophysiology/patho revised week 6 exam",
+       "sourceId": "5"
+      }
+     ]
+    }
+   },
+   {
+    "id": "PATHO-CHAPTERS-7-9-SATA-002",
+    "type": "SATA",
+    "scenario": "A patient is admitted with a diagnosis of Syndrome of Inappropriate Antidiuretic Hormone (SIADH).",
+    "stem": "Which laboratory findings would the nurse expect? (Select all that apply)",
+    "options": [
+     {
+      "id": "PATHO-CHAPTERS-7-9-SATA-002-O1",
+      "letter": "A",
+      "text": "Hyponatremia",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-SATA-002-O2",
+      "letter": "B",
+      "text": "Serum osmolality < 280 mOsm/kg",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-SATA-002-O3",
+      "letter": "C",
+      "text": "Hypernatremia",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-SATA-002-O4",
+      "letter": "D",
+      "text": "Concentrated urine",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "PATHO-CHAPTERS-7-9-SATA-002-O1",
+     "PATHO-CHAPTERS-7-9-SATA-002-O2",
+     "PATHO-CHAPTERS-7-9-SATA-002-O4"
+    ],
+    "rationale": "In SIADH, excess ADH causes the body to retain free water, which dilutes the blood (causing hyponatremia and low serum osmolality) and concentrates the urine.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+     "sourceId": "12",
+     "mergedFrom": [
+      {
+       "source": "pens/Pathophysiology/patho revised week 6 exam",
+       "sourceId": "12"
+      }
+     ]
+    }
+   },
+   {
+    "id": "PATHO-CHAPTERS-7-9-SATA-003",
+    "type": "SATA",
+    "scenario": "A nurse is assessing a patient for hypovolemia.",
+    "stem": "Which signs and symptoms support this diagnosis? (Select all that apply)",
+    "options": [
+     {
+      "id": "PATHO-CHAPTERS-7-9-SATA-003-O1",
+      "letter": "A",
+      "text": "Tachycardia",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-SATA-003-O2",
+      "letter": "B",
+      "text": "Hypotension",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-SATA-003-O3",
+      "letter": "C",
+      "text": "Bounding pulses",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-SATA-003-O4",
+      "letter": "D",
+      "text": "Poor skin turgor",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "PATHO-CHAPTERS-7-9-SATA-003-O1",
+     "PATHO-CHAPTERS-7-9-SATA-003-O2",
+     "PATHO-CHAPTERS-7-9-SATA-003-O4"
+    ],
+    "rationale": "In hypovolemia (fluid volume deficit), the body compensates with an increased heart rate (tachycardia). Blood pressure is typically low (hypotension), and loss of interstitial fluid leads to poor skin turgor. Bounding pulses are a sign of hypervolemia.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+     "sourceId": "15",
+     "mergedFrom": [
+      {
+       "source": "pens/Pathophysiology/patho revised week 6 exam",
+       "sourceId": "15"
+      }
+     ]
+    }
+   },
+   {
+    "id": "PATHO-CHAPTERS-7-9-SATA-004",
+    "type": "SATA",
+    "stem": "Which conditions are known causes of a high anion gap metabolic acidosis? (Select all that apply)",
+    "options": [
+     {
+      "id": "PATHO-CHAPTERS-7-9-SATA-004-O1",
+      "letter": "A",
+      "text": "Diabetic Ketoacidosis",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-SATA-004-O2",
+      "letter": "B",
+      "text": "Severe Diarrhea",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-SATA-004-O3",
+      "letter": "C",
+      "text": "Lactic Acidosis",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-SATA-004-O4",
+      "letter": "D",
+      "text": "Renal Tubular Acidosis",
+      "correct": false
+     }
+    ],
+    "correctOptionIds": [
+     "PATHO-CHAPTERS-7-9-SATA-004-O1",
+     "PATHO-CHAPTERS-7-9-SATA-004-O3"
+    ],
+    "rationale": "DKA (ketoacids) and lactic acidosis (lactate) both involve the accumulation of unmeasured acids, which increases the anion gap. Diarrhea and RTA cause a loss of bicarbonate, which is a normal anion gap acidosis.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+     "sourceId": "28",
+     "mergedFrom": [
+      {
+       "source": "pens/Pathophysiology/patho revised week 6 exam",
+       "sourceId": "28"
+      }
+     ]
+    }
+   },
+   {
+    "id": "PATHO-CHAPTERS-7-9-SATA-005",
+    "type": "SATA",
+    "stem": "Which of the following patients is at highest risk for developing respiratory acidosis? (Select all that apply)",
+    "options": [
+     {
+      "id": "PATHO-CHAPTERS-7-9-SATA-005-O1",
+      "letter": "A",
+      "text": "A patient with a heroin overdose",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-SATA-005-O2",
+      "letter": "B",
+      "text": "A patient having a severe panic attack",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-SATA-005-O3",
+      "letter": "C",
+      "text": "A patient with Guillain-Barré syndrome",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-SATA-005-O4",
+      "letter": "D",
+      "text": "A patient with a large pulmonary embolism",
+      "correct": false
+     }
+    ],
+    "correctOptionIds": [
+     "PATHO-CHAPTERS-7-9-SATA-005-O1",
+     "PATHO-CHAPTERS-7-9-SATA-005-O3"
+    ],
+    "rationale": "Respiratory acidosis is caused by hypoventilation. Heroin overdose suppresses the respiratory drive, and Guillain-Barré syndrome causes ascending paralysis that can affect the muscles of respiration. A panic attack causes hyperventilation (respiratory alkalosis), and a PE also typically causes hyperventilation and respiratory alkalosis due to hypoxia.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+     "sourceId": "35",
+     "mergedFrom": [
+      {
+       "source": "pens/Pathophysiology/patho revised week 6 exam",
+       "sourceId": "35"
+      }
+     ]
+    }
+   },
+   {
+    "id": "PATHO-CHAPTERS-7-9-SATA-006",
+    "type": "SATA",
+    "scenario": "A patient with metastatic breast cancer to the bone is at risk for hypercalcemia.",
+    "stem": "What signs and symptoms should the nurse educate the patient to report? (Select all that apply)",
+    "options": [
+     {
+      "id": "PATHO-CHAPTERS-7-9-SATA-006-O1",
+      "letter": "A",
+      "text": "Constipation",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-SATA-006-O2",
+      "letter": "B",
+      "text": "Increased thirst and urination",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-SATA-006-O3",
+      "letter": "C",
+      "text": "Muscle spasms and tingling",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-SATA-006-O4",
+      "letter": "D",
+      "text": "Bone pain and fatigue",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "PATHO-CHAPTERS-7-9-SATA-006-O1",
+     "PATHO-CHAPTERS-7-9-SATA-006-O2",
+     "PATHO-CHAPTERS-7-9-SATA-006-O4"
+    ],
+    "rationale": "Hypercalcemia's 'moans, groans, stones, bones' mnemonic includes constipation (groans), polyuria/polydipsia from nephrogenic DI (stones), bone pain, and fatigue/psychiatric overtones. Muscle spasms/tingling are signs of hypocalcemia.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+     "sourceId": "43",
+     "mergedFrom": [
+      {
+       "source": "pens/Pathophysiology/patho revised week 6 exam",
+       "sourceId": "43"
+      }
+     ]
+    }
+   },
+   {
+    "id": "PATHO-CHAPTERS-7-9-SATA-007",
+    "type": "SATA",
+    "stem": "Which of these are potential causes of hypomagnesemia? (Select all that apply)",
+    "options": [
+     {
+      "id": "PATHO-CHAPTERS-7-9-SATA-007-O1",
+      "letter": "A",
+      "text": "Chronic alcoholism",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-SATA-007-O2",
+      "letter": "B",
+      "text": "Diarrhea",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-SATA-007-O3",
+      "letter": "C",
+      "text": "Proton Pump Inhibitor (PPI) therapy",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CHAPTERS-7-9-SATA-007-O4",
+      "letter": "D",
+      "text": "End-stage renal disease",
+      "correct": false
+     }
+    ],
+    "correctOptionIds": [
+     "PATHO-CHAPTERS-7-9-SATA-007-O1",
+     "PATHO-CHAPTERS-7-9-SATA-007-O2",
+     "PATHO-CHAPTERS-7-9-SATA-007-O3"
+    ],
+    "rationale": "Chronic alcoholism (poor intake, renal wasting), diarrhea (GI losses), and long-term PPI use (impaired absorption) are all common causes of hypomagnesemia. ESRD is a cause of hypermagnesemia due to impaired excretion.",
+    "origin": {
+     "source": "pens/Pathophysiology/patho chapters 7,8,9 study",
+     "sourceId": "49",
+     "mergedFrom": [
+      {
+       "source": "pens/Pathophysiology/patho revised week 6 exam",
+       "sourceId": "49"
+      }
+     ]
+    }
+   }
+  ],
+  "bowtie": [],
+  "match": [],
+  "fill": [],
+  "numeric": []
+ },
+ "matching": {
+  "pairs": []
+ }
+}

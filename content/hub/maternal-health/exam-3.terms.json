@@ -1,0 +1,3390 @@
+{
+ "schema": "mnu-hub/terms@1",
+ "id": "maternal-health/exam-3",
+ "class": "Maternal Health",
+ "classSlug": "maternal-health",
+ "examTitle": "Exam 3",
+ "examSlug": "exam-3",
+ "title": "Maternal Health Exam 3 terms",
+ "status": "aligned-pending",
+ "disclaimer": null,
+ "sources": [
+  "netlify-sites/Maternal Health/Exam 3 flashcards",
+  "netlify-sites/Maternal Health/Exam 3 practice exam"
+ ],
+ "passThrough": true,
+ "meta": {
+  "version": 5,
+  "toolVersion": "maternal-exam3-pilot-v5-2026-11-18",
+  "prepared": "2026-11-17",
+  "sourceMode": "ONLY the three supplied source files plus the pasted supplement summary in the intake",
+  "sourceFiles": [
+   "ilovepdf_merged (8).pdf (136 pages)",
+   "newborn-304.html (25 clues)",
+   "newborn-complications-8.html (25 clues)",
+   "maternal-exam3-intake.md (objectives + pasted supplement summary)"
+  ],
+  "attribution": "Independently prepared original practice questions. Not affiliated with, endorsed by, or an official ATI or NCLEX product. No measured difficulty claim.",
+  "scoringRule": "One point per item. MCQ single best answer. SATA exact match (all correct, no incorrect). This is the tool rule, not official NCLEX scoring.",
+  "persistence": "Browser local only via localStorage; no cross device sync. Separate keys per deck.",
+  "heldFromScoredTeaching": [
+   "EX-SATA-008",
+   "EX-SATA-012",
+   "FC-044"
+  ],
+  "deckId": "maternal-exam3-terms-v5",
+  "storageKey": "maternal-exam3-terms-state-v5"
+ },
+ "flashcards": [
+  {
+   "id": "FC-001",
+   "objective": "PP01",
+   "topic": "postpartum",
+   "front": "Expected blood loss: vaginal vs cesarean birth",
+   "back": "Expected blood loss is about 500 mL for a vaginal birth and 1000 mL for a cesarean birth. ACOG defines PPH as loss over 1000 mL or any blood loss with signs of hypovolemia, requiring prompt recognition.",
+   "hint": "Think about the ACOG hemorrhage threshold that follows these numbers.",
+   "sources": [
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 4",
+     "excerpt": "Cardiovascular & Hematologic Changes Cardiovascular Adaptations Stroke volume and heart rate increase with 60 - 80% cardiac output elevation. Blood volume increases from contracting uterus and increased preload from newborn birth, but quick…"
+    }
+   ],
+   "hy": [
+    "500 mL for a vaginal birth",
+    "1000 mL for a cesarean birth",
+    "loss over 1000 mL or any blood loss with signs of hypovolemia"
+   ],
+   "highYield": true
+  },
+  {
+   "id": "FC-002",
+   "objective": "PP01",
+   "topic": "postpartum",
+   "front": "ACOG postpartum hemorrhage definition",
+   "back": "ACOG defines PPH as blood loss over 1000 mL or any loss with hypovolemia signs. Primary PPH occurs within 24 hours of delivery, secondary PPH occurs from 24 hours up to 6 to 12 weeks after delivery.",
+   "hint": "It is a volume OR a sign based definition.",
+   "sources": [
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 4",
+     "excerpt": "Cardiovascular & Hematologic Changes Cardiovascular Adaptations Stroke volume and heart rate increase with 60 - 80% cardiac output elevation. Blood volume increases from contracting uterus and increased preload from newborn birth, but quick…"
+    },
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 29",
+     "excerpt": "Understanding Postpartum Hemorrhage Primary PPH Occurs within 24 hours of delivery. Blood loss greater than 1,000mL with any delivery, or 500mL in vaginal birth, or any blood loss with hypovolemic manifestations should be considered PPH. Se…"
+    }
+   ],
+   "hy": [
+    "within 24 hours of delivery"
+   ],
+   "highYield": true
+  },
+  {
+   "id": "FC-003",
+   "objective": "PP01",
+   "topic": "postpartum",
+   "front": "hCG postpartum timeline",
+   "back": "Human chorionic gonadotropin drops to zero by the end of the first week postpartum. Insulin returns to pre pregnancy levels within 2 to 3 days, while thyroid function returns to normal by 3 months.",
+   "hint": "Compare with thyroid: 3 months.",
+   "sources": [
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 3",
+     "excerpt": "Endocrine System Adaptations 01 Hormone Drops Estrogen and progesterone levels drop dramatically while anterior pituitary produces prolactin to stimulate breast milk production 02 HCG Elimination Human chorionic gonadotropin drops to zero b…"
+    }
+   ],
+   "hy": [
+    "drops to zero by the end of the first week postpartum"
+   ]
+  },
+  {
+   "id": "FC-004",
+   "objective": "PP01",
+   "topic": "postpartum",
+   "front": "Lochia sequence",
+   "back": "Lochia rubra is dark red with clots on days 1 to 3, serosa is thinner and pink to brown on days 4 to 10. Alba is white or yellow from day 10 to 14 and may continue up to 6 weeks after birth.",
+   "hint": "Colour moves from dark red to pale.",
+   "sources": [
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 7",
+     "excerpt": "Reproductive System Involution 1 Immediate (12 hours) Fundus at or below umbilicus, firm and nontender. Decreases 1cm per day. 2 Days 1 - 3: Lochia Rubra Dark red discharge with some clots during first few days postpartum. 3 Days 4 - 10: Lo…"
+    }
+   ],
+   "hy": [
+    "days 1 to 3",
+    "days 4 to 10",
+    "day 10 to 14"
+   ],
+   "highYield": true
+  },
+  {
+   "id": "FC-005",
+   "objective": "PP01",
+   "topic": "postpartum",
+   "front": "Postpartum diuresis",
+   "back": "Postpartum diuresis is about 3000 mL of urine a day during the first week. Falling estrogen, oxytocin and aldosterone effects, retained pregnancy fluid and IV fluids given during labor contribute.",
+   "hint": "Falling aldosterone and oxytocin effect also contribute.",
+   "sources": [
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 5",
+     "excerpt": "Respiratory, GI & Renal Adaptations Pulmonary Function Returns to pre - pregnancy state due to decreased intra - abdominal pressure, allowing normal respiratory mechanics to resume. Gastrointestinal Issues Constipation, hemorrhoids, and inc…"
+    },
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 6",
+     "excerpt": "Causes of postpartum diuresis • Large amounts of intravenous fluids given during labor • Decreasing antidiuretic effect of oxytocin as its level declines • Buildup and retention of extra fluids during pregnancy • Decreasing production of al…"
+    }
+   ],
+   "hy": [
+    "about 3000 mL of urine a day during the first week"
+   ]
+  },
+  {
+   "id": "FC-006",
+   "objective": "PP02",
+   "topic": "postpartum",
+   "front": "Baby blues timing",
+   "back": "Baby blues cause mild anxiety, mood swings, tearfulness and fatigue during the first postpartum week. Symptoms peak at days 4 and 5 and resolve by day 10, with reassurance and validation rather than formal treatment.",
+   "hint": "Self limiting; needs reassurance and validation.",
+   "sources": [
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 15",
+     "excerpt": "Postpartum mood disorders • Baby blues – Mild depressive symptoms, anxiety irritability, mood swings, tearfulness, increased sensitivity, fatigue – Usually peak at days 4 and 5 and resolve by day 10 • Postpartum depression and psychosis – S…"
+    },
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 51",
+     "excerpt": "Postpartum Affective Disorders Blues Rapid cycling moods during first PP week. Mild depressive symptoms of anxiety, irritability, mood swings, increased sensitivity, feelings of being overwhelmed, insomnia, fatigue, etc. Typically self - li…"
+    }
+   ],
+   "hy": [
+    "peak at days 4 and 5 and resolve by day 10"
+   ]
+  },
+  {
+   "id": "FC-007",
+   "objective": "PP02",
+   "topic": "postpartum",
+   "front": "Postpartum psychosis safety",
+   "back": "Postpartum psychosis is an emergency psychiatric condition with delusions, hallucinations, disorganized thinking or loss of reality. The client should NOT be left alone with the infant, and needs urgent psychiatric care.",
+   "hint": "Delusions, hallucinations, disorientation.",
+   "sources": [
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 51",
+     "excerpt": "Postpartum Affective Disorders Blues Rapid cycling moods during first PP week. Mild depressive symptoms of anxiety, irritability, mood swings, increased sensitivity, feelings of being overwhelmed, insomnia, fatigue, etc. Typically self - li…"
+    }
+   ],
+   "hy": [
+    "emergency psychiatric condition",
+    "should NOT be left alone with the infant"
+   ]
+  },
+  {
+   "id": "FC-008",
+   "objective": "PP03",
+   "topic": "postpartum",
+   "front": "Attachment",
+   "back": "Attachment develops through physical and emotional interaction between parent and newborn. Early and sustained contact is vital, and environmental circumstances, newborn health and nursing care influence this process.",
+   "hint": "Nurses assist this process; newborn health and nursing care are factors.",
+   "sources": [
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 14",
+     "excerpt": "Maternal psychologic adaptations - (role attainment) • Attachment: formation of a relationship between a parent and their newborn through a process of physical and emotional interactions • Early and sustained contact between newborns and pa…"
+    }
+   ],
+   "hy": [
+    "Early and sustained contact"
+   ]
+  },
+  {
+   "id": "FC-009",
+   "objective": "PP04",
+   "topic": "postpartum",
+   "front": "BUBBLEEE first void criterion",
+   "back": "The BUBBLEEE bladder criterion is at least 150 mL on the first void within 6 hours postpartum. Incomplete emptying can displace the uterus and increase PPH risk, so assess for bladder distension.",
+   "hint": "Incomplete emptying raises PPH risk.",
+   "sources": [
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 19",
+     "excerpt": "BUBBLEEE Assessment Framework (Part 1) Bowel Assess for hemorrhoids, pain, bleeding, pruritus, burning, or swelling in the rectal area. Encourage stool softeners and adeq uat e fluid intake to promote comfortable bowel movements. Bladder Mo…"
+    },
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 21",
+     "excerpt": "Critical Monitoring Parameters 6 Hours for First Void First urination must occur within 6 hours postpartum to prevent complications 150 Minimum mL Output Minimum acceptable urine volume per void to ensure adequate bladder emptying 1000 Hemo…"
+    }
+   ],
+   "hy": [
+    "at least 150 mL on the first void within 6 hours postpartum"
+   ]
+  },
+  {
+   "id": "FC-010",
+   "objective": "PP04",
+   "topic": "postpartum",
+   "front": "Boggy fundus intervention",
+   "back": "A boggy fundus indicates poor uterine tone, massage the fundus and empty the bladder. The expected fundus is firm, midline and at or below the umbilicus, and a pad saturated within one hour needs escalation.",
+   "hint": "Uterine tone is the 'U' in BUBBLEEE.",
+   "sources": [
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 18",
+     "excerpt": "BUBBLEEE Assessment Framework Comprehensive nursing assessment using the BUBBLEEE acronym ensures systematic evaluation of postpartum clients every shift. 1 Breasts/Nipples Assess every 8 hours for redness, pain, erectness, cracks. Monitor …"
+    }
+   ],
+   "hy": [
+    "massage the fundus and empty the bladder",
+    "at or below the umbilicus"
+   ],
+   "highYield": true
+  },
+  {
+   "id": "FC-011",
+   "objective": "PP05",
+   "topic": "postpartum",
+   "front": "First line postpartum analgesia",
+   "back": "Acetaminophen and ibuprofen are first line for mild to moderate postpartum pain. Screen for addiction history before giving an opioid, and add comfort measures such as cold therapy, sitz baths or topical numbing products.",
+   "hint": "Non pharmacological measures can be combined.",
+   "sources": [
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 22",
+     "excerpt": "Pain Management & Medications Non - Pharmacological Cold therapy, sitz baths, peri - bottle with warm water, topical treatments like Dermoplast for numbing relief First - Line Medications Acetaminophen and ibuprofen for mild to moderate pai…"
+    }
+   ],
+   "hy": [
+    "Acetaminophen and ibuprofen are first line",
+    "Screen for addiction history before giving an opioid"
+   ]
+  },
+  {
+   "id": "FC-012",
+   "objective": "PP06",
+   "topic": "postpartum",
+   "front": "Rooming in",
+   "back": "Rooming in keeps the newborn with the parent and is promoted to support parent and infant bonding. Recognize family cultural practices, screen psychosocial needs and assess pain and fatigue to support attachment.",
+   "hint": "Also recognize cultural practices.",
+   "sources": [
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 20",
+     "excerpt": "BUBBLEEE Assessment Framework (Part 2) Energy Evaluate overall energy levels and signs of fatigue. Screen for symptoms of postpartum depression. Pain Assess location and intensity of pain including afterpains, perineal pain, or incisional p…"
+    }
+   ],
+   "hy": [
+    "promoted to support parent and infant bonding"
+   ]
+  },
+  {
+   "id": "FC-013",
+   "objective": "PP07",
+   "topic": "postpartum",
+   "front": "REEDA components",
+   "back": "REEDA means Redness, Edema, Ecchymosis, Drainage and Approximation, and is scored from 0 to 15. Use it to assess perineal lacerations and incisions, including how well wound edges meet, and document each shift.",
+   "hint": "Used for lacerations and incisions.",
+   "sources": [
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 18",
+     "excerpt": "BUBBLEEE Assessment Framework Comprehensive nursing assessment using the BUBBLEEE acronym ensures systematic evaluation of postpartum clients every shift. 1 Breasts/Nipples Assess every 8 hours for redness, pain, erectness, cracks. Monitor …"
+    },
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 43",
+     "excerpt": "Genital Tract Lacerations Lacerations occur naturally as labor progresses or intentionally via episiotomy. 53 - 89% of women will experience perineal trauma . Obstetrical anal sphincter injuries (OASIS) occur in 4 - 11% of births in the US.…"
+    }
+   ],
+   "hy": [
+    "Redness, Edema, Ecchymosis, Drainage and Approximation",
+    "scored from 0 to 15"
+   ]
+  },
+  {
+   "id": "FC-014",
+   "objective": "PP08",
+   "topic": "postpartum",
+   "front": "MMR after postpartum",
+   "back": "Give MMR postpartum if the client is not immunized against rubella, the client must wait 28 days before the next pregnancy. Give varicella after birth and again 4 to 8 weeks later, and Tdap immediately postpartum.",
+   "hint": "Contrast with RhoGAM timing.",
+   "sources": [
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 23",
+     "excerpt": "Essential Immunizations & Prevention MMR (Rubella) Given if client not immunized; must wait 28 days before next pregnancy due to live vaccine Varicella First dose after birth, second dose 4 - 8 weeks later for chickenpox protection Tdap Giv…"
+    }
+   ],
+   "hy": [
+    "must wait 28 days before the next pregnancy"
+   ]
+  },
+  {
+   "id": "FC-015",
+   "objective": "PP08",
+   "topic": "postpartum",
+   "front": "RhoGAM",
+   "back": "RhoGAM is Rh immune globulin given within 72 hours of birth to an Rh negative mother with an Rh positive infant. It prevents Rh sensitization to protect future pregnancies, rather than treating existing antibodies.",
+   "hint": "Prevents sensitization.",
+   "sources": [
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 23",
+     "excerpt": "Essential Immunizations & Prevention MMR (Rubella) Given if client not immunized; must wait 28 days before next pregnancy due to live vaccine Varicella First dose after birth, second dose 4 - 8 weeks later for chickenpox protection Tdap Giv…"
+    }
+   ],
+   "hy": [
+    "within 72 hours of birth"
+   ]
+  },
+  {
+   "id": "FC-016",
+   "objective": "PC01",
+   "topic": "complications",
+   "front": "Uterine atony share of PPH",
+   "back": "Uterine atony causes 70 to 75 percent of all postpartum hemorrhage cases and occurs in about 1 in 40 births. It means the uterus fails to contract after delivery, while retained placenta accounts for up to 20 percent of PPH.",
+   "hint": "Retained placenta accounts for up to 20%.",
+   "sources": [
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 29",
+     "excerpt": "Understanding Postpartum Hemorrhage Primary PPH Occurs within 24 hours of delivery. Blood loss greater than 1,000mL with any delivery, or 500mL in vaginal birth, or any blood loss with hypovolemic manifestations should be considered PPH. Se…"
+    },
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 40",
+     "excerpt": "Retained Placenta The third stage of birth ends with placenta expulsion. If the placenta is not delivered within 30 minutes and severe bleeding oc curs, the placenta is considered retained. This accounts for up to 20% of PPH cases, occurrin…"
+    }
+   ],
+   "hy": [
+    "70 to 75 percent of all postpartum hemorrhage cases",
+    "about 1 in 40 births"
+   ],
+   "highYield": true
+  },
+  {
+   "id": "FC-017",
+   "objective": "PC01",
+   "topic": "complications",
+   "front": "Four T's of PPH",
+   "back": "The four T's of PPH are Tone, Trauma, Tissue and Thrombin. Tone means uterine atony, Trauma includes birth injury, Tissue means retained products, and Thrombin means coagulation problems such as von Willebrand disease.",
+   "hint": "A systematic cause framework.",
+   "sources": [
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 33",
+     "excerpt": "The Four T's of PPH A systematic approach to identifying and managing the causes of postpartum hemorrhage. Tone Uterine Atony Placenta previa, overdistension of uterus (multiple gestation, polyhydramnios, macrosomia), uterine relaxants, pre…"
+    }
+   ],
+   "hy": [
+    "Tone, Trauma, Tissue and Thrombin"
+   ],
+   "highYield": true
+  },
+  {
+   "id": "FC-018",
+   "objective": "PC01",
+   "topic": "complications",
+   "front": "Initial PPH response",
+   "back": "Start immediate fundal massage to stimulate uterine contraction and give oxytocin, the most effective uterotonic. Establish additional IV access, begin fluids to maintain blood pressure and quantify all blood loss.",
+   "hint": "Most cases respond to massage and medication if caught early.",
+   "sources": [
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 34",
+     "excerpt": "PPH Management: Initial Response 01 Uterine Massage Immediate fundal massage to stimulate uterine contraction 02 Uterotonic Medications Oxytocin is most effective - administer immediately 03 IV Access Establish additional IV access for flui…"
+    }
+   ],
+   "hy": [
+    "immediate fundal massage"
+   ],
+   "highYield": true
+  },
+  {
+   "id": "FC-019",
+   "objective": "PC02",
+   "topic": "complications",
+   "front": "Retained placenta",
+   "back": "The placenta is retained when it is not delivered within 30 minutes and severe bleeding occurs. It accounts for up to 20 percent of PPH, with risks including placenta previa, prior uterine surgery and oxytocin induced labor.",
+   "hint": "90% expel spontaneously within 15 minutes.",
+   "sources": [
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 40",
+     "excerpt": "Retained Placenta The third stage of birth ends with placenta expulsion. If the placenta is not delivered within 30 minutes and severe bleeding oc curs, the placenta is considered retained. This accounts for up to 20% of PPH cases, occurrin…"
+    },
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 41",
+     "excerpt": "Risk Factors for Retained Placenta Maternal Factors Primigravida, history of endometriosis, uterine atony, uterine fibroids, previous endometrial ablation, prior uterine surgery, IVF Placental Factors Low - lying position, placenta previa, …"
+    }
+   ],
+   "hy": [
+    "not delivered within 30 minutes"
+   ]
+  },
+  {
+   "id": "FC-020",
+   "objective": "PC02",
+   "topic": "complications",
+   "front": "Uterine inversion cause",
+   "back": "Uterine inversion follows excessive cord traction and fundal pressure on a boggy uterus. Use tocolytics to relax the uterus for replacement, then uterotonics after replacement, complete inversion passes through the cervix.",
+   "hint": "Tocolytics relax the uterus for replacement.",
+   "sources": [
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 42",
+     "excerpt": "Uterine Inversion Rare but Life - Threatening Uterine inversion is rare but carries a high maternal mortality rate. It is caused by excessive umbilical cord traction and a ppl ication of fundal pressure in the event of a boggy uterus. Incom…"
+    }
+   ],
+   "hy": [
+    "fundal pressure on a boggy uterus"
+   ]
+  },
+  {
+   "id": "FC-021",
+   "objective": "PC03",
+   "topic": "complications",
+   "front": "Third versus fourth degree laceration",
+   "back": "A third degree tear involves vaginal mucosa, perineal body and anal sphincter, a fourth degree tear also involves rectal mucosa. Care includes sutures, antibiotics, scheduled NSAIDs for 24 hours, stool softeners and sitz baths.",
+   "hint": "Second degree spares the sphincter.",
+   "sources": [
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 43",
+     "excerpt": "Genital Tract Lacerations Lacerations occur naturally as labor progresses or intentionally via episiotomy. 53 - 89% of women will experience perineal trauma . Obstetrical anal sphincter injuries (OASIS) occur in 4 - 11% of births in the US.…"
+    }
+   ],
+   "hy": [
+    "anal sphincter"
+   ]
+  },
+  {
+   "id": "FC-022",
+   "objective": "PC04",
+   "topic": "complications",
+   "front": "Shock index",
+   "back": "Shock index is heart rate divided by systolic blood pressure. Under 0.6 is none, 0.6 to 1 is mild, 1 to 1.4 is moderate and 1.4 or higher is severe, supporting early recognition of postpartum shock.",
+   "hint": "Vital signs may not change until loss exceeds 1000 mL.",
+   "sources": [
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 44",
+     "excerpt": "Hematomas and Postpartum Shock Hematomas Retroperitoneal hematomas occur from lacerations or small tears. Vaginal hematomas are caused by ruptures in arterial or venous structures. Vulvar hematomas are typically from unidentified or unrepai…"
+    }
+   ],
+   "hy": [
+    "heart rate divided by systolic blood pressure"
+   ],
+   "highYield": true
+  },
+  {
+   "id": "FC-023",
+   "objective": "PC05",
+   "topic": "complications",
+   "front": "Mastitis FAST mnemonic",
+   "back": "FAST means Fever, Abnormal milk, Swelling or burning and salty sensation, and Tenderness with breast redness. Mastitis management includes continued breastfeeding on the affected side, massage, cool compresses and antibiotics.",
+   "hint": "Continue breastfeeding on the affected breast.",
+   "sources": [
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 47",
+     "excerpt": "Postpartum Infections Endometritis Vaginal bacterial flora ascending into reproductive tract. Organisms include Enterococci, E. Coli, GBS, Klebsiella pneumoniae. If after 7 days postpartum, consider chlamydia. Cesarean birth places client a…"
+    }
+   ],
+   "hy": [
+    "continued breastfeeding"
+   ]
+  },
+  {
+   "id": "FC-024",
+   "objective": "PC06",
+   "topic": "complications",
+   "front": "ITP vs VWD",
+   "back": "ITP is immune destruction of healthy platelets and does not resolve after childbirth. VWD is a hereditary defect in von Willebrand factor, ITP care may use corticosteroids or IV immunoglobulin, while VWD care replaces clotting factors.",
+   "hint": "One is immune, one is inherited.",
+   "sources": [
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 48",
+     "excerpt": "Postpartum Coagulopathies Idiopathic Thrombocytopenic Purpura (ITP) Immune response destroys healthy platelets. Primary ITP: body creates antibodies to platelet antigens. Secondary ITP: from autoimmune disorder, bacterial/viral infection, o…"
+    }
+   ],
+   "hy": [
+    "VWD is a hereditary defect in von Willebrand factor"
+   ]
+  },
+  {
+   "id": "FC-025",
+   "objective": "NA01",
+   "topic": "newborn",
+   "front": "Stimuli for the first breath",
+   "back": "Hypercapnia, hypoxia and acidosis from normal labor stimulate the first breaths. Surfactant is fully developed around 36 weeks and prevents alveolar collapse at the end of expiration, helping preserve newborn lung volume.",
+   "hint": "Surfactant maintains expansion after the breath.",
+   "sources": [
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 57",
+     "excerpt": "Breathe, Baby, Breathe! ● The hypercapnia, hypoxia, and acidosis resulting from normal labor stimulate respirations. ● Surfactant (fully developed at or around 36 weeks gestation) – surface tension - reducing lipoprotein found in newborn’s …"
+    },
+    {
+     "type": "jeopardy",
+     "file": "newborn-304.html",
+     "locator": "category \"Newborn Respiratory\" / 300 clue",
+     "category": "Newborn Respiratory",
+     "points": 300,
+     "clue": "What are the 3 things that occur from normal labor that cause the stimuli for initiating respirations?",
+     "answer": "Hypercapnia, hypoxia, acidosis"
+    }
+   ],
+   "hy": [
+    "Hypercapnia, hypoxia and acidosis",
+    "Surfactant is fully developed around 36 weeks"
+   ],
+   "highYield": true
+  },
+  {
+   "id": "FC-026",
+   "objective": "NA01",
+   "topic": "newborn",
+   "front": "Expected newborn HR and RR",
+   "back": "Expected newborn heart rate is 110 to 160 beats per minute and respiratory rate is 30 to 60 breaths per minute. Expected axillary temperature is 36.5 to 37.5 degrees Celsius, and fetal shunts close after birth.",
+   "hint": "Temperature 36.5 to 37.5 °C.",
+   "sources": [
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 55",
+     "excerpt": "Respiratory & Cardiovascular Cardiovascular Adaptations Adaptations Respiratory System First breath inflates and expands lungs, increasing blood flow through pulmonary circulation. Surfactant maintains adequate respiratory function by allow…"
+    },
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 67",
+     "excerpt": "Vital Signs & Measurements 30 - 60 Respiratory Rate Breaths per minute 110 - 160 Heart Rate Beats per minute 36.5 - 37.5 Temperature Degrees Celsius (axillary) 3500g Average Weight 7.7 pounds 20 in Average Length 50 cm 40 in Head Circumfere…"
+    }
+   ],
+   "hy": [
+    "110 to 160 beats per minute",
+    "30 to 60 breaths per minute"
+   ],
+   "highYield": true
+  },
+  {
+   "id": "FC-027",
+   "objective": "NA02",
+   "topic": "newborn",
+   "front": "Four heat loss mechanisms",
+   "back": "Heat loss occurs by evaporation, conduction, convection and radiation. Evaporation is liquid to vapor, conduction is cool surface contact, convection is moving air, and radiation transfers heat to a distant cooler surface.",
+   "hint": "Cold mattress = conduction; cold window = radiation.",
+   "sources": [
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 54",
+     "excerpt": "Thermoregulation Heat Loss Mechanisms • Evaporation: liquid to vapor • Conduction: cool surfaces • Convection: air flow/drafts • Radiation: absorption and emission of infrared rays Brown Adipose Tissue Heat production found in muscles of ba…"
+    },
+    {
+     "type": "jeopardy",
+     "file": "newborn-304.html",
+     "locator": "category \"Newborn Thermoregulation\" / 200 clue",
+     "category": "Newborn Thermoregulation",
+     "points": 200,
+     "clue": "What are the four ways in which heat can be lost?",
+     "answer": "conduction, evaporation, convection, radiation"
+    }
+   ],
+   "hy": [
+    "evaporation, conduction, convection and radiation"
+   ],
+   "highYield": true
+  },
+  {
+   "id": "FC-028",
+   "objective": "NA02",
+   "topic": "newborn",
+   "front": "First line hypothermia treatment",
+   "back": "Dry the newborn immediately and promote skin to skin contact as first line hypothermia care. Swaddle in warm blankets after drying and reassess against the expected axillary temperature of 36.5 to 37.5 degrees Celsius.",
+   "hint": "Expected temp 36.5 to 37.5 °C.",
+   "sources": [
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 54",
+     "excerpt": "Thermoregulation Heat Loss Mechanisms • Evaporation: liquid to vapor • Conduction: cool surfaces • Convection: air flow/drafts • Radiation: absorption and emission of infrared rays Brown Adipose Tissue Heat production found in muscles of ba…"
+    },
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 67",
+     "excerpt": "Vital Signs & Measurements 30 - 60 Respiratory Rate Breaths per minute 110 - 160 Heart Rate Beats per minute 36.5 - 37.5 Temperature Degrees Celsius (axillary) 3500g Average Weight 7.7 pounds 20 in Average Length 50 cm 40 in Head Circumfere…"
+    },
+    {
+     "type": "jeopardy",
+     "file": "newborn-304.html",
+     "locator": "category \"Newborn Thermoregulation\" / 100 clue",
+     "category": "Newborn Thermoregulation",
+     "points": 100,
+     "clue": "What is the first line treatment for hypothermia?",
+     "answer": "Dry them off and Skin-to-skin"
+    }
+   ],
+   "hy": [
+    "Dry the newborn immediately and promote skin to skin contact",
+    "36.5 to 37.5 degrees Celsius"
+   ],
+   "highYield": true
+  },
+  {
+   "id": "FC-029",
+   "objective": "NA05",
+   "topic": "newborn",
+   "front": "APGAR criteria",
+   "back": "APGAR means Appearance, Pulse, Grimace, Activity and Respirations, assessed at 1 and 5 minutes after birth. Each criterion earns 0, 1 or 2 points, and the score must be interpreted with the overall clinical condition.",
+   "hint": "Use with overall clinical condition, not as a sole decision tool.",
+   "sources": [
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 66",
+     "excerpt": "APGAR Assessment Evaluates newborn condition at 1 and 5 minutes after birth using five criteria. Sign 0 Points 1 Point 2 Points Skin color Pale, bluish - gray Pink body, blue extremities Entirely pink Heart rate No pulse Under 100/min Great…"
+    },
+    {
+     "type": "jeopardy",
+     "file": "newborn-304.html",
+     "locator": "category \"Newborn Assessment\" / 100 clue",
+     "category": "Newborn Assessment",
+     "points": 100,
+     "clue": "What does APGAR stand for/measure?",
+     "answer": "appeearance, pulse, grimace, activity, respiratory"
+    }
+   ],
+   "hy": [
+    "Appearance, Pulse, Grimace, Activity and Respirations",
+    "at 1 and 5 minutes"
+   ],
+   "highYield": true
+  },
+  {
+   "id": "FC-030",
+   "objective": "NA06",
+   "topic": "newborn",
+   "front": "Routine newborn medications",
+   "back": "Routine prophylaxis includes hepatitis B vaccine, erythromycin eye ointment and vitamin K. Give hepatitis B vaccine within 24 hours of birth, infants of positive mothers need vaccine plus immune globulin within 12 hours.",
+   "hint": "Hep B within 24 hours; vitamin K for clotting factors.",
+   "sources": [
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 72",
+     "excerpt": "Essential Procedures & Immunizations Hepatitis B Vaccine First dose within 24 hours of birth. Infants born to Hep B positive mothers receive vaccine and immune globulin within 12 hours. Heel Stick Capillary blood from lateral heel for newbo…"
+    },
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 74",
+     "excerpt": "Critical Screening Tests 1 Newborn Screening Blood test within 24 - 48 hours checks for metabolic, hematologic, endocrine, and inheritable disorders. 2 Hearing Screening All newborns screened using OAE (otoacoustic emissions) and ABR (audit…"
+    },
+    {
+     "type": "jeopardy",
+     "file": "newborn-304.html",
+     "locator": "category \"Newborn Assessment\" / 500 clue",
+     "category": "Newborn Assessment",
+     "points": 500,
+     "clue": "What medications are typically given to the newborn?",
+     "answer": "Erythromycin eye ointment, Vitamin K, Hepatitis B"
+    }
+   ],
+   "hy": [
+    "hepatitis B vaccine, erythromycin eye ointment and vitamin K",
+    "within 24 hours of birth"
+   ],
+   "highYield": true
+  },
+  {
+   "id": "FC-031",
+   "objective": "NA07",
+   "topic": "newborn",
+   "front": "Safe sleep",
+   "back": "Place newborns on the back for sleep in their own crib, with a firm mattress and fitted sheet only. No pillows, stuffed animals or loose bedding, avoid co sleeping and promote breastfeeding and a smoke free environment.",
+   "hint": "Smoke free environment is also recommended.",
+   "sources": [
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 75",
+     "excerpt": "Nursing Interventions for Safety 1 SUID Prevention Back to sleep, own crib, no co - sleeping, firm mattress with fitted sheet only. No pillows, stuffed animals, or loose bedding. Promote breastfeeding and smoke - free environment. 2 Infecti…"
+    },
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 84",
+     "excerpt": "Safety ● All newborns must be transported in cribs and not carried ● Bassinet far side of room away from door ● Rear - facing car seat until 2 years old or until ht /weight allows front facing ● Wash hands ☺ ● Promote sleep! Newborns should…"
+    }
+   ],
+   "hy": [
+    "on the back for sleep in their own crib",
+    "No pillows, stuffed animals or loose bedding"
+   ]
+  },
+  {
+   "id": "FC-032",
+   "objective": "NC03",
+   "topic": "newborn",
+   "front": "NURSE mnemonic",
+   "back": "NURSE means Name, Understand, Respect, Support and Explore, guiding empathy during perinatal loss. Repeat the parent words, recognize needs, affirm coping, offer your presence and use active listening with open ended questions.",
+   "hint": "Explore uses active listening and open ended questions.",
+   "sources": [
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 100",
+     "excerpt": "Grief, Loss, and Bereavement Care Bereavement Care Approach Methods that facilitate the grieving process, involve parents' desires, and support coping measures: • What do the parents need? • What cultural or personal preferences do they hav…"
+    }
+   ],
+   "hy": [
+    "Name, Understand, Respect, Support and Explore"
+   ]
+  },
+  {
+   "id": "FC-033",
+   "objective": "NA04",
+   "topic": "newborn",
+   "front": "Signs of ineffective newborn transition",
+   "back": "Ineffective transition includes respiratory distress, temperature instability and impaired cardiovascular adaptation. Cyanosis, grunting, retractions, nasal flaring or apnea longer than 15 seconds warrant prioritizing breathing.",
+   "hint": "Prioritize airway and thermoregulation when several cues appear together.",
+   "sources": [
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 58",
+     "excerpt": "Don’t Panic! Babies Just Breathe Really Weird... Short periods of apnea are normal (less than 15 seconds)! 30 - 60; varies according to activity Respiratory distress: cyanosis, tachypnea, expiratory grunting, sternal retractions, nasal flar…"
+    },
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 54",
+     "excerpt": "Thermoregulation Heat Loss Mechanisms • Evaporation: liquid to vapor • Conduction: cool surfaces • Convection: air flow/drafts • Radiation: absorption and emission of infrared rays Brown Adipose Tissue Heat production found in muscles of ba…"
+    }
+   ],
+   "hy": [
+    "respiratory distress, temperature instability and impaired cardiovascular adaptation",
+    "apnea longer than 15 seconds"
+   ],
+   "highYield": true
+  },
+  {
+   "id": "FC-034",
+   "objective": "NA04",
+   "topic": "newborn",
+   "front": "Apnea requiring intervention",
+   "back": "Newborn apnea lasting more than 15 seconds requires evaluation, shorter pauses may be normal. Apnea of prematurity means more than 20 seconds, or a shorter pause with bradycardia or desaturation, requiring assessment.",
+   "hint": "Compare with the apnea of prematurity definition of longer than 20 seconds.",
+   "sources": [
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 58",
+     "excerpt": "Don’t Panic! Babies Just Breathe Really Weird... Short periods of apnea are normal (less than 15 seconds)! 30 - 60; varies according to activity Respiratory distress: cyanosis, tachypnea, expiratory grunting, sternal retractions, nasal flar…"
+    },
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 107",
+     "excerpt": "Apnea of Prematurity Diagnostic Criteria Apnea of prematurity is defined as cessation of breathing for longer than 20 seconds , or cessation for less than 20 seconds accompanied by bradycardia (<80 bpm or decrease of less than 30 bpm from r…"
+    }
+   ],
+   "hy": [
+    "more than 15 seconds",
+    "more than 20 seconds"
+   ],
+   "highYield": true
+  },
+  {
+   "id": "FC-035",
+   "objective": "NA05",
+   "topic": "newborn",
+   "front": "APGAR point values",
+   "back": "Each APGAR criterion is scored 0, 1 or 2. For heart rate, no pulse scores 0, under 100 per minute is 1 and over 100 per minute is 2, pink body with blue extremities and a weak cry each score 1 in their categories.",
+   "hint": "Practice summing from the PDF table, not from a score only rule.",
+   "sources": [
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 66",
+     "excerpt": "APGAR Assessment Evaluates newborn condition at 1 and 5 minutes after birth using five criteria. Sign 0 Points 1 Point 2 Points Skin color Pale, bluish - gray Pink body, blue extremities Entirely pink Heart rate No pulse Under 100/min Great…"
+    }
+   ],
+   "hy": [
+    "scored 0, 1 or 2",
+    "under 100 per minute is 1 and over 100 per minute is 2"
+   ],
+   "highYield": true
+  },
+  {
+   "id": "FC-036",
+   "objective": "NC02",
+   "topic": "newborn",
+   "front": "Physiologic versus pathologic jaundice",
+   "back": "Physiologic jaundice appears after 24 hours and peaks on days 2 to 4 in term newborns. Pathologic jaundice appears within the first 24 hours, jaundice progresses head to toe and may reflect incompatibility or infection.",
+   "hint": "Jaundice develops cephalocaudally.",
+   "sources": [
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 135",
+     "excerpt": "Hyperbilirubinemia: Types & Causes Definition: Bilirubin too high — for term infant at 24 hours should be ≤12 mg/dL. Physiological Jaundice • Accounts for 50 - 75% of all cases • Appears >24 hours after birth • Peaks day 2 - 4 in term newbo…"
+    }
+   ],
+   "hy": [
+    "appears after 24 hours",
+    "appears within the first 24 hours",
+    "head to toe"
+   ],
+   "highYield": true
+  },
+  {
+   "id": "FC-037",
+   "objective": "NC02",
+   "topic": "newborn",
+   "front": "Phototherapy",
+   "back": "Phototherapy is implemented as ordered, with adequate oral intake to promote bilirubin excretion. Monitor serum bilirubin, hemoglobin and hematocrit, use a transcutaneous bilirubin device or serum testing when visual assessment is difficult.",
+   "hint": "TcB or serum testing is used when visual detection is difficult in darker skin.",
+   "sources": [
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 136",
+     "excerpt": "Hyperbilirubinemia: Nursing Nursing Management 01 Assessment Identify risk factors. Obtain cord blood if mother Rh - negative or type O. Perform visual skin assessments and TcB skin checks. 02 Laboratory Monitoring Monitor serum bilirubin l…"
+    },
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 134",
+     "excerpt": "Hemolytic Disease: Clinical Care Clinical Manifestations • Anemia (low Hgb/Hct) • Hyperbilirubinemia • Lethargy and jaundice • Pallor, tachycardia/bradycardia • Increased O ₂ need • Conjunctival jaundice • Seizures and apnea Nursing Interve…"
+    }
+   ],
+   "hy": [
+    "Phototherapy is implemented as ordered",
+    "transcutaneous bilirubin device or serum testing"
+   ]
+  },
+  {
+   "id": "FC-038",
+   "objective": "NC02",
+   "topic": "newborn",
+   "front": "Kernicterus",
+   "back": "Kernicterus means bilirubin is deposited in central nervous system tissue at very high levels. Cues include poor feeding, a high pitched cry, seizures and a bulging fontanelle, untreated effects include hearing loss and intellectual disabilities.",
+   "hint": "Untreated effects can include hearing loss and intellectual disability.",
+   "sources": [
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 133",
+     "excerpt": "Kernicterus & Hydrops Fetalis Kernicterus Bilirubin deposited in CNS tissues when levels extremely high. Signs: • Decreased activity • Loss of startle reflex • High - pitched cry • Potential seizure activity • Poor feeding • Bulging fontane…"
+    }
+   ],
+   "hy": [
+    "bilirubin is deposited in central nervous system tissue",
+    "high pitched cry",
+    "hearing loss and intellectual disabilities"
+   ],
+   "highYield": true
+  },
+  {
+   "id": "FC-039",
+   "objective": "NC06",
+   "topic": "newborn",
+   "front": "Subgaleal hematoma",
+   "back": "Subgaleal hematoma is the most severe birth related scalp injury and is associated with vacuum use. Its fluctuant boggy swelling crosses suture lines, requiring close monitoring for anemia and hemorrhagic shock.",
+   "hint": "Contrast with caput and cephalohematoma.",
+   "sources": [
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 90",
+     "excerpt": "Types of Birth Trauma Caput Succedaneum Most common; swelling crosses suture lines from pressure on fetal scalp. Resolves without complications over first few days. Cephalohematoma Blood vessels bleeding between skull and periosteum. Firm s…"
+    }
+   ],
+   "hy": [
+    "most severe birth related scalp injury",
+    "hemorrhagic shock"
+   ],
+   "highYield": true
+  },
+  {
+   "id": "FC-040",
+   "objective": "NC06",
+   "topic": "newborn",
+   "front": "Erb palsy",
+   "back": "Erb palsy is the most common peripheral nerve injury, with lack of motion and extension of the elbow. Moro, biceps and radial reflexes are absent, while the grasp reflex may remain intact or be decreased on the affected side.",
+   "hint": "Plexus injury findings vary, so focus on the affected arm's movement and reflexes.",
+   "sources": [
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 91",
+     "excerpt": "Fractures and Nerve Injuries Injuries Clavicle/Humerus Fractures Crepitus on palpation, tenderness, decreased movement of affected arm, asymmetry of Moro reflex, inability to move arm, swelling. Erb's Palsy Most common peripheral nerve inju…"
+    }
+   ],
+   "hy": [
+    "most common peripheral nerve injury",
+    "extension of the elbow",
+    "Moro, biceps and radial reflexes are absent"
+   ]
+  },
+  {
+   "id": "FC-041",
+   "objective": "NC06",
+   "topic": "newborn",
+   "front": "Facial nerve palsy",
+   "back": "Facial nerve palsy causes asymmetry of the face during crying and drooping of the mouth on the affected side. The face appears smooth and swollen with an absent nasolabial fold, so assess symmetry while the newborn cries.",
+   "hint": "Assess symmetry during crying.",
+   "sources": [
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 91",
+     "excerpt": "Fractures and Nerve Injuries Injuries Clavicle/Humerus Fractures Crepitus on palpation, tenderness, decreased movement of affected arm, asymmetry of Moro reflex, inability to move arm, swelling. Erb's Palsy Most common peripheral nerve inju…"
+    }
+   ],
+   "hy": [
+    "asymmetry of the face during crying",
+    "absent nasolabial fold"
+   ]
+  },
+  {
+   "id": "FC-042",
+   "objective": "NC08",
+   "topic": "newborn",
+   "front": "Early onset sepsis",
+   "back": "Early onset sepsis occurs within the first 3 days after birth and is acquired from the genitourinary tract. Common organisms include GBS and E. coli, and untreated sepsis has a 50 percent mortality rate.",
+   "hint": "Late onset sepsis is after 72 hours or up to 7 days.",
+   "sources": [
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 92",
+     "excerpt": "Neonatal Infections Overview Types of Sepsis Early Onset Sepsis (EOS): Within first 3 days after birth. Source: GU tract. Most common: GBS, E. Coli, Coagulase - negative staph, H. flu, Listeria. Late Onset Sepsis (LOS): After 72 hours or up…"
+    }
+   ],
+   "hy": [
+    "within the first 3 days after birth",
+    "50 percent mortality rate"
+   ],
+   "highYield": true
+  },
+  {
+   "id": "FC-043",
+   "objective": "NC08",
+   "topic": "newborn",
+   "front": "Neonatal sepsis manifestations",
+   "back": "Neonatal sepsis can cause respiratory distress, tachypnea, apnea and cyanosis. Assess poor perfusion, prolonged capillary refill, temperature instability, lethargy, poor tone, feeding intolerance, hypoglycemia and jaundice.",
+   "hint": "Cues span several body systems.",
+   "sources": [
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 93",
+     "excerpt": "Clinical Manifestations of Neonatal Sepsis Respiratory Respiratory distress, tachypnea, apnea, cyanosis Cardiovascular Bradycardia, tachycardia, pallor, poor perfusion, prolonged capillary refill, hypotension Thermoregulation Temperature in…"
+    }
+   ],
+   "hy": [
+    "poor perfusion",
+    "temperature instability"
+   ],
+   "highYield": true
+  },
+  {
+   "id": "FC-045",
+   "objective": "NC09",
+   "topic": "newborn",
+   "front": "Maternal hypertension effects",
+   "back": "Maternal hypertensive disorders restrict blood flow, oxygen and nutrients to the placenta. Newborn risks include IUGR, preterm birth, low birth weight, RDS, hypoxia and hypoglycemia, assess growth, breathing and neurologic status.",
+   "hint": "Assess growth, respiration, glucose, and neurologic status.",
+   "sources": [
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 97",
+     "excerpt": "Newborns of Mothers with Hypertension Overview Develops after 20 weeks gestation. Only cure is delivery; induction may occur at 37 weeks. Causes restriction of blood flow, oxygen, nutrients to placenta. Incidence: Preeclampsia occurs in abo…"
+    }
+   ],
+   "hy": [
+    "restrict blood flow, oxygen and nutrients to the placenta",
+    "IUGR, preterm birth"
+   ]
+  },
+  {
+   "id": "FC-046",
+   "objective": "NC09",
+   "topic": "newborn",
+   "front": "IUGR manifestations",
+   "back": "IUGR findings include weight below the third percentile and a relatively large head. Look for a sunken abdomen, loose dry skin, decreased subcutaneous fat and muscle mass, a large anterior fontanelle and separated sutures.",
+   "hint": "Infants of diabetic mothers have a larger head relative to body.",
+   "sources": [
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 97",
+     "excerpt": "Newborns of Mothers with Hypertension Overview Develops after 20 weeks gestation. Only cure is delivery; induction may occur at 37 weeks. Causes restriction of blood flow, oxygen, nutrients to placenta. Incidence: Preeclampsia occurs in abo…"
+    }
+   ],
+   "hy": [
+    "weight below the third percentile",
+    "decreased subcutaneous fat"
+   ]
+  },
+  {
+   "id": "FC-047",
+   "objective": "PP02",
+   "topic": "postpartum",
+   "front": "Postpartum depression screening",
+   "back": "Postpartum depression is assessed with the EPDS and gets worse over time, with mood and behavior changes that persist. Symptoms are more severe than baby blues and can include poor bonding and impaired daily functioning.",
+   "hint": "Differentiate from self limited baby blues.",
+   "sources": [
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 51",
+     "excerpt": "Postpartum Affective Disorders Blues Rapid cycling moods during first PP week. Mild depressive symptoms of anxiety, irritability, mood swings, increased sensitivity, feelings of being overwhelmed, insomnia, fatigue, etc. Typically self - li…"
+    }
+   ],
+   "hy": [
+    "assessed with the EPDS",
+    "gets worse over time"
+   ]
+  },
+  {
+   "id": "FC-048",
+   "objective": "NC10",
+   "topic": "newborn",
+   "front": "Positive CCHD screen",
+   "back": "Use pulse oximetry at 24 or more hours on the right hand and either foot for cardiac screening. SpO2 under 90 percent is a positive result, a positive screen needs an echocardiogram and cardiology referral.",
+   "hint": "A positive screen requires echocardiogram and cardiology referral.",
+   "sources": [
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 74",
+     "excerpt": "Critical Screening Tests 1 Newborn Screening Blood test within 24 - 48 hours checks for metabolic, hematologic, endocrine, and inheritable disorders. 2 Hearing Screening All newborns screened using OAE (otoacoustic emissions) and ABR (audit…"
+    }
+   ],
+   "hy": [
+    "pulse oximetry at 24 or more hours on the right hand and either foot",
+    "under 90 percent",
+    "echocardiogram and cardiology referral"
+   ],
+   "highYield": true
+  },
+  {
+   "id": "FC-049",
+   "objective": "NC07",
+   "topic": "newborn",
+   "front": "Esophageal atresia / TEF",
+   "back": "EA is an incomplete esophageal connection, TEF connects esophagus and trachea abnormally. Cues include polyhydramnios, drooling, choking and coughing with feeds, keep the newborn NPO and upright and suction to prevent aspiration.",
+   "hint": "Newborns can drown in their own secretions.",
+   "sources": [
+    {
+     "type": "jeopardy",
+     "file": "newborn-complications-8.html",
+     "locator": "category \"Congenital Conditions\" / 100 clue",
+     "category": "Congenital Conditions",
+     "points": 100,
+     "clue": "What are the classic signs of tracheoesophageal fistula and atresia?",
+     "answer": "Choking, Coughing, and cyanosis"
+    },
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 121",
+     "excerpt": "EA/TEF: Etiology, Manifestations, and Nursing Care Etiology • Fetal Development: Foregut fails to separate or isn't fully developed during fetal growth. • Maternal Impact: Fetus unable to swallow amniotic fluid leads to maternal polyhydramn…"
+    }
+   ],
+   "hy": [
+    "polyhydramnios",
+    "drooling, choking and coughing",
+    "keep the newborn NPO and upright"
+   ],
+   "highYield": true
+  },
+  {
+   "id": "FC-050",
+   "objective": "NA03",
+   "topic": "newborn",
+   "front": "Omphalocele versus gastroschisis",
+   "back": "Omphalocele has a protective membrane over exposed organs, gastroschisis has none. Cover the defect with a sterile bowel bag, prevent infection, dehydration and hypothermia, and keep the newborn NPO with gastric suction.",
+   "hint": "These conditions differ in timing, cause, and population affected.",
+   "sources": [
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 124",
+     "excerpt": "Omphalocele vs. Gastroschisis Omphalocele Incidence: 1 in 4,200 live births Features: Protective membrane covers organs. More common in Black newborns, multiples, males. Risk: More likely to have other birth defects. Higher mortality risk a…"
+    },
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 125",
+     "excerpt": "Abdominal Wall Defects: Nursing Care Immediate Protection Use sterile bowel bag to cover and protect defect. Prevent infection, dehydration, hypothermia. Positioning Omphalocele: place on left side to improve circulation. Gastroschisis: pos…"
+    }
+   ],
+   "hy": [
+    "protective membrane"
+   ]
+  },
+  {
+   "id": "FC-051",
+   "objective": "NA06",
+   "topic": "newborn",
+   "front": "Recommended cord clamping duration",
+   "back": "Delayed cord clamping of 30 to 60 seconds supports improved cardiopulmonary adaptation. It increases iron stores and helps prevent iron deficiency anemia without increasing hypervolemia risk, with improved oxygen transport.",
+   "hint": "This provides the benefits without increasing hypervolemia risk.",
+   "sources": [
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 56",
+     "excerpt": "Recommendation : 30 - 60 seconds Benefits : improved cardiopulmonary adaptation, preventing iron deficiency anemia w/o increasing risk for hypervolemia, increased iron stores, increased BP, improved O2 transport, and increased RBC flow, & i…"
+    }
+   ],
+   "hy": [
+    "30 to 60 seconds",
+    "improved cardiopulmonary adaptation"
+   ]
+  },
+  {
+   "id": "FC-052",
+   "objective": "NA01",
+   "topic": "newborn",
+   "front": "Brown adipose tissue",
+   "back": "Brown adipose tissue generates heat by burning calories and is found in the back, kidney, neck, abdomen and axillae. Preterm newborns are at greatest risk for cold stress, dry them and use skin to skin contact and warm blankets.",
+   "hint": "Preterm newborns are at greatest risk for cold stress.",
+   "sources": [
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 54",
+     "excerpt": "Thermoregulation Heat Loss Mechanisms • Evaporation: liquid to vapor • Conduction: cool surfaces • Convection: air flow/drafts • Radiation: absorption and emission of infrared rays Brown Adipose Tissue Heat production found in muscles of ba…"
+    },
+    {
+     "type": "jeopardy",
+     "file": "newborn-304.html",
+     "locator": "category \"Newborn Thermoregulation\" / 500 clue",
+     "category": "Newborn Thermoregulation",
+     "points": 500,
+     "clue": "Who is at greatest risk for cold stress?",
+     "answer": "Preterm newborns"
+    }
+   ],
+   "hy": [
+    "generates heat by burning calories",
+    "Preterm newborns are at greatest risk for cold stress"
+   ],
+   "highYield": true
+  },
+  {
+   "id": "FC-053",
+   "objective": "NC05",
+   "topic": "newborn",
+   "front": "Naloxone in neonatal withdrawal",
+   "back": "Naloxone is contraindicated in suspected neonatal opioid withdrawal because it can cause acute withdrawal and seizures. Start Eat, Sleep, Console care and FNASS assessment, morphine is the medication of choice if this care fails.",
+   "hint": "Morphine is the medication of choice when nonpharmacological care fails.",
+   "sources": [
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 87",
+     "excerpt": "Acute Opioid Withdrawal in in Neonates Critical Warning: Acute opioid withdrawal in the neonate can be fatal. If maternal opioid use (prescribed or illicit) is suspected, naloxone is NOT administered due to concern for acute withdrawal and …"
+    },
+    {
+     "type": "pdf",
+     "file": "ilovepdf_merged (8).pdf",
+     "locator": "p. 99",
+     "excerpt": "Eat, Sleep, Console Care Model for NAS/NOWS Nonpharmacological strategies to assess and support the newborn's ability to eat, sleep, and be consoled: Rooming - In Keep newborn with parent for bonding and responsive care Low Stimulation Quie…"
+    }
+   ],
+   "hy": [
+    "Naloxone is contraindicated",
+    "morphine is the medication of choice"
+   ],
+   "highYield": true
+  }
+ ],
+ "quiz": {
+  "mcq": [
+   {
+    "id": "TQ-MCQ-001",
+    "type": "MCQ",
+    "objective": "NA02",
+    "stem": "A newborn lies on a cold examination mattress. Which heat loss mechanism is this?",
+    "options": [
+     {
+      "id": "TQ-MCQ-001-O1",
+      "letter": "A",
+      "text": "Radiation to cooler surroundings",
+      "why": "Radiation is transfer to a distant cooler surface, not direct contact.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-001-O2",
+      "letter": "B",
+      "text": "Evaporation from the skin",
+      "why": "Evaporation is liquid to vapor loss.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-001-O3",
+      "letter": "C",
+      "text": "Convection from air flow",
+      "why": "Convection is heat loss by airflow or drafts.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-001-O4",
+      "letter": "D",
+      "text": "Conduction to the mattress",
+      "why": "Conduction is heat loss from contact with a cool surface.",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "TQ-MCQ-001-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "Cold mattress or scale = conduction; cold window near an isolette = radiation.",
+    "cognitiveDemand": "Application",
+    "sources": [
+     {
+      "type": "pdf",
+      "file": "ilovepdf_merged (8).pdf",
+      "locator": "p. 54",
+      "excerpt": "Thermoregulation Heat Loss Mechanisms • Evaporation: liquid to vapor • Conduction: cool surfaces • Convection: air flow/drafts • Radiation: absorption and emission of infrared rays Brown Adipose Tissue Heat production found in muscles of ba…"
+     },
+     {
+      "type": "jeopardy",
+      "file": "newborn-304.html",
+      "locator": "category \"Newborn Thermoregulation\" / 300 clue",
+      "category": "Newborn Thermoregulation",
+      "points": 300,
+      "clue": "If a baby is on a cold mattress, scale or circumcision restraining board, what type of heat loss is this?",
+      "answer": "conduction"
+     }
+    ],
+    "highYield": true,
+    "hy": [
+     "Cold mattress or scale = conduction"
+    ]
+   },
+   {
+    "id": "TQ-MCQ-002",
+    "type": "MCQ",
+    "objective": "NA01",
+    "stem": "Which substance prevents alveolar collapse at the end of expiration in the newborn?",
+    "options": [
+     {
+      "id": "TQ-MCQ-002-O1",
+      "letter": "A",
+      "text": "Pulmonary surfactant",
+      "why": "Surfactant is the surface tension reducing lipoprotein that prevents alveolar collapse.",
+      "correct": true
+     },
+     {
+      "id": "TQ-MCQ-002-O2",
+      "letter": "B",
+      "text": "Protective vernix caseosa",
+      "why": "Vernix protects the fetal skin, it is not a lung lipoprotein.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-002-O3",
+      "letter": "C",
+      "text": "Heat producing brown fat",
+      "why": "Brown fat generates heat, it does not affect alveolar surface tension.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-002-O4",
+      "letter": "D",
+      "text": "Clotting factor vitamin K",
+      "why": "Vitamin K supports clotting factors, not lung expansion.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "TQ-MCQ-002-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Surfactant is fully developed around 36 weeks; deficiency causes RDS in preterm infants.",
+    "cognitiveDemand": "Recall",
+    "sources": [
+     {
+      "type": "pdf",
+      "file": "ilovepdf_merged (8).pdf",
+      "locator": "p. 57",
+      "excerpt": "Breathe, Baby, Breathe! ● The hypercapnia, hypoxia, and acidosis resulting from normal labor stimulate respirations. ● Surfactant (fully developed at or around 36 weeks gestation) – surface tension - reducing lipoprotein found in newborn’s …"
+     },
+     {
+      "type": "jeopardy",
+      "file": "newborn-304.html",
+      "locator": "category \"Newborn Respiratory\" / 200 clue",
+      "category": "Newborn Respiratory",
+      "points": 200,
+      "clue": "What is a surface tension-reducing lipoprotein found in the newborn's lungs that prevents alveolar collapse?",
+      "answer": "Surfactant"
+     }
+    ],
+    "highYield": true,
+    "hy": [
+     "Surfactant is fully developed around 36 weeks"
+    ]
+   },
+   {
+    "id": "TQ-MCQ-003",
+    "type": "MCQ",
+    "objective": "PP07",
+    "stem": "Which assessment uses the acronym REEDA?",
+    "options": [
+     {
+      "id": "TQ-MCQ-003-O1",
+      "letter": "A",
+      "text": "Newborn gestational maturity",
+      "why": "Ballard scoring determines gestational age.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-003-O2",
+      "letter": "B",
+      "text": "Newborn condition at 1 and 5 minutes",
+      "why": "APGAR assesses newborn condition at 1 and 5 minutes.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-003-O3",
+      "letter": "C",
+      "text": "Lacerations and wound incisions",
+      "why": "REEDA (Redness, Edema, Ecchymosis, Drainage, Approximation) assesses lacerations and incisions.",
+      "correct": true
+     },
+     {
+      "id": "TQ-MCQ-003-O4",
+      "letter": "D",
+      "text": "Postpartum vital signs alone",
+      "why": "REEDA is specific to tissue healing, not vital signs.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "TQ-MCQ-003-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "REEDA is scored 0 to 15 for perineal lacerations or incisions.",
+    "cognitiveDemand": "Recall",
+    "sources": [
+     {
+      "type": "pdf",
+      "file": "ilovepdf_merged (8).pdf",
+      "locator": "p. 18",
+      "excerpt": "BUBBLEEE Assessment Framework Comprehensive nursing assessment using the BUBBLEEE acronym ensures systematic evaluation of postpartum clients every shift. 1 Breasts/Nipples Assess every 8 hours for redness, pain, erectness, cracks. Monitor …"
+     },
+     {
+      "type": "pdf",
+      "file": "ilovepdf_merged (8).pdf",
+      "locator": "p. 43",
+      "excerpt": "Genital Tract Lacerations Lacerations occur naturally as labor progresses or intentionally via episiotomy. 53 - 89% of women will experience perineal trauma . Obstetrical anal sphincter injuries (OASIS) occur in 4 - 11% of births in the US.…"
+     }
+    ]
+   },
+   {
+    "id": "TQ-MCQ-004",
+    "type": "MCQ",
+    "objective": "PC01",
+    "stem": "Which categories make up the four T's framework used to organize PPH causes?",
+    "options": [
+     {
+      "id": "TQ-MCQ-004-O1",
+      "letter": "A",
+      "text": "Tissue, Thrombin, Tocolysis, Tone",
+      "why": "Tocolysis is a drug class, not a T category.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-004-O2",
+      "letter": "B",
+      "text": "Trauma, Tachycardia, Transfusion, Tone",
+      "why": "Tachycardia is a sign and transfusion a treatment, not causes.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-004-O3",
+      "letter": "C",
+      "text": "Tone, Temperature, Tissue, Thrombosis",
+      "why": "Temperature and thrombosis are not categories in the framework.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-004-O4",
+      "letter": "D",
+      "text": "Tone, Trauma, Tissue, Thrombin",
+      "why": "The four T's are Tone, Trauma, Tissue, and Thrombin.",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "TQ-MCQ-004-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "The four T's organize PPH causes for systematic assessment.",
+    "cognitiveDemand": "Recall",
+    "sources": [
+     {
+      "type": "pdf",
+      "file": "ilovepdf_merged (8).pdf",
+      "locator": "p. 33",
+      "excerpt": "The Four T's of PPH A systematic approach to identifying and managing the causes of postpartum hemorrhage. Tone Uterine Atony Placenta previa, overdistension of uterus (multiple gestation, polyhydramnios, macrosomia), uterine relaxants, pre…"
+     }
+    ],
+    "highYield": true,
+    "hy": [
+     "The four T's organize PPH causes"
+    ]
+   },
+   {
+    "id": "TQ-MCQ-005",
+    "type": "MCQ",
+    "objective": "PP08",
+    "stem": "When is RhoGAM given to an Rh negative mother with an Rh positive infant?",
+    "options": [
+     {
+      "id": "TQ-MCQ-005-O1",
+      "letter": "A",
+      "text": "Within 72 hours after birth",
+      "why": "RhoGAM is given within 72 hours of birth to Rh negative mothers with Rh positive infants.",
+      "correct": true
+     },
+     {
+      "id": "TQ-MCQ-005-O2",
+      "letter": "B",
+      "text": "Only after antibodies appear",
+      "why": "It is given preventively before sensitization.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-005-O3",
+      "letter": "C",
+      "text": "At discharge for any blood type",
+      "why": "It is specific to Rh negative mothers with Rh positive infants.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-005-O4",
+      "letter": "D",
+      "text": "At the 6 week postpartum visit",
+      "why": "The timing is within 72 hours.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "TQ-MCQ-005-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "RhoGAM prevents Rh sensitization; MMR requires a 28 day wait before pregnancy.",
+    "cognitiveDemand": "Recall",
+    "sources": [
+     {
+      "type": "pdf",
+      "file": "ilovepdf_merged (8).pdf",
+      "locator": "p. 23",
+      "excerpt": "Essential Immunizations & Prevention MMR (Rubella) Given if client not immunized; must wait 28 days before next pregnancy due to live vaccine Varicella First dose after birth, second dose 4 - 8 weeks later for chickenpox protection Tdap Giv…"
+     }
+    ]
+   },
+   {
+    "id": "TQ-MCQ-006",
+    "type": "MCQ",
+    "objective": "NA05",
+    "stem": "At which times is the APGAR score assigned?",
+    "options": [
+     {
+      "id": "TQ-MCQ-006-O1",
+      "letter": "A",
+      "text": "At 12 and 24 hours after birth",
+      "why": "That timing is not used for APGAR.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-006-O2",
+      "letter": "B",
+      "text": "At 1 and 5 minutes after birth",
+      "why": "APGAR evaluates the newborn at 1 and 5 minutes after birth.",
+      "correct": true
+     },
+     {
+      "id": "TQ-MCQ-006-O3",
+      "letter": "C",
+      "text": "At birth and 30 minutes later",
+      "why": "APGAR is assessed at 1 and 5 minutes.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-006-O4",
+      "letter": "D",
+      "text": "At 5 minutes after birth only",
+      "why": "Both 1 and 5 minute scores are assigned.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "TQ-MCQ-006-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "APGAR = Appearance, Pulse, Grimace, Activity, Respirations at 1 and 5 minutes.",
+    "cognitiveDemand": "Recall",
+    "sources": [
+     {
+      "type": "pdf",
+      "file": "ilovepdf_merged (8).pdf",
+      "locator": "p. 66",
+      "excerpt": "APGAR Assessment Evaluates newborn condition at 1 and 5 minutes after birth using five criteria. Sign 0 Points 1 Point 2 Points Skin color Pale, bluish - gray Pink body, blue extremities Entirely pink Heart rate No pulse Under 100/min Great…"
+     },
+     {
+      "type": "jeopardy",
+      "file": "newborn-304.html",
+      "locator": "category \"Newborn Assessment\" / 100 clue",
+      "category": "Newborn Assessment",
+      "points": 100,
+      "clue": "What does APGAR stand for/measure?",
+      "answer": "appeearance, pulse, grimace, activity, respiratory"
+     }
+    ],
+    "highYield": true,
+    "hy": [
+     "at 1 and 5 minutes"
+    ]
+   },
+   {
+    "id": "TQ-MCQ-007",
+    "type": "MCQ",
+    "objective": "PC02",
+    "stem": "Which mechanism causes uterine inversion?",
+    "options": [
+     {
+      "id": "TQ-MCQ-007-O1",
+      "letter": "A",
+      "text": "Cord traction and fundal pressure on a boggy uterus",
+      "why": "Inversion is caused by excessive cord traction and fundal pressure on a boggy uterus.",
+      "correct": true
+     },
+     {
+      "id": "TQ-MCQ-007-O2",
+      "letter": "B",
+      "text": "Retained placental fragments directly inverting the uterus",
+      "why": "Retained tissue is a PPH cause, not the stated inversion mechanism.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-007-O3",
+      "letter": "C",
+      "text": "Excessive oxytocin given after replacement of the uterus",
+      "why": "Oxytocin is given after replacement, not as a cause.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-007-O4",
+      "letter": "D",
+      "text": "Early ambulation during the initial postpartum recovery",
+      "why": "Ambulation is not identified as a cause.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "TQ-MCQ-007-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Inversion is rare but life threatening; tocolysis is used for replacement, then uterotonics.",
+    "cognitiveDemand": "Recall",
+    "sources": [
+     {
+      "type": "pdf",
+      "file": "ilovepdf_merged (8).pdf",
+      "locator": "p. 42",
+      "excerpt": "Uterine Inversion Rare but Life - Threatening Uterine inversion is rare but carries a high maternal mortality rate. It is caused by excessive umbilical cord traction and a ppl ication of fundal pressure in the event of a boggy uterus. Incom…"
+     }
+    ]
+   },
+   {
+    "id": "TQ-MCQ-008",
+    "type": "MCQ",
+    "objective": "NC07",
+    "stem": "Which description matches transient tachypnea of the newborn (TTN)?",
+    "options": [
+     {
+      "id": "TQ-MCQ-008-O1",
+      "letter": "A",
+      "text": "Surfactant deficiency causing respiratory distress in a preterm infant",
+      "why": "That describes RDS.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-008-O2",
+      "letter": "B",
+      "text": "Meconium staining causing distress in a post term infant",
+      "why": "That describes MAS.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-008-O3",
+      "letter": "C",
+      "text": "Bacterial infection acquired more than 72 hours after birth",
+      "why": "That describes late onset sepsis.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-008-O4",
+      "letter": "D",
+      "text": "Delayed fetal lung fluid clearance resolving in 24 to 72 hours",
+      "why": "TTN results from delayed lung fluid absorption and resolves within 24 72 hours.",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "TQ-MCQ-008-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "TTN is a self limited fluid clearance problem; persistent signs after 6 hours warrant ruling out other causes.",
+    "cognitiveDemand": "Recall",
+    "sources": [
+     {
+      "type": "pdf",
+      "file": "ilovepdf_merged (8).pdf",
+      "locator": "p. 109",
+      "excerpt": "Transient Tachypnea of the Newborn (TTN) Pathophysiology and Timeline TTN results from delayed absorption of fetal lung fluid following birth, typically occurring in the first few hours and resolving within 24 - 72 hours. Incidence varies b…"
+     },
+     {
+      "type": "pdf",
+      "file": "ilovepdf_merged (8).pdf",
+      "locator": "p. 110",
+      "excerpt": "TTN Assessment and Nursing Care 1 Clinical Recognition Identify rapid shallow respirations, tachypnea, nasal flaring, grunting, intercostal/subcostal/suprasternal retractions, tachycardia, cyanosis, and crackles on auscultation. 2 Critical …"
+     },
+     {
+      "type": "jeopardy",
+      "file": "newborn-complications-8.html",
+      "locator": "category \"Acquired Disorders\" / 200 clue",
+      "category": "Acquired Disorders",
+      "points": 200,
+      "clue": "What is TTN? Describe it",
+      "answer": "Transient Tachypnea of the newborn; inadequate or delayed clearance of lung fluid leading to transient pulmonary edema; occurs within a few hrs of birth and resolves by 72 hrs"
+     }
+    ],
+    "highYield": true,
+    "hy": [
+     "persistent signs after 6 hours warrant ruling out other causes"
+    ]
+   },
+   {
+    "id": "TQ-MCQ-009",
+    "type": "MCQ",
+    "objective": "NA03",
+    "stem": "Which finding is characteristic of cephalohematoma?",
+    "options": [
+     {
+      "id": "TQ-MCQ-009-O1",
+      "letter": "A",
+      "text": "Scalp edema extending freely across the cranial suture lines",
+      "why": "That describes caput succedaneum.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-009-O2",
+      "letter": "B",
+      "text": "Benign vascular skin patches visible on the nape of the neck",
+      "why": "Those are stork bites (salmon patches).",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-009-O3",
+      "letter": "C",
+      "text": "Pearly white sebaceous glands visible on the newborn nose",
+      "why": "Those are milia.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-009-O4",
+      "letter": "D",
+      "text": "Blood under the periosteum that does not cross suture lines",
+      "why": "Cephalohematoma is confined by one cranial bone and does not cross sutures.",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "TQ-MCQ-009-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "Cephalohematoma may increase jaundice and sepsis risk and resolves over weeks.",
+    "cognitiveDemand": "Recall",
+    "sources": [
+     {
+      "type": "pdf",
+      "file": "ilovepdf_merged (8).pdf",
+      "locator": "p. 90",
+      "excerpt": "Types of Birth Trauma Caput Succedaneum Most common; swelling crosses suture lines from pressure on fetal scalp. Resolves without complications over first few days. Cephalohematoma Blood vessels bleeding between skull and periosteum. Firm s…"
+     },
+     {
+      "type": "pdf",
+      "file": "ilovepdf_merged (8).pdf",
+      "locator": "p. 70",
+      "excerpt": "Head Assessment Findings Caput Succedaneum May cross suture lines. From pressure during labor. Resolves within one week without intervention. Cephalohematoma Bleeding from injury, limited by suture lines. Resolves after several weeks. Incre…"
+     },
+     {
+      "type": "jeopardy",
+      "file": "newborn-304.html",
+      "locator": "category \"Miscellaneous\" / 300 clue",
+      "category": "Miscellaneous",
+      "points": 300,
+      "clue": "Localized subperiosteal collection of blood of the skull which is always confined by one cranial bone. The swelling does not cross the suture line.",
+      "answer": "Cephalhematoma"
+     }
+    ],
+    "highYield": true,
+    "hy": [
+     "resolves over weeks"
+    ]
+   },
+   {
+    "id": "TQ-MCQ-010",
+    "type": "MCQ",
+    "objective": "PP01",
+    "stem": "What is the expected blood loss for a vaginal birth?",
+    "options": [
+     {
+      "id": "TQ-MCQ-010-O1",
+      "letter": "A",
+      "text": "500 mL",
+      "why": "Expected blood loss is 500 mL for vaginal delivery.",
+      "correct": true
+     },
+     {
+      "id": "TQ-MCQ-010-O2",
+      "letter": "B",
+      "text": "1000 mL",
+      "why": "1000 mL is the expected loss for cesarean birth.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-010-O3",
+      "letter": "C",
+      "text": "1500 mL",
+      "why": "1500 mL is the transfusion consideration threshold, not expected loss.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-010-O4",
+      "letter": "D",
+      "text": "100 mL",
+      "why": "Expected blood loss for a vaginal birth is up to 500 mL.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "TQ-MCQ-010-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Expected loss: 500 mL vaginal, 1000 mL cesarean; PPH is >1000 mL or with hypovolemia.",
+    "cognitiveDemand": "Recall",
+    "sources": [
+     {
+      "type": "pdf",
+      "file": "ilovepdf_merged (8).pdf",
+      "locator": "p. 4",
+      "excerpt": "Cardiovascular & Hematologic Changes Cardiovascular Adaptations Stroke volume and heart rate increase with 60 - 80% cardiac output elevation. Blood volume increases from contracting uterus and increased preload from newborn birth, but quick…"
+     }
+    ],
+    "highYield": true,
+    "hy": [
+     "500 mL vaginal, 1000 mL cesarean"
+    ]
+   },
+   {
+    "id": "TQ-MCQ-011",
+    "type": "MCQ",
+    "objective": "PC05",
+    "stem": "What does the F in the mastitis FAST mnemonic stand for?",
+    "options": [
+     {
+      "id": "TQ-MCQ-011-O1",
+      "letter": "A",
+      "text": "Fatigue symptoms",
+      "why": "The F in FAST is Fever.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-011-O2",
+      "letter": "B",
+      "text": "Fluid intake",
+      "why": "The F in FAST is Fever.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-011-O3",
+      "letter": "C",
+      "text": "Fever symptoms",
+      "why": "FAST = Fever, Abnormal appearance of milk, Swelling/sensation, Tenderness.",
+      "correct": true
+     },
+     {
+      "id": "TQ-MCQ-011-O4",
+      "letter": "D",
+      "text": "Flushing of skin",
+      "why": "The F in FAST is Fever.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "TQ-MCQ-011-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Mastitis management: continue breastfeeding, massage, cool compresses, and antibiotics.",
+    "cognitiveDemand": "Recall",
+    "sources": [
+     {
+      "type": "pdf",
+      "file": "ilovepdf_merged (8).pdf",
+      "locator": "p. 47",
+      "excerpt": "Postpartum Infections Endometritis Vaginal bacterial flora ascending into reproductive tract. Organisms include Enterococci, E. Coli, GBS, Klebsiella pneumoniae. If after 7 days postpartum, consider chlamydia. Cesarean birth places client a…"
+     }
+    ]
+   },
+   {
+    "id": "TQ-MCQ-012",
+    "type": "MCQ",
+    "objective": "NC10",
+    "stem": "Which screening identifies critical congenital heart defects in the newborn?",
+    "options": [
+     {
+      "id": "TQ-MCQ-012-O1",
+      "letter": "A",
+      "text": "Heel stick at 24 to 48 hours for metabolic screening",
+      "why": "That is the general newborn screening blood test, not CCHD screening.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-012-O2",
+      "letter": "B",
+      "text": "Pulse oximetry at 24+ hours on right hand and either foot",
+      "why": "CCHD screening uses pulse oximetry at 24+ hours on the right hand and either foot.",
+      "correct": true
+     },
+     {
+      "id": "TQ-MCQ-012-O3",
+      "letter": "C",
+      "text": "Otoacoustic emission and auditory brainstem response testing",
+      "why": "Those are hearing screens, not cardiac screens.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-012-O4",
+      "letter": "D",
+      "text": "Ballard physical and neuromuscular gestational maturity scoring",
+      "why": "Ballard determines gestational age, not congenital heart defects.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "TQ-MCQ-012-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Positive CCHD screen requires echocardiogram and cardiology referral.",
+    "cognitiveDemand": "Recall",
+    "sources": [
+     {
+      "type": "pdf",
+      "file": "ilovepdf_merged (8).pdf",
+      "locator": "p. 74",
+      "excerpt": "Critical Screening Tests 1 Newborn Screening Blood test within 24 - 48 hours checks for metabolic, hematologic, endocrine, and inheritable disorders. 2 Hearing Screening All newborns screened using OAE (otoacoustic emissions) and ABR (audit…"
+     }
+    ],
+    "highYield": true,
+    "hy": [
+     "requires echocardiogram and cardiology referral"
+    ]
+   },
+   {
+    "id": "TQ-MCQ-013",
+    "type": "MCQ",
+    "objective": "NA06",
+    "stem": "Which set lists routine prophylactic medications given to the newborn?",
+    "options": [
+     {
+      "id": "TQ-MCQ-013-O1",
+      "letter": "A",
+      "text": "Hepatitis B vaccine, erythromycin ointment, vitamin K",
+      "why": "These are the routine newborn medications.",
+      "correct": true
+     },
+     {
+      "id": "TQ-MCQ-013-O2",
+      "letter": "B",
+      "text": "Surfactant replacement, caffeine citrate, betamethasone",
+      "why": "These are preterm/RDS interventions.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-013-O3",
+      "letter": "C",
+      "text": "MMR immunization, varicella vaccine, Tdap immunization",
+      "why": "These are maternal postpartum immunizations.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-013-O4",
+      "letter": "D",
+      "text": "Oxytocin infusion, Rh immune globulin, tranexamic acid",
+      "why": "These are maternal PPH or prevention interventions.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "TQ-MCQ-013-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Hepatitis B vaccine, erythromycin eye ointment, and vitamin K are the routine newborn medications.",
+    "cognitiveDemand": "Recall",
+    "sources": [
+     {
+      "type": "pdf",
+      "file": "ilovepdf_merged (8).pdf",
+      "locator": "p. 72",
+      "excerpt": "Essential Procedures & Immunizations Hepatitis B Vaccine First dose within 24 hours of birth. Infants born to Hep B positive mothers receive vaccine and immune globulin within 12 hours. Heel Stick Capillary blood from lateral heel for newbo…"
+     },
+     {
+      "type": "pdf",
+      "file": "ilovepdf_merged (8).pdf",
+      "locator": "p. 74",
+      "excerpt": "Critical Screening Tests 1 Newborn Screening Blood test within 24 - 48 hours checks for metabolic, hematologic, endocrine, and inheritable disorders. 2 Hearing Screening All newborns screened using OAE (otoacoustic emissions) and ABR (audit…"
+     },
+     {
+      "type": "pdf",
+      "file": "ilovepdf_merged (8).pdf",
+      "locator": "p. 59",
+      "excerpt": "Body Systems Development Hematologic Blood production shifts from liver to bone marrow. Vitamin K given at birth due to deficient clotting factors II, VII, IX, X. Neuromuscular Muscle tone=flexion. Ballard score combines physical and neurom…"
+     },
+     {
+      "type": "jeopardy",
+      "file": "newborn-304.html",
+      "locator": "category \"Newborn Assessment\" / 500 clue",
+      "category": "Newborn Assessment",
+      "points": 500,
+      "clue": "What medications are typically given to the newborn?",
+      "answer": "Erythromycin eye ointment, Vitamin K, Hepatitis B"
+     }
+    ],
+    "highYield": true,
+    "hy": [
+     "Hepatitis B vaccine, erythromycin eye ointment, and vitamin K"
+    ]
+   },
+   {
+    "id": "TQ-MCQ-014",
+    "type": "MCQ",
+    "objective": "PP04",
+    "stem": "What is the minimum first void volume expected within 6 hours postpartum?",
+    "options": [
+     {
+      "id": "TQ-MCQ-014-O1",
+      "letter": "A",
+      "text": "50 mL",
+      "why": "The stated minimum is 150 mL.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-014-O2",
+      "letter": "B",
+      "text": "150 mL",
+      "why": "At least 150 mL on first void within 6 hours is the stated minimum.",
+      "correct": true
+     },
+     {
+      "id": "TQ-MCQ-014-O3",
+      "letter": "C",
+      "text": "1000 mL",
+      "why": "That volume is a PPH threshold, not a void minimum.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-014-O4",
+      "letter": "D",
+      "text": "300 mL",
+      "why": "300 mL is a third stage blood loss notification threshold.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "TQ-MCQ-014-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Incomplete bladder emptying can displace the uterus and increase PPH risk.",
+    "cognitiveDemand": "Recall",
+    "sources": [
+     {
+      "type": "pdf",
+      "file": "ilovepdf_merged (8).pdf",
+      "locator": "p. 19",
+      "excerpt": "BUBBLEEE Assessment Framework (Part 1) Bowel Assess for hemorrhoids, pain, bleeding, pruritus, burning, or swelling in the rectal area. Encourage stool softeners and adeq uat e fluid intake to promote comfortable bowel movements. Bladder Mo…"
+     },
+     {
+      "type": "pdf",
+      "file": "ilovepdf_merged (8).pdf",
+      "locator": "p. 21",
+      "excerpt": "Critical Monitoring Parameters 6 Hours for First Void First urination must occur within 6 hours postpartum to prevent complications 150 Minimum mL Output Minimum acceptable urine volume per void to ensure adequate bladder emptying 1000 Hemo…"
+     }
+    ]
+   },
+   {
+    "id": "TQ-MCQ-015",
+    "type": "MCQ",
+    "objective": "NC01",
+    "stem": "A preterm newborn has tachypnea, grunting, and intercostal retractions that persist at the 6 hour check. Which action is supported while the cause remains uncertain?",
+    "options": [
+     {
+      "id": "TQ-MCQ-015-O1",
+      "letter": "A",
+      "text": "Assess for sepsis, pneumonia, pulmonary hypertension and cyanotic heart defect",
+      "why": "Other causes should be ruled out when TTN like signs persist after 6 hours.",
+      "correct": true
+     },
+     {
+      "id": "TQ-MCQ-015-O2",
+      "letter": "B",
+      "text": "Confirm surfactant deficiency and end further investigation of these signs",
+      "why": "Persistent signs alone do not establish RDS.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-015-O3",
+      "letter": "C",
+      "text": "Accept the signs as normal transition and reassess only at the next feeding",
+      "why": "Grunting and retractions are distress signs.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-015-O4",
+      "letter": "D",
+      "text": "Wait for resolution at 72 hours without further investigation of these signs",
+      "why": "The 24 72 hour TTN window does not replace the 6 hour rule out guidance.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "TQ-MCQ-015-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "When respiratory signs persist beyond 6 hours, rule out other causes rather than assume TTN or RDS.",
+    "cognitiveDemand": "Recall",
+    "sources": [
+     {
+      "type": "pdf",
+      "file": "ilovepdf_merged (8).pdf",
+      "locator": "p. 105",
+      "excerpt": "RDS Risk Factors and Clinical Presentation High - Risk Populations • Premature white male infants • Infants of diabetic mothers • Cesarean birth without labor • Late preterm (34 0/7 to 36 6/7 weeks) • Multiple gestations • Perinatal hypoxia…"
+     },
+     {
+      "type": "pdf",
+      "file": "ilovepdf_merged (8).pdf",
+      "locator": "p. 110",
+      "excerpt": "TTN Assessment and Nursing Care 1 Clinical Recognition Identify rapid shallow respirations, tachypnea, nasal flaring, grunting, intercostal/subcostal/suprasternal retractions, tachycardia, cyanosis, and crackles on auscultation. 2 Critical …"
+     },
+     {
+      "type": "jeopardy",
+      "file": "newborn-complications-8.html",
+      "locator": "category \"Acquired Disorders\" / 400 clue",
+      "category": "Acquired Disorders",
+      "points": 400,
+      "clue": "What are signs of RDS?",
+      "answer": "expiratory grunting, nasal flaring, chest wall retractions, shallow breathing, generalized cyanosis"
+     }
+    ],
+    "highYield": true,
+    "hy": [
+     "rule out other causes"
+    ]
+   },
+   {
+    "id": "TQ-MCQ-016",
+    "type": "MCQ",
+    "objective": "NA07",
+    "stem": "Which car seat guidance should the nurse teach?",
+    "options": [
+     {
+      "id": "TQ-MCQ-016-O1",
+      "letter": "A",
+      "text": "Rear facing only until the infant reaches 6 months of age",
+      "why": "Rear facing until 2 years or until height/weight allows front facing.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-016-O2",
+      "letter": "B",
+      "text": "Rear facing until age 2 or height and weight allow front facing",
+      "why": "The safety slide states rear facing car seat until 2 years old or until height/weight allows front facing.",
+      "correct": true
+     },
+     {
+      "id": "TQ-MCQ-016-O3",
+      "letter": "C",
+      "text": "Rear facing only until the infant reaches 12 months of age",
+      "why": "Rear facing until 2 years or until height/weight allows front facing.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-016-O4",
+      "letter": "D",
+      "text": "Forward facing once the infant is able to sit without any support",
+      "why": "The rule is based on age, height, and weight, not unassisted sitting.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "TQ-MCQ-016-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Safety: transport in car seat/crib, rear facing until 2 years or height/weight limit, hand hygiene, back to sleep.",
+    "cognitiveDemand": "Recall",
+    "sources": [
+     {
+      "type": "pdf",
+      "file": "ilovepdf_merged (8).pdf",
+      "locator": "p. 84",
+      "excerpt": "Safety ● All newborns must be transported in cribs and not carried ● Bassinet far side of room away from door ● Rear - facing car seat until 2 years old or until ht /weight allows front facing ● Wash hands ☺ ● Promote sleep! Newborns should…"
+     }
+    ]
+   },
+   {
+    "id": "TQ-MCQ-017",
+    "type": "MCQ",
+    "objective": "NA04",
+    "stem": "A newborn has grunting, retractions, and temperature instability. Which action should the nurse prioritize?",
+    "options": [
+     {
+      "id": "TQ-MCQ-017-O1",
+      "letter": "A",
+      "text": "Observe for jaundice over the next 24 hours before intervening",
+      "why": "Jaundice is not the immediate concern.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-017-O2",
+      "letter": "B",
+      "text": "Support breathing and temperature while notifying the provider",
+      "why": "These are distress and temperature cues requiring prompt intervention.",
+      "correct": true
+     },
+     {
+      "id": "TQ-MCQ-017-O3",
+      "letter": "C",
+      "text": "Give routine eye ointment before addressing the other findings",
+      "why": "Routine prophylaxis does not address distress.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-017-O4",
+      "letter": "D",
+      "text": "Complete a feeding before reassessing breathing and temperature",
+      "why": "Respiratory signs take priority.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "TQ-MCQ-017-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Prioritize airway and thermal support when multiple transition cues are present.",
+    "cognitiveDemand": "Prioritization",
+    "sources": [
+     {
+      "type": "pdf",
+      "file": "ilovepdf_merged (8).pdf",
+      "locator": "p. 58",
+      "excerpt": "Don’t Panic! Babies Just Breathe Really Weird... Short periods of apnea are normal (less than 15 seconds)! 30 - 60; varies according to activity Respiratory distress: cyanosis, tachypnea, expiratory grunting, sternal retractions, nasal flar…"
+     },
+     {
+      "type": "pdf",
+      "file": "ilovepdf_merged (8).pdf",
+      "locator": "p. 54",
+      "excerpt": "Thermoregulation Heat Loss Mechanisms • Evaporation: liquid to vapor • Conduction: cool surfaces • Convection: air flow/drafts • Radiation: absorption and emission of infrared rays Brown Adipose Tissue Heat production found in muscles of ba…"
+     }
+    ],
+    "highYield": true,
+    "hy": [
+     "Prioritize airway and thermal support"
+    ]
+   },
+   {
+    "id": "TQ-MCQ-018",
+    "type": "MCQ",
+    "objective": "NA04",
+    "stem": "Which apnea duration is abnormal in a newborn?",
+    "options": [
+     {
+      "id": "TQ-MCQ-018-O1",
+      "letter": "A",
+      "text": "Exactly 10 seconds long",
+      "why": "That is within the normal short period.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-018-O2",
+      "letter": "B",
+      "text": "Longer than 15 seconds",
+      "why": "Apnea >15 seconds is a respiratory distress sign.",
+      "correct": true
+     },
+     {
+      "id": "TQ-MCQ-018-O3",
+      "letter": "C",
+      "text": "Under 15 seconds long",
+      "why": "Short periods of apnea under 15 seconds are normal.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-018-O4",
+      "letter": "D",
+      "text": "Only over 60 seconds long",
+      "why": "The stated threshold is >15 seconds.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "TQ-MCQ-018-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Brief apnea under 15 seconds is normal; longer episodes require evaluation.",
+    "cognitiveDemand": "Recall",
+    "sources": [
+     {
+      "type": "pdf",
+      "file": "ilovepdf_merged (8).pdf",
+      "locator": "p. 58",
+      "excerpt": "Don’t Panic! Babies Just Breathe Really Weird... Short periods of apnea are normal (less than 15 seconds)! 30 - 60; varies according to activity Respiratory distress: cyanosis, tachypnea, expiratory grunting, sternal retractions, nasal flar…"
+     }
+    ],
+    "highYield": true,
+    "hy": [
+     "Brief apnea under 15 seconds is normal"
+    ]
+   },
+   {
+    "id": "TQ-MCQ-019",
+    "type": "MCQ",
+    "objective": "NC02",
+    "stem": "Which jaundice onset pattern is pathologic?",
+    "options": [
+     {
+      "id": "TQ-MCQ-019-O1",
+      "letter": "A",
+      "text": "After 24 hours, peaking on days 2 to 4",
+      "why": "That is physiologic jaundice.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-019-O2",
+      "letter": "B",
+      "text": "After birth in preterm newborns only",
+      "why": "The distinction applies to newborns generally.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-019-O3",
+      "letter": "C",
+      "text": "After discharge from the nursery only",
+      "why": "Timing of onset, not location, defines pathologic.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-019-O4",
+      "letter": "D",
+      "text": "Within the first 24 hours after birth",
+      "why": "Pathologic jaundice appears within 24 hours.",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "TQ-MCQ-019-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "Timing is the key differentiator between physiologic and pathologic jaundice.",
+    "cognitiveDemand": "Recall",
+    "sources": [
+     {
+      "type": "pdf",
+      "file": "ilovepdf_merged (8).pdf",
+      "locator": "p. 135",
+      "excerpt": "Hyperbilirubinemia: Types & Causes Definition: Bilirubin too high — for term infant at 24 hours should be ≤12 mg/dL. Physiological Jaundice • Accounts for 50 - 75% of all cases • Appears >24 hours after birth • Peaks day 2 - 4 in term newbo…"
+     }
+    ],
+    "highYield": true,
+    "hy": [
+     "Timing is the key differentiator"
+    ]
+   },
+   {
+    "id": "TQ-MCQ-020",
+    "type": "MCQ",
+    "objective": "NC02",
+    "stem": "Which intervention is supported for hyperbilirubinemia?",
+    "options": [
+     {
+      "id": "TQ-MCQ-020-O1",
+      "letter": "A",
+      "text": "Give vitamin K to treat the elevated serum bilirubin",
+      "why": "Vitamin K supports clotting factors.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-020-O2",
+      "letter": "B",
+      "text": "Withhold oral feeds until bilirubin values normalize",
+      "why": "Adequate intake promotes excretion.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-020-O3",
+      "letter": "C",
+      "text": "Give ordered phototherapy, support intake and monitor",
+      "why": "Phototherapy and intake are listed nursing interventions.",
+      "correct": true
+     },
+     {
+      "id": "TQ-MCQ-020-O4",
+      "letter": "D",
+      "text": "Use visual skin inspection alone with darker skin tones",
+      "why": "TcB or serum testing is recommended.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "TQ-MCQ-020-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Care combines feeding, monitoring, and ordered phototherapy.",
+    "cognitiveDemand": "Recall",
+    "sources": [
+     {
+      "type": "pdf",
+      "file": "ilovepdf_merged (8).pdf",
+      "locator": "p. 136",
+      "excerpt": "Hyperbilirubinemia: Nursing Nursing Management 01 Assessment Identify risk factors. Obtain cord blood if mother Rh - negative or type O. Perform visual skin assessments and TcB skin checks. 02 Laboratory Monitoring Monitor serum bilirubin l…"
+     },
+     {
+      "type": "pdf",
+      "file": "ilovepdf_merged (8).pdf",
+      "locator": "p. 134",
+      "excerpt": "Hemolytic Disease: Clinical Care Clinical Manifestations • Anemia (low Hgb/Hct) • Hyperbilirubinemia • Lethargy and jaundice • Pallor, tachycardia/bradycardia • Increased O ₂ need • Conjunctival jaundice • Seizures and apnea Nursing Interve…"
+     }
+    ]
+   },
+   {
+    "id": "TQ-MCQ-021",
+    "type": "MCQ",
+    "objective": "NC06",
+    "stem": "Which scalp finding is most concerning for hemorrhagic shock after vacuum assisted birth?",
+    "options": [
+     {
+      "id": "TQ-MCQ-021-O1",
+      "letter": "A",
+      "text": "Pearly white sebaceous glands on the face",
+      "why": "Those are milia.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-021-O2",
+      "letter": "B",
+      "text": "Fluctuant boggy mass crossing suture lines",
+      "why": "This describes subgaleal hematoma, which risks hemorrhagic shock.",
+      "correct": true
+     },
+     {
+      "id": "TQ-MCQ-021-O3",
+      "letter": "C",
+      "text": "Blood collection confined by one cranial bone",
+      "why": "That describes cephalohematoma.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-021-O4",
+      "letter": "D",
+      "text": "Localized scalp edema resolving within a week",
+      "why": "That describes caput succedaneum.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "TQ-MCQ-021-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Subgaleal hematoma is the most severe and requires close monitoring.",
+    "cognitiveDemand": "Application",
+    "sources": [
+     {
+      "type": "pdf",
+      "file": "ilovepdf_merged (8).pdf",
+      "locator": "p. 90",
+      "excerpt": "Types of Birth Trauma Caput Succedaneum Most common; swelling crosses suture lines from pressure on fetal scalp. Resolves without complications over first few days. Cephalohematoma Blood vessels bleeding between skull and periosteum. Firm s…"
+     }
+    ],
+    "highYield": true,
+    "hy": [
+     "Subgaleal hematoma is the most severe"
+    ]
+   },
+   {
+    "id": "TQ-MCQ-022",
+    "type": "MCQ",
+    "objective": "NC06",
+    "stem": "Which finding is associated with facial nerve palsy in the newborn?",
+    "options": [
+     {
+      "id": "TQ-MCQ-022-O1",
+      "letter": "A",
+      "text": "A bulging anterior fontanel on assessment",
+      "why": "That is a kernicterus sign.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-022-O2",
+      "letter": "B",
+      "text": "Crepitus when palpating the newborn clavicle",
+      "why": "That is a fracture finding.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-022-O3",
+      "letter": "C",
+      "text": "Asymmetry of the newborn face during crying",
+      "why": "Facial asymmetry during crying and an absent nasolabial fold indicate facial nerve injury.",
+      "correct": true
+     },
+     {
+      "id": "TQ-MCQ-022-O4",
+      "letter": "D",
+      "text": "Absence of the newborn grasp reflex alone",
+      "why": "Grasp findings are described with Erb palsy.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "TQ-MCQ-022-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Assess facial symmetry during crying and document the nasolabial fold; bulging fontanel is a kernicterus sign.",
+    "cognitiveDemand": "Recall",
+    "sources": [
+     {
+      "type": "pdf",
+      "file": "ilovepdf_merged (8).pdf",
+      "locator": "p. 91",
+      "excerpt": "Fractures and Nerve Injuries Injuries Clavicle/Humerus Fractures Crepitus on palpation, tenderness, decreased movement of affected arm, asymmetry of Moro reflex, inability to move arm, swelling. Erb's Palsy Most common peripheral nerve inju…"
+     },
+     {
+      "type": "pdf",
+      "file": "ilovepdf_merged (8).pdf",
+      "locator": "p. 133",
+      "excerpt": "Kernicterus & Hydrops Fetalis Kernicterus Bilirubin deposited in CNS tissues when levels extremely high. Signs: • Decreased activity • Loss of startle reflex • High - pitched cry • Potential seizure activity • Poor feeding • Bulging fontane…"
+     }
+    ]
+   },
+   {
+    "id": "TQ-MCQ-023",
+    "type": "MCQ",
+    "objective": "NC08",
+    "stem": "Which cluster should prompt prioritized sepsis assessment in a newborn?",
+    "options": [
+     {
+      "id": "TQ-MCQ-023-O1",
+      "letter": "A",
+      "text": "Acrocyanosis with protective vernix and fine lanugo",
+      "why": "These are expected findings.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-023-O2",
+      "letter": "B",
+      "text": "Facial milia with benign stork bite skin markings",
+      "why": "These are normal variants.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-023-O3",
+      "letter": "C",
+      "text": "Respiratory distress, temperature instability and lethargy",
+      "why": "These are listed sepsis manifestations across systems.",
+      "correct": true
+     },
+     {
+      "id": "TQ-MCQ-023-O4",
+      "letter": "D",
+      "text": "Heart rate 110 to 160 and respirations 30 to 60",
+      "why": "These are expected vital signs.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "TQ-MCQ-023-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Sepsis cues are multisystem and require prompt recognition; acrocyanosis, vernix, lanugo and expected vital signs are normal findings.",
+    "cognitiveDemand": "Application",
+    "sources": [
+     {
+      "type": "pdf",
+      "file": "ilovepdf_merged (8).pdf",
+      "locator": "p. 93",
+      "excerpt": "Clinical Manifestations of Neonatal Sepsis Respiratory Respiratory distress, tachypnea, apnea, cyanosis Cardiovascular Bradycardia, tachycardia, pallor, poor perfusion, prolonged capillary refill, hypotension Thermoregulation Temperature in…"
+     },
+     {
+      "type": "pdf",
+      "file": "ilovepdf_merged (8).pdf",
+      "locator": "p. 62",
+      "excerpt": "Integumentary & Skeletal Systems Skin Characteristics • Acrocyanosis: blue hands/feet • Vernix: thick white waxy protection • Lanugo: soft fine hair Protects against infection, light, irritants, and fluid loss while providing immunity and t…"
+     },
+     {
+      "type": "pdf",
+      "file": "ilovepdf_merged (8).pdf",
+      "locator": "p. 55",
+      "excerpt": "Respiratory & Cardiovascular Cardiovascular Adaptations Adaptations Respiratory System First breath inflates and expands lungs, increasing blood flow through pulmonary circulation. Surfactant maintains adequate respiratory function by allow…"
+     },
+     {
+      "type": "pdf",
+      "file": "ilovepdf_merged (8).pdf",
+      "locator": "p. 67",
+      "excerpt": "Vital Signs & Measurements 30 - 60 Respiratory Rate Breaths per minute 110 - 160 Heart Rate Beats per minute 36.5 - 37.5 Temperature Degrees Celsius (axillary) 3500g Average Weight 7.7 pounds 20 in Average Length 50 cm 40 in Head Circumfere…"
+     }
+    ],
+    "highYield": true,
+    "hy": [
+     "Sepsis cues are multisystem and require prompt recognition"
+    ]
+   },
+   {
+    "id": "TQ-MCQ-024",
+    "type": "MCQ",
+    "objective": "NC08",
+    "stem": "When does early onset sepsis occur?",
+    "options": [
+     {
+      "id": "TQ-MCQ-024-O1",
+      "letter": "A",
+      "text": "Within the first 3 days after birth",
+      "why": "EOS occurs within the first 3 days.",
+      "correct": true
+     },
+     {
+      "id": "TQ-MCQ-024-O2",
+      "letter": "B",
+      "text": "Only beyond 72 hours after birth",
+      "why": "That describes late onset sepsis.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-024-O3",
+      "letter": "C",
+      "text": "Only at the moment of the infant birth",
+      "why": "The window is the first 3 days.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-024-O4",
+      "letter": "D",
+      "text": "After discharge from the nursery",
+      "why": "EOS is within the first 3 days.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "TQ-MCQ-024-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "EOS is within 3 days and commonly involves GBS and E. coli.",
+    "cognitiveDemand": "Recall",
+    "sources": [
+     {
+      "type": "pdf",
+      "file": "ilovepdf_merged (8).pdf",
+      "locator": "p. 92",
+      "excerpt": "Neonatal Infections Overview Types of Sepsis Early Onset Sepsis (EOS): Within first 3 days after birth. Source: GU tract. Most common: GBS, E. Coli, Coagulase - negative staph, H. flu, Listeria. Late Onset Sepsis (LOS): After 72 hours or up…"
+     }
+    ],
+    "highYield": true,
+    "hy": [
+     "within 3 days"
+    ]
+   },
+   {
+    "id": "TQ-MCQ-025",
+    "type": "MCQ",
+    "objective": "NC09",
+    "stem": "Which newborn risk is associated with maternal hypertensive disorders?",
+    "options": [
+     {
+      "id": "TQ-MCQ-025-O1",
+      "letter": "A",
+      "text": "Macrosomia from increased fetal blood glucose",
+      "why": "That is associated with maternal diabetes.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-025-O2",
+      "letter": "B",
+      "text": "No identifiable risk related to the condition",
+      "why": "Multiple risks are listed.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-025-O3",
+      "letter": "C",
+      "text": "Growth restriction and low newborn birth weight",
+      "why": "IUGR, preterm birth, and LBW/SGA are listed risks.",
+      "correct": true
+     },
+     {
+      "id": "TQ-MCQ-025-O4",
+      "letter": "D",
+      "text": "Polycythemia attributed to fetal insulin alone",
+      "why": "That is associated with maternal diabetes.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "TQ-MCQ-025-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Hypertension restricts placental flow and is linked to growth and respiratory complications.",
+    "cognitiveDemand": "Recall",
+    "sources": [
+     {
+      "type": "pdf",
+      "file": "ilovepdf_merged (8).pdf",
+      "locator": "p. 97",
+      "excerpt": "Newborns of Mothers with Hypertension Overview Develops after 20 weeks gestation. Only cure is delivery; induction may occur at 37 weeks. Causes restriction of blood flow, oxygen, nutrients to placenta. Incidence: Preeclampsia occurs in abo…"
+     }
+    ]
+   },
+   {
+    "id": "TQ-MCQ-026",
+    "type": "MCQ",
+    "objective": "NC09",
+    "stem": "Which finding is listed as a manifestation of IUGR?",
+    "options": [
+     {
+      "id": "TQ-MCQ-026-O1",
+      "letter": "A",
+      "text": "Soft flat fontanel without other abnormal findings",
+      "why": "IUGR is described with a large anterior fontanelle.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-026-O2",
+      "letter": "B",
+      "text": "Milia and erythema toxicum on skin assessment",
+      "why": "Those are skin variants.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-026-O3",
+      "letter": "C",
+      "text": "Plethora and hypoglycemia on newborn assessment",
+      "why": "Those are polycythemia findings.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-026-O4",
+      "letter": "D",
+      "text": "Weight below third percentile, relatively large head",
+      "why": "Findings include weight <3% and larger head size relative to body.",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "TQ-MCQ-026-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "IUGR includes wasting, large fontanelle, thin cord, and decreased subcutaneous fat.",
+    "cognitiveDemand": "Recall",
+    "sources": [
+     {
+      "type": "pdf",
+      "file": "ilovepdf_merged (8).pdf",
+      "locator": "p. 97",
+      "excerpt": "Newborns of Mothers with Hypertension Overview Develops after 20 weeks gestation. Only cure is delivery; induction may occur at 37 weeks. Causes restriction of blood flow, oxygen, nutrients to placenta. Incidence: Preeclampsia occurs in abo…"
+     }
+    ]
+   },
+   {
+    "id": "TQ-MCQ-027",
+    "type": "MCQ",
+    "objective": "NC03",
+    "stem": "Which response reflects the Explore component of NURSE?",
+    "options": [
+     {
+      "id": "TQ-MCQ-027-O1",
+      "letter": "A",
+      "text": "Offer to remain present with the grieving family",
+      "why": "That is Support.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-027-O2",
+      "letter": "B",
+      "text": "Repeat back the words that the parent has spoken",
+      "why": "That is Name.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-027-O3",
+      "letter": "C",
+      "text": "Ask an open ended question and listen actively",
+      "why": "Explore is active listening and open ended questions.",
+      "correct": true
+     },
+     {
+      "id": "TQ-MCQ-027-O4",
+      "letter": "D",
+      "text": "Give a detailed explanation of the pathophysiology",
+      "why": "That is not Explore.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "TQ-MCQ-027-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "NURSE = Name, Understand, Respect, Support, Explore.",
+    "cognitiveDemand": "Recall",
+    "sources": [
+     {
+      "type": "pdf",
+      "file": "ilovepdf_merged (8).pdf",
+      "locator": "p. 100",
+      "excerpt": "Grief, Loss, and Bereavement Care Bereavement Care Approach Methods that facilitate the grieving process, involve parents' desires, and support coping measures: • What do the parents need? • What cultural or personal preferences do they hav…"
+     }
+    ]
+   },
+   {
+    "id": "TQ-MCQ-028",
+    "type": "MCQ",
+    "objective": "NC10",
+    "stem": "Which pulse oximetry finding is a positive CCHD screen?",
+    "options": [
+     {
+      "id": "TQ-MCQ-028-O1",
+      "letter": "A",
+      "text": "Normal blood pressure readings in all four extremities on assessment",
+      "why": "That is part of physical assessment, not the positive pulse ox criteria.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-028-O2",
+      "letter": "B",
+      "text": "SpO2 of 98 percent in the right hand and foot during the screening",
+      "why": "That is not a positive screen.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-028-O3",
+      "letter": "C",
+      "text": "One SpO2 reading of 96 percent in the right hand during screening",
+      "why": "Repeated measures and thresholds are specified.",
+      "correct": false
+     },
+     {
+      "id": "TQ-MCQ-028-O4",
+      "letter": "D",
+      "text": "SpO2 below 90 percent in right hand, or below 95 in both 3 times 1 hour apart",
+      "why": "These are the positive screen conditions.",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "TQ-MCQ-028-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "Positive CCHD screening requires echocardiogram and cardiology referral.",
+    "cognitiveDemand": "Recall",
+    "sources": [
+     {
+      "type": "pdf",
+      "file": "ilovepdf_merged (8).pdf",
+      "locator": "p. 74",
+      "excerpt": "Critical Screening Tests 1 Newborn Screening Blood test within 24 - 48 hours checks for metabolic, hematologic, endocrine, and inheritable disorders. 2 Hearing Screening All newborns screened using OAE (otoacoustic emissions) and ABR (audit…"
+     }
+    ],
+    "highYield": true,
+    "hy": [
+     "requires echocardiogram and cardiology referral"
+    ]
+   }
+  ],
+  "sata": [
+   {
+    "id": "TQ-SATA-001",
+    "type": "SATA",
+    "objective": "NA02",
+    "stem": "Which newborn heat loss mechanisms are correctly paired with an example? (Select all that apply.)",
+    "options": [
+     {
+      "id": "TQ-SATA-001-O1",
+      "text": "Radiation, direct contact with a cool scale surface",
+      "why": "Direct contact is conduction, radiation involves a distant surface.",
+      "correct": false
+     },
+     {
+      "id": "TQ-SATA-001-O2",
+      "text": "Conduction, a fan blowing air across the newborn",
+      "why": "A fan/draft is convection, not conduction.",
+      "correct": false
+     },
+     {
+      "id": "TQ-SATA-001-O3",
+      "text": "Convection, air flowing or drafting across the skin",
+      "why": "Convection is heat loss by moving air.",
+      "correct": true
+     },
+     {
+      "id": "TQ-SATA-001-O4",
+      "text": "Conduction, cold mattress or circumcision board",
+      "why": "Direct contact with a cool surface is conduction.",
+      "correct": true
+     },
+     {
+      "id": "TQ-SATA-001-O5",
+      "text": "Evaporation, skin liquid changing into water vapor",
+      "why": "Evaporation is liquid to vapor heat loss.",
+      "correct": true
+     },
+     {
+      "id": "TQ-SATA-001-O6",
+      "text": "Radiation, single wall isolette beside a cold window",
+      "why": "Infrared transfer to a distant cool surface is radiation.",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "TQ-SATA-001-O3",
+     "TQ-SATA-001-O4",
+     "TQ-SATA-001-O5",
+     "TQ-SATA-001-O6"
+    ],
+    "rationale": "Four mechanisms: evaporation, conduction, convection, radiation. Drying and skin to skin counter heat loss.",
+    "cognitiveDemand": "Recall",
+    "sources": [
+     {
+      "type": "pdf",
+      "file": "ilovepdf_merged (8).pdf",
+      "locator": "p. 54",
+      "excerpt": "Thermoregulation Heat Loss Mechanisms • Evaporation: liquid to vapor • Conduction: cool surfaces • Convection: air flow/drafts • Radiation: absorption and emission of infrared rays Brown Adipose Tissue Heat production found in muscles of ba…"
+     },
+     {
+      "type": "jeopardy",
+      "file": "newborn-304.html",
+      "locator": "category \"Newborn Thermoregulation\" / 200 clue",
+      "category": "Newborn Thermoregulation",
+      "points": 200,
+      "clue": "What are the four ways in which heat can be lost?",
+      "answer": "conduction, evaporation, convection, radiation"
+     },
+     {
+      "type": "jeopardy",
+      "file": "newborn-304.html",
+      "locator": "category \"Newborn Thermoregulation\" / 300 clue",
+      "category": "Newborn Thermoregulation",
+      "points": 300,
+      "clue": "If a baby is on a cold mattress, scale or circumcision restraining board, what type of heat loss is this?",
+      "answer": "conduction"
+     },
+     {
+      "type": "jeopardy",
+      "file": "newborn-304.html",
+      "locator": "category \"Newborn Thermoregulation\" / 400 clue",
+      "category": "Newborn Thermoregulation",
+      "points": 400,
+      "clue": "What type of heat loss occurs when a newborn is placed in a single-wall isolette next to a cold window?",
+      "answer": "Radiation"
+     }
+    ],
+    "scoring": "exact match (tool rule, not official NCLEX scoring)",
+    "highYield": true,
+    "hy": [
+     "evaporation, conduction, convection, radiation"
+    ]
+   },
+   {
+    "id": "TQ-SATA-002",
+    "type": "SATA",
+    "objective": "PP08",
+    "stem": "Which postpartum immunizations or preventive measures are appropriate? (Select all that apply.)",
+    "options": [
+     {
+      "id": "TQ-SATA-002-O1",
+      "text": "Give live MMR without any precautions about the next pregnancy",
+      "why": "A 28 day wait is required because MMR is live.",
+      "correct": false
+     },
+     {
+      "id": "TQ-SATA-002-O2",
+      "text": "Give MMR if not immunized, wait 28 days before next pregnancy",
+      "why": "MMR is given if not immunized with a 28 day wait.",
+      "correct": true
+     },
+     {
+      "id": "TQ-SATA-002-O3",
+      "text": "Give hepatitis B vaccine routinely to every postpartum mother",
+      "why": "Hepatitis B vaccine at birth is a newborn measure, not a maternal postpartum one.",
+      "correct": false
+     },
+     {
+      "id": "TQ-SATA-002-O4",
+      "text": "Give varicella after birth and the second dose 4 to 8 weeks later",
+      "why": "This is the correct varicella schedule.",
+      "correct": true
+     },
+     {
+      "id": "TQ-SATA-002-O5",
+      "text": "Give RhoGAM within 72 hours if mother Rh negative, infant positive",
+      "why": "This is the correct RhoGAM timing.",
+      "correct": true
+     },
+     {
+      "id": "TQ-SATA-002-O6",
+      "text": "Give Tdap immediately postpartum for protection from pertussis",
+      "why": "Tdap is given immediately postpartum.",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "TQ-SATA-002-O2",
+     "TQ-SATA-002-O4",
+     "TQ-SATA-002-O5",
+     "TQ-SATA-002-O6"
+    ],
+    "rationale": "Maternal postpartum prevention: MMR, varicella, Tdap, and RhoGAM with their specific timing rules.",
+    "cognitiveDemand": "Recall",
+    "sources": [
+     {
+      "type": "pdf",
+      "file": "ilovepdf_merged (8).pdf",
+      "locator": "p. 23",
+      "excerpt": "Essential Immunizations & Prevention MMR (Rubella) Given if client not immunized; must wait 28 days before next pregnancy due to live vaccine Varicella First dose after birth, second dose 4 - 8 weeks later for chickenpox protection Tdap Giv…"
+     }
+    ],
+    "scoring": "exact match (tool rule, not official NCLEX scoring)"
+   },
+   {
+    "id": "TQ-SATA-003",
+    "type": "SATA",
+    "objective": "NC04",
+    "stem": "Which findings are associated with infants of diabetic mothers? (Select all that apply.)",
+    "options": [
+     {
+      "id": "TQ-SATA-003-O1",
+      "text": "Increased risk for hypertrophic cardiomyopathy",
+      "why": "HCM is listed and echoed by the echo recommendation.",
+      "correct": true
+     },
+     {
+      "id": "TQ-SATA-003-O2",
+      "text": "Risk for hypoglycemia and polycythemia",
+      "why": "Both are listed risks.",
+      "correct": true
+     },
+     {
+      "id": "TQ-SATA-003-O3",
+      "text": "Hyperbilirubinemia and hypocalcemia risk",
+      "why": "Both are listed risks.",
+      "correct": true
+     },
+     {
+      "id": "TQ-SATA-003-O4",
+      "text": "Consistently reduced birth weight in every infant",
+      "why": "Macrosomia/LGA, not low birth weight, is associated.",
+      "correct": false
+     },
+     {
+      "id": "TQ-SATA-003-O5",
+      "text": "Macrosomia or large for gestational age size",
+      "why": "Macrosomia/LGA is listed.",
+      "correct": true
+     },
+     {
+      "id": "TQ-SATA-003-O6",
+      "text": "Increased risk for newborn respiratory distress",
+      "why": "RDS is listed as a risk.",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "TQ-SATA-003-O1",
+     "TQ-SATA-003-O2",
+     "TQ-SATA-003-O3",
+     "TQ-SATA-003-O5",
+     "TQ-SATA-003-O6"
+    ],
+    "rationale": "Fetal hyperglycemia → fetal insulin → macrosomia, hypoglycemia, and multisystem risks.",
+    "cognitiveDemand": "Recall",
+    "sources": [
+     {
+      "type": "pdf",
+      "file": "ilovepdf_merged (8).pdf",
+      "locator": "p. 95",
+      "excerpt": "Newborns of Mothers with Diabetes Pathophysiology During pregnancy, fetus receives continuous glucose but insulin doesn't cross placenta. After cord clamping, overstimulated fetal pancreas persists insulin production while immature liver ca…"
+     },
+     {
+      "type": "pdf",
+      "file": "ilovepdf_merged (8).pdf",
+      "locator": "p. 96",
+      "excerpt": "Clinical Manifestations & Nursing Care for Infants of Diabetic Mothers Macrosomia/LGA Assess for birth trauma Respiratory Distress Tachypnea, grunting, retractions, cyanosis. Monitor respiratory status continuously. Hypoglycemia Jitters, le…"
+     }
+    ],
+    "scoring": "exact match (tool rule, not official NCLEX scoring)"
+   },
+   {
+    "id": "TQ-SATA-004",
+    "type": "SATA",
+    "objective": "NC05",
+    "stem": "Which statements about neonatal abstinence syndrome care are supported? (Select all that apply.)",
+    "options": [
+     {
+      "id": "TQ-SATA-004-O1",
+      "text": "Avoid naloxone because it can trigger acute withdrawal",
+      "why": "Naloxone is contraindicated in withdrawal.",
+      "correct": true
+     },
+     {
+      "id": "TQ-SATA-004-O2",
+      "text": "Use Eat, Sleep, Console as nonpharmacological care",
+      "why": "ESC is described as nonpharmacological strategies.",
+      "correct": true
+     },
+     {
+      "id": "TQ-SATA-004-O3",
+      "text": "Expect onset always by 12 hours and resolution by 48",
+      "why": "Onset is often 24 72 hours (up to a week), duration varies.",
+      "correct": false
+     },
+     {
+      "id": "TQ-SATA-004-O4",
+      "text": "Include rooming in and low stimulation in ESC care",
+      "why": "Both are listed ESC strategies.",
+      "correct": true
+     },
+     {
+      "id": "TQ-SATA-004-O5",
+      "text": "Use Finnegan Neonatal Abstinence Scoring System, FNASS",
+      "why": "FNASS is named as the assessment tool.",
+      "correct": true
+     },
+     {
+      "id": "TQ-SATA-004-O6",
+      "text": "Use morphine when nonpharmacological care fails",
+      "why": "Morphine is stated as the medication of choice.",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "TQ-SATA-004-O1",
+     "TQ-SATA-004-O2",
+     "TQ-SATA-004-O4",
+     "TQ-SATA-004-O5",
+     "TQ-SATA-004-O6"
+    ],
+    "rationale": "NAS/NOWS care is nonpharmacological first, then morphine; naloxone is contraindicated.",
+    "cognitiveDemand": "Recall",
+    "sources": [
+     {
+      "type": "pdf",
+      "file": "ilovepdf_merged (8).pdf",
+      "locator": "p. 98",
+      "excerpt": "Neonatal Abstinence Syndrome (NAS) / Neonatal Opioid Opioid Withdrawal Syndrome (NOWS) Newborn withdrawal from medications, drugs, and substances including methadone, buprenorphine, opioids, antidepressants, anti psy chotics, cocaine, caffe…"
+     },
+     {
+      "type": "pdf",
+      "file": "ilovepdf_merged (8).pdf",
+      "locator": "p. 99",
+      "excerpt": "Eat, Sleep, Console Care Model for NAS/NOWS Nonpharmacological strategies to assess and support the newborn's ability to eat, sleep, and be consoled: Rooming - In Keep newborn with parent for bonding and responsive care Low Stimulation Quie…"
+     },
+     {
+      "type": "pdf",
+      "file": "ilovepdf_merged (8).pdf",
+      "locator": "p. 87",
+      "excerpt": "Acute Opioid Withdrawal in in Neonates Critical Warning: Acute opioid withdrawal in the neonate can be fatal. If maternal opioid use (prescribed or illicit) is suspected, naloxone is NOT administered due to concern for acute withdrawal and …"
+     }
+    ],
+    "scoring": "exact match (tool rule, not official NCLEX scoring)"
+   },
+   {
+    "id": "TQ-SATA-005",
+    "type": "SATA",
+    "objective": "NC02",
+    "stem": "Which factors increase risk for pathologic hyperbilirubinemia? (Select all that apply.)",
+    "options": [
+     {
+      "id": "TQ-SATA-005-O1",
+      "text": "Cephalohematoma from bleeding under periosteum",
+      "why": "Listed as a cause.",
+      "correct": true
+     },
+     {
+      "id": "TQ-SATA-005-O2",
+      "text": "Blood group incompatibility involving ABO or Rh",
+      "why": "Listed as a cause.",
+      "correct": true
+     },
+     {
+      "id": "TQ-SATA-005-O3",
+      "text": "Jaundice beginning on day 3 in a term newborn",
+      "why": "That describes physiologic jaundice.",
+      "correct": false
+     },
+     {
+      "id": "TQ-SATA-005-O4",
+      "text": "Inadequate oral feeding in the newborn period",
+      "why": "Listed as a cause.",
+      "correct": true
+     },
+     {
+      "id": "TQ-SATA-005-O5",
+      "text": "Infection occurring during the newborn period",
+      "why": "Listed as a cause.",
+      "correct": true
+     },
+     {
+      "id": "TQ-SATA-005-O6",
+      "text": "Jaundice appearing within 24 hours after birth",
+      "why": "Listed as pathologic timing.",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "TQ-SATA-005-O1",
+     "TQ-SATA-005-O2",
+     "TQ-SATA-005-O4",
+     "TQ-SATA-005-O5",
+     "TQ-SATA-005-O6"
+    ],
+    "rationale": "Risk depends on timing, incompatibility, bruising, feeding, and infection.",
+    "cognitiveDemand": "Recall",
+    "sources": [
+     {
+      "type": "pdf",
+      "file": "ilovepdf_merged (8).pdf",
+      "locator": "p. 135",
+      "excerpt": "Hyperbilirubinemia: Types & Causes Definition: Bilirubin too high — for term infant at 24 hours should be ≤12 mg/dL. Physiological Jaundice • Accounts for 50 - 75% of all cases • Appears >24 hours after birth • Peaks day 2 - 4 in term newbo…"
+     }
+    ],
+    "scoring": "exact match (tool rule, not official NCLEX scoring)"
+   },
+   {
+    "id": "TQ-SATA-006",
+    "type": "SATA",
+    "objective": "NC06",
+    "stem": "Which birth trauma assessments are appropriate? (Select all that apply.)",
+    "options": [
+     {
+      "id": "TQ-SATA-006-O1",
+      "text": "Interpret any asymmetry as a fracture without further assessment",
+      "why": "Nerve injury also causes asymmetry.",
+      "correct": false
+     },
+     {
+      "id": "TQ-SATA-006-O2",
+      "text": "Monitor the subgaleal hematoma for signs of hemorrhagic shock",
+      "why": "Subgaleal hematoma risks hemorrhagic shock.",
+      "correct": true
+     },
+     {
+      "id": "TQ-SATA-006-O3",
+      "text": "Palpate the newborn clavicles for evidence of crepitus",
+      "why": "Listed fracture finding.",
+      "correct": true
+     },
+     {
+      "id": "TQ-SATA-006-O4",
+      "text": "Treat caput with routine aspiration of the scalp swelling",
+      "why": "Caput resolves without intervention.",
+      "correct": false
+     },
+     {
+      "id": "TQ-SATA-006-O5",
+      "text": "Assess the symmetry of the newborn Moro reflex response",
+      "why": "Listed fracture/nerve finding.",
+      "correct": true
+     },
+     {
+      "id": "TQ-SATA-006-O6",
+      "text": "Record whether scalp swelling crosses cranial suture lines",
+      "why": "Differentiates caput from cephalohematoma.",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "TQ-SATA-006-O2",
+     "TQ-SATA-006-O3",
+     "TQ-SATA-006-O5",
+     "TQ-SATA-006-O6"
+    ],
+    "rationale": "Use location, suture relationship, and associated findings to guide monitoring.",
+    "cognitiveDemand": "Recall",
+    "sources": [
+     {
+      "type": "pdf",
+      "file": "ilovepdf_merged (8).pdf",
+      "locator": "p. 90",
+      "excerpt": "Types of Birth Trauma Caput Succedaneum Most common; swelling crosses suture lines from pressure on fetal scalp. Resolves without complications over first few days. Cephalohematoma Blood vessels bleeding between skull and periosteum. Firm s…"
+     },
+     {
+      "type": "pdf",
+      "file": "ilovepdf_merged (8).pdf",
+      "locator": "p. 91",
+      "excerpt": "Fractures and Nerve Injuries Injuries Clavicle/Humerus Fractures Crepitus on palpation, tenderness, decreased movement of affected arm, asymmetry of Moro reflex, inability to move arm, swelling. Erb's Palsy Most common peripheral nerve inju…"
+     }
+    ],
+    "scoring": "exact match (tool rule, not official NCLEX scoring)"
+   },
+   {
+    "id": "TQ-SATA-007",
+    "type": "SATA",
+    "objective": "NC08",
+    "stem": "Which findings support prioritizing sepsis evaluation? (Select all that apply.)",
+    "options": [
+     {
+      "id": "TQ-SATA-007-O1",
+      "text": "Normal skin variants alone without other abnormal findings",
+      "why": "Not a sepsis cue.",
+      "correct": false
+     },
+     {
+      "id": "TQ-SATA-007-O2",
+      "text": "Prolonged capillary refill on the newborn assessment",
+      "why": "Listed cardiovascular manifestation.",
+      "correct": true
+     },
+     {
+      "id": "TQ-SATA-007-O3",
+      "text": "Temperature instability during the newborn period",
+      "why": "Listed manifestation.",
+      "correct": true
+     },
+     {
+      "id": "TQ-SATA-007-O4",
+      "text": "Lethargy and poor muscle tone on newborn assessment",
+      "why": "Listed neurologic manifestation.",
+      "correct": true
+     },
+     {
+      "id": "TQ-SATA-007-O5",
+      "text": "Apnea or tachypnea during respiratory assessment",
+      "why": "Listed respiratory manifestation.",
+      "correct": true
+     },
+     {
+      "id": "TQ-SATA-007-O6",
+      "text": "Feeding intolerance during the newborn period",
+      "why": "Listed manifestation.",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "TQ-SATA-007-O2",
+     "TQ-SATA-007-O3",
+     "TQ-SATA-007-O4",
+     "TQ-SATA-007-O5",
+     "TQ-SATA-007-O6"
+    ],
+    "rationale": "Prompt recognition across systems drives immediate treatment.",
+    "cognitiveDemand": "Recall",
+    "sources": [
+     {
+      "type": "pdf",
+      "file": "ilovepdf_merged (8).pdf",
+      "locator": "p. 93",
+      "excerpt": "Clinical Manifestations of Neonatal Sepsis Respiratory Respiratory distress, tachypnea, apnea, cyanosis Cardiovascular Bradycardia, tachycardia, pallor, poor perfusion, prolonged capillary refill, hypotension Thermoregulation Temperature in…"
+     }
+    ],
+    "scoring": "exact match (tool rule, not official NCLEX scoring)",
+    "highYield": true,
+    "hy": [
+     "Prompt recognition across systems"
+    ]
+   },
+   {
+    "id": "TQ-SATA-008",
+    "type": "SATA",
+    "objective": "NC09",
+    "stem": "Which newborn assessments are supported after maternal hypertension? (Select all that apply.)",
+    "options": [
+     {
+      "id": "TQ-SATA-008-O1",
+      "text": "Observe the newborn glucose and neurologic status",
+      "why": "Hypoglycemia and neurologic deficits are listed.",
+      "correct": true
+     },
+     {
+      "id": "TQ-SATA-008-O2",
+      "text": "Discharge the newborn without further monitoring",
+      "why": "Monitoring is required.",
+      "correct": false
+     },
+     {
+      "id": "TQ-SATA-008-O3",
+      "text": "Review the newborn Apgar assessment scores",
+      "why": "Low Apgar scores are listed.",
+      "correct": true
+     },
+     {
+      "id": "TQ-SATA-008-O4",
+      "text": "Monitor the newborn respiratory status for RDS",
+      "why": "RDS is a listed risk.",
+      "correct": true
+     },
+     {
+      "id": "TQ-SATA-008-O5",
+      "text": "Assume no risk exists if the birth weight is normal",
+      "why": "Multiple risks exist beyond weight.",
+      "correct": false
+     },
+     {
+      "id": "TQ-SATA-008-O6",
+      "text": "Assess newborn growth for possible IUGR or SGA",
+      "why": "Growth restriction is a listed risk.",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "TQ-SATA-008-O1",
+     "TQ-SATA-008-O3",
+     "TQ-SATA-008-O4",
+     "TQ-SATA-008-O6"
+    ],
+    "rationale": "Maternal hypertension requires systematic newborn assessment and monitoring.",
+    "cognitiveDemand": "Recall",
+    "sources": [
+     {
+      "type": "pdf",
+      "file": "ilovepdf_merged (8).pdf",
+      "locator": "p. 97",
+      "excerpt": "Newborns of Mothers with Hypertension Overview Develops after 20 weeks gestation. Only cure is delivery; induction may occur at 37 weeks. Causes restriction of blood flow, oxygen, nutrients to placenta. Incidence: Preeclampsia occurs in abo…"
+     }
+    ],
+    "scoring": "exact match (tool rule, not official NCLEX scoring)"
+   }
+  ]
+ }
+}

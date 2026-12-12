@@ -1,0 +1,238 @@
+{
+  "examId": "ethics-quality-safety-exam",
+  "examName": "Ethics & Quality Improvement & HIPAA",
+  "subject": "Ethics, Quality & Safety",
+  "examDate": "",
+  "targetQuestions": 100,
+  "year": 1,
+  "semester": "spring",
+  "course": "ethics-quality-safety",
+  "courseLabel": "Ethics, Quality & Safety",
+  "questions": [
+    {
+      "id": "EQS-001",
+      "category": "Quality Improvement",
+      "difficulty": "easy",
+      "stem": "After a medication error causes temporary patient harm, the unit manager convenes a team to identify system failures rather than blaming the nurse who administered the wrong dose. This approach is consistent with:",
+      "options": [
+        "Criminal investigation",
+        "Quality assurance",
+        "Root cause analysis",
+        "Moral distress"
+      ],
+      "correctIndex": 2,
+      "rationale": "==Root cause analysis (RCA) is a structured method for identifying underlying system causes of adverse events rather than attributing blame to individuals.== It focuses on processes, systems, and environmental factors. Quality assurance is reactive and often punitive. Moral distress is a personal feeling state. Criminal investigation is for intentional harm.",
+      "source": "author-original"
+    },
+    {
+      "id": "EQS-002",
+      "category": "Safety Culture",
+      "difficulty": "medium",
+      "stem": "A nurse accidentally administers the wrong antibiotic due to similar drug packaging. Under a 'just culture' framework, how should this be handled?",
+      "options": [
+        "Transfer to a less critical unit",
+        "Analysis of the system failure with support for the nurse and redesign of packaging processes",
+        "Suspension pending investigation of intent",
+        "Immediate termination to maintain unit standards"
+      ],
+      "correctIndex": 1,
+      "rationale": "==Just culture distinguishes human error (no blame, support and fix systems), at-risk behavior (coaching and system fixes), and reckless behavior (disciplinary action).== An accidental error due to similar packaging is human error with system contributing factors. The focus should be on improving the system (barcoding, distinct packaging) while supporting the nurse.",
+      "source": "author-original"
+    },
+    {
+      "id": "EQS-003",
+      "category": "Ethics",
+      "difficulty": "medium",
+      "stem": "A nurse is ordered to continue full-code resuscitation on a terminally ill patient whose advance directive clearly states DNR. The family demands 'everything be done.' What is the nurse's priority ethical obligation?",
+      "options": [
+        "Follow the family's wishes because they are the current decision-makers",
+        "Advocate for the patient's documented wishes and notify the ethics committee",
+        "Follow the physician's order because the physician has ultimate authority",
+        "Perform the resuscitation to avoid legal action from the family"
+      ],
+      "correctIndex": 1,
+      "rationale": "The nurse's primary ethical obligation is to the patient. A valid advance directive expressing the patient's wishes takes precedence over family preferences and physician orders. ==The nurse should advocate for the patient's autonomy, involve the ethics committee for mediation, and ensure the advance directive is honored.== Fearing legal action is not an ethical justification.",
+      "source": "author-original"
+    },
+    {
+      "id": "EQS-004",
+      "category": "HIPAA",
+      "difficulty": "medium",
+      "stem": "A nurse posts on Facebook: 'Had a rough night with a Code Blue on a 45-year-old male in room 312. So sad.' No patient name is used. Has a HIPAA violation occurred?",
+      "options": [
+        "No, because the patient was not named",
+        "No, because the post expresses compassion and is not malicious",
+        "Only if the hospital confirms the patient was identifiable",
+        "Yes, because the room number, age, gender, and clinical event together could identify the patient"
+      ],
+      "correctIndex": 3,
+      "rationale": "HIPAA prohibits disclosing any combination of information that could identify a patient. ==Room number + age + gender + clinical event + date = identifiable information in a small community or unit.== Malice is irrelevant to HIPAA — intent does not matter, only the disclosure of PHI. This is a reportable breach.",
+      "source": "author-original"
+    },
+    {
+      "id": "EQS-005",
+      "category": "Ethics",
+      "difficulty": "hard",
+      "stem": "A nurse feels compelled to speak up about unsafe staffing ratios that are endangering patients, but fears retaliation from management. The nurse is experiencing:",
+      "options": [
+        "Compassion fatigue",
+        "Moral dilemma",
+        "Moral distress",
+        "Burnout"
+      ],
+      "correctIndex": 2,
+      "rationale": "==Moral distress occurs when one knows the ethically correct action but feels constrained from taking it.== The nurse knows unsafe staffing harms patients (correct action = speak up) but fears retaliation (constraint). Moral dilemma would involve uncertainty about the right action. Burnout and compassion fatigue are broader occupational phenomena.",
+      "source": "author-original"
+    },
+    {
+      "id": "EQS-006",
+      "category": "Professional Boundaries",
+      "difficulty": "medium",
+      "stem": "A grateful patient's family offers the nurse a $500 gift card to a restaurant. What is the nurse's most appropriate response?",
+      "options": [
+        "Accept it graciously as a token of appreciation",
+        "Politely decline and explain institutional policy on gifts",
+        "Accept it if no one else finds out",
+        "Accept it but share it with the unit staff"
+      ],
+      "correctIndex": 1,
+      "rationale": "==Expensive gifts create obligation and can affect professional judgment.== Most institutions prohibit gifts exceeding nominal value ($10-25). The nurse should decline graciously, explaining that appreciation is best expressed through cards, letters to administration, or small tokens. Accepting large gifts privately risks favoritism and boundary violations.",
+      "source": "author-original"
+    },
+    {
+      "id": "EQS-007",
+      "category": "Quality Improvement",
+      "difficulty": "medium",
+      "stem": "A unit wants to reduce catheter-associated urinary tract infections (CAUTI). Which approach aligns with the PDSA cycle?",
+      "options": [
+        "Mandate CAUTI bundle compliance through disciplinary action for non-adherence",
+        "Pilot the CAUTI bundle on one unit for 30 days, measure results, then refine before expansion",
+        "Wait for another hospital to prove the bundle works first",
+        "Immediately implement a hospital-wide CAUTI bundle without testing"
+      ],
+      "correctIndex": 1,
+      "rationale": "Plan-Do-Study-Act (PDSA) is an iterative model for testing changes on a small scale before full implementation. ==Piloting on one unit (Do), measuring outcomes (Study), and refining (Act) before scaling reduces risk and builds evidence.== Immediate hospital-wide implementation risks failure without testing. Disciplinary mandates undermine safety culture.",
+      "source": "author-original"
+    },
+    {
+      "id": "EQS-008",
+      "category": "HIPAA",
+      "difficulty": "medium",
+      "stem": "A police officer asks a nurse for a patient's blood alcohol level after a motor vehicle accident. The officer does not have a warrant or subpoena. What is the nurse's correct action?",
+      "options": [
+        "Provide the information because law enforcement has authority",
+        "Refuse and direct the officer to the hospital's privacy officer or legal department",
+        "Provide the information verbally but not in writing",
+        "Provide the information only if the patient is under arrest"
+      ],
+      "correctIndex": 1,
+      "rationale": "HIPAA requires proper legal documentation (warrant, subpoena, court order) for PHI disclosure to law enforcement. Police cannot simply request records. ==The nurse should refuse, explain that a legal process is required, and refer the officer to the privacy officer or legal department.== Exceptions exist for serious threats, but routine requests require legal process.",
+      "source": "author-original"
+    },
+    {
+      "id": "EQS-009",
+      "category": "Ethics",
+      "difficulty": "hard",
+      "stem": "A terminally ill patient requests palliative sedation for intractable suffering. The family objects, stating sedation is 'the same as killing him.' How should the nurse ethically frame this intervention?",
+      "options": [
+        "Suggest the family seek legal counsel to block the sedation",
+        "Agree with the family that sedation is euthanasia and refuse",
+        "Explain that palliative sedation relieves suffering while disease follows its natural course (doctrine of double effect)",
+        "Tell the family the patient's wishes override their objections without explanation"
+      ],
+      "correctIndex": 2,
+      "rationale": "Palliative sedation is ethically and legally distinct from euthanasia. ==The doctrine of double effect applies: the intent is to relieve suffering (good effect), while death may occur as a foreseen but unintended consequence== of the underlying disease. The nurse should educate the family about this distinction, involve the palliative care team, and ensure informed consent.",
+      "source": "author-original"
+    },
+    {
+      "id": "EQS-010",
+      "category": "Safety",
+      "difficulty": "medium",
+      "stem": "A nurse notices a colleague has posted a photo of a patient's unique hand tattoo on Instagram with the caption 'Interesting shift.' What is the nurse's immediate obligation?",
+      "options": [
+        "Ignore it to avoid conflict with the colleague",
+        "Comment on the post asking the colleague to delete it",
+        "Tell the patient so they can decide whether to report it",
+        "Report the post to the privacy officer immediately as a HIPAA breach"
+      ],
+      "correctIndex": 3,
+      "rationale": "A photo of a patient's identifiable tattoo is PHI. ==This is a reportable HIPAA breach that endangers the patient and exposes the organization to penalties.== The observing nurse has an ethical duty to report breaches promptly. The privacy officer handles investigation, notification, and remediation. Delayed reporting increases institutional liability.",
+      "source": "author-original"
+    },
+    {
+      "id": "EQS-011",
+      "category": "Quality Improvement",
+      "difficulty": "medium",
+      "stem": "A hospital implements a new barcoding medication administration system. After go-live, medication errors increase temporarily. What does this indicate?",
+      "options": [
+        "The nurses are resistant to change and need disciplinary action",
+        "A normal adjustment period requiring additional training and workflow optimization",
+        "Barcoding systems always increase errors and were a poor investment",
+        "The barcoding system is a failure and should be abandoned"
+      ],
+      "correctIndex": 1,
+      "rationale": "New technology implementations often show temporary performance dips as staff learn new workflows (J-curve effect). ==This is not failure — it is a normal part of change management requiring additional training, super-user support, and workflow refinement.== Abandoning the system or disciplining staff would be counterproductive. Barcoding is proven to reduce errors long-term.",
+      "source": "author-original"
+    },
+    {
+      "id": "EQS-012",
+      "category": "Ethics",
+      "difficulty": "hard",
+      "stem": "During a disaster with limited ventilators, a nurse is asked to participate in triage decisions that may withhold ventilation from some patients. Which ethical principle primarily guides these decisions?",
+      "options": [
+        "Autonomy",
+        "Non-maleficence",
+        "Justice",
+        "Beneficence"
+      ],
+      "correctIndex": 2,
+      "rationale": "==Resource allocation during scarcity is guided by justice — fair distribution based on objective criteria (likelihood of survival, years of life saved, first-come-first-served within== tiers). Autonomy is limited when resources are scarce. Beneficence and non-maleficence apply to individual patients, but justice governs distribution among many.",
+      "source": "author-original"
+    },
+    {
+      "id": "EQS-013",
+      "category": "HIPAA",
+      "difficulty": "easy",
+      "stem": "Which action by a nurse is most likely to comply with the HIPAA minimum necessary standard?",
+      "options": [
+        "Accessing only the records of patients currently assigned to their care",
+        "Printing a patient's full chart to review at home",
+        "Discussing a patient's HIV status with a colleague in the cafeteria",
+        "Looking up a celebrity's medical record out of curiosity"
+      ],
+      "correctIndex": 0,
+      "rationale": "The minimum necessary standard requires limiting PHI access to what is needed for the intended purpose. ==Accessing only assigned patients' records is appropriate.== Celebrity snooping is a violation regardless of whether information is shared. Printing full charts for home review exceeds necessary access. Cafeteria discussions risk incidental disclosure.",
+      "source": "author-original"
+    },
+    {
+      "id": "EQS-014",
+      "category": "Ethics",
+      "difficulty": "medium",
+      "stem": "A nurse's personal religious beliefs oppose blood transfusions. A patient under their care requires an emergent transfusion. What is the nurse's correct action?",
+      "options": [
+        "Allow personal beliefs to influence the patient's decision about transfusion",
+        "Refuse to participate and request another nurse be assigned",
+        "Delay the transfusion until a chaplain can counsel the patient",
+        "Administer the transfusion while explaining why it conflicts with the nurse's beliefs"
+      ],
+      "correctIndex": 1,
+      "rationale": "Nurses have the right to conscientious objection but must ensure patient care is not compromised. ==The appropriate action is to notify the charge nurse, request reassignment, and facilitate another qualified nurse to administer the transfusion.== The nurse must not impose personal beliefs on the patient or delay emergent care.",
+      "source": "author-original"
+    },
+    {
+      "id": "EQS-015",
+      "category": "Safety Culture",
+      "difficulty": "medium",
+      "stem": "A near-miss event occurs when a pharmacy technician catches a wrong-dose order before it reaches the patient. What is the most valuable organizational response?",
+      "options": [
+        "Discipline the ordering physician to prevent recurrence",
+        "Keep it confidential to avoid staff embarrassment",
+        "Report the near-miss, analyze the system failure, and implement a preventive fix",
+        "Celebrate the catch but ignore the system flaw since no harm occurred"
+      ],
+      "correctIndex": 2,
+      "rationale": "==Near-misses are free learning opportunities — the system failed but the harm was prevented by luck or vigilance.== Reporting and analyzing near-misses reveals latent system flaws before they cause sentinel events. Discipline, ignoring, or hiding near-misses wastes the opportunity to improve safety. High-reliability organizations treat near-misses as seriously as actual errors.",
+      "source": "author-original"
+    }
+  ]
+}

@@ -1,0 +1,2009 @@
+{
+  "examId": "import-exam-4-pharm-practice",
+  "examName": "Exam 4 — Neuro & CNS & GI",
+  "targetQuestions": 115,
+  "year": 1,
+  "semester": "fall",
+  "course": "pharmacology",
+  "courseLabel": "Pharmacology",
+  "subject": "Pharmacology",
+  "sourceUrl": "https://codepen.io/Ray-Kosgei/pen/OPRmrOx",
+  "questions": [
+    {
+      "id": "exam-4-pharm-practice-q1",
+      "type": "mcq",
+      "category": "ANS",
+      "difficulty": "medium",
+      "stem": "A nurse is preparing to administer dopamine to a patient in cardiogenic shock. The patient's BP is 78/50 mmHg and urine output has been 10 mL/hr for the past 2 hours. At low infusion rates, which effect should the nurse expect dopamine to produce?",
+      "options": [
+        "Decreased cardiac output and reduced afterload",
+        "Dilation of renal and mesenteric blood vessels",
+        "Increased heart rate and contractility",
+        "Peripheral vasoconstriction and increased SVR"
+      ],
+      "rationale": "==At low doses, dopamine stimulates dopaminergic receptors, dilating renal, mesenteric, coronary, and cerebral vessels to improve perfusion.== Beta-1 and alpha-1 effects emerge at higher doses.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "exam-4-pharm-practice-q2",
+      "type": "mcq",
+      "category": "ANS",
+      "difficulty": "medium",
+      "stem": "A nurse is titrating a dopamine infusion on a patient in the ICU. The dose has been increased to a high infusion rate. Which assessment finding is most consistent with alpha-1 adrenergic receptor activation at this dose?",
+      "options": [
+        "Bradycardia and decreased respiratory rate",
+        "Increased urine output and improved renal perfusion",
+        "Bronchodilation and decreased airway resistance",
+        "Peripheral vasoconstriction and rising blood pressure"
+      ],
+      "rationale": "==At the highest doses, dopamine stimulates alpha-1 adrenergic receptors, causing vasoconstriction and a rise in blood pressure.== Renal dilation occurs at low doses, not high doses.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "exam-4-pharm-practice-q3",
+      "type": "mcq",
+      "category": "ANS",
+      "difficulty": "medium",
+      "stem": "A nurse is caring for a patient receiving a dopamine IV drip for septic shock. The nurse notices the IV site is swollen, pale, and cool to the touch. Which action is the nurse's priority?",
+      "options": [
+        "Slow the infusion rate and reassess in 15 minutes",
+        "Increase the IV fluid rate to dilute the medication",
+        "Apply a warm compress to the site and continue the infusion",
+        "Discontinue the infusion and notify the provider immediately"
+      ],
+      "rationale": "Extravasation of vasoactive adrenergic drugs like dopamine causes tissue ischemia and necrosis. ==The infusion must be stopped immediately and the provider notified for potential phentolamine infiltration of the site.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "exam-4-pharm-practice-q4",
+      "type": "mcq",
+      "category": "ANS",
+      "difficulty": "medium",
+      "stem": "A patient is in anaphylactic shock following a bee sting. The nurse prepares to administer epinephrine. Which route and dose form is most appropriate for this emergency?",
+      "options": [
+        "Oral tablet for rapid absorption",
+        "Intramuscular injection into the anterolateral thigh",
+        "Subcutaneous injection",
+        "IV push via central line only"
+      ],
+      "rationale": "==For anaphylaxis in the community or non-code setting, epinephrine is given intramuscularly (IM) into the anterolateral thigh for fastest absorption.== SQ is slower and IV push is reserved for cardiac arrest.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "exam-4-pharm-practice-q5",
+      "type": "sata",
+      "category": "ANS",
+      "difficulty": "medium",
+      "stem": "A nurse is monitoring a patient receiving an epinephrine infusion in the ICU. Which assessment findings indicate the medication is producing therapeutic effects? Select all that apply.",
+      "options": [
+        "Urine output improving to greater than 30 mL/hr",
+        "Level of consciousness improving",
+        "Skin color and temperature improving in the extremities",
+        "Blood pressure increasing toward normal range",
+        "Respiratory rate dropping below 10 breaths per minute",
+        "Heart rate decreasing below 50 beats per minute"
+      ],
+      "rationale": "==Therapeutic effects of vasoactive adrenergic drugs include improved perfusion markers: stable BP, adequate urine output, improved skin perfusion, and improved LOC.== Bradycardia and respiratory depression are adverse effects, not therapeutic goals.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "exam-4-pharm-practice-q6",
+      "type": "mcq",
+      "category": "ANS",
+      "difficulty": "medium",
+      "stem": "A nurse is teaching a patient newly prescribed metoprolol for hypertension. Which statement by the patient indicates correct understanding of the medication?",
+      "options": [
+        "I can stop taking this medication once my blood pressure is normal.",
+        "I should check my pulse before taking each dose and hold it if my heart rate is below 60.",
+        "This medication works by relaxing the blood vessels in my arms and legs.",
+        "This medication will help me urinate more easily."
+      ],
+      "rationale": "Metoprolol is a beta-1 blocker that slows heart rate. ==Patients should be taught to hold the dose and notify their provider if resting heart rate is below 60 bpm.== Abrupt discontinuation is dangerous and it does not directly dilate peripheral vessels.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "exam-4-pharm-practice-q7",
+      "type": "mcq",
+      "category": "ANS",
+      "difficulty": "medium",
+      "stem": "A nurse is reviewing medications for a patient with asthma who was just prescribed metoprolol for a new diagnosis of hypertension. Which concern should the nurse communicate to the provider?",
+      "options": [
+        "Metoprolol can cause hyperglycemia in asthma patients",
+        "Metoprolol will reduce the effectiveness of the patient's bronchodilators",
+        "Metoprolol is contraindicated due to risk of bronchospasm in reactive airway disease",
+        "Metoprolol increases mucus production and worsens airway inflammation"
+      ],
+      "rationale": "==Although metoprolol is cardioselective (beta-1), it can still cause some beta-2 blockade at higher doses, risking bronchospasm in patients with asthma or COPD.== The nurse should flag this before administration.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "exam-4-pharm-practice-q8",
+      "type": "mcq",
+      "category": "ANS",
+      "difficulty": "medium",
+      "stem": "A patient receiving doxazosin reports feeling dizzy and nearly fainting when standing up after resting. Which nursing response is most appropriate?",
+      "options": [
+        "Instruct the patient to dangle legs at the bedside before standing and rise slowly",
+        "Administer IV fluids immediately for suspected dehydration",
+        "Hold the next dose and call the provider for a higher prescription",
+        "Reassure the patient this symptom will resolve within 24 hours without intervention"
+      ],
+      "rationale": "Doxazosin causes orthostatic hypotension due to alpha-1 blockade and vasodilation. ==Teaching the patient to dangle legs and rise slowly is the priority safety intervention to prevent falls.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "exam-4-pharm-practice-q9",
+      "type": "mcq",
+      "category": "ANS",
+      "difficulty": "medium",
+      "stem": "A nurse is providing education about doxazosin to a patient with BPH and hypertension. Which statement accurately describes why this medication is prescribed for both conditions?",
+      "options": [
+        "It increases dopamine in the renal system to improve bladder function",
+        "It blocks beta-1 receptors in the heart to reduce pressure on the urinary tract",
+        "It stimulates alpha-1 receptors in the prostate to enhance muscle tone",
+        "It blocks alpha-1 receptors, reducing vessel tone and relaxing prostate smooth muscle"
+      ],
+      "rationale": "==Alpha-1 receptors are found in both blood vessel walls and the smooth muscle of the prostate and bladder neck.== Blocking them with doxazosin lowers BP and improves urinary flow in BPH simultaneously.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "exam-4-pharm-practice-q10",
+      "type": "mcq",
+      "category": "ANS",
+      "difficulty": "medium",
+      "stem": "A nurse is caring for a patient who received bethanechol for urinary retention. Which of the following findings would require the nurse to intervene immediately?",
+      "options": [
+        "Mild abdominal cramping following administration",
+        "Increased bowel sounds on auscultation",
+        "Blood pressure of 88/52 mmHg with complaints of dizziness",
+        "Urinary output of 250 mL within one hour of administration"
+      ],
+      "rationale": "==Bethanechol is a cholinergic agonist and can cause significant hypotension, which is a serious adverse effect requiring immediate intervention.== Increased urinary output, bowel sounds, and mild cramping are expected cholinergic responses.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "exam-4-pharm-practice-q11",
+      "type": "mcq",
+      "category": "ANS",
+      "difficulty": "medium",
+      "stem": "A patient on bethanechol develops excessive salivation, urinary incontinence, vomiting, and abdominal cramping. The nurse recognizes this cluster of symptoms as which condition?",
+      "options": [
+        "Serotonin syndrome",
+        "Neuroleptic malignant syndrome",
+        "Anticholinergic toxicity",
+        "Cholinergic crisis"
+      ],
+      "rationale": "==These symptoms represent SLUDGE — Salivation, Lacrimation, Urinary incontinence, Diarrhea, GI cramps, Emesis — the hallmark presentation of cholinergic crisis from excess cholinergic stimulation.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "exam-4-pharm-practice-q12",
+      "type": "mcq",
+      "category": "ANS",
+      "difficulty": "medium",
+      "stem": "A nurse is preparing to treat a patient experiencing a cholinergic crisis. Which medication should the nurse anticipate administering?",
+      "options": [
+        "Atropine",
+        "Epinephrine",
+        "Naloxone",
+        "Flumazenil"
+      ],
+      "rationale": "==Atropine is the antidote for cholinergic crisis.== As an anticholinergic drug, it blocks muscarinic receptors and reverses the excess parasympathetic stimulation caused by cholinergic toxicity.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "exam-4-pharm-practice-q13",
+      "type": "mcq",
+      "category": "ANS",
+      "difficulty": "medium",
+      "stem": "A nurse is reviewing the plan of care for a patient with COPD who has been ordered bethanechol for postoperative urinary retention. Which action should the nurse take first?",
+      "options": [
+        "Reduce the dose by half and observe for adverse effects",
+        "Administer the medication and monitor for therapeutic effect",
+        "Administer the medication with a bronchodilator to offset effects",
+        "Question the order and contact the provider before administration"
+      ],
+      "rationale": "Bethanechol causes bronchoconstriction via parasympathetic stimulation, making it dangerous in patients with COPD or asthma. ==The nurse should contact the provider before giving this medication to a patient with reactive airway disease.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "exam-4-pharm-practice-q14",
+      "type": "sata",
+      "category": "ANS",
+      "difficulty": "medium",
+      "stem": "A nurse is providing discharge teaching to a patient starting bethanechol for urinary retention. Which instructions should the nurse include? Select all that apply.",
+      "options": [
+        "Notify your provider if you have any history of peptic ulcer disease",
+        "Avoid driving if you experience blurred vision or dizziness",
+        "Monitor blood pressure and report dizziness or lightheadedness",
+        "Expect and ignore any excessive salivation or sweating",
+        "Take the medication with a large meal to improve absorption",
+        "Report worsening nausea, vomiting, or severe abdominal cramping"
+      ],
+      "rationale": "==Teaching for bethanechol includes monitoring for hypotension, avoiding activities requiring alertness if CNS effects occur, reporting SLUDGE symptoms, and noting that peptic ulcer disease== and GI inflammation are contraindications. Excessive secretions and cramping are signs of toxicity, not normal findings to ignore.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        2,
+        5
+      ]
+    },
+    {
+      "id": "exam-4-pharm-practice-q15",
+      "type": "mcq",
+      "category": "ANS",
+      "difficulty": "medium",
+      "stem": "A patient is brought to the emergency department after exposure to an organophosphate pesticide. The nurse notes the patient has pinpoint pupils, excessive secretions, bradycardia, and is incontinent of urine. Which medication is the priority treatment?",
+      "options": [
+        "Lorazepam",
+        "Dopamine",
+        "Metoprolol",
+        "Atropine"
+      ],
+      "rationale": "Organophosphate poisoning causes severe cholinergic crisis by inhibiting acetylcholinesterase, leading to massive ACh accumulation. ==Atropine, an anticholinergic, is the antidote to reverse SLUDGE symptoms.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "exam-4-pharm-practice-q16",
+      "type": "sata",
+      "category": "ANS",
+      "difficulty": "medium",
+      "stem": "A nurse is teaching a patient about atropine prior to a surgical procedure. Which effects should the nurse explain the patient may experience? Select all that apply.",
+      "options": [
+        "Decreased respiratory secretions",
+        "Increased urinary urgency",
+        "Blurred vision",
+        "Dry mouth",
+        "Decreased heart rate",
+        "Constipation"
+      ],
+      "rationale": "==Atropine is an anticholinergic that blocks parasympathetic effects — producing dry mouth, blurred vision, decreased secretions, and constipation.== It increases (not decreases) heart rate and causes urinary retention, not urgency.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "id": "exam-4-pharm-practice-q17",
+      "type": "mcq",
+      "category": "ANS",
+      "difficulty": "medium",
+      "stem": "A nurse is caring for an elderly patient who received atropine preoperatively. Which finding requires the most immediate follow-up?",
+      "options": [
+        "Complaints of dry mouth",
+        "Difficulty voiding after the procedure",
+        "Acute confusion and disorientation",
+        "Heart rate of 98 beats per minute"
+      ],
+      "rationale": "==Elderly patients are highly susceptible to CNS anticholinergic effects, including acute confusion and delirium.== This is a safety-critical finding requiring immediate provider notification, as it can escalate to dangerous agitation or injury.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "exam-4-pharm-practice-q18",
+      "type": "mcq",
+      "category": "ANS",
+      "difficulty": "medium",
+      "stem": "Which of the following represents the correct mechanism explaining why atropine increases heart rate?",
+      "options": [
+        "It stimulates beta-1 adrenergic receptors in the SA node directly",
+        "It activates dopaminergic receptors in the cardiac conduction system",
+        "It blocks muscarinic receptors, removing vagal (parasympathetic) inhibition of the SA node",
+        "It releases norepinephrine from sympathetic nerve terminals in the myocardium"
+      ],
+      "rationale": "The vagus nerve uses ACh to slow the heart through muscarinic receptors. ==Atropine blocks those receptors, removing the parasympathetic brake on the SA node and allowing heart rate to increase.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "exam-4-pharm-practice-q19",
+      "type": "mcq",
+      "category": "ANS",
+      "difficulty": "medium",
+      "stem": "A nurse is caring for a patient with symptomatic bradycardia and a heart rate of 38 bpm. The provider orders atropine IV push. Which action reflects correct administration technique?",
+      "options": [
+        "Administer subcutaneously and monitor for response over one hour",
+        "Administer the full dose slowly over 10 minutes via IV drip",
+        "Dilute in 250 mL NS and infuse over 30 minutes",
+        "Give as a rapid IV push per emergency protocol"
+      ],
+      "rationale": "==For symptomatic bradycardia, atropine is given as an IV push.== Slow administration can paradoxically worsen bradycardia. Diluted infusions are not used for acute cardiac emergencies.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "exam-4-pharm-practice-q20",
+      "type": "sata",
+      "category": "ANS",
+      "difficulty": "medium",
+      "stem": "A nurse is comparing the effects of adrenergic agonists versus anticholinergic drugs. Which of the following effects are shared by both drug classes? Select all that apply.",
+      "options": [
+        "Pupil dilation (mydriasis)",
+        "Bronchodilation",
+        "Increased heart rate",
+        "Decreased bladder tone",
+        "Increased GI motility",
+        "Increased blood pressure"
+      ],
+      "rationale": "==Both adrenergic agonists (SNS activation) and anticholinergics (PNS blockade) produce tachycardia, bronchodilation, and mydriasis because they both shift the body toward a sympathetic-dominant state.== GI motility and bladder tone are decreased by anticholinergics but not consistently increased by adrenergic agonists.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "exam-4-pharm-practice-q21",
+      "type": "mcq",
+      "category": "ANS",
+      "difficulty": "medium",
+      "stem": "A nursing student asks the instructor to explain the difference between a drug agonist and a drug antagonist. Which explanation by the instructor is most accurate?",
+      "options": [
+        "Both agonists and antagonists activate receptors but at different intensities",
+        "An agonist activates a receptor producing a response; an antagonist binds and blocks the receptor",
+        "An agonist blocks a receptor while an antagonist activates it to produce a response",
+        "An antagonist is always used to reverse the effects of a previously given agonist"
+      ],
+      "rationale": "==An agonist binds to and activates a receptor, mimicking the natural neurotransmitter.== An antagonist binds to the receptor without activating it, blocking the natural neurotransmitter from producing its effect.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "exam-4-pharm-practice-q22",
+      "type": "sata",
+      "category": "ANS",
+      "difficulty": "medium",
+      "stem": "A nurse is monitoring a patient on a vasoactive dopamine infusion. Which of the following assessment findings indicate therapeutic effectiveness? Select all that apply.",
+      "options": [
+        "Urine output increasing to 45 mL/hr",
+        "Patient reports feeling increasingly anxious and restless",
+        "Heart rate increasing from 52 to 110 bpm",
+        "Level of consciousness improving from lethargic to alert",
+        "Blood pressure stabilizing at 106/70 mmHg",
+        "Skin color and temperature normalizing in the extremities"
+      ],
+      "rationale": "==Therapeutic goals for vasoactive dopamine include restored perfusion: improved urine output, stable blood pressure, improved skin perfusion, and improved mental status.== Increased anxiety and marked tachycardia (110 bpm) suggest adverse adrenergic effects and should be reported.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "exam-4-pharm-practice-q23",
+      "type": "mcq",
+      "category": "ANS",
+      "difficulty": "medium",
+      "stem": "A patient is prescribed doxazosin for hypertension. The nurse anticipates which common adverse effect when reviewing this medication with the patient?",
+      "options": [
+        "Orthostatic hypotension, especially with the first dose",
+        "Urinary retention due to bladder smooth muscle contraction",
+        "Reflex tachycardia from direct cardiac stimulation",
+        "Hypertensive crisis when combined with high-sodium foods"
+      ],
+      "rationale": "==Alpha-1 blockade by doxazosin causes vasodilation, leading to orthostatic hypotension — particularly pronounced with the first dose (first-dose effect).== Patients should be taught to rise slowly and take the first dose at bedtime.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "exam-4-pharm-practice-q24",
+      "type": "mcq",
+      "category": "ANS",
+      "difficulty": "medium",
+      "stem": "A nurse is reviewing the pharmacology of the autonomic nervous system with a group of students. Which statement correctly differentiates alpha-1 from beta-1 adrenergic receptor effects?",
+      "options": [
+        "Alpha-1 stimulation causes vasoconstriction; beta-1 stimulation increases heart rate and contractility",
+        "Alpha-1 stimulation increases heart rate; beta-1 stimulation causes vasoconstriction",
+        "Both alpha-1 and beta-1 receptors produce bronchodilation when stimulated",
+        "Beta-1 receptors are found primarily in blood vessels; alpha-1 receptors are in the heart"
+      ],
+      "rationale": "Alpha-1 receptors in vascular smooth muscle produce vasoconstriction when stimulated. ==Beta-1 receptors in the heart increase rate and contractility.== These are foundational SNS receptor distinctions.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "exam-4-pharm-practice-q25",
+      "type": "mcq",
+      "category": "ANS",
+      "difficulty": "medium",
+      "stem": "A nurse is administering medications to four patients. Which patient situation requires the nurse to hold the medication and contact the provider before administering?",
+      "options": [
+        "A patient in septic shock receiving dopamine via infusion pump with signs of low perfusion",
+        "A patient with urinary retention receiving bethanechol who also has active asthma",
+        "A patient with hypertension receiving metoprolol with a heart rate of 64 bpm",
+        "A patient in bradycardia receiving atropine IV push per emergency protocol"
+      ],
+      "rationale": "Bethanechol causes bronchoconstriction through parasympathetic stimulation. ==Administering it to a patient with active asthma poses a serious risk of bronchospasm and respiratory compromise.== The nurse must contact the provider before giving this medication.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "exam-4-pharm-practice-q26",
+      "type": "mcq",
+      "category": "CNS",
+      "difficulty": "medium",
+      "stem": "A nurse is caring for a patient receiving lorazepam IV for acute anxiety. Which assessment takes priority during administration?",
+      "options": [
+        "Level of orientation and cognition",
+        "Blood pressure every 30 minutes",
+        "Urine output and skin turgor",
+        "Respiratory rate and oxygen saturation"
+      ],
+      "rationale": "The most dangerous adverse effect of IV lorazepam is respiratory depression. ==Monitoring respirations and oxygen saturation is the priority safety assessment during and after IV benzodiazepine administration.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "exam-4-pharm-practice-q27",
+      "type": "mcq",
+      "category": "CNS",
+      "difficulty": "medium",
+      "stem": "A patient who has been taking lorazepam throughout pregnancy delivers a newborn. Which finding in the neonate should the nurse anticipate and monitor for?",
+      "options": [
+        "Hyperreflexia and jitteriness from CNS stimulation",
+        "Tachycardia and hypertension from rebound SNS activity",
+        "Respiratory alkalosis from increased respiratory rate",
+        "Withdrawal symptoms including irritability and poor feeding"
+      ],
+      "rationale": "Lorazepam crosses the placenta and can cause fetal harm. ==Neonates exposed in utero may experience benzodiazepine withdrawal symptoms including irritability, poor feeding, and CNS depression at birth.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "exam-4-pharm-practice-q28",
+      "type": "mcq",
+      "category": "CNS",
+      "difficulty": "medium",
+      "stem": "A patient receiving lorazepam develops unresponsiveness and a respiratory rate of 6 breaths per minute. Which medication should the nurse prepare to administer?",
+      "options": [
+        "Atropine",
+        "Epinephrine",
+        "Naloxone",
+        "Flumazenil"
+      ],
+      "rationale": "==Flumazenil is the benzodiazepine antagonist and reverses CNS and respiratory depression caused by lorazepam overdose.== Naloxone reverses opioids, not benzodiazepines.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "exam-4-pharm-practice-q29",
+      "type": "sata",
+      "category": "CNS",
+      "difficulty": "medium",
+      "stem": "A nurse is caring for a patient prescribed lorazepam for anxiety. Which instructions should the nurse include in discharge teaching? Select all that apply.",
+      "options": [
+        "This medication can be stopped abruptly once anxiety resolves",
+        "This medication has the potential for tolerance and physical dependence",
+        "Report any signs of increasing sedation or confusion to your provider",
+        "You may take an extra dose if anxiety worsens before your next scheduled dose",
+        "Avoid alcohol and other CNS depressants while taking this medication",
+        "Do not drive or operate machinery while taking lorazepam"
+      ],
+      "rationale": "Lorazepam causes CNS depression and must not be combined with alcohol. ==Patients should avoid driving, report excessive sedation, and understand the risk of dependence.== It should never be stopped abruptly or self-dosed beyond the prescription.",
+      "source": "author-original",
+      "correctIndices": [
+        1,
+        2,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "exam-4-pharm-practice-q30",
+      "type": "mcq",
+      "category": "CNS",
+      "difficulty": "medium",
+      "stem": "A nurse is explaining how SSRIs differ from tricyclic antidepressants to a patient. Which statement by the nurse is most accurate?",
+      "options": [
+        "SSRIs and TCAs have identical mechanisms but differ only in cost and availability",
+        "SSRIs are now first-line for depression because they have fewer adverse effects than TCAs",
+        "SSRIs block reuptake of both serotonin and norepinephrine, while TCAs only target serotonin",
+        "TCAs work faster than SSRIs and are preferred for patients who need rapid results"
+      ],
+      "rationale": "==SSRIs are considered first-line antidepressants because they are better tolerated with fewer adverse effects than TCAs, particularly regarding anticholinergic and cardiac effects.== TCAs are now considered second-line.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "exam-4-pharm-practice-q31",
+      "type": "mcq",
+      "category": "CNS",
+      "difficulty": "medium",
+      "stem": "A patient starting fluoxetine for major depressive disorder asks the nurse when they will start feeling better. Which response is most accurate?",
+      "options": [
+        "Most patients feel completely better within one week of starting the medication.",
+        "You should notice improvement within the first 24 to 48 hours.",
+        "If you do not feel better within 2 weeks, the medication is not working for you.",
+        "It typically takes 4 to 6 weeks to reach maximum therapeutic effectiveness."
+      ],
+      "rationale": "==SSRIs like fluoxetine require 4 to 6 weeks to reach full therapeutic effect.== This is a critical patient teaching point to promote medication adherence and prevent premature discontinuation.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "exam-4-pharm-practice-q32",
+      "type": "mcq",
+      "category": "CNS",
+      "difficulty": "medium",
+      "stem": "A patient taking fluoxetine for depression is also taking St. John's Wort purchased from a health food store. Which concern should the nurse prioritize?",
+      "options": [
+        "St. John's Wort reduces fluoxetine absorption in the GI tract",
+        "St. John's Wort causes anticholinergic effects that counteract fluoxetine",
+        "The combination decreases the effectiveness of fluoxetine over time",
+        "The combination increases serotonin activity and raises the risk of serotonin syndrome"
+      ],
+      "rationale": "St. John's Wort has serotonergic activity. ==Combining it with an SSRI like fluoxetine dangerously increases serotonin levels and significantly raises the risk of serotonin syndrome.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "exam-4-pharm-practice-q33",
+      "type": "mcq",
+      "category": "CNS",
+      "difficulty": "medium",
+      "stem": "A nurse is assessing a patient who recently started venlafaxine. Which cluster of findings should the nurse recognize as early serotonin syndrome requiring immediate intervention?",
+      "options": [
+        "Sedation, respiratory depression, miosis, and hypotension",
+        "Bradycardia, dry mouth, urinary retention, and constipation",
+        "Agitation, tachycardia, diaphoresis, and muscle twitching",
+        "Fever, severe muscle rigidity, and altered mental status"
+      ],
+      "rationale": "==Early serotonin syndrome presents with agitation, tachycardia, diaphoresis, and myoclonus.== Option D describes neuroleptic malignant syndrome. Option A describes anticholinergic toxicity. Option C describes opioid overdose.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "exam-4-pharm-practice-q34",
+      "type": "sata",
+      "category": "CNS",
+      "difficulty": "medium",
+      "stem": "A nurse is caring for a patient with serotonin syndrome. Which assessment findings are consistent with this condition? Select all that apply.",
+      "options": [
+        "Hyperreflexia",
+        "Severe muscle rigidity without clonus",
+        "Myoclonus",
+        "Hyperthermia in severe cases",
+        "Bradycardia and hypotension",
+        "Coarse tremors"
+      ],
+      "rationale": "==Serotonin syndrome features hyperreflexia, coarse tremors, hyperthermia (in severe cases), and myoclonus.== Severe muscle rigidity is more characteristic of NMS. Bradycardia is not a feature — tachycardia is expected.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "id": "exam-4-pharm-practice-q35",
+      "type": "sata",
+      "category": "CNS",
+      "difficulty": "medium",
+      "stem": "A patient has been taking amitriptyline for two months. Which adverse effects should the nurse assess for during a follow-up visit? Select all that apply.",
+      "options": [
+        "Drowsiness and sedation",
+        "Urinary retention",
+        "Cardiac dysrhythmias",
+        "Orthostatic hypotension",
+        "Hypertension and tachycardia at rest",
+        "Dry mouth and constipation"
+      ],
+      "rationale": "==Amitriptyline is a TCA with significant anticholinergic effects (dry mouth, constipation, urinary retention), orthostatic hypotension, dysrhythmias, and sedation.== It causes orthostatic hypotension rather than hypertension.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "id": "exam-4-pharm-practice-q36",
+      "type": "mcq",
+      "category": "CNS",
+      "difficulty": "medium",
+      "stem": "A patient taking amitriptyline is scheduled for elective surgery next week. Which nursing action is the priority?",
+      "options": [
+        "Notify the surgical team and provider that the patient is on a TCA",
+        "Hold the medication for 24 hours prior and resume immediately after surgery",
+        "Switch the patient to an SSRI immediately before the procedure",
+        "Administer the medication as scheduled on the morning of surgery"
+      ],
+      "rationale": "TCAs like amitriptyline interact with anesthetic agents and must be weaned and discontinued before surgery. ==The nurse's priority is communicating this to the surgical team and provider so the medication plan can be safely managed.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "exam-4-pharm-practice-q37",
+      "type": "mcq",
+      "category": "CNS",
+      "difficulty": "medium",
+      "stem": "A patient abruptly stopped taking venlafaxine after feeling better for several weeks. Three days later the patient calls reporting flu-like symptoms, dizziness, and difficulty concentrating. The nurse should recognize this as which condition?",
+      "options": [
+        "Antidepressant discontinuation syndrome",
+        "An adverse reaction to a new over-the-counter medication",
+        "Relapse of the underlying depressive disorder",
+        "Serotonin syndrome from residual drug accumulation"
+      ],
+      "rationale": "==Abrupt discontinuation of SNRIs like venlafaxine causes discontinuation syndrome, characterized by flu-like symptoms, GI upset, dizziness, and difficulty concentrating.== All antidepressants must be tapered slowly.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "exam-4-pharm-practice-q38",
+      "type": "mcq",
+      "category": "CNS",
+      "difficulty": "medium",
+      "stem": "A nurse is teaching a patient about fluoxetine therapy. Which statement by the patient indicates a need for further teaching?",
+      "options": [
+        "It may take several weeks before I notice improvement in my mood.",
+        "I should avoid herbal supplements like St. John's Wort.",
+        "Once I feel better, I can stop taking the medication on my own.",
+        "I should report any symptoms of agitation, fever, or unusual muscle movements."
+      ],
+      "rationale": "Antidepressants must never be stopped abruptly without provider guidance. Discontinuation syndrome and relapse risk are significant. ==The patient must understand that feeling better is a result of the medication, not a reason to stop it.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "exam-4-pharm-practice-q39",
+      "type": "mcq",
+      "category": "CNS",
+      "difficulty": "medium",
+      "stem": "A nurse is monitoring a patient newly started on lithium for bipolar disorder. Which laboratory finding requires the nurse to hold the medication and notify the provider?",
+      "options": [
+        "Serum lithium level of 1.6 mEq/L",
+        "BUN of 14 mg/dL",
+        "Serum lithium level of 0.9 mEq/L",
+        "Serum sodium of 140 mEq/L"
+      ],
+      "rationale": "==The therapeutic range for lithium is 0.6 to 1.2 mEq/L.== A level of 1.6 mEq/L exceeds the therapeutic range and indicates early toxicity requiring the medication to be held and the provider notified.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "exam-4-pharm-practice-q40",
+      "type": "mcq",
+      "category": "CNS",
+      "difficulty": "medium",
+      "stem": "A patient on lithium develops a new prescription for a thiazide diuretic. Which concern should the nurse communicate to the provider?",
+      "options": [
+        "Diuretics decrease renal clearance of sodium, lowering lithium levels below therapeutic range",
+        "Thiazide diuretics cause sodium loss, which increases lithium retention and toxicity risk",
+        "Diuretics reduce lithium absorption in the GI tract",
+        "The combination causes serotonin syndrome through additive CNS effects"
+      ],
+      "rationale": "The kidneys handle lithium similarly to sodium. ==When sodium is depleted by a thiazide diuretic, the kidneys compensate by retaining more lithium, raising serum levels into the toxic range.==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "exam-4-pharm-practice-q41",
+      "type": "mcq",
+      "category": "CNS",
+      "difficulty": "medium",
+      "stem": "A patient on lithium therapy presents with tremors, confusion, and nausea after reporting several days of vomiting and poor fluid intake. Which condition does the nurse suspect?",
+      "options": [
+        "Benzodiazepine withdrawal",
+        "Lithium discontinuation syndrome",
+        "Hyponatremia-induced lithium toxicity",
+        "Serotonin syndrome from concurrent antidepressant use"
+      ],
+      "rationale": "Vomiting and poor fluid intake cause dehydration and sodium loss. ==Hyponatremia causes the kidneys to retain lithium, elevating serum levels into the toxic range.== Tremors, confusion, and GI symptoms are early lithium toxicity signs.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "exam-4-pharm-practice-q42",
+      "type": "sata",
+      "category": "CNS",
+      "difficulty": "medium",
+      "stem": "A nurse is caring for a patient taking lithium. Which instructions should be included in patient teaching? Select all that apply.",
+      "options": [
+        "You may skip doses on days when your mood feels stable",
+        "Have your lithium blood levels checked regularly as scheduled",
+        "Avoid NSAIDs unless prescribed by your provider",
+        "Maintain consistent sodium and fluid intake daily",
+        "Report symptoms such as tremors, confusion, or excessive drowsiness",
+        "Restrict your sodium intake to reduce fluid retention"
+      ],
+      "rationale": "Consistent sodium and fluid intake prevents lithium toxicity. ==NSAIDs increase lithium levels.== Tremors and confusion are early toxicity signs. Regular level monitoring is essential. Skipping doses and sodium restriction are both dangerous on lithium.",
+      "source": "author-original",
+      "correctIndices": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "exam-4-pharm-practice-q43",
+      "type": "mcq",
+      "category": "CNS",
+      "difficulty": "medium",
+      "stem": "A nurse is caring for a child prescribed methylphenidate for ADHD. Which assessment finding requires the nurse to notify the provider?",
+      "options": [
+        "Slight weight loss over the past month",
+        "Resting heart rate of 118 bpm and complaints of chest tightness",
+        "Mild decrease in appetite at lunchtime",
+        "Difficulty falling asleep when the dose is given in the morning"
+      ],
+      "rationale": "==Tachycardia and chest tightness are serious cardiovascular adverse effects of CNS stimulants like methylphenidate.== Methylphenidate is contraindicated in cardiac disease, and these findings require immediate provider notification.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "exam-4-pharm-practice-q44",
+      "type": "sata",
+      "category": "CNS",
+      "difficulty": "medium",
+      "stem": "A nurse is providing teaching to the parent of a child starting methylphenidate. Which instructions should the nurse include? Select all that apply.",
+      "options": [
+        "Monitor the child's height and weight regularly",
+        "Report any signs of tics or unusual repetitive movements",
+        "Give the medication at bedtime to help the child sleep",
+        "Administer the medication in the morning to reduce insomnia",
+        "The child can take extra doses on school days when focus is especially needed",
+        "Avoid giving the child caffeine-containing beverages"
+      ],
+      "rationale": "==Growth monitoring is essential as stimulants suppress appetite.== Tic disorders are a contraindication and new tics must be reported. Caffeine adds stimulant burden. Morning dosing prevents insomnia. Bedtime dosing and extra doses are unsafe.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "id": "exam-4-pharm-practice-q45",
+      "type": "mcq",
+      "category": "CNS",
+      "difficulty": "medium",
+      "stem": "A nurse is reviewing the contraindications for methylphenidate before administration. Which patient condition should cause the nurse to withhold the medication and contact the provider?",
+      "options": [
+        "A diagnosis of type 2 diabetes managed with metformin",
+        "A newly identified cardiac arrhythmia and elevated blood pressure",
+        "A history of appendectomy three years ago",
+        "A history of seasonal allergies and mild asthma"
+      ],
+      "rationale": "==CNS stimulants like methylphenidate are contraindicated in patients with cardiac disease and hypertension due to the risk of serious cardiovascular adverse effects including dysrhythmias== and hypertensive crisis.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "exam-4-pharm-practice-q46",
+      "type": "mcq",
+      "category": "CNS",
+      "difficulty": "medium",
+      "stem": "A nurse is assessing a patient who has been on risperidone for three months. The patient presents with lip smacking, tongue protrusion, and repetitive facial grimacing. The nurse recognizes these findings as which condition?",
+      "options": [
+        "Tardive dyskinesia from prolonged dopamine receptor blockade",
+        "Akathisia presenting as motor restlessness",
+        "Neuroleptic malignant syndrome requiring emergency treatment",
+        "Acute dystonia from a single high dose"
+      ],
+      "rationale": "==Lip smacking, tongue protrusion, and involuntary facial movements after months of antipsychotic use are classic signs of tardive dyskinesia — a late-onset EPS caused== by dopamine receptor supersensitivity from prolonged blockade.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "exam-4-pharm-practice-q47",
+      "type": "mcq",
+      "category": "CNS",
+      "difficulty": "medium",
+      "stem": "A patient on risperidone develops a temperature of 104°F, severe muscle rigidity, blood pressure fluctuating between 80/50 and 180/110 mmHg, and altered mental status. The nurse recognizes this as which emergency?",
+      "options": [
+        "Tardive dyskinesia exacerbation",
+        "Serotonin syndrome",
+        "Neuroleptic malignant syndrome",
+        "Cholinergic crisis"
+      ],
+      "rationale": "NMS presents with hyperthermia, severe muscle rigidity, unstable BP, and altered mental status in patients on antipsychotics. ==It is distinguished from serotonin syndrome by the presence of extreme rigidity rather than hyperreflexia and clonus.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "exam-4-pharm-practice-q48",
+      "type": "mcq",
+      "category": "CNS",
+      "difficulty": "medium",
+      "stem": "A nurse is reviewing the black box warning for risperidone with a nursing student. Which patient population is specifically addressed in this warning?",
+      "options": [
+        "Patients with a history of seizure disorders",
+        "Elderly patients with dementia-related psychosis",
+        "Pregnant women in the first trimester",
+        "Adolescents under age 18 with bipolar disorder"
+      ],
+      "rationale": "==Risperidone and all atypical antipsychotics carry a Black Box Warning for increased risk of death when used in elderly patients with dementia-related psychosis.== This population is not an approved indication for these medications.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "exam-4-pharm-practice-q49",
+      "type": "mcq",
+      "category": "CNS",
+      "difficulty": "medium",
+      "stem": "A nurse is explaining the mechanism of action of risperidone to a student nurse. Which explanation is most accurate?",
+      "options": [
+        "It blocks both dopamine and serotonin receptors, reducing positive and negative symptoms of schizophrenia",
+        "It inhibits reuptake of dopamine and serotonin, increasing their availability at the synapse",
+        "It stimulates dopamine receptors in the limbic system to reduce psychotic symptoms",
+        "It enhances GABA activity in the basal ganglia to suppress abnormal motor and thought patterns"
+      ],
+      "rationale": "==Risperidone is an atypical antipsychotic that blocks D2 (dopamine) and 5-HT2 (serotonin) receptors.== The dual blockade is what differentiates atypicals from typical antipsychotics and improves both positive and negative symptoms.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "exam-4-pharm-practice-q50",
+      "type": "sata",
+      "category": "CNS",
+      "difficulty": "medium",
+      "stem": "A nurse is monitoring a patient on risperidone for extrapyramidal symptoms. Which findings should the nurse document and report? Select all that apply.",
+      "options": [
+        "Repetitive involuntary tongue and lip movements",
+        "Orthostatic hypotension when rising from bed",
+        "Inability to sit still with constant urge to move",
+        "Sudden inability to control neck and jaw muscles",
+        "Shuffling gait and pill-rolling tremor",
+        "Weight loss and decreased appetite"
+      ],
+      "rationale": "==EPS encompasses pseudoparkinsonism (shuffling gait, tremor), acute dystonia (uncontrolled neck and jaw muscle spasms), akathisia (restlessness, inability to sit still), and tardive dyskinesia (repetitive== tongue and lip movements). Orthostatic hypotension and weight changes are separate adverse effects of risperidone, not EPS.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "exam-4-pharm-practice-q51",
+      "type": "mcq",
+      "category": "Neuro",
+      "difficulty": "medium",
+      "stem": "A nurse is caring for a patient receiving IV phenytoin for seizure management. The nurse notes the infusion is running faster than prescribed. Which adverse effects should the nurse immediately assess for?",
+      "options": [
+        "Bronchospasm and increased secretions",
+        "Hypertension and reflex bradycardia",
+        "Hyperreflexia and muscle rigidity",
+        "Hypotension and cardiac dysrhythmias"
+      ],
+      "rationale": "==IV phenytoin carries a Black Box Warning for hypotension and cardiac dysrhythmias when infused too rapidly.== The infusion must be slowed immediately and cardiac monitoring maintained throughout administration.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "exam-4-pharm-practice-q52",
+      "type": "mcq",
+      "category": "Neuro",
+      "difficulty": "medium",
+      "stem": "A nurse is assessing a patient on long-term phenytoin therapy. Which finding is a well-known and unique adverse effect of this medication that the nurse should document?",
+      "options": [
+        "Peripheral edema and weight gain",
+        "Gingival hyperplasia",
+        "Persistent dry cough",
+        "Alopecia and nail brittleness"
+      ],
+      "rationale": "==Gingival hyperplasia — overgrowth of the gum tissue — is a classic and unique adverse effect of phenytoin.== Patients should receive regular dental care and be taught meticulous oral hygiene.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "exam-4-pharm-practice-q53",
+      "type": "mcq",
+      "category": "Neuro",
+      "difficulty": "medium",
+      "stem": "A patient on phenytoin for a seizure disorder is started on a new antibiotic. The nurse knows phenytoin affects drug metabolism through which mechanism?",
+      "options": [
+        "It induces cytochrome P-450 enzymes, accelerating metabolism of many drugs",
+        "It competes with antibiotics for plasma protein binding sites",
+        "It blocks renal tubular secretion of most antibiotics",
+        "It inhibits GI absorption of medications taken within two hours"
+      ],
+      "rationale": "==Phenytoin is a potent inducer of cytochrome P-450 enzymes, which accelerates the breakdown of many other medications, potentially reducing their effectiveness.== This makes drug interaction assessment essential.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "exam-4-pharm-practice-q54",
+      "type": "sata",
+      "category": "Neuro",
+      "difficulty": "medium",
+      "stem": "A nurse is reviewing phenytoin adverse effects with a nursing student. Which findings should the nurse identify as signs of phenytoin toxicity at elevated serum levels? Select all that apply.",
+      "options": [
+        "Hypertension",
+        "Gingival hyperplasia",
+        "Confusion",
+        "Dysarthria",
+        "Ataxia",
+        "Nystagmus"
+      ],
+      "rationale": "==At toxic serum levels, phenytoin causes ataxia (unsteady gait), dysarthria (slurred speech), nystagmus (involuntary eye movements), and confusion.== Gingival hyperplasia is a chronic adverse effect at therapeutic levels, not a toxicity sign. Hypertension is not associated with phenytoin toxicity.",
+      "source": "author-original",
+      "correctIndices": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "exam-4-pharm-practice-q55",
+      "type": "mcq",
+      "category": "Neuro",
+      "difficulty": "medium",
+      "stem": "A nurse is providing teaching to a female patient of childbearing age who is prescribed phenytoin. Which statement is most important to include?",
+      "options": [
+        "Phenytoin can cause serious fetal harm and you should discuss contraception with your provider.",
+        "This medication is safe to take throughout pregnancy without any known risks.",
+        "You should increase your sodium intake while taking this medication.",
+        "You may notice your gums becoming tender — this is expected and harmless."
+      ],
+      "rationale": "==Phenytoin is teratogenic and causes fetal harm.== Women of childbearing age must be counseled about contraception and the risks of phenytoin use during pregnancy. This is a priority teaching point per the course objectives.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "exam-4-pharm-practice-q56",
+      "type": "mcq",
+      "category": "Neuro",
+      "difficulty": "medium",
+      "stem": "A patient with epilepsy tells the nurse they stopped taking phenytoin three days ago because they have not had a seizure in six months and feel cured. Which response by the nurse is most appropriate?",
+      "options": [
+        "Stopping phenytoin abruptly can trigger severe seizures or status epilepticus and must not be done without provider guidance.",
+        "It is safe to stop antiseizure medications once symptoms resolve as long as you avoid triggers.",
+        "You should restart the medication immediately and double the dose to restore therapeutic levels quickly.",
+        "That is great news — if you remain seizure-free for one year you can stay off the medication."
+      ],
+      "rationale": "Antiseizure medications must never be stopped abruptly. ==Abrupt discontinuation can precipitate rebound seizures and status epilepticus regardless of how long the patient has been seizure-free.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "exam-4-pharm-practice-q57",
+      "type": "mcq",
+      "category": "Neuro",
+      "difficulty": "medium",
+      "stem": "A nurse is caring for a patient in status epilepticus. Which medication should the nurse anticipate administering first?",
+      "options": [
+        "Carbidopa-levodopa",
+        "Diazepam IV push",
+        "Valproic acid orally",
+        "Phenytoin via slow IV infusion"
+      ],
+      "rationale": "==Diazepam IV is the first-line emergency treatment for status epilepticus due to its rapid onset.== It enhances GABA to quickly suppress abnormal neuronal firing. Phenytoin may be used after initial benzodiazepine control is established.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "exam-4-pharm-practice-q58",
+      "type": "mcq",
+      "category": "Neuro",
+      "difficulty": "medium",
+      "stem": "A nurse is caring for a patient prescribed diazepam for short-term seizure control. Which statement reflects an important nursing consideration for this medication?",
+      "options": [
+        "Diazepam can be safely combined with alcohol in low doses without significant interaction",
+        "Diazepam should be used for short-term seizure control only because tolerance develops with continued use",
+        "Diazepam is the preferred long-term anticonvulsant due to its consistent efficacy over time",
+        "Diazepam increases sodium influx into neurons to stabilize seizure threshold"
+      ],
+      "rationale": "==Diazepam is a benzodiazepine and tolerance develops with continued use, making it appropriate only for short-term or acute seizure management such as status epilepticus,== not long-term maintenance therapy.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "exam-4-pharm-practice-q59",
+      "type": "mcq",
+      "category": "Neuro",
+      "difficulty": "medium",
+      "stem": "A nurse is assessing a patient receiving diazepam via IV for status epilepticus. Which finding requires the most immediate intervention?",
+      "options": [
+        "Heart rate of 92 beats per minute",
+        "Patient reports feeling drowsy",
+        "Blood pressure of 104/68 mmHg",
+        "Respiratory rate of 7 breaths per minute"
+      ],
+      "rationale": "Respiratory depression is the most life-threatening adverse effect of IV benzodiazepines. ==A respiratory rate of 7 breaths per minute requires immediate intervention including stopping the infusion and preparing for airway support.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "exam-4-pharm-practice-q60",
+      "type": "mcq",
+      "category": "Neuro",
+      "difficulty": "medium",
+      "stem": "A nurse is comparing the mechanisms of action of diazepam and phenytoin as antiseizure medications. Which statement accurately differentiates the two?",
+      "options": [
+        "Phenytoin enhances GABA activity; diazepam blocks sodium and calcium channels",
+        "Both medications work by blocking glutamate excitatory neurotransmitter receptors",
+        "Both diazepam and phenytoin enhance GABA activity to suppress seizures",
+        "Diazepam enhances GABA inhibitory activity; phenytoin suppresses seizures by blocking sodium influx into neurons"
+      ],
+      "rationale": "Diazepam potentiates GABA, an inhibitory neurotransmitter, to reduce neuronal excitability. ==Phenytoin stabilizes neuronal membranes by blocking sodium influx, preventing the spread of abnormal electrical activity.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "exam-4-pharm-practice-q61",
+      "type": "sata",
+      "category": "Neuro",
+      "difficulty": "medium",
+      "stem": "A nurse is reviewing valproic acid therapy with a patient. Which laboratory values should be monitored regularly due to the adverse effect profile of this medication? Select all that apply.",
+      "options": [
+        "Serum sodium level",
+        "Serum valproic acid level",
+        "Complete blood count",
+        "Platelet count",
+        "Fasting blood glucose",
+        "Liver function tests"
+      ],
+      "rationale": "==Valproic acid can cause hepatotoxicity (monitor LFTs), thrombocytopenia (monitor platelet count and CBC), and requires therapeutic drug level monitoring.== Sodium and glucose are not primary monitoring targets for valproic acid.",
+      "source": "author-original",
+      "correctIndices": [
+        1,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "id": "exam-4-pharm-practice-q62",
+      "type": "mcq",
+      "category": "Neuro",
+      "difficulty": "medium",
+      "stem": "A nurse is caring for a patient prescribed valproic acid for bipolar disorder. The patient mentions they are trying to conceive. Which response by the nurse is the priority?",
+      "options": [
+        "Reduce your dose by half during the first trimester to minimize fetal risk.",
+        "Valproic acid is safe during the first trimester but should be stopped in the third trimester.",
+        "Many patients on valproic acid have healthy pregnancies — continue the medication until a positive test.",
+        "You should inform your provider immediately as valproic acid causes serious fetal harm including neural tube defects."
+      ],
+      "rationale": "==Valproic acid is highly teratogenic and is associated with neural tube defects and other serious fetal abnormalities.== It is one of the most teratogenic drugs in clinical use. The provider must be notified immediately to discuss alternative therapies.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "exam-4-pharm-practice-q63",
+      "type": "sata",
+      "category": "Neuro",
+      "difficulty": "medium",
+      "stem": "A nurse is teaching a patient about valproic acid. Which statement by the patient indicates correct understanding? Select all that apply.",
+      "options": [
+        "This medication can also help prevent my migraines.",
+        "I should report any yellowing of my skin or eyes right away.",
+        "I should not stop this medication suddenly without talking to my provider.",
+        "I can take extra doses if I feel a seizure coming on.",
+        "I may notice vision changes or tremors while taking this medication.",
+        "It is safe for me to drink alcohol in moderation while on this medication."
+      ],
+      "rationale": "==Valproic acid must not be stopped abruptly, jaundice indicates hepatotoxicity, it has indications for migraine prophylaxis, and blurred vision and tremor are known CNS== adverse effects. Extra self-dosing and alcohol use are both unsafe.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "id": "exam-4-pharm-practice-q64",
+      "type": "mcq",
+      "category": "Neuro",
+      "difficulty": "medium",
+      "stem": "A nurse is comparing valproic acid and phenytoin for a patient with generalized seizures. Which statement accurately reflects an advantage of valproic acid over phenytoin?",
+      "options": [
+        "Valproic acid causes fewer GI adverse effects than phenytoin",
+        "Valproic acid has a lower risk of fetal harm than phenytoin",
+        "Valproic acid does not induce cytochrome P-450 enzymes like phenytoin does",
+        "Valproic acid is effective for all seizure types while phenytoin is limited to focal seizures"
+      ],
+      "rationale": "==Unlike phenytoin, valproic acid does not significantly induce CYP450 enzymes, resulting in fewer drug-drug interactions.== Both drugs are teratogenic. Valproic acid is effective for all seizure types, while phenytoin covers generalized and focal seizures.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "exam-4-pharm-practice-q65",
+      "type": "sata",
+      "category": "Neuro",
+      "difficulty": "medium",
+      "stem": "A nurse is teaching a patient newly diagnosed with epilepsy about general anticonvulsant therapy. Which instructions apply regardless of which specific antiseizure medication is prescribed? Select all that apply.",
+      "options": [
+        "Report unusual bruising, bleeding, or signs of infection",
+        "Women of childbearing age should discuss contraception and fetal risks with their provider",
+        "Antiseizure medications cure epilepsy after two years of use",
+        "Avoid alcohol and other CNS depressants",
+        "Take medications at consistent times each day to maintain stable levels",
+        "Never stop antiseizure medications abruptly without provider guidance"
+      ],
+      "rationale": "==Universal anticonvulsant nursing considerations include no abrupt discontinuation, avoiding CNS depressants, monitoring for blood dyscrasias, consistent dosing schedules, and fetal risk counseling.== Antiseizure medications control but do not cure epilepsy.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "exam-4-pharm-practice-q66",
+      "type": "mcq",
+      "category": "Neuro",
+      "difficulty": "medium",
+      "stem": "A patient with Parkinson's disease is prescribed carbidopa-levodopa. The patient's family asks why both drugs are needed instead of just levodopa alone. Which explanation by the nurse is most accurate?",
+      "options": [
+        "Carbidopa prevents peripheral breakdown of levodopa, allowing more to reach the brain",
+        "Carbidopa enhances the effect of levodopa on serotonin receptors in the brain",
+        "Carbidopa crosses the blood-brain barrier and converts directly to dopamine",
+        "Carbidopa reduces the cardiac side effects of levodopa by blocking beta receptors"
+      ],
+      "rationale": "==Carbidopa inhibits the peripheral enzyme that breaks down levodopa before it reaches the brain, increasing the amount of levodopa available to cross the blood-brain== barrier and convert to dopamine centrally.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "exam-4-pharm-practice-q67",
+      "type": "mcq",
+      "category": "Neuro",
+      "difficulty": "medium",
+      "stem": "A patient starting carbidopa-levodopa asks how long it will take before they notice improvement in their symptoms. Which response by the nurse is most accurate?",
+      "options": [
+        "Most patients see full benefit within one to two weeks of starting therapy.",
+        "You should feel significant improvement within the first 24 to 48 hours.",
+        "It may take up to 6 months to achieve the full therapeutic response.",
+        "If you do not improve within one month the medication will be discontinued."
+      ],
+      "rationale": "==Carbidopa-levodopa may take up to 6 months to reach full therapeutic effect in Parkinson's disease.== This patient teaching point is essential for setting realistic expectations and promoting medication adherence.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "exam-4-pharm-practice-q68",
+      "type": "mcq",
+      "category": "Neuro",
+      "difficulty": "medium",
+      "stem": "A nurse is providing discharge teaching to a patient prescribed carbidopa-levodopa. Which dietary instruction is most important to include?",
+      "options": [
+        "Increase calcium-rich foods to prevent osteoporosis associated with the medication",
+        "Avoid high-protein meals as protein decreases the absorption of levodopa",
+        "Restrict sodium intake to prevent fluid retention caused by the medication",
+        "Eat high-fiber foods only with this medication to improve absorption"
+      ],
+      "rationale": "==High-protein foods compete with levodopa for absorption in the GI tract and transport across the blood-brain barrier, reducing its effectiveness.== Patients should take carbidopa-levodopa away from high-protein meals.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "exam-4-pharm-practice-q69",
+      "type": "mcq",
+      "category": "Neuro",
+      "difficulty": "medium",
+      "stem": "A patient on carbidopa-levodopa calls the clinic concerned because their urine has turned dark brown. Which response by the nurse is most appropriate?",
+      "options": [
+        "Stop the medication immediately and go to the emergency department.",
+        "This is a sign of kidney damage — you need lab work today.",
+        "Increase your fluid intake to at least 3 liters per day to clear this.",
+        "Darkening of urine and sweat is a harmless, expected side effect of this medication."
+      ],
+      "rationale": "==Darkening of urine and sweat is a known, benign adverse effect of carbidopa-levodopa caused by the metabolites of levodopa.== Patients must be taught this in advance to prevent unnecessary alarm and medication discontinuation.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "exam-4-pharm-practice-q70",
+      "type": "mcq",
+      "category": "Neuro",
+      "difficulty": "medium",
+      "stem": "A nurse is assessing a patient on carbidopa-levodopa who has developed involuntary writhing movements of the arms and face. Which condition does the nurse suspect and what action is most appropriate?",
+      "options": [
+        "Seizure activity — initiate seizure precautions and call a rapid response",
+        "Akathisia — administer a benzodiazepine per PRN orders",
+        "Tardive dyskinesia — discontinue the medication permanently",
+        "Dyskinesias from levodopa — notify the provider as the dose may need adjustment"
+      ],
+      "rationale": "==Involuntary movements (dyskinesias) are a known adverse effect of carbidopa-levodopa and often indicate the dose may be too high.== The nurse should notify the provider for dose evaluation. These are distinct from tardive dyskinesia, which is caused by antipsychotics.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "exam-4-pharm-practice-q71",
+      "type": "mcq",
+      "category": "Neuro",
+      "difficulty": "medium",
+      "stem": "A nurse is reviewing carbidopa-levodopa contraindications before administration. Which patient history should cause the nurse to withhold the medication and consult the provider?",
+      "options": [
+        "History of hypertension managed with metoprolol",
+        "Diagnosis of narrow-angle glaucoma",
+        "History of seasonal allergies and mild eczema",
+        "History of type 2 diabetes managed with metformin"
+      ],
+      "rationale": "==Carbidopa-levodopa is contraindicated in narrow-angle glaucoma because it can increase intraocular pressure.== It is also contraindicated in melanoma. The nurse must clarify this with the provider before administering.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "exam-4-pharm-practice-q72",
+      "type": "mcq",
+      "category": "Neuro",
+      "difficulty": "medium",
+      "stem": "A nurse is caring for a patient with Alzheimer's disease who has been started on donepezil. The family asks how the medication works. Which explanation is most accurate?",
+      "options": [
+        "It blocks the enzyme that breaks down acetylcholine, increasing its availability in the brain.",
+        "It stimulates new neuron growth in the hippocampus to restore memory.",
+        "It blocks serotonin reuptake to improve mood and cognitive function.",
+        "It replaces the dopamine that is lost in Alzheimer's disease."
+      ],
+      "rationale": "==Donepezil is a cholinesterase inhibitor that blocks acetylcholinesterase, the enzyme that degrades acetylcholine.== This increases ACh availability at cholinergic synapses, temporarily improving cognitive function in Alzheimer's disease.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "exam-4-pharm-practice-q73",
+      "type": "mcq",
+      "category": "Neuro",
+      "difficulty": "medium",
+      "stem": "A nurse is assessing a patient who has been taking donepezil for two weeks. Which finding requires the nurse to notify the provider immediately?",
+      "options": [
+        "Mild decrease in appetite over the past week",
+        "Heart rate of 44 beats per minute",
+        "Reports of mild nausea after taking the medication with breakfast",
+        "Difficulty sleeping and reports of vivid dreams"
+      ],
+      "rationale": "Donepezil increases acetylcholine, which has a parasympathetic effect on the heart, potentially causing significant bradycardia. ==A heart rate of 44 bpm is a critical finding requiring immediate provider notification, as it can progress to serious cardiac complications.==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "exam-4-pharm-practice-q74",
+      "type": "sata",
+      "category": "Neuro",
+      "difficulty": "medium",
+      "stem": "A nurse is teaching the family of a patient with Alzheimer's disease about donepezil therapy. Which statements should the nurse include? Select all that apply.",
+      "options": [
+        "This medication slows the progression of symptoms but is not a cure",
+        "Therapeutic effects may not be noticeable for up to 6 weeks",
+        "Monitor for dark stools or vomiting that looks like coffee grounds",
+        "The medication should be given on an empty stomach for best absorption",
+        "Keep the patient safe from falls due to risk of dizziness",
+        "The patient's memory will gradually return to normal with consistent use"
+      ],
+      "rationale": "==Donepezil slows progression without curing Alzheimer's==; effects take up to 6 weeks. GI bleeding signs must be monitored and fall prevention is essential due to dizziness. It should be given with food to reduce GI upset, not on an empty stomach. Memory does not return to normal.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "id": "exam-4-pharm-practice-q75",
+      "type": "mcq",
+      "category": "Neuro",
+      "difficulty": "medium",
+      "stem": "A nurse is comparing neuroleptic malignant syndrome (NMS) and serotonin syndrome for a clinical presentation scenario. A patient on risperidone develops a temperature of 103.8°F, lead-pipe muscle rigidity, and fluctuating blood pressure. A second patient on venlafaxine develops agitation, clonus, hyperreflexia, and diaphoresis. Which statement correctly differentiates these two conditions?",
+      "options": [
+        "Serotonin syndrome is caused by dopamine excess while NMS is caused by serotonin excess",
+        "NMS occurs only with typical antipsychotics while serotonin syndrome occurs only with SSRIs",
+        "NMS presents with extreme muscle rigidity and unstable vital signs; serotonin syndrome presents with hyperreflexia, clonus, and agitation",
+        "Both conditions are treated the same way and the distinction is not clinically important"
+      ],
+      "rationale": "NMS is characterized by severe lead-pipe rigidity, hyperthermia, and autonomic instability from antipsychotic use. ==Serotonin syndrome features hyperreflexia, clonus, and agitation from excess serotonergic activity.== Distinguishing these is critical for correct treatment.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "exam-4-pharm-practice-q76",
+      "type": "mcq",
+      "category": "GI",
+      "difficulty": "medium",
+      "stem": "A nurse is caring for a patient who takes warfarin daily and requests an antacid for heartburn. Which instruction is most important for the nurse to provide?",
+      "options": [
+        "Take the antacid at least 1 hour before or 2 hours after taking warfarin",
+        "Antacids are completely safe with warfarin and can be taken at any time",
+        "Crush the warfarin tablet and mix it with the antacid to improve absorption",
+        "Switch to a proton pump inhibitor as antacids are contraindicated with warfarin"
+      ],
+      "rationale": "Antacids decrease the absorption of many medications including warfarin, digoxin, and quinolone antibiotics. ==Spacing the antacid at least 1 hour before or after other medications prevents this interaction.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "exam-4-pharm-practice-q77",
+      "type": "mcq",
+      "category": "GI",
+      "difficulty": "medium",
+      "stem": "A patient asks the nurse to explain the difference between aluminum hydroxide and calcium carbonate antacids. Which response by the nurse is most accurate?",
+      "options": [
+        "Aluminum hydroxide is preferred in patients with kidney disease because it eliminates excess calcium",
+        "Aluminum hydroxide causes diarrhea while calcium carbonate causes constipation",
+        "Calcium carbonate is safer for long-term use because it provides a beneficial source of dietary calcium",
+        "Both cause constipation, but calcium carbonate also carries risks of hypercalcemia and renal calculi with chronic overuse"
+      ],
+      "rationale": "Both aluminum and calcium-based antacids cause constipation. ==Calcium carbonate carries additional risks of hypercalcemia and renal calculi with chronic overuse, distinguishing it from aluminum hydroxide in terms of long-term safety.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "exam-4-pharm-practice-q78",
+      "type": "mcq",
+      "category": "GI",
+      "difficulty": "medium",
+      "stem": "A nurse is reviewing a patient's medication list and notes they are taking calcium carbonate regularly for heartburn. Which finding in the patient's history increases the nurse's concern about this pattern?",
+      "options": [
+        "History of iron deficiency anemia treated with supplements",
+        "History of osteoporosis managed with vitamin D supplementation",
+        "History of kidney stones and elevated serum calcium",
+        "History of seasonal allergies and mild hypertension"
+      ],
+      "rationale": "Chronic overuse of calcium carbonate can cause hypercalcemia and renal calculi. ==A patient with a history of kidney stones and elevated calcium is at significantly increased risk and should be counseled about limiting antacid use.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "exam-4-pharm-practice-q79",
+      "type": "sata",
+      "category": "GI",
+      "difficulty": "medium",
+      "stem": "A nurse is teaching a patient about the correct use of antacids. Which instructions should the nurse include? Select all that apply.",
+      "options": [
+        "Use antacids as directed and avoid chronic overuse",
+        "Combination products containing both aluminum and magnesium help balance constipation and diarrhea",
+        "Take antacids within 30 minutes of other medications to improve combined absorption",
+        "Take antacids 1 hour before or after other medications to prevent absorption interactions",
+        "Magnesium-based antacids may cause diarrhea while aluminum-based products may cause constipation",
+        "Antacids reduce acid production and are ideal for long-term daily use"
+      ],
+      "rationale": "==Antacids must be spaced from other medications to prevent absorption interactions.== Combination products balance GI side effects. Each product type has distinct GI effects. Antacids neutralize existing acid rather than reducing production and are not designed for long-term daily use.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "exam-4-pharm-practice-q80",
+      "type": "mcq",
+      "category": "GI",
+      "difficulty": "medium",
+      "stem": "A nurse is explaining the mechanism of action of famotidine to a patient with GERD. Which explanation is most accurate?",
+      "options": [
+        "It neutralizes existing acid in the stomach to relieve symptoms immediately",
+        "It coats the stomach lining to protect it from acid damage",
+        "It blocks histamine-2 receptors on parietal cells, reducing acid secretion",
+        "It irreversibly blocks the proton pump responsible for acid production"
+      ],
+      "rationale": "==Famotidine is an H2 receptor blocker that prevents histamine from stimulating parietal cells to secrete acid.== This reduces overall acid production. Irreversible proton pump blockade describes PPIs, not H2 blockers.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "exam-4-pharm-practice-q81",
+      "type": "mcq",
+      "category": "GI",
+      "difficulty": "medium",
+      "stem": "A nurse is reviewing famotidine therapy with an 82-year-old patient receiving high doses for peptic ulcer disease. Which adverse effect should the nurse monitor for specifically in this population?",
+      "options": [
+        "Bronchospasm and increased respiratory secretions",
+        "Severe hypertension and reflex tachycardia",
+        "Confusion and altered mental status",
+        "Gingival hyperplasia and oral dryness"
+      ],
+      "rationale": "==High doses of famotidine in elderly patients can cause confusion and altered mental status.== This is a known rare adverse effect of H2 blockers that is particularly significant in older adults who are already at higher baseline risk for cognitive changes.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "exam-4-pharm-practice-q82",
+      "type": "mcq",
+      "category": "GI",
+      "difficulty": "medium",
+      "stem": "A patient taking famotidine for GERD mentions they recently started smoking again. Which information should the nurse provide?",
+      "options": [
+        "Smoking increases gastric acid production and can decrease the effectiveness of famotidine",
+        "Smoking enhances the H2 blocking effect of famotidine through nicotine receptor activity",
+        "Smoking has no effect on the therapeutic action of famotidine",
+        "Smoking causes famotidine to be metabolized faster, requiring a higher dose"
+      ],
+      "rationale": "==Smoking stimulates gastric acid secretion and is known to decrease the effectiveness of famotidine.== Patients should be counseled on smoking cessation as part of GERD management and advised that smoking undermines H2 blocker therapy.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "exam-4-pharm-practice-q83",
+      "type": "mcq",
+      "category": "GI",
+      "difficulty": "medium",
+      "stem": "A nurse is preparing to administer omeprazole to a patient. The patient states they just finished eating breakfast. Which action should the nurse take?",
+      "options": [
+        "Administer the medication as scheduled since timing does not affect omeprazole",
+        "Crush the tablet and mix with food to improve palatability",
+        "Hold the medication and administer it before the next meal on an empty stomach",
+        "Administer the medication and schedule antacids between meals to compensate"
+      ],
+      "rationale": "Food decreases the absorption of PPIs like omeprazole. ==It should be administered on an empty stomach, ideally 30 to 60 minutes before a meal, to ensure adequate absorption and maximum acid suppression.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "exam-4-pharm-practice-q84",
+      "type": "sata",
+      "category": "GI",
+      "difficulty": "medium",
+      "stem": "A nurse is reviewing the long-term risks of omeprazole therapy with a patient who has been taking it daily for three years. Which risks should the nurse discuss? Select all that apply.",
+      "options": [
+        "Increased risk of Clostridium difficile infection",
+        "Atrophic gastritis",
+        "Hypomagnesemia",
+        "Increased risk of hypertension from sodium retention",
+        "Osteoporosis and increased fracture risk",
+        "Decreased vitamin B12 absorption"
+      ],
+      "rationale": "Long-term PPI use is associated with C. ==difficile overgrowth, bone density loss, magnesium depletion, decreased B12 absorption, and atrophic gastritis.== Hypertension from sodium retention is not a recognized adverse effect of omeprazole.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        2,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "exam-4-pharm-practice-q85",
+      "type": "mcq",
+      "category": "GI",
+      "difficulty": "medium",
+      "stem": "A nurse is caring for a patient on long-term omeprazole who reports numbness and tingling in their hands and muscle cramps. Which laboratory value should the nurse prioritize checking?",
+      "options": [
+        "Serum potassium",
+        "Serum sodium",
+        "Serum magnesium",
+        "Serum calcium"
+      ],
+      "rationale": "Long-term PPI use depletes magnesium, causing hypomagnesemia. Symptoms include muscle cramps, tremors, and tingling. ==Serum magnesium should be checked and the provider notified for replacement and potential medication reassessment.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "exam-4-pharm-practice-q86",
+      "type": "mcq",
+      "category": "GI",
+      "difficulty": "medium",
+      "stem": "A nurse is reviewing drug interactions for a patient taking omeprazole, warfarin, and digoxin. Which concern is most important to communicate to the provider?",
+      "options": [
+        "Omeprazole increases warfarin levels raising the risk of bleeding and interferes with digoxin absorption",
+        "Omeprazole reduces the absorption of warfarin causing subtherapeutic anticoagulation",
+        "Omeprazole blocks the renal clearance of digoxin causing rapid toxicity",
+        "Omeprazole and digoxin together cause additive cardiac depression requiring dose reduction"
+      ],
+      "rationale": "==Omeprazole increases serum levels of warfarin, raising bleeding risk.== It also raises gastric pH, which interferes with the absorption of medications that require an acidic environment such as digoxin and certain antifungals.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "exam-4-pharm-practice-q87",
+      "type": "mcq",
+      "category": "GI",
+      "difficulty": "medium",
+      "stem": "A nurse is caring for a patient with a stress ulcer in the ICU. The provider orders sucralfate. The patient asks how this medication works differently from antacids. Which explanation is most accurate?",
+      "options": [
+        "Sucralfate neutralizes existing acid in the stomach to provide immediate relief",
+        "Sucralfate forms a protective coating over the ulcerated tissue to promote healing without affecting acid levels",
+        "Sucralfate reduces acid production by blocking proton pumps in the stomach wall",
+        "Sucralfate blocks histamine receptors to reduce the stimulus for acid secretion"
+      ],
+      "rationale": "Sucralfate does not neutralize or reduce acid production. ==It adheres to the eroded mucosal tissue and forms a protective barrier that shields the ulcer from further acid damage, promoting healing through a== coating mechanism.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "exam-4-pharm-practice-q88",
+      "type": "sata",
+      "category": "GI",
+      "difficulty": "medium",
+      "stem": "A nurse is preparing to administer sucralfate. Which instructions reflect correct administration of this medication? Select all that apply.",
+      "options": [
+        "Administer the tablet whole with a large glass of water",
+        "Give four times daily as prescribed",
+        "Dissolve the tablet in water to form a slurry before administering",
+        "Space sucralfate at least two hours from other medications to prevent absorption interference",
+        "Give the medication one hour before meals and at bedtime",
+        "Administer immediately after meals to enhance coating of the gastric mucosa"
+      ],
+      "rationale": "==Sucralfate is administered as a slurry (tablet dissolved in water), one hour before meals and at bedtime, four times daily.== It should be spaced from other medications as it can bind to them and reduce their absorption.",
+      "source": "author-original",
+      "correctIndices": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "exam-4-pharm-practice-q89",
+      "type": "mcq",
+      "category": "GI",
+      "difficulty": "medium",
+      "stem": "A patient is diagnosed with peptic ulcer disease caused by H. pylori. The nurse explains the treatment regimen. Which combination correctly represents the standard therapy?",
+      "options": [
+        "Antacid plus sucralfate for four weeks",
+        "Proton pump inhibitor plus two antibiotics such as clarithromycin and amoxicillin for two weeks",
+        "H2 blocker plus one antibiotic for one week",
+        "Proton pump inhibitor alone for six weeks to allow ulcer healing"
+      ],
+      "rationale": "H. ==pylori eradication requires a PPI combined with two antibiotics — typically clarithromycin and amoxicillin (or metronidazole if penicillin-allergic) — for two weeks.== This triple therapy addresses both acid suppression and bacterial eradication.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "exam-4-pharm-practice-q90",
+      "type": "mcq",
+      "category": "GI",
+      "difficulty": "medium",
+      "stem": "A patient with a penicillin allergy is diagnosed with H. pylori. The nurse anticipates which modification to the standard triple therapy regimen?",
+      "options": [
+        "Omit the antibiotic component entirely and use double-dose PPI alone",
+        "Replace amoxicillin with metronidazole while keeping the PPI and clarithromycin",
+        "Use an H2 blocker instead of the PPI to avoid interaction with the antibiotic",
+        "Replace clarithromycin with a quinolone antibiotic and continue amoxicillin"
+      ],
+      "rationale": "==In patients with penicillin allergy, amoxicillin is replaced with metronidazole in the H.== pylori triple therapy regimen. The PPI and clarithromycin components remain the same.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "exam-4-pharm-practice-q91",
+      "type": "mcq",
+      "category": "GI",
+      "difficulty": "medium",
+      "stem": "A nurse is caring for a patient with acute diarrhea who is prescribed diphenoxylate with atropine. Which assessment finding should cause the nurse to withhold the medication and contact the provider?",
+      "options": [
+        "Patient has mild abdominal cramping with each episode of diarrhea",
+        "Patient reports three loose stools in the past 24 hours",
+        "Patient is 16 years old and weighs 58 kg",
+        "Patient reports bloody diarrhea and fever of 102.4°F"
+      ],
+      "rationale": "==Bloody diarrhea and fever suggest infectious colitis or C.== difficile, where slowing GI motility with an antimotility agent like diphenoxylate is dangerous and contraindicated. The underlying infection must be treated first.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "exam-4-pharm-practice-q92",
+      "type": "mcq",
+      "category": "GI",
+      "difficulty": "medium",
+      "stem": "A nurse is providing teaching about diphenoxylate with atropine to a patient. Which statement by the patient indicates correct understanding?",
+      "options": [
+        "I can take extra doses if my diarrhea continues beyond 24 hours.",
+        "I can take this medication with a glass of wine to help me relax.",
+        "I should avoid alcohol while taking this medication because it increases sedation.",
+        "This medication is available over the counter at any pharmacy."
+      ],
+      "rationale": "==Diphenoxylate with atropine causes sedation and must not be combined with alcohol, which potentiates CNS depression.== It is a prescription-only medication and extra self-dosing is unsafe due to its opioid component.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "exam-4-pharm-practice-q93",
+      "type": "mcq",
+      "category": "GI",
+      "difficulty": "medium",
+      "stem": "A nurse is explaining why atropine is included in the diphenoxylate formulation to a nursing student. Which explanation is most accurate?",
+      "options": [
+        "Atropine neutralizes the opioid effects of diphenoxylate to prevent respiratory depression",
+        "Atropine enhances the antidiarrheal effect of diphenoxylate synergistically",
+        "Atropine is included in subtherapeutic doses to cause unpleasant anticholinergic effects if the medication is misused in high doses, discouraging abuse",
+        "Atropine increases GI motility to balance the constipating effects of diphenoxylate"
+      ],
+      "rationale": "==Atropine is added to diphenoxylate in amounts too low to produce significant anticholinergic effects at therapeutic doses.== However, if the medication is taken in excess, the atropine produces unpleasant effects that deter misuse of the opioid component.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "exam-4-pharm-practice-q94",
+      "type": "mcq",
+      "category": "GI",
+      "difficulty": "medium",
+      "stem": "A nurse is reviewing laxative options for four different patients. Which laxative and patient pairing is most appropriate based on indication?",
+      "options": [
+        "Psyllium for a patient with irritable bowel syndrome needing a long-term fiber-based approach",
+        "Docusate for a patient with acute constipation needing a rapid bowel movement within 2 hours",
+        "Bisacodyl for a patient with chronic constipation who needs long-term daily maintenance",
+        "Polyethylene glycol for a patient with occasional heartburn and bloating"
+      ],
+      "rationale": "==Psyllium (Metamucil) is a bulk-forming laxative appropriate for long-term management of constipation and IBS.== Bisacodyl is for acute constipation and surgical prep, docusate softens stool but does not produce rapid results, and polyethylene glycol is for constipation not heartburn.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "exam-4-pharm-practice-q95",
+      "type": "mcq",
+      "category": "GI",
+      "difficulty": "medium",
+      "stem": "A nurse is teaching a patient about psyllium (Metamucil). Which instruction is most critical to include?",
+      "options": [
+        "Take with a full glass of water and maintain adequate fluid intake throughout the day",
+        "Take with as little water as possible to concentrate the fiber effect",
+        "Avoid taking psyllium with meals as it reduces nutrient absorption significantly",
+        "Take at bedtime only to allow overnight bulk formation"
+      ],
+      "rationale": "==Psyllium must be taken with a full glass of water and adequate daily fluid intake.== Without sufficient water, psyllium can absorb fluid in the esophagus or intestine and cause obstruction — a potentially serious complication.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "exam-4-pharm-practice-q96",
+      "type": "sata",
+      "category": "GI",
+      "difficulty": "medium",
+      "stem": "A nurse is preparing to administer bisacodyl to a patient before a scheduled colonoscopy. Which action reflects correct administration of this medication? Select all that apply.",
+      "options": [
+        "Bisacodyl is the preferred laxative for long-term daily constipation management",
+        "Do not administer within one hour of antacids or dairy products",
+        "Administer the enteric-coated tablet whole without crushing or chewing",
+        "Give the tablet with a full glass of milk to reduce GI irritation",
+        "This medication stimulates the bowel wall directly to increase peristalsis",
+        "Inform the patient the oral tablet typically works within 6 to 12 hours"
+      ],
+      "rationale": "Bisacodyl's enteric coating must not be broken. ==Antacids and dairy dissolve the coating prematurely, causing gastric irritation.== Oral onset is 6 to 12 hours. It directly stimulates colonic mucosal nerve endings. It is not appropriate for long-term daily use.",
+      "source": "author-original",
+      "correctIndices": [
+        1,
+        2,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "exam-4-pharm-practice-q97",
+      "type": "mcq",
+      "category": "GI",
+      "difficulty": "medium",
+      "stem": "A nurse is caring for a postoperative cardiac surgery patient who is straining with bowel movements. Which laxative is most appropriate to recommend for this patient?",
+      "options": [
+        "Docusate to soften stool and prevent straining without stimulating peristalsis",
+        "Bisacodyl to stimulate rapid bowel movement",
+        "Polyethylene glycol for osmotic bowel cleansing",
+        "Psyllium to bulk form the stool over several days"
+      ],
+      "rationale": "==Docusate (Colace) is a stool softener that prevents straining without stimulating peristalsis, making it ideal for post-cardiac surgery patients where the Valsalva maneuver from== straining poses a cardiovascular risk.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "exam-4-pharm-practice-q98",
+      "type": "sata",
+      "category": "GI",
+      "difficulty": "medium",
+      "stem": "A nurse is caring for a patient who reports taking laxatives multiple times daily for the past year. Which complications should the nurse assess for? Select all that apply.",
+      "options": [
+        "Fluid volume deficit",
+        "Hyperkalemia from increased potassium absorption",
+        "Hypertension from sodium retention",
+        "Electrolyte imbalances",
+        "Decreased absorption of fat-soluble vitamins",
+        "Rectal irritation"
+      ],
+      "rationale": "Chronic laxative overuse causes electrolyte imbalances, dehydration, decreased vitamin absorption, and rectal irritation. ==Chronic diarrhea from laxative overuse causes potassium loss (hypokalemia), not hyperkalemia, and fluid loss rather than sodium retention.==",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "exam-4-pharm-practice-q99",
+      "type": "mcq",
+      "category": "GI",
+      "difficulty": "medium",
+      "stem": "A nurse is assessing a patient scheduled to receive ondansetron before their first chemotherapy infusion. Which finding should cause the nurse to consult the provider before administering the medication?",
+      "options": [
+        "Patient has a documented history of prolonged QT interval on ECG",
+        "Patient reports a history of nausea with previous anesthesia",
+        "Patient's last meal was four hours ago",
+        "Patient reports mild headache and fatigue today"
+      ],
+      "rationale": "Ondansetron can prolong the QT interval and cause serious cardiac dysrhythmias. ==A pre-existing prolonged QT interval is a significant safety concern that must be communicated to the provider before administration.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "exam-4-pharm-practice-q100",
+      "type": "sata",
+      "category": "GI",
+      "difficulty": "medium",
+      "stem": "A nurse is providing teaching to a patient prescribed ondansetron for chemotherapy-induced nausea. Which instructions should the nurse include? Select all that apply.",
+      "options": [
+        "The medication may be continued for up to 2 weeks after chemotherapy treatment",
+        "Report any feelings of dizziness, palpitations, or irregular heartbeat",
+        "Avoid activities requiring alertness if drowsiness occurs",
+        "Take the medication 30 to 60 minutes before chemotherapy for maximum effectiveness",
+        "This medication can be taken at any time without regard to the chemotherapy schedule",
+        "Ondansetron is safe to use in the first trimester of pregnancy without concern"
+      ],
+      "rationale": "==Ondansetron should be taken 30 to 60 minutes before chemotherapy and continued up to 2 weeks after for sustained antiemetic coverage.== Cardiac symptoms must be reported due to QT prolongation risk. Sedation precautions apply. It should be avoided in the first trimester due to risk of fetal cleft palate.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "exam-4-pharm-practice-q101",
+      "type": "mcq",
+      "category": "CNS",
+      "difficulty": "medium",
+      "stem": "Which statement accurately describes the therapeutic serum level for Lithium?",
+      "options": [
+        "Therapeutic serum level range is 1.5 to 2.5 mEq/L",
+        "Therapeutic serum level range is 0.6 to 1.2 mEq/L",
+        "Therapeutic serum level range is 5 to 12 mcg/mL",
+        "Therapeutic serum level range is 10 to 20 mcg/mL"
+      ],
+      "rationale": "==Lithium has a narrow therapeutic window requiring regular level monitoring.== The normal therapeutic range is 0.6 to 1.2 mEq/L.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "exam-4-pharm-practice-q102",
+      "type": "mcq",
+      "category": "CNS",
+      "difficulty": "medium",
+      "stem": "Which statement accurately describes the relationship between Lithium and electrolyte balance?",
+      "options": [
+        "Hyponatremia increases retention of this drug leading to toxicity",
+        "Hypercalcemia causes rapid excretion of this drug",
+        "Hyperkalemia decreases retention of this drug",
+        "Hyponatremia reduces the effectiveness of this drug"
+      ],
+      "rationale": "==Sodium depletion from dehydration, diuretics, or vomiting causes the kidneys to retain lithium, elevating levels into the toxic range.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "exam-4-pharm-practice-q103",
+      "type": "mcq",
+      "category": "CNS",
+      "difficulty": "medium",
+      "stem": "Which of the following represent early toxicity signs of Lithium?",
+      "options": [
+        "Early toxicity signs include gingival hyperplasia and nystagmus",
+        "Early toxicity signs include dark urine and excessive sweating",
+        "Early toxicity signs include tremor, confusion, and GI discomfort",
+        "Early toxicity signs include respiratory depression and miosis"
+      ],
+      "rationale": "==Early toxicity for lithium manifests as coarse tremor, GI symptoms (nausea, vomiting, diarrhea), and confusion/lethargy.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "exam-4-pharm-practice-q104",
+      "type": "mcq",
+      "category": "Neuro",
+      "difficulty": "medium",
+      "stem": "Which adverse effect is a unique, chronic complication of Phenytoin therapy?",
+      "options": [
+        "Causes significant respiratory depression",
+        "Causes dark brown urine as an expected side effect",
+        "Causes gingival hyperplasia as a unique chronic adverse effect",
+        "Causes severe muscle rigidity and hyperthermia"
+      ],
+      "rationale": "==Phenytoin causes gingival hyperplasia (gum overgrowth) as a unique chronic side effect, requiring good oral hygiene.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "exam-4-pharm-practice-q105",
+      "type": "mcq",
+      "category": "Neuro",
+      "difficulty": "medium",
+      "stem": "Which of the following describes the Black Box Warning associated with Phenytoin?",
+      "options": [
+        "IV administration carries a Black Box Warning for severe gastrointestinal bleeding",
+        "IV administration carries a Black Box Warning for hypotension and cardiac dysrhythmias",
+        "IV administration carries a Black Box Warning for respiratory arrest",
+        "IV administration carries a Black Box Warning for hepatotoxicity"
+      ],
+      "rationale": "==Phenytoin's IV administration carries a Black Box Warning for cardiac effects including severe hypotension and dysrhythmias if infused too rapidly.==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "exam-4-pharm-practice-q106",
+      "type": "mcq",
+      "category": "Neuro",
+      "difficulty": "medium",
+      "stem": "How does Phenytoin primarily interact with other medications?",
+      "options": [
+        "Inhibits cytochrome P-450 enzymes, causing toxicity of other drugs",
+        "Binds to gastric acid, preventing absorption of other drugs",
+        "Reduces renal clearance, prolonging the half-life of other drugs",
+        "Induces cytochrome P-450 enzymes, accelerating metabolism of many other drugs"
+      ],
+      "rationale": "==Phenytoin has a significant drug interaction profile because it induces CYP450 enzymes, which speeds up the metabolism and reduces the effectiveness of other medications.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "exam-4-pharm-practice-q107",
+      "type": "mcq",
+      "category": "Neuro",
+      "difficulty": "medium",
+      "stem": "Which statement accurately describes the clinical indications for Valproic Acid?",
+      "options": [
+        "Indicated for cholinergic crisis",
+        "Indicated solely for focal seizures",
+        "Indicated for Parkinson's disease motor symptoms",
+        "Indicated for all seizure types, bipolar disorder, and migraine prophylaxis"
+      ],
+      "rationale": "==Valproic acid has a broad indication profile covering all seizure types, bipolar disorder (mania), and migraine prophylaxis.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "exam-4-pharm-practice-q108",
+      "type": "mcq",
+      "category": "Neuro",
+      "difficulty": "medium",
+      "stem": "Which of the following describes the teratogenic risk of Valproic Acid?",
+      "options": [
+        "Causes fetal macrosomia but no structural defects",
+        "Highly teratogenic — associated with neural tube defects in the fetus",
+        "Safe for use throughout all trimesters of pregnancy",
+        "Causes temporary neonatal jitteriness but no long-term harm"
+      ],
+      "rationale": "==Valproic acid is one of the most teratogenic drugs in clinical use, strongly associated with neural tube defects (spina bifida) and other serious fetal== abnormalities.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "exam-4-pharm-practice-q109",
+      "type": "mcq",
+      "category": "Neuro",
+      "difficulty": "medium",
+      "stem": "Which laboratory values require routine monitoring for a patient on Valproic Acid?",
+      "options": [
+        "Requires monitoring of serum potassium and magnesium",
+        "Requires monitoring of ECG for QT prolongation",
+        "Requires monitoring of liver function tests and platelet count",
+        "Requires monitoring of thyroid function and uric acid"
+      ],
+      "rationale": "==Hepatotoxicity and thrombocytopenia are known severe adverse effects of valproic acid, requiring routine LFT and CBC/platelet monitoring.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "exam-4-pharm-practice-q110",
+      "type": "mcq",
+      "category": "Neuro",
+      "difficulty": "medium",
+      "stem": "Which dietary instruction is crucial for a patient taking Carbidopa-Levodopa?",
+      "options": [
+        "High-fat meals increase absorption leading to toxicity",
+        "High-carbohydrate meals prevent the drug from crossing the blood-brain barrier",
+        "High-protein meals decrease absorption and reduce therapeutic effectiveness",
+        "High-protein meals are required to prevent GI upset"
+      ],
+      "rationale": "==Dietary protein restricts and competes with levodopa for absorption in the gut and across the blood-brain barrier, reducing therapeutic effectiveness.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "exam-4-pharm-practice-q111",
+      "type": "mcq",
+      "category": "Neuro",
+      "difficulty": "medium",
+      "stem": "Which bodily change is an expected, benign adverse effect of Carbidopa-Levodopa?",
+      "options": [
+        "Darkening of urine is a sign of internal bleeding",
+        "Darkening of urine means the dose needs to be immediately decreased",
+        "Darkening of urine indicates severe nephrotoxicity",
+        "Darkening of urine and sweat is an expected, benign adverse effect"
+      ],
+      "rationale": "==Darkening of urine and sweat is a harmless, expected side effect of carbidopa-levodopa metabolism.== Patients should be reassured.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "exam-4-pharm-practice-q112",
+      "type": "mcq",
+      "category": "Neuro",
+      "difficulty": "medium",
+      "stem": "What should the nurse teach the patient regarding the onset of action for Carbidopa-Levodopa?",
+      "options": [
+        "May take up to 6 months for full therapeutic response to be achieved",
+        "Takes exactly 7 days to reach peak effect",
+        "Provides immediate relief of symptoms within 1 hour",
+        "Only works for the first 6 months of therapy"
+      ],
+      "rationale": "Patients must have realistic expectations about carbidopa-levodopa; ==it may take weeks to months (up to 6 months) for the full therapeutic response to be achieved.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "exam-4-pharm-practice-q113",
+      "type": "mcq",
+      "category": "GI",
+      "difficulty": "medium",
+      "stem": "What is the primary mechanism of action of Ondansetron?",
+      "options": [
+        "Stimulates muscarinic receptors in the gut",
+        "Blocks dopamine D2 receptors in the area postrema",
+        "Blocks serotonin 5-HT3 receptors in the GI tract and chemoreceptor trigger zone",
+        "Enhances GABA activity in the central nervous system"
+      ],
+      "rationale": "==Ondansetron's mechanism is 5-HT3 serotonin receptor blockade in both the gut and the CNS chemoreceptor trigger zone (CTZ).==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "exam-4-pharm-practice-q114",
+      "type": "mcq",
+      "category": "GI",
+      "difficulty": "medium",
+      "stem": "What is the primary concern regarding Ondansetron use during pregnancy?",
+      "options": [
+        "Should be avoided in the first trimester of pregnancy due to risk of fetal cleft palate",
+        "Is the safest antiemetic for all stages of pregnancy",
+        "Causes severe fetal bradycardia",
+        "Causes neural tube defects if taken in the third trimester"
+      ],
+      "rationale": "==Recent warnings indicate that ondansetron should be avoided in the first trimester of pregnancy due to an increased risk of fetal oral clefts.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "exam-4-pharm-practice-q115",
+      "type": "mcq",
+      "category": "GI",
+      "difficulty": "medium",
+      "stem": "Which adverse cardiac effect is associated with Ondansetron?",
+      "options": [
+        "Can prolong the QT interval and cause cardiac dysrhythmias",
+        "Can cause severe hypertension and reflex bradycardia",
+        "Can cause AV block and profound bradycardia",
+        "Can shorten the PR interval causing tachycardia"
+      ],
+      "rationale": "==Ondansetron can prolong the QT interval, putting patients at risk for severe ventricular dysrhythmias (Torsades de Pointes), especially those with electrolyte imbalances.==",
+      "source": "author-original",
+      "correctIndex": 0
+    }
+  ]
+}

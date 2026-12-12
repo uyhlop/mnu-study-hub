@@ -1,0 +1,4635 @@
+{
+ "schema": "mnu-hub/terms@1",
+ "id": "pharmacology/exam-2",
+ "class": "Pharmacology",
+ "classSlug": "pharmacology",
+ "examTitle": "Exam 2",
+ "examSlug": "exam-2",
+ "title": "Pharmacology Exam 2 terms",
+ "status": "aligned-pending",
+ "disclaimer": null,
+ "sources": [
+  "pens/Pharmacology/Pharm exam 2 practice questions",
+  "pens/Pharmacology/pharm exam 2 terms",
+  "pens/Pharmacology/pharm exam 2- set B practice questions",
+  "pens/Pharmacology/pharm practice exam 2 set C"
+ ],
+ "flashcards": [
+  {
+   "id": "PHARM-EXAM-2-FC-001",
+   "front": "Hemostasis",
+   "back": "Physiological process involving multiple clotting factors and steps that stops bleeding after injury.",
+   "hint": "Body's plug system.",
+   "topic": "coagulation",
+   "rationale": "Hemo (blood) + Stasis (stop).",
+   "model": "Concept",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "coag_hemo"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-002",
+   "front": "Fibrinolysis",
+   "back": "Process that breaks down (lyses) clots to balance clotting and restore flow.",
+   "hint": "Cleanup crew.",
+   "topic": "coagulation",
+   "rationale": "Lysis = Break.",
+   "model": "Concept",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "coag_fib"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-003",
+   "front": "Coagulation Cascade",
+   "back": "Sequential steps where activated factors activate the next, producing a fibrin clot. Intrinsic + Extrinsic pathways meet at Factor X.",
+   "hint": "Dominoes to Fibrin.",
+   "topic": "coagulation",
+   "rationale": "Domino effect.",
+   "model": "Concept",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "coag_casc"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-004",
+   "front": "Thrombus",
+   "back": "A stationary blood clot formed within a blood vessel.",
+   "hint": "Stuck in spot.",
+   "topic": "coagulation",
+   "rationale": "Thrombus is Tight.",
+   "model": "Concept",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "coag_throm"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-005",
+   "front": "Embolus",
+   "back": "A clot or substance (air/fat) moving through systemic circulation.",
+   "hint": "Traveling clot.",
+   "topic": "coagulation",
+   "rationale": "Embolus = Expedition.",
+   "model": "Concept",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "coag_emb"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-006",
+   "front": "Thromboembolism",
+   "back": "Thrombus breaks loose -> becomes Embolus -> blocks vessel (PE, Stroke, DVT).",
+   "hint": "Form, Travel, Block.",
+   "topic": "coagulation",
+   "rationale": "Clot travels and blocks.",
+   "model": "Concept",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "coag_te"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-007",
+   "front": "Heparin MOA",
+   "back": "Indirectly inhibits thrombin production by inactivating clotting factors. **Prevents** new clots; does NOT dissolve existing ones.",
+   "hint": "He-parin = Halts production.",
+   "topic": "coagulation",
+   "rationale": "Stops the cascade.",
+   "model": "MOA",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "hep_moa"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-008",
+   "front": "Heparin Indications",
+   "back": "DVT, PE, and conditions requiring rapid anticoagulation.",
+   "hint": "Hurry with Heparin.",
+   "topic": "coagulation",
+   "rationale": "Fast acting.",
+   "model": "Indications",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "hep_ind"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-009",
+   "front": "Heparin Routes",
+   "back": "IV (Immediate) or Subcutaneous (Prophylaxis). NEVER IM.",
+   "hint": "Needles only.",
+   "topic": "coagulation",
+   "rationale": "Gut acid destroys it.",
+   "model": "Route",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "hep_route"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-010",
+   "front": "Heparin Adverse Effects",
+   "back": "Bleeding/Hemorrhage. Heparin-Induced Thrombocytopenia (HIT).",
+   "hint": "Watch Platelets!",
+   "topic": "coagulation",
+   "rationale": "Immune reaction drops platelets.",
+   "model": "Adverse",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "hep_adv"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-011",
+   "front": "Heparin Nursing",
+   "back": "Monitor **aPTT**. Antidote: **Protamine Sulfate**. Watch for bleeding. Contraindicated with Epidurals.",
+   "hint": "Pro-tamine stops Heparin.",
+   "topic": "coagulation",
+   "rationale": "Puts out the fire.",
+   "model": "Nursing",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "hep_nurs"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-012",
+   "front": "Enoxaparin (Lovenox) MOA",
+   "back": "Low Molecular Weight Heparin (LMWH). Specific to Factor Xa.",
+   "hint": "Low weight, High specificity.",
+   "topic": "coagulation",
+   "rationale": "Smaller molecule, specific target.",
+   "model": "MOA",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "enox_moa"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-013",
+   "front": "Enoxaparin Benefits/Route",
+   "back": "Subcutaneous only. Longer duration/predictable response. No aPTT monitoring needed.",
+   "hint": "No Labs needed.",
+   "topic": "coagulation",
+   "rationale": "Low maintenance.",
+   "model": "Indications",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "enox_ind"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-014",
+   "front": "Enoxaparin Nursing",
+   "back": "SubQ in abdomen. Do NOT expel air bubble (ensures full dose).",
+   "hint": "Keep the bubble.",
+   "topic": "coagulation",
+   "rationale": "Air seal ensures dose.",
+   "model": "Nursing",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "enox_nurs"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-015",
+   "front": "Warfarin (Coumadin) MOA",
+   "back": "Inhibits Vitamin K synthesis in liver (Factors II, VII, IX, X).",
+   "hint": "Anti-Vitamin K.",
+   "topic": "coagulation",
+   "rationale": "Wars against Vit K.",
+   "model": "MOA",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "warf_moa"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-016",
+   "front": "Warfarin Indications",
+   "back": "Long-term prophylaxis: A-Fib, Mechanical Valves, DVT/PE prevention.",
+   "hint": "Long war.",
+   "topic": "coagulation",
+   "rationale": "Oral maintenance.",
+   "model": "Indications",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "warf_ind"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-017",
+   "front": "Warfarin Adverse Effects",
+   "back": "Bleeding (Hemorrhage). Teratogenic (Category X).",
+   "hint": "No Baby in War.",
+   "topic": "coagulation",
+   "rationale": "Crosses placenta.",
+   "model": "Adverse",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "warf_adv"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-018",
+   "front": "Warfarin Nursing (Labs)",
+   "back": "Monitor **PT/INR** (Target 2-3, higher for valves).",
+   "hint": "InterNational Relations.",
+   "topic": "coagulation",
+   "rationale": "International Normalization.",
+   "model": "Nursing",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "warf_nurs"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-019",
+   "front": "Warfarin Antidote",
+   "back": "**Vitamin K** (Phytonadione). Takes days to reverse naturally; Vit K speeds it up.",
+   "hint": "Feed the K.",
+   "topic": "coagulation",
+   "rationale": "Replace the block.",
+   "model": "Nursing",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "warf_ant"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-020",
+   "front": "Warfarin Diet",
+   "back": "Consistent Vitamin K intake (green leafy veggies). Don't binge/stop.",
+   "hint": "Same salad schedule.",
+   "topic": "coagulation",
+   "rationale": "Consistency keeps INR stable.",
+   "model": "Nursing",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "warf_diet"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-021",
+   "front": "Clopidogrel (Plavix) MOA",
+   "back": "ADP Receptor Blocker. Inhibits platelet aggregation (makes them slippery).",
+   "hint": "Slippery Platelets.",
+   "topic": "coagulation",
+   "rationale": "Plavix = Platelet.",
+   "model": "MOA",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "plav_moa"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-022",
+   "front": "Clopidogrel Indications",
+   "back": "Prophylaxis of Arterial Thromboembolism (MI, Stroke, Stents).",
+   "hint": "Stents & Strokes.",
+   "topic": "coagulation",
+   "rationale": "Arterial clots.",
+   "model": "Indications",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "plav_ind"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-023",
+   "front": "Clopidogrel Adverse",
+   "back": "Bleeding, Bruising.",
+   "hint": "Bruise easily.",
+   "topic": "coagulation",
+   "rationale": "Blood thinner.",
+   "model": "Adverse",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "plav_adv"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-024",
+   "front": "Rivaroxaban MOA",
+   "back": "Direct Factor Xa Inhibitor.",
+   "hint": "Bans Xa.",
+   "topic": "coagulation",
+   "rationale": "Rivaro-Xa-ban.",
+   "model": "MOA",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "riva_moa"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-025",
+   "front": "Rivaroxaban Indications",
+   "back": "Nonvalvular A-Fib, DVT/PE prevention.",
+   "hint": "Xarelto for AFib.",
+   "topic": "coagulation",
+   "rationale": "Oral prophylaxis.",
+   "model": "Indications",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "riva_ind"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-026",
+   "front": "Dabigatran MOA",
+   "back": "Direct Thrombin Inhibitor.",
+   "hint": "Direct Thrombin.",
+   "topic": "coagulation",
+   "rationale": "Da-Big-Thrombin.",
+   "model": "MOA",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "dabi_moa"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-027",
+   "front": "Dabigatran Indications",
+   "back": "Nonvalvular A-Fib, DVT/PE prophylaxis.",
+   "hint": "Pradaxa prevents.",
+   "topic": "coagulation",
+   "rationale": "Thrombin inhibition.",
+   "model": "Indications",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "dabi_ind"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-028",
+   "front": "Alteplase MOA",
+   "back": "Thrombolytic. Converts plasminogen to plasmin to **dissolve** clots.",
+   "hint": "Atom bomb.",
+   "topic": "coagulation",
+   "rationale": "Clot Buster.",
+   "model": "MOA",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "alte_moa"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-029",
+   "front": "Alteplase Indications",
+   "back": "Acute MI, Ischemic Stroke, Massive PE.",
+   "hint": "Unclog the brain.",
+   "topic": "coagulation",
+   "rationale": "Must be Ischemic.",
+   "model": "Indications",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "alte_ind"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-030",
+   "front": "Alteplase Contraindications",
+   "back": "Recent surgery (2-4 wks), Trauma, Hemorrhagic stroke, Severe HTN.",
+   "hint": "No open wounds.",
+   "topic": "coagulation",
+   "rationale": "Will bleed from wounds.",
+   "model": "Safety",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "alte_con"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-031",
+   "front": "Aminocaproic Acid MOA",
+   "back": "Hemostatic / Antifibrinolytic. Inhibits plasminogen activation (Stabilizes clots).",
+   "hint": "Amicar = Ami (Friend).",
+   "topic": "coagulation",
+   "rationale": "Friend to the clot.",
+   "model": "MOA",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "amin_moa"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-032",
+   "front": "Aminocaproic Acid Indications",
+   "back": "Excessive bleeding (Hemophilia, Post-op).",
+   "hint": "Stop the flow.",
+   "topic": "coagulation",
+   "rationale": "Stops fibrinolysis.",
+   "model": "Indications",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "amin_ind"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-033",
+   "front": "Aminocaproic Acid Adverse",
+   "back": "Hypotension and Bradycardia if IV infused too fast.",
+   "hint": "Slow down.",
+   "topic": "coagulation",
+   "rationale": "Low and Slow.",
+   "model": "Adverse",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "amin_adv"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-034",
+   "front": "Cholesterol Control",
+   "back": "High LDL leads to plaque/CAD. Goal is to reduce risk. Classes: Statins, Fibrates, Bile Sequestrants, Niacin, Absorption Inhibitors.",
+   "hint": "Lower the Bad.",
+   "topic": "antilipid",
+   "rationale": "Sludge in pipes.",
+   "model": "Concept",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "lip_conc"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-035",
+   "front": "Atorvastatin MOA",
+   "back": "HMG-CoA Reductase Inhibitor. Inhibits cholesterol synthesis in liver.",
+   "hint": "Status: Stopped.",
+   "topic": "antilipid",
+   "rationale": "Stops the factory.",
+   "model": "MOA",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "ator_moa"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-036",
+   "front": "Atorvastatin Adverse",
+   "back": "**Rhabdomyolysis** (Muscle pain/breakdown), Hepatotoxicity.",
+   "hint": "Muscle aches = Danger.",
+   "topic": "antilipid",
+   "rationale": "Muscle melt.",
+   "model": "Adverse",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "ator_adv"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-037",
+   "front": "Atorvastatin Nursing",
+   "back": "Monitor CK (muscle) and LFTs (liver). No Grapefruit juice. Take at night.",
+   "hint": "No Grapefruit.",
+   "topic": "antilipid",
+   "rationale": "Toxicity risk.",
+   "model": "Nursing",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "ator_nurs"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-038",
+   "front": "Gemfibrozil MOA",
+   "back": "Fibrate. Activates lipoprotein lipase to break down Triglycerides.",
+   "hint": "Tri-Fibrate.",
+   "topic": "antilipid",
+   "rationale": "Fights Fiber-fats.",
+   "model": "MOA",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "gem_moa"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-039",
+   "front": "Gemfibrozil Adverse",
+   "back": "Gallstones, GI discomfort, Hepatotoxicity.",
+   "hint": "Gallstones.",
+   "topic": "antilipid",
+   "rationale": "Stones in gallbladder.",
+   "model": "Adverse",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "gem_adv"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-040",
+   "front": "Gemfibrozil Interaction",
+   "back": "High risk of Rhabdomyolysis if mixed with Statins.",
+   "hint": "Stones & Statins.",
+   "topic": "antilipid",
+   "rationale": "Double muscle damage.",
+   "model": "Nursing",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "gem_int"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-041",
+   "front": "Epoetin Alfa MOA",
+   "back": "Biosynthetic Erythropoietin. Stimulates bone marrow to make RBCs.",
+   "hint": "Red maker.",
+   "topic": "anemia",
+   "rationale": "Epo = Erythro.",
+   "model": "MOA",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "epo_moa"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-042",
+   "front": "Epoetin Alfa Indications",
+   "back": "Anemia from End-Stage Renal Disease (ESRD) or Chemotherapy.",
+   "hint": "Kidney help.",
+   "topic": "anemia",
+   "rationale": "Kidney failure replacement.",
+   "model": "Indications",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "epo_ind"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-043",
+   "front": "Epoetin Alfa Adverse",
+   "back": "Hypertension. Black Box: Thromboembolic events (Stroke/MI) if Hgb > 11.",
+   "hint": "Sludge blood.",
+   "topic": "anemia",
+   "rationale": "Blood gets too thick.",
+   "model": "Adverse",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "epo_adv"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-044",
+   "front": "Ferrous Sulfate MOA",
+   "back": "Replenishes iron stores essential for Hemoglobin.",
+   "hint": "Fe = Iron.",
+   "topic": "anemia",
+   "rationale": "Building blocks.",
+   "model": "MOA",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "iron_moa"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-045",
+   "front": "Ferrous Sulfate Adverse",
+   "back": "GI Upset, Constipation, Dark/Black stools (harmless).",
+   "hint": "Black poop.",
+   "topic": "anemia",
+   "rationale": "Iron stains poop.",
+   "model": "Adverse",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "iron_adv"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-046",
+   "front": "Ferrous Sulfate Nursing",
+   "back": "Take with **Vitamin C** (OJ) for absorption. Liquid stains teeth (use straw). No Milk/Antacids.",
+   "hint": "OJ yes, Milk no.",
+   "topic": "anemia",
+   "rationale": "Acid helps.",
+   "model": "Nursing",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "iron_nurs"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-047",
+   "front": "Bactericidal vs Bacteriostatic",
+   "back": "Cidal = Kills (PCN, Ceph, Amino). Static = Inhibits growth (Tetra, Sulfa).",
+   "hint": "Kill vs Stop.",
+   "topic": "antibiotics",
+   "rationale": "Cidal = Homicide.",
+   "model": "Concept",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "abx_cidal"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-048",
+   "front": "Superinfection",
+   "back": "Secondary infection (Yeast, C.Diff) due to normal flora destruction.",
+   "hint": "Yeast/C.Diff.",
+   "topic": "antibiotics",
+   "rationale": "Good bugs die too.",
+   "model": "Concept",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "abx_super"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-049",
+   "front": "General Antibiotic Nursing",
+   "back": "Assess Allergies. Cultures before starting. Backup Contraception. Finish course.",
+   "hint": "Culture first.",
+   "topic": "antibiotics",
+   "rationale": "Identify the bug.",
+   "model": "Nursing",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "abx_gen"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-050",
+   "front": "Penicillin MOA",
+   "back": "Beta-Lactam. Bactericidal. Inhibits cell wall synthesis.",
+   "hint": "Wall breaker.",
+   "topic": "antibiotics",
+   "rationale": "Pops the wall.",
+   "model": "MOA",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "pcn_moa"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-051",
+   "front": "Penicillin Indications",
+   "back": "Gram-positive infections (Strep, Ear, Throat).",
+   "hint": "Positive = PCN.",
+   "topic": "antibiotics",
+   "rationale": "Classic infections.",
+   "model": "Indications",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "pcn_ind"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-052",
+   "front": "Penicillin Adverse",
+   "back": "Allergic reaction (Anaphylaxis/Rash), GI upset.",
+   "hint": "Allergy Alert.",
+   "topic": "antibiotics",
+   "rationale": "Common allergen.",
+   "model": "Adverse",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "pcn_adv"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-053",
+   "front": "Penicillin Nursing",
+   "back": "Assess allergy. Monitor 30 mins after injection. Decreases Oral Contraceptive efficacy.",
+   "hint": "Backup plan.",
+   "topic": "antibiotics",
+   "rationale": "Oops baby.",
+   "model": "Nursing",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "pcn_nurs"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-054",
+   "front": "Cefazolin MOA",
+   "back": "Beta-Lactam. Bactericidal. Cell wall synthesis inhibitor.",
+   "hint": "Wall breaker 2.",
+   "topic": "antibiotics",
+   "rationale": "Like PCN.",
+   "model": "MOA",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "ceph_moa"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-055",
+   "front": "Cefazolin Nursing",
+   "back": "Cross-sensitivity with Penicillin (Check allergies!).",
+   "hint": "PCN's Cousin.",
+   "topic": "antibiotics",
+   "rationale": "Chemical cousins.",
+   "model": "Nursing",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "ceph_nurs"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-056",
+   "front": "Tetracycline Contraindications",
+   "back": "Pregnancy, Children < 8. Causes tooth discoloration/bone issues.",
+   "hint": "No Kids.",
+   "topic": "antibiotics",
+   "rationale": "Bone/Teeth damage.",
+   "model": "Nursing",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "tetra_con"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-057",
+   "front": "Tetracycline Interactions",
+   "back": "Calcium/Iron/Antacids reduce absorption. Photosensitivity (Sunburn).",
+   "hint": "No Milk, No Sun.",
+   "topic": "antibiotics",
+   "rationale": "Binds to calcium.",
+   "model": "Nursing",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "tetra_int"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-058",
+   "front": "Tetracycline Side Effects",
+   "back": "Photosensitivity, Tooth discoloration.",
+   "hint": "Sunburn.",
+   "topic": "antibiotics",
+   "rationale": "Sunburn risk.",
+   "model": "Adverse",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "tetra_se"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-059",
+   "front": "Azithromycin Adverse",
+   "back": "**QT Prolongation** (Dysrhythmia), Hepatotoxicity, Ototoxicity (high dose).",
+   "hint": "Macro heart problem.",
+   "topic": "antibiotics",
+   "rationale": "Electrical delay.",
+   "model": "Adverse",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "macro_adv"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-060",
+   "front": "Gentamicin Adverse",
+   "back": "**Nephrotoxicity** (Kidney) and **Ototoxicity** (Ear).",
+   "hint": "Ears & Kidneys.",
+   "topic": "antibiotics",
+   "rationale": "Kidney beans/Mice ears.",
+   "model": "Adverse",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "amino_adv"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-061",
+   "front": "Gentamicin Nursing",
+   "back": "Narrow therapeutic index. Monitor **Peak and Trough** levels.",
+   "hint": "Goldilocks dosing.",
+   "topic": "antibiotics",
+   "rationale": "Avoid toxicity.",
+   "model": "Nursing",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "amino_nurs"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-062",
+   "front": "Ciprofloxacin Adverse",
+   "back": "Black Box: **Tendon Rupture** (Achilles). Phototoxicity.",
+   "hint": "Snap tendon.",
+   "topic": "antibiotics",
+   "rationale": "Connective tissue damage.",
+   "model": "Adverse",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "cipro_adv"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-063",
+   "front": "Sulfonamide MOA",
+   "back": "Bacteriostatic. Inhibits **Folic Acid** synthesis.",
+   "hint": "No folate.",
+   "topic": "antibiotics",
+   "rationale": "Bacteria need folate.",
+   "model": "MOA",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "sulfa_moa"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-064",
+   "front": "Sulfonamide Adverse",
+   "back": "Crystalluria, Stevens-Johnson Syndrome (Rash), Photosensitivity.",
+   "hint": "Rash & Crystals.",
+   "topic": "antibiotics",
+   "rationale": "Severe rash.",
+   "model": "Adverse",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "sulfa_adv"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-065",
+   "front": "Sulfonamide Nursing",
+   "back": "Push fluids (2-3L/day) to prevent Crystalluria.",
+   "hint": "Drink water.",
+   "topic": "antibiotics",
+   "rationale": "Flush kidneys.",
+   "model": "Nursing",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "sulfa_nurs"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-066",
+   "front": "Vancomycin Indications",
+   "back": "MRSA, C. Diff (oral). Severe infections.",
+   "hint": "The Tank.",
+   "topic": "antibiotics",
+   "rationale": "Heavy hitter.",
+   "model": "Indications",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "vanc_ind"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-067",
+   "front": "Vancomycin Adverse",
+   "back": "**Red Man Syndrome** (Flushing/Hypotension), Nephrotoxicity, Ototoxicity.",
+   "hint": "Slow the Van.",
+   "topic": "antibiotics",
+   "rationale": "Histamine release.",
+   "model": "Adverse",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "vanc_adv"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-068",
+   "front": "Vancomycin Nursing",
+   "back": "Infuse slowly (60+ mins). Monitor Peak/Trough.",
+   "hint": "Slow down.",
+   "topic": "antibiotics",
+   "rationale": "Prevent Red Man.",
+   "model": "Nursing",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "vanc_nurs"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-069",
+   "front": "TB Therapy Concepts",
+   "back": "Active vs Latent protocols. DOT (Directly Observed Therapy) for compliance. Multi-drug to prevent resistance. Long duration (6-12 mo).",
+   "hint": "DOT = Compliance.",
+   "topic": "infectious",
+   "rationale": "Watch them swallow.",
+   "model": "Concept",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "tb_gen"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-070",
+   "front": "General TB Nursing",
+   "back": "Monitor Liver Function (Hepatotoxicity). Isolation (Negative pressure).",
+   "hint": "Liver check.",
+   "topic": "infectious",
+   "rationale": "Drugs are hard on liver.",
+   "model": "Nursing",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "tb_nurs"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-071",
+   "front": "Antiviral MOA",
+   "back": "Inhibit replication enzymes. Do NOT kill viruses (viruses aren't alive).",
+   "hint": "Stop copy.",
+   "topic": "infectious",
+   "rationale": "Jam the copier.",
+   "model": "Concept",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "vir_moa"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-072",
+   "front": "HIV Therapy (HAART)",
+   "back": "Highly Active Antiretroviral Therapy. Cocktail of classes (Entry Inh, Reverse Transcriptase Inh, Protease Inh, Integrase Inh) to prevent resistance.",
+   "hint": "Cocktail.",
+   "topic": "infectious",
+   "rationale": "Hit from all angles.",
+   "model": "Concept",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "hiv_gen"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-073",
+   "front": "Isoniazid MOA",
+   "back": "Inhibits mycolic acid synthesis (TB cell wall).",
+   "hint": "I-N-H hits wall.",
+   "topic": "infectious",
+   "rationale": "Specific to TB.",
+   "model": "MOA",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "inh_moa"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-074",
+   "front": "Isoniazid Indications",
+   "back": "Active and Latent TB.",
+   "hint": "INH.",
+   "topic": "infectious",
+   "rationale": "Primary TB drug.",
+   "model": "Indications",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "inh_ind"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-075",
+   "front": "Isoniazid Adverse",
+   "back": "**Peripheral Neuropathy** (tingling), Hepatotoxicity.",
+   "hint": "I Need Help (nerves).",
+   "topic": "infectious",
+   "rationale": "Nerve damage.",
+   "model": "Adverse",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "inh_adv"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-076",
+   "front": "Isoniazid Nursing",
+   "back": "Give **Vitamin B6 (Pyridoxine)** to prevent neuropathy. No Alcohol.",
+   "hint": "B6 for nerves.",
+   "topic": "infectious",
+   "rationale": "Protects nerves.",
+   "model": "Nursing",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "inh_nurs"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-077",
+   "front": "Acyclovir MOA",
+   "back": "Inhibits viral DNA polymerase. Stops replication.",
+   "hint": "Stops cycle.",
+   "topic": "infectious",
+   "rationale": "Jams the copier.",
+   "model": "MOA",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "acyc_moa"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-078",
+   "front": "Acyclovir Indications",
+   "back": "Herpes Simplex (HSV), Varicella Zoster (Shingles).",
+   "hint": "Herpes helper.",
+   "topic": "infectious",
+   "rationale": "Herpes family.",
+   "model": "Indications",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "acyc_ind"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-079",
+   "front": "Acyclovir Adverse",
+   "back": "Nephrotoxicity (IV), Neurotoxicity.",
+   "hint": "Kidney risk.",
+   "topic": "infectious",
+   "rationale": "Crystals in kidney.",
+   "model": "Adverse",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "acyc_adv"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-080",
+   "front": "Acyclovir Nursing",
+   "back": "Hydrate well (IV) to prevent Nephrotoxicity (Crystals).",
+   "hint": "Flush kidneys.",
+   "topic": "infectious",
+   "rationale": "Flush kidneys.",
+   "model": "Nursing",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "acyc_nurs"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-081",
+   "front": "Superficial Mycoses",
+   "back": "Candida (Yeast/Thrush) and Tinea (Ringworm/Athlete's foot).",
+   "hint": "Candida = Yeast.",
+   "topic": "infectious",
+   "rationale": "Yeast infection.",
+   "model": "Concept",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "fung_type"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-082",
+   "front": "Amphotericin B MOA",
+   "back": "Binds ergosterol in fungal cell membrane. 'Nuclear' option.",
+   "hint": "Ampho-Terrible.",
+   "topic": "infectious",
+   "rationale": "Fungicidal.",
+   "model": "MOA",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "amph_moa"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-083",
+   "front": "Amphotericin B Indications",
+   "back": "Severe, life-threatening systemic fungal infections.",
+   "hint": "Nuclear option.",
+   "topic": "infectious",
+   "rationale": "Last resort.",
+   "model": "Indications",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "amph_ind"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-084",
+   "front": "Amphotericin B Adverse",
+   "back": "Infusion Reaction ('Shake & Bake' - Fever/Chills), Nephrotoxicity, Hypokalemia.",
+   "hint": "Shake & Bake.",
+   "topic": "infectious",
+   "rationale": "Severe immune response.",
+   "model": "Adverse",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "amph_adv"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-085",
+   "front": "Amphotericin B Nursing",
+   "back": "Pre-medicate with Antipyretics, Antihistamines, Steroids.",
+   "hint": "Pre-medicate.",
+   "topic": "infectious",
+   "rationale": "Reduce reaction.",
+   "model": "Nursing",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "amph_nurs"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-086",
+   "front": "Nystatin Indications",
+   "back": "Superficial Candidiasis (Thrush, skin yeast).",
+   "hint": "Nasty yeast.",
+   "topic": "infectious",
+   "rationale": "Topical fungus.",
+   "model": "Indications",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "nyst_ind"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-2-FC-087",
+   "front": "Nystatin Nursing",
+   "back": "Oral: Swish and Swallow (coat the mouth). Topical: Powder/Cream.",
+   "hint": "Swish.",
+   "topic": "infectious",
+   "rationale": "Contact time.",
+   "model": "Nursing",
+   "origin": {
+    "source": "pens/Pharmacology/pharm exam 2 terms",
+    "sourceId": "nyst_nurs"
+   }
+  }
+ ],
+ "quiz": {
+  "mcq": [
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-001",
+    "type": "MCQ",
+    "topic": "coagulation",
+    "stem": "Hemostasis is defined as:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-001-O1",
+      "letter": "A",
+      "text": "The process stopping bleeding",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-001-O2",
+      "letter": "B",
+      "text": "Breaking down clots",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-001-O3",
+      "letter": "C",
+      "text": "Clot formation in legs",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-001-O4",
+      "letter": "D",
+      "text": "Thrombus movement",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-001-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Hemo (blood) + Stasis (stop).",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "coag_hemo"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-002",
+    "type": "MCQ",
+    "topic": "coagulation",
+    "stem": "Fibrinolysis involves:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-002-O1",
+      "letter": "A",
+      "text": "Breaking down clots",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-002-O2",
+      "letter": "B",
+      "text": "Forming clots",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-002-O3",
+      "letter": "C",
+      "text": "Stopping bleeding",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-002-O4",
+      "letter": "D",
+      "text": "Platelet aggregation",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-002-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Lysis = Break.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "coag_fib"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-003",
+    "type": "MCQ",
+    "topic": "coagulation",
+    "stem": "The Coagulation Cascade results in:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-003-O1",
+      "letter": "A",
+      "text": "Fibrin clot formation",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-003-O2",
+      "letter": "B",
+      "text": "Platelet destruction",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-003-O3",
+      "letter": "C",
+      "text": "Vessel dilation",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-003-O4",
+      "letter": "D",
+      "text": "Fibrinolysis",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-003-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Domino effect.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "coag_casc"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-004",
+    "type": "MCQ",
+    "topic": "coagulation",
+    "stem": "A stationary clot is called:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-004-O1",
+      "letter": "A",
+      "text": "Thrombus",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-004-O2",
+      "letter": "B",
+      "text": "Embolus",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-004-O3",
+      "letter": "C",
+      "text": "Plaque",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-004-O4",
+      "letter": "D",
+      "text": "Ischemia",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-004-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Thrombus is Tight.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "coag_throm"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-005",
+    "type": "MCQ",
+    "topic": "coagulation",
+    "stem": "A moving clot is called:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-005-O1",
+      "letter": "A",
+      "text": "Embolus",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-005-O2",
+      "letter": "B",
+      "text": "Thrombus",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-005-O3",
+      "letter": "C",
+      "text": "Varicose vein",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-005-O4",
+      "letter": "D",
+      "text": "Aneurysm",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-005-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Embolus = Expedition.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "coag_emb"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-006",
+    "type": "MCQ",
+    "topic": "coagulation",
+    "stem": "Thromboembolism results in:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-006-O1",
+      "letter": "A",
+      "text": "Blocked vessel (PE/Stroke)",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-006-O2",
+      "letter": "B",
+      "text": "Hemorrhage",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-006-O3",
+      "letter": "C",
+      "text": "Low blood pressure",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-006-O4",
+      "letter": "D",
+      "text": "Infection",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-006-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Clot travels and blocks.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "coag_te"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-007",
+    "type": "MCQ",
+    "topic": "coagulation",
+    "stem": "Heparin works by:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-007-O1",
+      "letter": "A",
+      "text": "Inactivating clotting factors/Thrombin",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-007-O2",
+      "letter": "B",
+      "text": "Dissolving clots",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-007-O3",
+      "letter": "C",
+      "text": "Blocking Vit K",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-007-O4",
+      "letter": "D",
+      "text": "Inhibiting platelets",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-007-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Stops the cascade.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "hep_moa"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-008",
+    "type": "MCQ",
+    "topic": "coagulation",
+    "stem": "Primary indication for Heparin:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-008-O1",
+      "letter": "A",
+      "text": "Rapid anticoagulation (DVT/PE)",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-008-O2",
+      "letter": "B",
+      "text": "Long term prophylaxis",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-008-O3",
+      "letter": "C",
+      "text": "Hemorrhagic stroke",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-008-O4",
+      "letter": "D",
+      "text": "Infection",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-008-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Fast acting.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "hep_ind"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-009",
+    "type": "MCQ",
+    "topic": "coagulation",
+    "stem": "Administration routes for Heparin:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-009-O1",
+      "letter": "A",
+      "text": "IV or SubQ",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-009-O2",
+      "letter": "B",
+      "text": "Oral",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-009-O3",
+      "letter": "C",
+      "text": "IM",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-009-O4",
+      "letter": "D",
+      "text": "Transdermal",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-009-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Gut acid destroys it.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "hep_route"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-010",
+    "type": "MCQ",
+    "topic": "coagulation",
+    "stem": "Serious adverse effect of Heparin involving platelets:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-010-O1",
+      "letter": "A",
+      "text": "HIT (Thrombocytopenia)",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-010-O2",
+      "letter": "B",
+      "text": "Anemia",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-010-O3",
+      "letter": "C",
+      "text": "Leukopenia",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-010-O4",
+      "letter": "D",
+      "text": "Sepsis",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-010-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Immune reaction drops platelets.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "hep_adv"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-011",
+    "type": "MCQ",
+    "topic": "coagulation",
+    "stem": "Antidote for Heparin:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-011-O1",
+      "letter": "A",
+      "text": "Protamine Sulfate",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-011-O2",
+      "letter": "B",
+      "text": "Vitamin K",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-011-O3",
+      "letter": "C",
+      "text": "Narcan",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-011-O4",
+      "letter": "D",
+      "text": "Flumazenil",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-011-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Puts out the fire.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "hep_nurs"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-012",
+    "type": "MCQ",
+    "topic": "coagulation",
+    "stem": "Enoxaparin mechanism of action:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-012-O1",
+      "letter": "A",
+      "text": "Inhibits Factor Xa",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-012-O2",
+      "letter": "B",
+      "text": "Inhibits Vit K",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-012-O3",
+      "letter": "C",
+      "text": "Dissolves clots",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-012-O4",
+      "letter": "D",
+      "text": "Blocks ADP",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-012-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Smaller molecule, specific target.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "enox_moa"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-013",
+    "type": "MCQ",
+    "topic": "coagulation",
+    "stem": "Benefit of Enoxaparin over Heparin:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-013-O1",
+      "letter": "A",
+      "text": "No aPTT monitoring required",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-013-O2",
+      "letter": "B",
+      "text": "Oral route",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-013-O3",
+      "letter": "C",
+      "text": "Dissolves clots",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-013-O4",
+      "letter": "D",
+      "text": "Cheaper",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-013-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Low maintenance.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "enox_ind"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-014",
+    "type": "MCQ",
+    "topic": "coagulation",
+    "stem": "Nursing consideration for Enoxaparin injection:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-014-O1",
+      "letter": "A",
+      "text": "Do not expel air bubble",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-014-O2",
+      "letter": "B",
+      "text": "Rub the site",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-014-O3",
+      "letter": "C",
+      "text": "Aspirate",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-014-O4",
+      "letter": "D",
+      "text": "Give IM",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-014-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Air seal ensures dose.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "enox_nurs"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-015",
+    "type": "MCQ",
+    "topic": "coagulation",
+    "stem": "Warfarin acts by inhibiting:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-015-O1",
+      "letter": "A",
+      "text": "Vitamin K synthesis",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-015-O2",
+      "letter": "B",
+      "text": "Thrombin directly",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-015-O3",
+      "letter": "C",
+      "text": "Platelet aggregation",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-015-O4",
+      "letter": "D",
+      "text": "Fibrin lysis",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-015-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Wars against Vit K.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "warf_moa"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-016",
+    "type": "MCQ",
+    "topic": "coagulation",
+    "stem": "Indication for long-term Warfarin:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-016-O1",
+      "letter": "A",
+      "text": "Mechanical Heart Valves / A-Fib",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-016-O2",
+      "letter": "B",
+      "text": "Acute MI",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-016-O3",
+      "letter": "C",
+      "text": "Sepsis",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-016-O4",
+      "letter": "D",
+      "text": "Anaphylaxis",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-016-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Oral maintenance.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "warf_ind"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-017",
+    "type": "MCQ",
+    "topic": "coagulation",
+    "stem": "Warfarin is contraindicated in:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-017-O1",
+      "letter": "A",
+      "text": "Pregnancy",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-017-O2",
+      "letter": "B",
+      "text": "Elderly",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-017-O3",
+      "letter": "C",
+      "text": "Men",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-017-O4",
+      "letter": "D",
+      "text": "Diabetics",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-017-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Crosses placenta.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "warf_adv"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-018",
+    "type": "MCQ",
+    "topic": "coagulation",
+    "stem": "Lab monitoring for Warfarin:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-018-O1",
+      "letter": "A",
+      "text": "PT/INR",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-018-O2",
+      "letter": "B",
+      "text": "aPTT",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-018-O3",
+      "letter": "C",
+      "text": "Platelets",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-018-O4",
+      "letter": "D",
+      "text": "Hgb",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-018-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "International Normalization.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "warf_nurs"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-019",
+    "type": "MCQ",
+    "topic": "coagulation",
+    "stem": "Antidote for Warfarin toxicity:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-019-O1",
+      "letter": "A",
+      "text": "Vitamin K",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-019-O2",
+      "letter": "B",
+      "text": "Protamine Sulfate",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-019-O3",
+      "letter": "C",
+      "text": "Calcium",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-019-O4",
+      "letter": "D",
+      "text": "Iron",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-019-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Replace the block.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "warf_ant"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-020",
+    "type": "MCQ",
+    "topic": "coagulation",
+    "stem": "Dietary instruction for Warfarin:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-020-O1",
+      "letter": "A",
+      "text": "Consistent Vitamin K intake",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-020-O2",
+      "letter": "B",
+      "text": "Avoid all greens",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-020-O3",
+      "letter": "C",
+      "text": "Increase Vitamin C",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-020-O4",
+      "letter": "D",
+      "text": "Low protein",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-020-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Consistency keeps INR stable.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "warf_diet"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-021",
+    "type": "MCQ",
+    "topic": "coagulation",
+    "stem": "Clopidogrel works by:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-021-O1",
+      "letter": "A",
+      "text": "Inhibiting platelet aggregation",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-021-O2",
+      "letter": "B",
+      "text": "Inhibiting Thrombin",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-021-O3",
+      "letter": "C",
+      "text": "Dissolving clots",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-021-O4",
+      "letter": "D",
+      "text": "Lowering BP",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-021-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Plavix = Platelet.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "plav_moa"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-022",
+    "type": "MCQ",
+    "topic": "coagulation",
+    "stem": "Clopidogrel is used to prevent:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-022-O1",
+      "letter": "A",
+      "text": "Stent occlusion / Stroke",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-022-O2",
+      "letter": "B",
+      "text": "DVT",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-022-O3",
+      "letter": "C",
+      "text": "Bleeding",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-022-O4",
+      "letter": "D",
+      "text": "Infection",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-022-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Arterial clots.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "plav_ind"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-023",
+    "type": "MCQ",
+    "topic": "coagulation",
+    "stem": "Adverse effect of Clopidogrel:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-023-O1",
+      "letter": "A",
+      "text": "Bleeding/Bruising",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-023-O2",
+      "letter": "B",
+      "text": "Clotting",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-023-O3",
+      "letter": "C",
+      "text": "Hypertension",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-023-O4",
+      "letter": "D",
+      "text": "Drowsiness",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-023-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Blood thinner.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "plav_adv"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-024",
+    "type": "MCQ",
+    "topic": "coagulation",
+    "stem": "Mechanism of Rivaroxaban:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-024-O1",
+      "letter": "A",
+      "text": "Direct Factor Xa Inhibitor",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-024-O2",
+      "letter": "B",
+      "text": "Vit K Antagonist",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-024-O3",
+      "letter": "C",
+      "text": "ADP Blocker",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-024-O4",
+      "letter": "D",
+      "text": "Thrombolytic",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-024-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Rivaro-Xa-ban.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "riva_moa"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-025",
+    "type": "MCQ",
+    "topic": "coagulation",
+    "stem": "Rivaroxaban is used for:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-025-O1",
+      "letter": "A",
+      "text": "Nonvalvular A-Fib",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-025-O2",
+      "letter": "B",
+      "text": "Mechanical valves",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-025-O3",
+      "letter": "C",
+      "text": "Acute MI",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-025-O4",
+      "letter": "D",
+      "text": "Sepsis",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-025-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Oral prophylaxis.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "riva_ind"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-026",
+    "type": "MCQ",
+    "topic": "coagulation",
+    "stem": "Mechanism of Dabigatran:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-026-O1",
+      "letter": "A",
+      "text": "Direct Thrombin Inhibitor",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-026-O2",
+      "letter": "B",
+      "text": "Factor Xa Inhibitor",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-026-O3",
+      "letter": "C",
+      "text": "Antiplatelet",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-026-O4",
+      "letter": "D",
+      "text": "Fibrinolytic",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-026-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Da-Big-Thrombin.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "dabi_moa"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-027",
+    "type": "MCQ",
+    "topic": "coagulation",
+    "stem": "Dabigatran treats:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-027-O1",
+      "letter": "A",
+      "text": "A-Fib / DVT risk",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-027-O2",
+      "letter": "B",
+      "text": "Coronary artery disease",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-027-O3",
+      "letter": "C",
+      "text": "Hypertension",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-027-O4",
+      "letter": "D",
+      "text": "High cholesterol",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-027-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Thrombin inhibition.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "dabi_ind"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-028",
+    "type": "MCQ",
+    "topic": "coagulation",
+    "stem": "Medication that actively dissolves clots:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-028-O1",
+      "letter": "A",
+      "text": "Alteplase",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-028-O2",
+      "letter": "B",
+      "text": "Heparin",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-028-O3",
+      "letter": "C",
+      "text": "Warfarin",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-028-O4",
+      "letter": "D",
+      "text": "Aspirin",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-028-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Clot Buster.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "alte_moa"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-029",
+    "type": "MCQ",
+    "topic": "coagulation",
+    "stem": "Indication for Alteplase:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-029-O1",
+      "letter": "A",
+      "text": "Ischemic Stroke (Acute)",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-029-O2",
+      "letter": "B",
+      "text": "Hemorrhagic Stroke",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-029-O3",
+      "letter": "C",
+      "text": "Surgery prophylaxis",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-029-O4",
+      "letter": "D",
+      "text": "DVT prevention",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-029-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Must be Ischemic.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "alte_ind"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-030",
+    "type": "MCQ",
+    "topic": "coagulation",
+    "stem": "Contraindication for Alteplase:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-030-O1",
+      "letter": "A",
+      "text": "Recent Surgery / Trauma",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-030-O2",
+      "letter": "B",
+      "text": "Diabetes",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-030-O3",
+      "letter": "C",
+      "text": "High Cholesterol",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-030-O4",
+      "letter": "D",
+      "text": "Obesity",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-030-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Will bleed from wounds.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "alte_con"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-031",
+    "type": "MCQ",
+    "topic": "coagulation",
+    "stem": "Drug used to STOP bleeding:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-031-O1",
+      "letter": "A",
+      "text": "Aminocaproic Acid",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-031-O2",
+      "letter": "B",
+      "text": "Alteplase",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-031-O3",
+      "letter": "C",
+      "text": "Heparin",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-031-O4",
+      "letter": "D",
+      "text": "Warfarin",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-031-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Friend to the clot.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "amin_moa"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-032",
+    "type": "MCQ",
+    "topic": "coagulation",
+    "stem": "Indication for Aminocaproic Acid:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-032-O1",
+      "letter": "A",
+      "text": "Excessive Bleeding",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-032-O2",
+      "letter": "B",
+      "text": "Clotting",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-032-O3",
+      "letter": "C",
+      "text": "High BP",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-032-O4",
+      "letter": "D",
+      "text": "Infection",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-032-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Stops fibrinolysis.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "amin_ind"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-033",
+    "type": "MCQ",
+    "topic": "coagulation",
+    "stem": "Rapid IV Aminocaproic Acid causes:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-033-O1",
+      "letter": "A",
+      "text": "Hypotension / Bradycardia",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-033-O2",
+      "letter": "B",
+      "text": "Hypertension",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-033-O3",
+      "letter": "C",
+      "text": "Tachycardia",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-033-O4",
+      "letter": "D",
+      "text": "Seizure",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-033-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Low and Slow.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "amin_adv"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-034",
+    "type": "MCQ",
+    "topic": "antilipid",
+    "stem": "High LDL initiates:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-034-O1",
+      "letter": "A",
+      "text": "Atherosclerotic plaque",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-034-O2",
+      "letter": "B",
+      "text": "Clot lysis",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-034-O3",
+      "letter": "C",
+      "text": "Vessel dilation",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-034-O4",
+      "letter": "D",
+      "text": "Red blood cell growth",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-034-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Sludge in pipes.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "lip_conc"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-035",
+    "type": "MCQ",
+    "topic": "antilipid",
+    "stem": "Statins work by inhibiting:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-035-O1",
+      "letter": "A",
+      "text": "HMG-CoA Reductase",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-035-O2",
+      "letter": "B",
+      "text": "Lipase",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-035-O3",
+      "letter": "C",
+      "text": "Amylase",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-035-O4",
+      "letter": "D",
+      "text": "Vitamin K",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-035-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Stops the factory.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "ator_moa"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-036",
+    "type": "MCQ",
+    "topic": "antilipid",
+    "stem": "Severe adverse effect of Statins:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-036-O1",
+      "letter": "A",
+      "text": "Rhabdomyolysis",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-036-O2",
+      "letter": "B",
+      "text": "Constipation",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-036-O3",
+      "letter": "C",
+      "text": "Cough",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-036-O4",
+      "letter": "D",
+      "text": "Dry mouth",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-036-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Muscle melt.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "ator_adv"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-037",
+    "type": "MCQ",
+    "topic": "antilipid",
+    "stem": "Patient teaching for Atorvastatin:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-037-O1",
+      "letter": "A",
+      "text": "No Grapefruit Juice / Report muscle pain",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-037-O2",
+      "letter": "B",
+      "text": "Take with milk",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-037-O3",
+      "letter": "C",
+      "text": "Morning only",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-037-O4",
+      "letter": "D",
+      "text": "High protein diet",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-037-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Toxicity risk.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "ator_nurs"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-038",
+    "type": "MCQ",
+    "topic": "antilipid",
+    "stem": "Gemfibrozil primarily targets:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-038-O1",
+      "letter": "A",
+      "text": "Triglycerides",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-038-O2",
+      "letter": "B",
+      "text": "LDL",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-038-O3",
+      "letter": "C",
+      "text": "HDL",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-038-O4",
+      "letter": "D",
+      "text": "Blood sugar",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-038-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Fights Fiber-fats.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "gem_moa"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-039",
+    "type": "MCQ",
+    "topic": "antilipid",
+    "stem": "Adverse effect of Gemfibrozil:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-039-O1",
+      "letter": "A",
+      "text": "Gallstones",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-039-O2",
+      "letter": "B",
+      "text": "Kidney stones",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-039-O3",
+      "letter": "C",
+      "text": "Cough",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-039-O4",
+      "letter": "D",
+      "text": "Hearing loss",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-039-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Stones in gallbladder.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "gem_adv"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-040",
+    "type": "MCQ",
+    "topic": "antilipid",
+    "stem": "Interaction warning for Gemfibrozil:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-040-O1",
+      "letter": "A",
+      "text": "Do not mix with Statins",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-040-O2",
+      "letter": "B",
+      "text": "Do not mix with Aspirin",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-040-O3",
+      "letter": "C",
+      "text": "Safe with everything",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-040-O4",
+      "letter": "D",
+      "text": "Take with milk",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-040-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Double muscle damage.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "gem_int"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-041",
+    "type": "MCQ",
+    "topic": "anemia",
+    "stem": "Epoetin Alfa stimulates:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-041-O1",
+      "letter": "A",
+      "text": "Red Blood Cell production",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-041-O2",
+      "letter": "B",
+      "text": "WBCs",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-041-O3",
+      "letter": "C",
+      "text": "Platelets",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-041-O4",
+      "letter": "D",
+      "text": "Clotting factors",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-041-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Epo = Erythro.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "epo_moa"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-042",
+    "type": "MCQ",
+    "topic": "anemia",
+    "stem": "Indication for Epoetin Alfa:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-042-O1",
+      "letter": "A",
+      "text": "Anemia due to ESRD",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-042-O2",
+      "letter": "B",
+      "text": "Iron deficiency",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-042-O3",
+      "letter": "C",
+      "text": "Blood loss",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-042-O4",
+      "letter": "D",
+      "text": "Infection",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-042-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Kidney failure replacement.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "epo_ind"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-043",
+    "type": "MCQ",
+    "topic": "anemia",
+    "stem": "Black Box warning for Epoetin Alfa:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-043-O1",
+      "letter": "A",
+      "text": "Thromboembolic events",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-043-O2",
+      "letter": "B",
+      "text": "Bleeding",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-043-O3",
+      "letter": "C",
+      "text": "Liver failure",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-043-O4",
+      "letter": "D",
+      "text": "Infection",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-043-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Blood gets too thick.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "epo_adv"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-044",
+    "type": "MCQ",
+    "topic": "anemia",
+    "stem": "Ferrous Sulfate treats:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-044-O1",
+      "letter": "A",
+      "text": "Iron Deficiency Anemia",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-044-O2",
+      "letter": "B",
+      "text": "Pernicious Anemia",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-044-O3",
+      "letter": "C",
+      "text": "Sickle Cell",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-044-O4",
+      "letter": "D",
+      "text": "Hemophilia",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-044-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Building blocks.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "iron_moa"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-045",
+    "type": "MCQ",
+    "topic": "anemia",
+    "stem": "Expected side effect of oral iron:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-045-O1",
+      "letter": "A",
+      "text": "Dark/Black stools",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-045-O2",
+      "letter": "B",
+      "text": "Red urine",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-045-O3",
+      "letter": "C",
+      "text": "Jaundice",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-045-O4",
+      "letter": "D",
+      "text": "Blue vision",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-045-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Iron stains poop.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "iron_adv"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-046",
+    "type": "MCQ",
+    "topic": "anemia",
+    "stem": "Enhance iron absorption with:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-046-O1",
+      "letter": "A",
+      "text": "Vitamin C (Orange Juice)",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-046-O2",
+      "letter": "B",
+      "text": "Milk",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-046-O3",
+      "letter": "C",
+      "text": "Coffee",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-046-O4",
+      "letter": "D",
+      "text": "Tea",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-046-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Acid helps.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "iron_nurs"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-047",
+    "type": "MCQ",
+    "topic": "antibiotics",
+    "stem": "Bactericidal drugs:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-047-O1",
+      "letter": "A",
+      "text": "Kill bacteria directly",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-047-O2",
+      "letter": "B",
+      "text": "Inhibit growth only",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-047-O3",
+      "letter": "C",
+      "text": "Kill viruses",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-047-O4",
+      "letter": "D",
+      "text": "Enhance immunity",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-047-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Cidal = Homicide.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "abx_cidal"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-048",
+    "type": "MCQ",
+    "topic": "antibiotics",
+    "stem": "Superinfection is caused by:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-048-O1",
+      "letter": "A",
+      "text": "Destruction of normal flora",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-048-O2",
+      "letter": "B",
+      "text": "Resistance",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-048-O3",
+      "letter": "C",
+      "text": "Allergy",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-048-O4",
+      "letter": "D",
+      "text": "Undertreatment",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-048-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Good bugs die too.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "abx_super"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-049",
+    "type": "MCQ",
+    "topic": "antibiotics",
+    "stem": "Priority before starting antibiotics:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-049-O1",
+      "letter": "A",
+      "text": "Obtain Cultures",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-049-O2",
+      "letter": "B",
+      "text": "Give food",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-049-O3",
+      "letter": "C",
+      "text": "Check BP",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-049-O4",
+      "letter": "D",
+      "text": "Start IV fluids",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-049-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Identify the bug.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "abx_gen"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-050",
+    "type": "MCQ",
+    "topic": "antibiotics",
+    "stem": "Penicillin kills bacteria by:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-050-O1",
+      "letter": "A",
+      "text": "Inhibiting cell wall synthesis",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-050-O2",
+      "letter": "B",
+      "text": "Inhibiting protein synthesis",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-050-O3",
+      "letter": "C",
+      "text": "Damaging DNA",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-050-O4",
+      "letter": "D",
+      "text": "Blocking folic acid",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-050-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Pops the wall.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "pcn_moa"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-051",
+    "type": "MCQ",
+    "topic": "antibiotics",
+    "stem": "Penicillin is effective against:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-051-O1",
+      "letter": "A",
+      "text": "Gram-positive bacteria",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-051-O2",
+      "letter": "B",
+      "text": "Viruses",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-051-O3",
+      "letter": "C",
+      "text": "Fungi",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-051-O4",
+      "letter": "D",
+      "text": "Parasites",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-051-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Classic infections.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "pcn_ind"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-052",
+    "type": "MCQ",
+    "topic": "antibiotics",
+    "stem": "Primary risk with Penicillin:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-052-O1",
+      "letter": "A",
+      "text": "Anaphylaxis / Allergy",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-052-O2",
+      "letter": "B",
+      "text": "Ototoxicity",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-052-O3",
+      "letter": "C",
+      "text": "Tendon rupture",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-052-O4",
+      "letter": "D",
+      "text": "Red man syndrome",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-052-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Common allergen.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "pcn_adv"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-053",
+    "type": "MCQ",
+    "topic": "antibiotics",
+    "stem": "Teaching for women on Penicillin:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-053-O1",
+      "letter": "A",
+      "text": "Use backup contraception",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-053-O2",
+      "letter": "B",
+      "text": "Stop birth control",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-053-O3",
+      "letter": "C",
+      "text": "Double dose",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-053-O4",
+      "letter": "D",
+      "text": "None needed",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-053-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Oops baby.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "pcn_nurs"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-054",
+    "type": "MCQ",
+    "topic": "antibiotics",
+    "stem": "Cefazolin mechanism:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-054-O1",
+      "letter": "A",
+      "text": "Inhibits cell wall synthesis",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-054-O2",
+      "letter": "B",
+      "text": "Inhibits RNA",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-054-O3",
+      "letter": "C",
+      "text": "Inhibits protein",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-054-O4",
+      "letter": "D",
+      "text": "Inhibits metabolism",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-054-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Like PCN.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "ceph_moa"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-055",
+    "type": "MCQ",
+    "topic": "antibiotics",
+    "stem": "Avoid Cephalosporins if allergic to:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-055-O1",
+      "letter": "A",
+      "text": "Penicillin",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-055-O2",
+      "letter": "B",
+      "text": "Sulfa",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-055-O3",
+      "letter": "C",
+      "text": "Peanuts",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-055-O4",
+      "letter": "D",
+      "text": "Latex",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-055-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Chemical cousins.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "ceph_nurs"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-056",
+    "type": "MCQ",
+    "topic": "antibiotics",
+    "stem": "Contraindication for Doxycycline:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-056-O1",
+      "letter": "A",
+      "text": "Pregnancy / Children < 8",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-056-O2",
+      "letter": "B",
+      "text": "Old age",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-056-O3",
+      "letter": "C",
+      "text": "Heart disease",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-056-O4",
+      "letter": "D",
+      "text": "Asthma",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-056-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Bone/Teeth damage.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "tetra_con"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-057",
+    "type": "MCQ",
+    "topic": "antibiotics",
+    "stem": "Avoid taking Tetracycline with:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-057-O1",
+      "letter": "A",
+      "text": "Milk / Antacids",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-057-O2",
+      "letter": "B",
+      "text": "Juice",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-057-O3",
+      "letter": "C",
+      "text": "Water",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-057-O4",
+      "letter": "D",
+      "text": "Meat",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-057-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Binds to calcium.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "tetra_int"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-058",
+    "type": "MCQ",
+    "topic": "antibiotics",
+    "stem": "Side effect of Tetracyclines:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-058-O1",
+      "letter": "A",
+      "text": "Photosensitivity",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-058-O2",
+      "letter": "B",
+      "text": "Ototoxicity",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-058-O3",
+      "letter": "C",
+      "text": "Tendon rupture",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-058-O4",
+      "letter": "D",
+      "text": "Red man",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-058-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Sunburn risk.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "tetra_se"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-059",
+    "type": "MCQ",
+    "topic": "antibiotics",
+    "stem": "Cardiac risk of Azithromycin:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-059-O1",
+      "letter": "A",
+      "text": "QT Prolongation",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-059-O2",
+      "letter": "B",
+      "text": "Bradycardia",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-059-O3",
+      "letter": "C",
+      "text": "HTN",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-059-O4",
+      "letter": "D",
+      "text": "DVT",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-059-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Electrical delay.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "macro_adv"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-060",
+    "type": "MCQ",
+    "topic": "antibiotics",
+    "stem": "Two major toxicities of Gentamicin:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-060-O1",
+      "letter": "A",
+      "text": "Nephrotoxicity / Ototoxicity",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-060-O2",
+      "letter": "B",
+      "text": "Liver/Lung",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-060-O3",
+      "letter": "C",
+      "text": "Skin/Eye",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-060-O4",
+      "letter": "D",
+      "text": "Heart/Stomach",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-060-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Kidney beans/Mice ears.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "amino_adv"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-061",
+    "type": "MCQ",
+    "topic": "antibiotics",
+    "stem": "Required monitoring for Gentamicin:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-061-O1",
+      "letter": "A",
+      "text": "Peak and Trough levels",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-061-O2",
+      "letter": "B",
+      "text": "INR",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-061-O3",
+      "letter": "C",
+      "text": "Glucose",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-061-O4",
+      "letter": "D",
+      "text": "TSH",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-061-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Avoid toxicity.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "amino_nurs"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-062",
+    "type": "MCQ",
+    "topic": "antibiotics",
+    "stem": "Black Box warning for Cipro:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-062-O1",
+      "letter": "A",
+      "text": "Tendon Rupture",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-062-O2",
+      "letter": "B",
+      "text": "Liver failure",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-062-O3",
+      "letter": "C",
+      "text": "Kidney stones",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-062-O4",
+      "letter": "D",
+      "text": "Blindness",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-062-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Connective tissue damage.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "cipro_adv"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-063",
+    "type": "MCQ",
+    "topic": "antibiotics",
+    "stem": "Sulfonamides work by:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-063-O1",
+      "letter": "A",
+      "text": "Inhibiting Folic Acid synthesis",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-063-O2",
+      "letter": "B",
+      "text": "Inhibiting cell wall",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-063-O3",
+      "letter": "C",
+      "text": "Inhibiting protein",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-063-O4",
+      "letter": "D",
+      "text": "Inhibiting DNA",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-063-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Bacteria need folate.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "sulfa_moa"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-064",
+    "type": "MCQ",
+    "topic": "antibiotics",
+    "stem": "Skin risk with Sulfonamides:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-064-O1",
+      "letter": "A",
+      "text": "Stevens-Johnson Syndrome",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-064-O2",
+      "letter": "B",
+      "text": "Acne",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-064-O3",
+      "letter": "C",
+      "text": "Bruising",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-064-O4",
+      "letter": "D",
+      "text": "Hives only",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-064-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Severe rash.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "sulfa_adv"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-065",
+    "type": "MCQ",
+    "topic": "antibiotics",
+    "stem": "Prevention of Crystalluria:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-065-O1",
+      "letter": "A",
+      "text": "Increase fluid intake",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-065-O2",
+      "letter": "B",
+      "text": "Decrease fluid",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-065-O3",
+      "letter": "C",
+      "text": "Eat calcium",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-065-O4",
+      "letter": "D",
+      "text": "Avoid sun",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-065-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Flush kidneys.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "sulfa_nurs"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-066",
+    "type": "MCQ",
+    "topic": "antibiotics",
+    "stem": "Vancomycin treats:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-066-O1",
+      "letter": "A",
+      "text": "MRSA / C. Diff",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-066-O2",
+      "letter": "B",
+      "text": "Flu",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-066-O3",
+      "letter": "C",
+      "text": "Mild strep",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-066-O4",
+      "letter": "D",
+      "text": "Acne",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-066-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Heavy hitter.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "vanc_ind"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-067",
+    "type": "MCQ",
+    "topic": "antibiotics",
+    "stem": "Reaction to rapid Vancomycin infusion:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-067-O1",
+      "letter": "A",
+      "text": "Red Man Syndrome",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-067-O2",
+      "letter": "B",
+      "text": "Blue Man Syndrome",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-067-O3",
+      "letter": "C",
+      "text": "Stevens-Johnson",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-067-O4",
+      "letter": "D",
+      "text": "Hives",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-067-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Histamine release.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "vanc_adv"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-068",
+    "type": "MCQ",
+    "topic": "antibiotics",
+    "stem": "Administration rule for Vancomycin:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-068-O1",
+      "letter": "A",
+      "text": "Infuse slowly over 60+ mins",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-068-O2",
+      "letter": "B",
+      "text": "IV push",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-068-O3",
+      "letter": "C",
+      "text": "Rapid bolus",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-068-O4",
+      "letter": "D",
+      "text": "IM injection",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-068-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Prevent Red Man.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "vanc_nurs"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-069",
+    "type": "MCQ",
+    "topic": "infectious",
+    "stem": "Purpose of DOT in TB:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-069-O1",
+      "letter": "A",
+      "text": "Ensure compliance",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-069-O2",
+      "letter": "B",
+      "text": "Reduce cost",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-069-O3",
+      "letter": "C",
+      "text": "Increase potency",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-069-O4",
+      "letter": "D",
+      "text": "Prevent side effects",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-069-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Watch them swallow.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "tb_gen"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-070",
+    "type": "MCQ",
+    "topic": "infectious",
+    "stem": "Priority lab for TB drugs:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-070-O1",
+      "letter": "A",
+      "text": "Liver Function Tests (LFTs)",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-070-O2",
+      "letter": "B",
+      "text": "Kidney function",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-070-O3",
+      "letter": "C",
+      "text": "Thyroid",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-070-O4",
+      "letter": "D",
+      "text": "Glucose",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-070-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Drugs are hard on liver.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "tb_nurs"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-071",
+    "type": "MCQ",
+    "topic": "infectious",
+    "stem": "Antivirals work by:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-071-O1",
+      "letter": "A",
+      "text": "Inhibiting replication",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-071-O2",
+      "letter": "B",
+      "text": "Killing virus",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-071-O3",
+      "letter": "C",
+      "text": "Breaking cell wall",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-071-O4",
+      "letter": "D",
+      "text": "Stimulating bacteria",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-071-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Jam the copier.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "vir_moa"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-072",
+    "type": "MCQ",
+    "topic": "infectious",
+    "stem": "HAART uses multiple drugs to:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-072-O1",
+      "letter": "A",
+      "text": "Prevent resistance / Reduce viral load",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-072-O2",
+      "letter": "B",
+      "text": "Cure HIV",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-072-O3",
+      "letter": "C",
+      "text": "Vaccinate",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-072-O4",
+      "letter": "D",
+      "text": "Kill bacteria",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-072-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Hit from all angles.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "hiv_gen"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-073",
+    "type": "MCQ",
+    "topic": "infectious",
+    "stem": "Isoniazid targets:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-073-O1",
+      "letter": "A",
+      "text": "Mycolic acid (TB Cell Wall)",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-073-O2",
+      "letter": "B",
+      "text": "Ribosomes",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-073-O3",
+      "letter": "C",
+      "text": "DNA",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-073-O4",
+      "letter": "D",
+      "text": "Viral RNA",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-073-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Specific to TB.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "inh_moa"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-074",
+    "type": "MCQ",
+    "topic": "infectious",
+    "stem": "First-line drug for TB:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-074-O1",
+      "letter": "A",
+      "text": "Isoniazid",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-074-O2",
+      "letter": "B",
+      "text": "Penicillin",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-074-O3",
+      "letter": "C",
+      "text": "Acyclovir",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-074-O4",
+      "letter": "D",
+      "text": "Fluconazole",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-074-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Primary TB drug.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "inh_ind"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-075",
+    "type": "MCQ",
+    "topic": "infectious",
+    "stem": "Nervous system side effect of INH:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-075-O1",
+      "letter": "A",
+      "text": "Peripheral Neuropathy",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-075-O2",
+      "letter": "B",
+      "text": "Seizures",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-075-O3",
+      "letter": "C",
+      "text": "Blindness",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-075-O4",
+      "letter": "D",
+      "text": "Deafness",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-075-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Nerve damage.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "inh_adv"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-076",
+    "type": "MCQ",
+    "topic": "infectious",
+    "stem": "Supplement given with INH:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-076-O1",
+      "letter": "A",
+      "text": "Vitamin B6 (Pyridoxine)",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-076-O2",
+      "letter": "B",
+      "text": "Vitamin C",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-076-O3",
+      "letter": "C",
+      "text": "Iron",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-076-O4",
+      "letter": "D",
+      "text": "Vitamin D",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-076-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Protects nerves.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "inh_nurs"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-077",
+    "type": "MCQ",
+    "topic": "infectious",
+    "stem": "Acyclovir works by:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-077-O1",
+      "letter": "A",
+      "text": "Inhibiting viral replication",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-077-O2",
+      "letter": "B",
+      "text": "Killing virus",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-077-O3",
+      "letter": "C",
+      "text": "Boosting immune system",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-077-O4",
+      "letter": "D",
+      "text": "Blocking entry",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-077-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Jams the copier.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "acyc_moa"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-078",
+    "type": "MCQ",
+    "topic": "infectious",
+    "stem": "Acyclovir treats:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-078-O1",
+      "letter": "A",
+      "text": "Herpes / Shingles",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-078-O2",
+      "letter": "B",
+      "text": "Flu",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-078-O3",
+      "letter": "C",
+      "text": "HIV",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-078-O4",
+      "letter": "D",
+      "text": "MRSA",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-078-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Herpes family.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "acyc_ind"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-079",
+    "type": "MCQ",
+    "topic": "infectious",
+    "stem": "Major risk with IV Acyclovir:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-079-O1",
+      "letter": "A",
+      "text": "Nephrotoxicity",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-079-O2",
+      "letter": "B",
+      "text": "Liver failure",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-079-O3",
+      "letter": "C",
+      "text": "Heart failure",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-079-O4",
+      "letter": "D",
+      "text": "Lung damage",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-079-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Crystals in kidney.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "acyc_adv"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-080",
+    "type": "MCQ",
+    "topic": "infectious",
+    "stem": "Priority nursing action for IV Acyclovir:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-080-O1",
+      "letter": "A",
+      "text": "Hydration",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-080-O2",
+      "letter": "B",
+      "text": "Isolation",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-080-O3",
+      "letter": "C",
+      "text": "Sun protection",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-080-O4",
+      "letter": "D",
+      "text": "NPO",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-080-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Flush kidneys.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "acyc_nurs"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-081",
+    "type": "MCQ",
+    "topic": "infectious",
+    "stem": "Thrush is caused by:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-081-O1",
+      "letter": "A",
+      "text": "Candida albicans",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-081-O2",
+      "letter": "B",
+      "text": "Tinea pedis",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-081-O3",
+      "letter": "C",
+      "text": "E. coli",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-081-O4",
+      "letter": "D",
+      "text": "Staph",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-081-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Yeast infection.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "fung_type"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-082",
+    "type": "MCQ",
+    "topic": "infectious",
+    "stem": "Amphotericin B targets:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-082-O1",
+      "letter": "A",
+      "text": "Fungal cell membranes",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-082-O2",
+      "letter": "B",
+      "text": "Viral DNA",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-082-O3",
+      "letter": "C",
+      "text": "Bacterial wall",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-082-O4",
+      "letter": "D",
+      "text": "Human cells",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-082-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Fungicidal.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "amph_moa"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-083",
+    "type": "MCQ",
+    "topic": "infectious",
+    "stem": "Amphotericin B is used for:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-083-O1",
+      "letter": "A",
+      "text": "Systemic fungal infections",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-083-O2",
+      "letter": "B",
+      "text": "Athlete's foot",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-083-O3",
+      "letter": "C",
+      "text": "Mild thrush",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-083-O4",
+      "letter": "D",
+      "text": "Acne",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-083-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Last resort.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "amph_ind"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-084",
+    "type": "MCQ",
+    "topic": "infectious",
+    "stem": "Common infusion reaction to Amphotericin:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-084-O1",
+      "letter": "A",
+      "text": "Fever and Chills (Shake & Bake)",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-084-O2",
+      "letter": "B",
+      "text": "Rash",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-084-O3",
+      "letter": "C",
+      "text": "Cough",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-084-O4",
+      "letter": "D",
+      "text": "Diarrhea",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-084-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Severe immune response.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "amph_adv"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-085",
+    "type": "MCQ",
+    "topic": "infectious",
+    "stem": "Nursing intervention before Amphotericin:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-085-O1",
+      "letter": "A",
+      "text": "Pre-medicate (Tylenol/Benadryl)",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-085-O2",
+      "letter": "B",
+      "text": "Fluid restriction",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-085-O3",
+      "letter": "C",
+      "text": "NPO",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-085-O4",
+      "letter": "D",
+      "text": "Give on empty stomach",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-085-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Reduce reaction.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "amph_nurs"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-086",
+    "type": "MCQ",
+    "topic": "infectious",
+    "stem": "Nystatin is used for:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-086-O1",
+      "letter": "A",
+      "text": "Oral Thrush / Yeast",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-086-O2",
+      "letter": "B",
+      "text": "Systemic fungus",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-086-O3",
+      "letter": "C",
+      "text": "Viral sores",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-086-O4",
+      "letter": "D",
+      "text": "Bacterial acne",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-086-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Topical fungus.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "nyst_ind"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-2-TQ-MCQ-087",
+    "type": "MCQ",
+    "topic": "infectious",
+    "stem": "Instruction for oral Nystatin:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-087-O1",
+      "letter": "A",
+      "text": "Swish and Swallow",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-087-O2",
+      "letter": "B",
+      "text": "Drink with water",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-087-O3",
+      "letter": "C",
+      "text": "Chew",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-2-TQ-MCQ-087-O4",
+      "letter": "D",
+      "text": "Inject",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-2-TQ-MCQ-087-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Contact time.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 2 terms",
+     "sourceId": "nyst_nurs"
+    }
+   }
+  ],
+  "sata": []
+ }
+}

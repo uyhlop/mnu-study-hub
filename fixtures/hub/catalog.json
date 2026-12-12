@@ -1,0 +1,26 @@
+{
+  "note": "Fixture catalog for the hub app. content/hub/catalog.json (Experimental) overrides any entry with the same class and exam slug.",
+  "classes": [
+    {
+      "slug": "maternal-health",
+      "title": "Maternal Health",
+      "code": "NURS-4113",
+      "exams": [
+        {
+          "slug": "ob-exam-3",
+          "title": "OB Exam 3: Postpartum and Newborn",
+          "shortTitle": "Exam 3",
+          "examDate": null,
+          "status": "aligned",
+          "hasExam": true,
+          "hasTerms": true,
+          "brandMark": "M3",
+          "brandSub": "Maternal · Exam 3",
+          "eyebrow": "Maternal · Exam 3 / Practice",
+          "termsTitle": "OB Exam 3 Terms",
+          "sourceText": "Class slides and Jeopardy"
+        }
+      ]
+    }
+  ]
+}

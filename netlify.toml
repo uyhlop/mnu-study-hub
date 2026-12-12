@@ -1,0 +1,11 @@
+# MNU Study Hub (static export). Security headers live in out/_headers, written by scripts/postbuild.mjs,
+# so they apply to every deploy method (Git build, CLI or a dragged folder).
+[build]
+  command = "npm run build"
+  publish = "out"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+[context.mnu-bone-onyx-preview]
+  ignore = "exit 0"

@@ -1,0 +1,461 @@
+{
+  "year": 1,
+  "semester": "fall",
+  "course": "fundamentals",
+  "courseLabel": "Fundamentals of Nursing",
+  "examId": "fundamentals-exam",
+  "examName": "Mobility & Safety & Vital Signs",
+  "subject": "Fundamentals of Nursing",
+  "examDate": "",
+  "targetQuestions": 100,
+  "questions": [
+    {
+      "id": "Q-FUND-001",
+      "type": "mcq",
+      "category": "Mobility & Safety",
+      "difficulty": "medium",
+      "stem": "A 72-year-old client who is post-operative for a hip replacement has been on bed rest for three days. The nurse assesses the client and notes diminished breath sounds in the lower lobes of the lungs.\n\nThese findings suggest the client is at an increased risk for which complication of immobility?",
+      "options": [
+        "Atelectasis",
+        "Pressure injury",
+        "Thrombus formation",
+        "Muscle atrophy"
+      ],
+      "correctIndex": 0,
+      "rationale": "Immobility and shallow breathing post-operatively lead to decreased lung expansion and pooling of secretions. ==This can cause the collapse of alveoli (atelectasis), which manifests as diminished breath sounds.== While the other options are also risks of immobility, the respiratory findings point directly to atelectasis as the most immediate concern.",
+      "source": "author-original"
+    },
+    {
+      "id": "Q-FUND-002",
+      "type": "mcq",
+      "category": "Pain Management",
+      "difficulty": "medium",
+      "stem": "A nurse is preparing to administer a 'PRN' pain medication to a client who rates their pain as 8/10. The client's last dose was 6 hours ago.\n\nWhich step of the nursing process is the nurse primarily performing when they check the medication order and the time of the last dose?",
+      "options": [
+        "Planning",
+        "Implementation",
+        "Assessment",
+        "Evaluation"
+      ],
+      "correctIndex": 1,
+      "rationale": "==While assessment (pain rating) and planning have occurred, the act of verifying the medication rights (right drug, right time, right dose) just before giving== the medication is a critical safety check within the Implementation phase. This ensures the planned intervention is carried out correctly and safely.",
+      "source": "author-original"
+    },
+    {
+      "id": "Q-FUND-003",
+      "type": "mcq",
+      "category": "Hygiene & Skin Care",
+      "difficulty": "medium",
+      "stem": "A nurse is teaching a diabetic client about foot care. The client asks, 'Why can't I just soak my feet in hot water to soften them up?'\n\nWhat is the nurse's best response?",
+      "options": [
+        "'Your insurance policy does not cover issues related to soaking your feet.'",
+        "'Soaking is fine, but you should use cold water instead.'",
+        "'Soaking can cause skin to break down, increasing infection risk, and you may not feel if the water is too hot.'",
+        "'You can, but you must add antibacterial soap to the water.'"
+      ],
+      "correctIndex": 2,
+      "rationale": "==Clients with diabetes often have peripheral neuropathy (decreased sensation) and are at higher risk for infection.== Soaking the feet can lead to maceration (skin breakdown), and the inability to sense temperature can result in burns. This response provides the correct safety and physiological rationale.",
+      "source": "author-original"
+    },
+    {
+      "id": "Q-FUND-004",
+      "type": "mcq",
+      "category": "Vital Signs",
+      "difficulty": "medium",
+      "stem": "A nurse needs to communicate a change in a client's condition to a provider. The client's blood pressure has dropped to 90/50, and their heart rate is 110 bpm. The client had abdominal surgery this morning.\n\nUsing the SBAR format, which statement is the most appropriate 'Situation'?",
+      "options": [
+        "'I think the client might be bleeding internally.'",
+        "'What do you recommend we do for Mr. Smith's low blood pressure?'",
+        "'This is the nurse for Mr. Smith. His blood pressure is 90/50, and his heart rate is 110.'",
+        "'The client had abdominal surgery this morning and has a history of hypertension.'"
+      ],
+      "correctIndex": 2,
+      "rationale": "==The 'Situation' component of SBAR is a concise statement of the immediate problem.== Stating the patient's name and the specific vital sign changes clearly and directly communicates what is happening at this moment. The other options represent Background, Assessment, and Recommendation, respectively.",
+      "source": "author-original"
+    },
+    {
+      "id": "Q-FUND-005",
+      "type": "mcq",
+      "category": "Vital Signs",
+      "difficulty": "medium",
+      "stem": "A client is admitted with a temperature of 102.5°F (39.2°C). The physician orders an antipyretic medication.\n\nWhich measurement is the most crucial for the nurse to evaluate the effectiveness of this intervention?",
+      "options": [
+        "Heart rate",
+        "Pain level",
+        "Temperature",
+        "Blood pressure"
+      ],
+      "correctIndex": 2,
+      "rationale": "An antipyretic is a medication given specifically to reduce fever. ==Therefore, the most direct way to evaluate its effectiveness is by reassessing the client's temperature after the medication has had time to work.== While fever can affect heart rate, temperature is the primary indicator.",
+      "source": "author-original"
+    },
+    {
+      "id": "Q-FUND-006",
+      "type": "mcq",
+      "category": "Hygiene & Skin Care",
+      "difficulty": "medium",
+      "stem": "A nurse is providing perineal care to an uncircumcised male client.\n\nWhich action is a critical step in this procedure to prevent complications?",
+      "options": [
+        "Retracting the foreskin, cleansing the glans, and then returning the foreskin to its natural position.",
+        "Leaving the foreskin retracted after cleansing to allow it to air dry.",
+        "Cleansing the area from the anus toward the penis.",
+        "Using hot, soapy water for cleansing."
+      ],
+      "correctIndex": 0,
+      "rationale": "==It is essential to cleanse beneath the foreskin and then replace it.== Leaving the foreskin retracted can cause constriction and swelling (paraphimosis), which is a medical emergency. Cleansing should always be from clean (urethra) to dirty (anus).",
+      "source": "author-original"
+    },
+    {
+      "id": "Q-FUND-007",
+      "type": "mcq",
+      "category": "Pain Management",
+      "difficulty": "medium",
+      "stem": "A client is describing their pain as 'a deep, aching feeling in my bones.'\n\nThe nurse correctly identifies this type of pain as:",
+      "options": [
+        "Neuropathic",
+        "Somatic",
+        "Cutaneous",
+        "Visceral"
+      ],
+      "correctIndex": 1,
+      "rationale": "==Somatic pain arises from damage to tissues such as bones, joints, muscles, and skin.== It is often localized and described as aching or throbbing. Visceral pain originates from organs, neuropathic from nerves, and cutaneous from the skin surface.",
+      "source": "author-original"
+    },
+    {
+      "id": "Q-FUND-008",
+      "type": "mcq",
+      "category": "Mobility & Safety",
+      "difficulty": "medium",
+      "stem": "A nurse is assessing a client who has been immobile for an extended period. The nurse notes a reddened area over the client's sacrum that does not blanch when pressed.\n\nThis finding is an indication of what condition?",
+      "options": [
+        "A simple skin rash",
+        "The beginning of a pressure injury",
+        "A normal skin variation",
+        "A fungal infection"
+      ],
+      "correctIndex": 1,
+      "rationale": "==Non-blanchable erythema (redness that does not turn white with pressure) over a bony prominence is the classic sign of a Stage 1 pressure injury.== It indicates tissue damage has begun due to prolonged pressure cutting off circulation.",
+      "source": "author-original"
+    },
+    {
+      "id": "Q-FUND-009",
+      "type": "mcq",
+      "category": "Therapeutic Communication",
+      "difficulty": "medium",
+      "stem": "A client who speaks only Spanish is admitted to the hospital. The nurse does not speak Spanish.\n\nWhat is the most appropriate action for the nurse to take to obtain an accurate health history?",
+      "options": [
+        "Ask a family member to translate.",
+        "Use hand gestures and simple English words.",
+        "Wait until a Spanish-speaking nurse is available.",
+        "Use a hospital-approved medical interpreter."
+      ],
+      "correctIndex": 3,
+      "rationale": "==Using a professional medical interpreter ensures accurate, confidential, and unbiased communication.== Family members may not know medical terminology, may misinterpret information, or may alter the patient's responses. This is the safest and most effective method.",
+      "source": "author-original"
+    },
+    {
+      "id": "Q-FUND-010",
+      "type": "mcq",
+      "category": "Mobility & Safety",
+      "difficulty": "medium",
+      "stem": "A nurse is instructing a patient on how to use a walker. The patient is able to bear partial weight on their left leg.\n\nWhich instruction by the nurse is correct?",
+      "options": [
+        "'Slide the walker forward, then hop to it with both feet.'",
+        "'Move the walker forward, then step with your weak (left) leg, followed by your strong (right) leg.'",
+        "'Lean heavily on the walker and take large steps to get there faster.'",
+        "'Move the walker forward, then step with your right leg, followed by your left leg.'"
+      ],
+      "correctIndex": 1,
+      "rationale": "==The correct sequence is to advance the walker, then move the weaker leg forward (as it is supported by the walker and the arms),== and finally bring the stronger leg forward to meet it. This provides a stable base of support throughout the movement.",
+      "source": "author-original"
+    },
+    {
+      "id": "Q-FUND-011",
+      "type": "mcq",
+      "category": "Vital Signs",
+      "difficulty": "medium",
+      "stem": "A client is admitted with acute shortness of breath and has an SpO2 of 88% on room air.\n\nWhich oxygen delivery device would be most appropriate to apply first to provide a moderate amount of oxygen quickly?",
+      "options": [
+        "Simple face mask",
+        "Nasal cannula",
+        "Non-rebreather mask",
+        "Venturi mask"
+      ],
+      "correctIndex": 1,
+      "rationale": "==According to the principle 'start low and go slow,' a nasal cannula is the appropriate first-line device for mild to moderate hypoxia.== It is less intrusive and can provide adequate oxygen (24-44% FiO2) for an SpO2 of 88%. If the patient does not improve, the nurse would then titrate to a higher-flow device.",
+      "source": "author-original"
+    },
+    {
+      "id": "Q-FUND-012",
+      "type": "mcq",
+      "category": "Oxygen & Respiratory",
+      "difficulty": "medium",
+      "stem": "A post-operative patient is immobile. The nurse is applying sequential compression devices (SCDs) to the patient's lower legs.\n\nWhat is the primary purpose of this intervention?",
+      "options": [
+        "To prevent muscle atrophy.",
+        "To promote venous return and prevent DVT.",
+        "To reduce pain in the lower extremities.",
+        "To keep the patient's legs warm."
+      ],
+      "correctIndex": 1,
+      "rationale": "Immobility causes blood to pool in the lower extremities (venous stasis), which is a major risk factor for deep vein thrombosis (DVT). ==SCDs work by rhythmically inflating and deflating, which mimics the muscle-pumping action of walking and promotes the return of venous blood to the heart.==",
+      "source": "author-original"
+    },
+    {
+      "id": "Q-FUND-013",
+      "type": "mcq",
+      "category": "Fundamentals",
+      "difficulty": "medium",
+      "stem": "A nurse is assessing an elderly client and notes a respiratory pattern of progressively deeper, and sometimes faster, breathing followed by a gradual decrease that results in a temporary stop in breathing (apnea).\n\nThe nurse should document this breathing pattern as:",
+      "options": [
+        "Kussmaul's respirations",
+        "Bradypnea",
+        "Tachypnea",
+        "Cheyne-Stokes respirations"
+      ],
+      "correctIndex": 3,
+      "rationale": "==The described pattern of a crescendo-decrescendo breathing with periods of apnea is the classic definition of Cheyne-Stokes respirations.== This pattern is often seen in patients with heart failure or neurological conditions.",
+      "source": "author-original"
+    },
+    {
+      "id": "Q-FUND-014",
+      "type": "mcq",
+      "category": "Therapeutic Communication",
+      "difficulty": "medium",
+      "stem": "A client reports feeling anxious and having difficulty sleeping. The nurse states, 'Tell me more about what's been bothering you.'\n\nThis communication technique is an example of:",
+      "options": [
+        "Giving advice",
+        "Using a broad opening statement",
+        "Providing false reassurance",
+        "Using a closed-ended question"
+      ],
+      "correctIndex": 1,
+      "rationale": "==This is an example of a therapeutic communication technique that uses an open-ended, broad opening statement.== It encourages the patient to elaborate on their feelings and lead the conversation, which is more effective than asking a yes/no question or giving advice.",
+      "source": "author-original"
+    },
+    {
+      "id": "Q-FUND-015",
+      "type": "mcq",
+      "category": "Vital Signs",
+      "difficulty": "medium",
+      "stem": "When taking a client's blood pressure, the nurse is unable to palpate the brachial artery. The client's arm has significant edema.\n\nWhat is the nurse's most appropriate next action?",
+      "options": [
+        "Document that the blood pressure was unobtainable.",
+        "Ask another nurse to try feeling for the artery.",
+        "Take the blood pressure in the lower extremity, such as at the popliteal artery.",
+        "Estimate the blood pressure based on the client's previous readings."
+      ],
+      "correctIndex": 2,
+      "rationale": "==When a brachial blood pressure is contraindicated or impossible to obtain, the popliteal artery (behind the knee) is the next best site.== A thigh cuff should be used. This provides an accurate measurement when the arm is not an option.",
+      "source": "author-original"
+    },
+    {
+      "id": "Q-FUND-016",
+      "type": "mcq",
+      "category": "Pain Management",
+      "difficulty": "medium",
+      "stem": "An older adult client with dementia is agitated and grimacing but does not verbally report pain.\n\nWhat is the nurse's most appropriate action?",
+      "options": [
+        "Ask the client's family if they think the client is in pain.",
+        "Administer a PRN dose of an anxiolytic medication.",
+        "Document that the client denies pain.",
+        "Assess the client for a potential non-verbal source of pain."
+      ],
+      "correctIndex": 3,
+      "rationale": "==Non-verbal cues such as grimacing, restlessness, and agitation are key indicators of pain in clients who cannot communicate verbally.== The nurse's priority is to perform a thorough assessment to identify and address the potential cause of pain, rather than assuming it's just anxiety or documenting a denial.",
+      "source": "author-original"
+    },
+    {
+      "id": "Q-FUND-017",
+      "type": "mcq",
+      "category": "Mobility & Safety",
+      "difficulty": "medium",
+      "stem": "A nurse is caring for a client with left-sided hemiplegia following a stroke. The nurse is preparing to transfer the client from the bed to a chair.\n\nWhich action by the nurse would ensure client safety during the transfer?",
+      "options": [
+        "Placing the chair at a 90-degree angle to the bed on the client's left side.",
+        "Having the client pivot on their weaker (left) foot.",
+        "Positioning the chair on the client's stronger (right) side.",
+        "Lifting the client under the arms to the chair without assistance."
+      ],
+      "correctIndex": 2,
+      "rationale": "==When transferring a client with one-sided weakness, the chair should be placed on their strong side.== This allows the client to use their strong leg to pivot and bear weight, promoting safety and stability. The nurse should also use a gait belt and encourage the client to use their strong arm to push off the bed.",
+      "source": "author-original"
+    },
+    {
+      "id": "Q-FUND-018",
+      "type": "mcq",
+      "category": "Nursing Process",
+      "difficulty": "medium",
+      "stem": "A nurse is reviewing assessment data for a client: pitting edema in the lower extremities, crackles in the lungs, and a daily weight gain of 2 kg.\n\nBased on this data, which nursing diagnosis is the priority?",
+      "options": [
+        "Risk for Falls",
+        "Impaired Skin Integrity",
+        "Fluid Volume Excess",
+        "Activity Intolerance"
+      ],
+      "correctIndex": 2,
+      "rationale": "==The combination of edema (fluid in interstitial space), lung crackles (fluid in alveoli), and rapid weight gain are classic signs of fluid volume excess== (hypervolemia). This is the priority diagnosis as it can compromise respiratory and cardiac function.",
+      "source": "author-original"
+    },
+    {
+      "id": "Q-FUND-019",
+      "type": "mcq",
+      "category": "Therapeutic Communication",
+      "difficulty": "medium",
+      "stem": "A client scheduled for their first major surgery tells the nurse, 'I'm so scared. I'm worried I might not wake up.'\n\nWhich response by the nurse is the most therapeutic?",
+      "options": [
+        "'Don't worry, you have the best surgeon in the hospital.'",
+        "'I'll ask the doctor to prescribe something to help you relax.'",
+        "'It sounds like you're very worried. Can you tell me more about what's on your mind?'",
+        "'It's completely normal to feel this way before surgery.'"
+      ],
+      "correctIndex": 2,
+      "rationale": "==This response validates the client's feelings ('It sounds like you're very worried') and uses an open-ended question to encourage elaboration.== It allows the client to express their fears, which is a key principle of therapeutic communication. The other options are non-therapeutic as they offer false reassurance, cliché responses, or prematurely jump to a solution.",
+      "source": "author-original"
+    },
+    {
+      "id": "Q-FUND-020",
+      "type": "mcq",
+      "category": "Hygiene & Skin Care",
+      "difficulty": "medium",
+      "stem": "A nurse is planning care for a group of clients. Which hygiene task can be safely delegated to an Unlicensed Assistive Personnel (UAP)?\n\nWhich task is appropriate to delegate?",
+      "options": [
+        "Providing oral care for a client who is unconscious.",
+        "Performing foot care for a client with type 2 diabetes.",
+        "Assisting a stable, post-operative client with a partial bed bath.",
+        "Evaluating the skin integrity of an immobile client."
+      ],
+      "correctIndex": 2,
+      "rationale": "Delegation to a UAP is appropriate for stable clients with predictable outcomes. ==Assisting with a bath is a standard task within the UAP's scope of practice.== The other tasks require the specialized skills of a nurse: oral care for an unconscious patient involves aspiration risk, diabetic foot care requires assessment for neuropathy and skin breakdown, and evaluating skin integrity is a nursing assessment.",
+      "source": "author-original"
+    },
+    {
+      "id": "Q-FUND-021",
+      "type": "mcq",
+      "category": "Mobility & Safety",
+      "difficulty": "medium",
+      "stem": "A client who has been on bedrest for several days is assisted to a standing position and reports feeling 'dizzy and lightheaded.'\n\nWhat is the nurse's immediate priority action?",
+      "options": [
+        "Take the client's blood pressure while they are standing.",
+        "Assist the client to sit back down on the bed immediately.",
+        "Quickly ambulate the client to a chair to prevent a fall.",
+        "Obtain a glass of water for the client."
+      ],
+      "correctIndex": 1,
+      "rationale": "The client's symptoms are indicative of orthostatic hypotension. The immediate priority is client safety. ==Assisting the client back to a sitting or lying position will prevent a fall and help restore blood flow to the brain.== Once the client is safe, the nurse can then proceed with taking vital signs.",
+      "source": "author-original"
+    },
+    {
+      "id": "Q-FUND-022",
+      "type": "mcq",
+      "category": "Fundamentals",
+      "difficulty": "medium",
+      "stem": "A nurse enters a client's room and observes the client's spouse pressing the button on the Patient-Controlled Analgesia (PCA) pump.\n\nWhat is the nurse's priority action?",
+      "options": [
+        "Reinforce education with the client and spouse that only the client should press the button.",
+        "Discontinue the PCA pump immediately.",
+        "Notify the provider of the pump misuse.",
+        "Document the event in the client's chart."
+      ],
+      "correctIndex": 0,
+      "rationale": "This is a critical safety issue known as 'PCA by proxy.' The priority action is to intervene and provide immediate education to prevent an overdose. ==The pump is designed so that the patient will become too sedated to press the button, which is a natural safety mechanism.== If someone else presses it, this mechanism is bypassed.",
+      "source": "author-original"
+    },
+    {
+      "id": "Q-FUND-023",
+      "type": "mcq",
+      "category": "Hygiene & Skin Care",
+      "difficulty": "medium",
+      "stem": "A nurse is performing oral care for an unconscious client.\n\nWhich action is most important to prevent aspiration?",
+      "options": [
+        "Positioning the client in a supine (on back) position.",
+        "Using a large amount of water to ensure the mouth is clean.",
+        "Placing the client in a side-lying (Sims') position.",
+        "Using a firm toothbrush to remove plaque buildup."
+      ],
+      "correctIndex": 2,
+      "rationale": "==Positioning an unconscious client on their side allows secretions and water to drain out of the mouth by gravity, preventing them from pooling in== the back of the throat and being aspirated into the lungs. This is the single most important action to ensure safety during this procedure.",
+      "source": "author-original"
+    },
+    {
+      "id": "Q-FUND-024",
+      "type": "mcq",
+      "category": "Nursing Process",
+      "difficulty": "medium",
+      "stem": "A goal for a client with a new diagnosis of diabetes is to 'demonstrate correct blood glucose monitoring technique.' The client successfully performs the technique with the nurse observing.\n\nWhich phase of the nursing process is the nurse performing?",
+      "options": [
+        "Planning",
+        "Evaluation",
+        "Assessment",
+        "Implementation"
+      ],
+      "correctIndex": 1,
+      "rationale": "The nurse is evaluating the client's performance against the established goal. By observing the client's ability to perform the skill, the nurse determines if the goal was met and if the interventions (teaching) were effective. ==This is the core of the evaluation phase.==",
+      "source": "author-original"
+    },
+    {
+      "id": "Q-FUND-025",
+      "type": "mcq",
+      "category": "Pain Management",
+      "difficulty": "medium",
+      "stem": "A nurse is calling a provider about a client's uncontrolled postoperative pain. The nurse states, 'The client rates his pain as 9/10 and is requesting more medication. I am concerned the current analgesic is not effective.'\n\nThis statement represents which part of the SBAR communication tool?",
+      "options": [
+        "Situation",
+        "Background",
+        "Assessment",
+        "Recommendation"
+      ],
+      "correctIndex": 2,
+      "rationale": "==The 'Assessment' component of SBAR is the nurse's professional conclusion about the situation.== Stating 'I am concerned the current analgesic is not effective' is an interpretation of the data (pain rating, patient request) and a clinical judgment, which is the essence of the assessment step in this context.",
+      "source": "author-original"
+    },
+    {
+      "id": "Q-FUND-026",
+      "type": "mcq",
+      "category": "Vital Signs",
+      "difficulty": "medium",
+      "stem": "A nurse is preparing to take a client's blood pressure. The client has a history of a right-sided mastectomy and has an intravenous (IV) line in their left antecubital fossa.\n\nWhat is the nurse's most appropriate action?",
+      "options": [
+        "Document that the blood pressure cannot be taken.",
+        "Place the BP cuff on the left arm, above the IV site.",
+        "Place the BP cuff on the client's right arm.",
+        "Take the blood pressure on one of the client's lower legs (thigh)."
+      ],
+      "correctIndex": 3,
+      "rationale": "==Blood pressure should not be taken on an extremity with a mastectomy due to the risk of lymphedema.== It should also not be taken on an arm with an IV, as it can interfere with the infusion and cause inaccurate readings. The correct alternative site is the thigh, using the popliteal artery.",
+      "source": "author-original"
+    },
+    {
+      "id": "Q-FUND-027",
+      "type": "mcq",
+      "category": "Mobility & Safety",
+      "difficulty": "medium",
+      "stem": "A nurse is teaching a client how to use crutches. The client needs to go up a flight of stairs.\n\nWhich instruction from the nurse is correct?",
+      "options": [
+        "'Place both crutches under one arm to use the handrail.'",
+        "'Go up with your good leg first, then your crutches and injured leg.'",
+        "'Lead with your crutches, then your injured leg.'",
+        "'Go up with your injured leg first, followed by your good leg and crutches.'"
+      ],
+      "correctIndex": 1,
+      "rationale": "A useful mnemonic is 'Up with the good, down with the bad.' When ascending stairs, the client should use their stronger (uninjured) leg to propel themselves up to the next step first. ==Then, they bring the crutches and the weaker (injured) leg up to meet it.== This uses the stronger muscles for the work of lifting the body.",
+      "source": "author-original"
+    },
+    {
+      "id": "Q-FUND-028",
+      "type": "mcq",
+      "category": "Safety",
+      "difficulty": "medium",
+      "stem": "An elderly client is admitted to the hospital and is assessed as a high risk for falls. The client is alert and oriented.\n\nWhich intervention is most effective in preventing falls for this client?",
+      "options": [
+        "Instructing the client to use the call light for assistance before getting up.",
+        "Administering a sedative to keep the client in bed.",
+        "Placing the client in a room far from the nurses' station to ensure it is quiet.",
+        "Keeping all four side rails up on the bed at all times."
+      ],
+      "correctIndex": 0,
+      "rationale": "For an alert and oriented client, education and promoting a partnership in safety are key. ==Proactive instructions to use the call light empower the client to be part of their own safety plan.== Keeping all four side rails up is considered a restraint, placing the client far from the nurses' station decreases observation, and sedating the client increases fall risk.",
+      "source": "author-original"
+    }
+  ]
+}

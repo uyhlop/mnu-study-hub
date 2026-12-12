@@ -1,0 +1,1993 @@
+{
+ "schema": "mnu-hub-objective-map/1",
+ "classSlug": "health-assessment",
+ "examSlug": "exam-2",
+ "course": "Health Assessment",
+ "exam": "Exam 2",
+ "status": "not-updated",
+ "method": "none",
+ "methodNote": "No current course objectives (not-updated course). All items are unmapped by design.",
+ "generated": "2026-11-23",
+ "objectives": [],
+ "uncoveredObjectives": [],
+ "files": {
+  "exam": {
+   "items": 181,
+   "mapped": 0,
+   "unmapped": 181,
+   "unmappedIds": [
+    "HA-EXAM-2-MCQ-001",
+    "HA-EXAM-2-MCQ-002",
+    "HA-EXAM-2-MCQ-003",
+    "HA-EXAM-2-MCQ-004",
+    "HA-EXAM-2-MCQ-005",
+    "HA-EXAM-2-MCQ-006",
+    "HA-EXAM-2-MCQ-007",
+    "HA-EXAM-2-MCQ-008",
+    "HA-EXAM-2-MCQ-009",
+    "HA-EXAM-2-MCQ-010",
+    "HA-EXAM-2-MCQ-011",
+    "HA-EXAM-2-MCQ-012",
+    "HA-EXAM-2-MCQ-013",
+    "HA-EXAM-2-MCQ-014",
+    "HA-EXAM-2-MCQ-015",
+    "HA-EXAM-2-MCQ-016",
+    "HA-EXAM-2-MCQ-017",
+    "HA-EXAM-2-MCQ-018",
+    "HA-EXAM-2-MCQ-019",
+    "HA-EXAM-2-MCQ-020",
+    "HA-EXAM-2-MCQ-021",
+    "HA-EXAM-2-MCQ-022",
+    "HA-EXAM-2-MCQ-023",
+    "HA-EXAM-2-MCQ-024",
+    "HA-EXAM-2-MCQ-025",
+    "HA-EXAM-2-MCQ-026",
+    "HA-EXAM-2-MCQ-027",
+    "HA-EXAM-2-MCQ-028",
+    "HA-EXAM-2-MCQ-029",
+    "HA-EXAM-2-MCQ-030",
+    "HA-EXAM-2-MCQ-031",
+    "HA-EXAM-2-MCQ-032",
+    "HA-EXAM-2-MCQ-033",
+    "HA-EXAM-2-MCQ-034",
+    "HA-EXAM-2-MCQ-035",
+    "HA-EXAM-2-MCQ-036",
+    "HA-EXAM-2-MCQ-037",
+    "HA-EXAM-2-MCQ-038",
+    "HA-EXAM-2-MCQ-039",
+    "HA-EXAM-2-MCQ-040",
+    "HA-EXAM-2-MCQ-041",
+    "HA-EXAM-2-MCQ-042",
+    "HA-EXAM-2-MCQ-043",
+    "HA-EXAM-2-MCQ-044",
+    "HA-EXAM-2-MCQ-045",
+    "HA-EXAM-2-MCQ-046",
+    "HA-EXAM-2-MCQ-047",
+    "HA-EXAM-2-MCQ-048",
+    "HA-EXAM-2-MCQ-049",
+    "HA-EXAM-2-MCQ-050",
+    "HA-EXAM-2-MCQ-051",
+    "HA-EXAM-2-MCQ-052",
+    "HA-EXAM-2-MCQ-053",
+    "HA-EXAM-2-MCQ-054",
+    "HA-EXAM-2-MCQ-055",
+    "HA-EXAM-2-MCQ-056",
+    "HA-EXAM-2-MCQ-057",
+    "HA-EXAM-2-MCQ-058",
+    "HA-EXAM-2-MCQ-059",
+    "HA-EXAM-2-MCQ-060",
+    "HA-EXAM-2-MCQ-061",
+    "HA-EXAM-2-MCQ-062",
+    "HA-EXAM-2-MCQ-063",
+    "HA-EXAM-2-MCQ-064",
+    "HA-EXAM-2-MCQ-065",
+    "HA-EXAM-2-MCQ-066",
+    "HA-EXAM-2-MCQ-067",
+    "HA-EXAM-2-MCQ-068",
+    "HA-EXAM-2-MCQ-069",
+    "HA-EXAM-2-MCQ-070",
+    "HA-EXAM-2-MCQ-071",
+    "HA-EXAM-2-MCQ-072",
+    "HA-EXAM-2-MCQ-073",
+    "HA-EXAM-2-MCQ-074",
+    "HA-EXAM-2-MCQ-075",
+    "HA-EXAM-2-MCQ-076",
+    "HA-EXAM-2-MCQ-077",
+    "HA-EXAM-2-MCQ-078",
+    "HA-EXAM-2-MCQ-079",
+    "HA-EXAM-2-MCQ-080",
+    "HA-EXAM-2-MCQ-081",
+    "HA-EXAM-2-MCQ-082",
+    "HA-EXAM-2-MCQ-083",
+    "HA-EXAM-2-MCQ-084",
+    "HA-EXAM-2-MCQ-085",
+    "HA-EXAM-2-MCQ-086",
+    "HA-EXAM-2-MCQ-087",
+    "HA-EXAM-2-MCQ-088",
+    "HA-EXAM-2-MCQ-089",
+    "HA-EXAM-2-MCQ-090",
+    "HA-EXAM-2-MCQ-091",
+    "HA-EXAM-2-MCQ-092",
+    "HA-EXAM-2-MCQ-093",
+    "HA-EXAM-2-MCQ-094",
+    "HA-EXAM-2-MCQ-095",
+    "HA-EXAM-2-MCQ-096",
+    "HA-EXAM-2-MCQ-097",
+    "HA-EXAM-2-MCQ-098",
+    "HA-EXAM-2-MCQ-099",
+    "HA-EXAM-2-MCQ-100",
+    "HA-EXAM-2-MCQ-101",
+    "HA-EXAM-2-MCQ-102",
+    "HA-EXAM-2-MCQ-103",
+    "HA-EXAM-2-MCQ-104",
+    "HA-EXAM-2-MCQ-105",
+    "HA-EXAM-2-MCQ-106",
+    "HA-EXAM-2-MCQ-107",
+    "HA-EXAM-2-MCQ-108",
+    "HA-EXAM-2-MCQ-109",
+    "HA-EXAM-2-MCQ-110",
+    "HA-EXAM-2-MCQ-111",
+    "HA-EXAM-2-MCQ-112",
+    "HA-EXAM-2-MCQ-113",
+    "HA-EXAM-2-MCQ-114",
+    "HA-EXAM-2-MCQ-115",
+    "HA-EXAM-2-MCQ-116",
+    "HA-EXAM-2-MCQ-117",
+    "HA-EXAM-2-MCQ-118",
+    "HA-EXAM-2-MCQ-119",
+    "HA-EXAM-2-MCQ-120",
+    "HA-EXAM-2-MCQ-121",
+    "HA-EXAM-2-MCQ-122",
+    "HA-EXAM-2-MCQ-123",
+    "HA-EXAM-2-MCQ-124",
+    "HA-EXAM-2-MCQ-125",
+    "HA-EXAM-2-MCQ-126",
+    "HA-EXAM-2-MCQ-127",
+    "HA-EXAM-2-MCQ-128",
+    "HA-EXAM-2-MCQ-129",
+    "HA-EXAM-2-MCQ-130",
+    "HA-EXAM-2-SATA-001",
+    "HA-EXAM-2-SATA-002",
+    "HA-EXAM-2-SATA-003",
+    "HA-EXAM-2-SATA-004",
+    "HA-EXAM-2-SATA-005",
+    "HA-EXAM-2-SATA-006",
+    "HA-EXAM-2-SATA-007",
+    "HA-EXAM-2-SATA-008",
+    "HA-EXAM-2-SATA-009",
+    "HA-EXAM-2-SATA-010",
+    "HA-EXAM-2-SATA-011",
+    "HA-EXAM-2-SATA-012",
+    "HA-EXAM-2-SATA-013",
+    "HA-EXAM-2-SATA-014",
+    "HA-EXAM-2-SATA-015",
+    "HA-EXAM-2-SATA-016",
+    "HA-EXAM-2-SATA-017",
+    "HA-EXAM-2-SATA-018",
+    "HA-EXAM-2-SATA-019",
+    "HA-EXAM-2-SATA-020",
+    "HA-EXAM-2-SATA-021",
+    "HA-EXAM-2-SATA-022",
+    "HA-EXAM-2-SATA-023",
+    "HA-EXAM-2-SATA-024",
+    "HA-EXAM-2-SATA-025",
+    "HA-EXAM-2-SATA-026",
+    "HA-EXAM-2-SATA-027",
+    "HA-EXAM-2-SATA-028",
+    "HA-EXAM-2-SATA-029",
+    "HA-EXAM-2-SATA-030",
+    "HA-EXAM-2-SATA-031",
+    "HA-EXAM-2-SATA-032",
+    "HA-EXAM-2-SATA-033",
+    "HA-EXAM-2-SATA-034",
+    "HA-EXAM-2-SATA-035",
+    "HA-EXAM-2-SATA-036",
+    "HA-EXAM-2-SATA-037",
+    "HA-EXAM-2-SATA-038",
+    "HA-EXAM-2-SATA-039",
+    "HA-EXAM-2-SATA-040",
+    "HA-EXAM-2-SATA-041",
+    "HA-EXAM-2-SATA-042",
+    "HA-EXAM-2-SATA-043",
+    "HA-EXAM-2-SATA-044",
+    "HA-EXAM-2-SATA-045",
+    "HA-EXAM-2-SATA-046",
+    "HA-EXAM-2-SATA-047",
+    "HA-EXAM-2-SATA-048",
+    "HA-EXAM-2-SATA-049",
+    "HA-EXAM-2-SATA-050",
+    "HA-EXAM-2-SATA-051"
+   ],
+   "map": [
+    {
+     "id": "HA-EXAM-2-MCQ-001",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-002",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-003",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-004",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-005",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-006",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-007",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-008",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-009",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-010",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-011",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-012",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-013",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-014",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-015",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-016",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-017",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-018",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-019",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-020",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-021",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-022",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-023",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-024",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-025",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-026",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-027",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-028",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-029",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-030",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-031",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-032",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-033",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-034",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-035",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-036",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-037",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-038",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-039",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-040",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-041",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-042",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-043",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-044",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-045",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-046",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-047",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-048",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-049",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-050",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-051",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-052",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-053",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-054",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-055",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-056",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-057",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-058",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-059",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-060",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-061",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-062",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-063",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-064",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-065",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-066",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-067",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-068",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-069",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-070",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-071",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-072",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-073",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-074",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-075",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-076",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-077",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-078",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-079",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-080",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-081",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-082",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-083",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-084",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-085",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-086",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-087",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-088",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-089",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-090",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-091",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-092",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-093",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-094",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-095",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-096",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-097",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-098",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-099",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-100",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-101",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-102",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-103",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-104",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-105",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-106",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-107",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-108",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-109",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-110",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-111",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-112",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-113",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-114",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-115",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-116",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-117",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-118",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-119",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-120",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-121",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-122",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-123",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-124",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-125",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-126",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-127",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-128",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-129",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-MCQ-130",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-SATA-001",
+     "kind": "exam-sata",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-SATA-002",
+     "kind": "exam-sata",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-SATA-003",
+     "kind": "exam-sata",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-SATA-004",
+     "kind": "exam-sata",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-SATA-005",
+     "kind": "exam-sata",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-SATA-006",
+     "kind": "exam-sata",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-SATA-007",
+     "kind": "exam-sata",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-SATA-008",
+     "kind": "exam-sata",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-SATA-009",
+     "kind": "exam-sata",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-SATA-010",
+     "kind": "exam-sata",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-SATA-011",
+     "kind": "exam-sata",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-SATA-012",
+     "kind": "exam-sata",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-SATA-013",
+     "kind": "exam-sata",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-SATA-014",
+     "kind": "exam-sata",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-SATA-015",
+     "kind": "exam-sata",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-SATA-016",
+     "kind": "exam-sata",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-SATA-017",
+     "kind": "exam-sata",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-SATA-018",
+     "kind": "exam-sata",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-SATA-019",
+     "kind": "exam-sata",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-SATA-020",
+     "kind": "exam-sata",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-SATA-021",
+     "kind": "exam-sata",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-SATA-022",
+     "kind": "exam-sata",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-SATA-023",
+     "kind": "exam-sata",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-SATA-024",
+     "kind": "exam-sata",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-SATA-025",
+     "kind": "exam-sata",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-SATA-026",
+     "kind": "exam-sata",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-SATA-027",
+     "kind": "exam-sata",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-SATA-028",
+     "kind": "exam-sata",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-SATA-029",
+     "kind": "exam-sata",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-SATA-030",
+     "kind": "exam-sata",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-SATA-031",
+     "kind": "exam-sata",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-SATA-032",
+     "kind": "exam-sata",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-SATA-033",
+     "kind": "exam-sata",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-SATA-034",
+     "kind": "exam-sata",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-SATA-035",
+     "kind": "exam-sata",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-SATA-036",
+     "kind": "exam-sata",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-SATA-037",
+     "kind": "exam-sata",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-SATA-038",
+     "kind": "exam-sata",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-SATA-039",
+     "kind": "exam-sata",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-SATA-040",
+     "kind": "exam-sata",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-SATA-041",
+     "kind": "exam-sata",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-SATA-042",
+     "kind": "exam-sata",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-SATA-043",
+     "kind": "exam-sata",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-SATA-044",
+     "kind": "exam-sata",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-SATA-045",
+     "kind": "exam-sata",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-SATA-046",
+     "kind": "exam-sata",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-SATA-047",
+     "kind": "exam-sata",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-SATA-048",
+     "kind": "exam-sata",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-SATA-049",
+     "kind": "exam-sata",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-SATA-050",
+     "kind": "exam-sata",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-SATA-051",
+     "kind": "exam-sata",
+     "objectives": [],
+     "method": "unmapped"
+    }
+   ]
+  },
+  "terms": {
+   "items": 99,
+   "mapped": 0,
+   "unmapped": 99,
+   "unmappedIds": [
+    "HA-EXAM-2-FC-001",
+    "HA-EXAM-2-FC-002",
+    "HA-EXAM-2-FC-003",
+    "HA-EXAM-2-FC-004",
+    "HA-EXAM-2-FC-005",
+    "HA-EXAM-2-FC-006",
+    "HA-EXAM-2-FC-007",
+    "HA-EXAM-2-FC-008",
+    "HA-EXAM-2-FC-009",
+    "HA-EXAM-2-FC-010",
+    "HA-EXAM-2-FC-011",
+    "HA-EXAM-2-FC-012",
+    "HA-EXAM-2-FC-013",
+    "HA-EXAM-2-FC-014",
+    "HA-EXAM-2-FC-015",
+    "HA-EXAM-2-FC-016",
+    "HA-EXAM-2-FC-017",
+    "HA-EXAM-2-FC-018",
+    "HA-EXAM-2-FC-019",
+    "HA-EXAM-2-FC-020",
+    "HA-EXAM-2-FC-021",
+    "HA-EXAM-2-FC-022",
+    "HA-EXAM-2-FC-023",
+    "HA-EXAM-2-FC-024",
+    "HA-EXAM-2-FC-025",
+    "HA-EXAM-2-FC-026",
+    "HA-EXAM-2-FC-027",
+    "HA-EXAM-2-FC-028",
+    "HA-EXAM-2-FC-029",
+    "HA-EXAM-2-FC-030",
+    "HA-EXAM-2-FC-031",
+    "HA-EXAM-2-FC-032",
+    "HA-EXAM-2-FC-033",
+    "HA-EXAM-2-FC-034",
+    "HA-EXAM-2-FC-035",
+    "HA-EXAM-2-FC-036",
+    "HA-EXAM-2-FC-037",
+    "HA-EXAM-2-FC-038",
+    "HA-EXAM-2-FC-039",
+    "HA-EXAM-2-FC-040",
+    "HA-EXAM-2-FC-041",
+    "HA-EXAM-2-FC-042",
+    "HA-EXAM-2-FC-043",
+    "HA-EXAM-2-FC-044",
+    "HA-EXAM-2-FC-045",
+    "HA-EXAM-2-FC-046",
+    "HA-EXAM-2-FC-047",
+    "HA-EXAM-2-FC-048",
+    "HA-EXAM-2-FC-049",
+    "HA-EXAM-2-FC-050",
+    "HA-EXAM-2-FC-051",
+    "HA-EXAM-2-FC-052",
+    "HA-EXAM-2-FC-053",
+    "HA-EXAM-2-FC-054",
+    "HA-EXAM-2-FC-055",
+    "HA-EXAM-2-FC-056",
+    "HA-EXAM-2-FC-057",
+    "HA-EXAM-2-FC-058",
+    "HA-EXAM-2-FC-059",
+    "HA-EXAM-2-FC-060",
+    "HA-EXAM-2-FC-061",
+    "HA-EXAM-2-FC-062",
+    "HA-EXAM-2-FC-063",
+    "HA-EXAM-2-FC-064",
+    "HA-EXAM-2-FC-065",
+    "HA-EXAM-2-FC-066",
+    "HA-EXAM-2-FC-067",
+    "HA-EXAM-2-FC-068",
+    "HA-EXAM-2-FC-069",
+    "HA-EXAM-2-FC-070",
+    "HA-EXAM-2-FC-071",
+    "HA-EXAM-2-FC-072",
+    "HA-EXAM-2-FC-073",
+    "HA-EXAM-2-FC-074",
+    "HA-EXAM-2-FC-075",
+    "HA-EXAM-2-FC-076",
+    "HA-EXAM-2-FC-077",
+    "HA-EXAM-2-FC-078",
+    "HA-EXAM-2-FC-079",
+    "HA-EXAM-2-FC-080",
+    "HA-EXAM-2-FC-081",
+    "HA-EXAM-2-FC-082",
+    "HA-EXAM-2-FC-083",
+    "HA-EXAM-2-FC-084",
+    "HA-EXAM-2-FC-085",
+    "HA-EXAM-2-FC-086",
+    "HA-EXAM-2-FC-087",
+    "HA-EXAM-2-FC-088",
+    "HA-EXAM-2-FC-089",
+    "HA-EXAM-2-FC-090",
+    "HA-EXAM-2-FC-091",
+    "HA-EXAM-2-FC-092",
+    "HA-EXAM-2-FC-093",
+    "HA-EXAM-2-FC-094",
+    "HA-EXAM-2-FC-095",
+    "HA-EXAM-2-FC-096",
+    "HA-EXAM-2-FC-097",
+    "HA-EXAM-2-FC-098",
+    "HA-EXAM-2-FC-099"
+   ],
+   "map": [
+    {
+     "id": "HA-EXAM-2-FC-001",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-002",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-003",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-004",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-005",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-006",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-007",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-008",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-009",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-010",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-011",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-012",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-013",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-014",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-015",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-016",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-017",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-018",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-019",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-020",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-021",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-022",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-023",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-024",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-025",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-026",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-027",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-028",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-029",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-030",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-031",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-032",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-033",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-034",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-035",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-036",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-037",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-038",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-039",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-040",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-041",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-042",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-043",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-044",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-045",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-046",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-047",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-048",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-049",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-050",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-051",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-052",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-053",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-054",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-055",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-056",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-057",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-058",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-059",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-060",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-061",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-062",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-063",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-064",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-065",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-066",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-067",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-068",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-069",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-070",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-071",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-072",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-073",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-074",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-075",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-076",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-077",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-078",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-079",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-080",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-081",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-082",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-083",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-084",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-085",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-086",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-087",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-088",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-089",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-090",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-091",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-092",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-093",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-094",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-095",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-096",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-097",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-098",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    },
+    {
+     "id": "HA-EXAM-2-FC-099",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,25 @@
+# Build outputs
+.next
+out
+build
+
+# Dependencies
+node_modules
+
+# Claude worktrees and config
+.claude
+
+# Version control
+.git
+
+# Large media
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# Vercel local config
+.vercel
+
+# Env files
+.env*

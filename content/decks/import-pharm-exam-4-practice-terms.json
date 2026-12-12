@@ -1,0 +1,858 @@
+{
+  "year": 1,
+  "semester": "fall",
+  "course": "pharmacology",
+  "courseLabel": "Pharmacology",
+  "subject": "Pharmacology",
+  "title": "Exam 4 — Terms (Neuro & GI Pharmacology)",
+  "sourceUrl": "https://codepen.io/Ray-Kosgei/pen/azmWQYa",
+  "cards": [
+    {
+      "term": "Sympathetic Nervous System (SNS)",
+      "definition": "• The division of the ANS responsible for **\"fight or flight\"** responses.\n• **Increases heart rate**, **dilates pupils**, bronchodilation, vasoconstriction, **decreases GI motility**.",
+      "category": "AUTONOMIC NERVOUS SYSTEM — BACKGROUND",
+      "tip": "**\"Think 'fight or flight' — your body prepping for action.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Parasympathetic Nervous System (PNS)",
+      "definition": "• The division of the ANS responsible for **\"rest and digest\"** responses.\n• **Decreases heart rate**, **increases GI motility**, promotes urination and digestion, **constricts pupils**.",
+      "category": "AUTONOMIC NERVOUS SYSTEM — BACKGROUND",
+      "tip": "**\"Think 'rest and digest' — your body chilling out.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Adrenergic Receptor",
+      "definition": "• A receptor that responds to **epinephrine and norepinephrine**; found in the SNS.\n• Subtypes include **alpha-1, alpha-2, beta-1, and beta-2**.",
+      "category": "AUTONOMIC NERVOUS SYSTEM — BACKGROUND",
+      "tip": "**\"'Adrenaline receptors' — they respond to your adrenaline (epinephrine).\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Cholinergic Receptor",
+      "definition": "• A receptor that responds to **acetylcholine (ACh)**; associated with the PNS.\n• Stimulation mimics parasympathetic effects.",
+      "category": "AUTONOMIC NERVOUS SYSTEM — BACKGROUND",
+      "tip": "**\"Cholinergic = acetylCholine — the PNS neurotransmitter.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Dopaminergic Receptor",
+      "definition": "• A receptor stimulated by **dopamine** that causes **dilation** of renal, mesenteric, coronary, and cerebral blood vessels.\n• Increases blood flow to those organs.",
+      "category": "AUTONOMIC NERVOUS SYSTEM — BACKGROUND",
+      "tip": "**\"Dopamine at low doses = dilate key organ vessels. Think 'D for Dilation.'\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Neurotransmitter",
+      "definition": "• A chemical messenger released by neurons that transmits signals across a synapse to a target receptor.\n• Examples: **acetylcholine, norepinephrine, dopamine**.",
+      "category": "AUTONOMIC NERVOUS SYSTEM — BACKGROUND",
+      "tip": "**\"The chemical 'text message' between nerve cells.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Agonist",
+      "definition": "• A drug or substance that binds to a receptor and **activates it**.\n• Mimics the effect of the natural neurotransmitter.",
+      "category": "AUTONOMIC NERVOUS SYSTEM — BACKGROUND",
+      "tip": "**\"Agonist = activator. It says 'yes' to the receptor.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Antagonist",
+      "definition": "• A drug or substance that binds to a receptor and **blocks it**.\n• Prevents the natural neurotransmitter from activating it.",
+      "category": "AUTONOMIC NERVOUS SYSTEM — BACKGROUND",
+      "tip": "**\"Antagonist = blocker. It says 'no' to the receptor.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Dopamine — MOA",
+      "definition": "• Naturally occurring catecholamine with **dose-dependent effects**.\n• **Low dose:** stimulates dopaminergic receptors (**vasodilation**).\n• **Moderate dose:** stimulates beta-1 receptors (**increases cardiac output**).\n• **High dose:** stimulates alpha-1 receptors (**vasoconstriction**).",
+      "category": "ADRENERGIC AGONISTS (SYMPATHOMIMETICS)",
+      "tip": "**\"Low = dilate, middle = heart, high = squeeze. 'D-M-H: Dilate, More pump, Hypertension.'\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Dopamine — Indications",
+      "definition": "• Used in critical illness and **ICU settings** for shock, hypotension, and to improve cardiac output and renal perfusion.\n• Administered as an **IV drip**.",
+      "category": "ADRENERGIC AGONISTS (SYMPATHOMIMETICS)",
+      "tip": "**\"ICU drug only — always an IV drip, never a pill.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Dopamine — Nursing Considerations",
+      "definition": "• Monitor IV site for **infiltration and extravasation** (can cause tissue damage).\n• Use an **infusion pump**, dose in mcg/kg/min.\n• Monitor BP and cardiac rhythm, assess for signs of adequate perfusion (urine output, skin color, LOC).",
+      "category": "ADRENERGIC AGONISTS (SYMPATHOMIMETICS)",
+      "tip": "**\"'PUMP it slow, watch the site, check the flow' — infusion pump, extravasation, perfusion signs.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Epinephrine — MOA",
+      "definition": "• Endogenous catecholamine; prototypical **nonselective** adrenergic agonist.\n• Acts on **both alpha and beta** adrenergic receptors.\n• Produces **vasoconstriction**, **increased heart rate/contractility**, and **bronchodilation**.",
+      "category": "ADRENERGIC AGONISTS (SYMPATHOMIMETICS)",
+      "tip": "**\"Epi hits everything — alpha AND beta. The ultimate 'fight or flight' drug.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Epinephrine — Indications",
+      "definition": "• **Cardiac arrest** (asystole — IV push in codes).\n• **Anaphylaxis** (subcutaneous).\n• Used as an IV drip in critical care settings similar to norepinephrine.",
+      "category": "ADRENERGIC AGONISTS (SYMPATHOMIMETICS)",
+      "tip": "**\"Two big uses: code blue (IV push) and anaphylaxis (SQ). Think EpiPen for allergic reactions.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Epinephrine — Nursing Considerations",
+      "definition": "• Check IV site frequently for **extravasation**.\n• Use an infusion pump, **monitor cardiac rhythm** and vital signs continuously.\n• Watch for dangerous cardiovascular effects; assess perfusion.",
+      "category": "ADRENERGIC AGONISTS (SYMPATHOMIMETICS)",
+      "tip": "**\"Same general vasoactive drug rules as dopamine — watch the site, use the pump, monitor the heart.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Metoprolol — MOA",
+      "definition": "• **Selective beta-1** adrenergic blocker.\n• Blocks beta-1 receptors in the heart, **reducing heart rate, contractility, and blood pressure**.",
+      "category": "ADRENERGIC BLOCKERS",
+      "tip": "**\"Metro = heart only (selective beta-1). Slows the heart down. 'Metoprolol minds the heart.'\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Metoprolol — Indications and Key Effects",
+      "definition": "• Used for **hypertension, angina, heart failure, and dysrhythmias**.\n• Lowers heart rate and blood pressure by blocking sympathetic stimulation of the heart.",
+      "category": "ADRENERGIC BLOCKERS",
+      "tip": "**\"Beta blockers end in '-olol.' Metoprolol slows the beat and drops the pressure.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Doxazosin — MOA",
+      "definition": "• **Alpha-1 adrenergic blocker**.\n• Blocks alpha-1 receptors causing **vasodilation**, which lowers blood pressure.\n• Also **relaxes smooth muscle** in the prostate and bladder neck.",
+      "category": "ADRENERGIC BLOCKERS",
+      "tip": "**\"Alpha blockers dilate blood vessels. Doxazosin = dilation. Also used for BPH.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Doxazosin — Indications",
+      "definition": "• **Hypertension** and **benign prostatic hyperplasia (BPH)**.\n• In BPH, it relaxes smooth muscle in the prostate and bladder neck, improving urinary flow.",
+      "category": "ADRENERGIC BLOCKERS",
+      "tip": "**\"Alpha-1 receptors control both blood vessel tone and prostate/bladder neck tension. Block them = lower BP and easier urination. 'Doxazosin drains the pressure — in your vessels and your bladder.'\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Doxazosin — Key Adverse Effect",
+      "definition": "• **Orthostatic hypotension** — a significant drop in blood pressure upon standing.\n• Risks dizziness and falls, especially with the first dose (**\"first-dose effect\"**).",
+      "category": "ADRENERGIC BLOCKERS",
+      "tip": "**\"Alpha blockers = vasodilation = blood pools in legs when you stand up. Teach patients to rise slowly.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Cholinergic Agonist — Effects",
+      "definition": "• Drugs that mimic parasympathetic (PNS) stimulation.\n• **Increased GI motility** and peristalsis, stimulation of **bladder emptying**, increased secretions, **bradycardia**, **bronchoconstriction**, miosis (pupil constriction).",
+      "category": "CHOLINERGIC AGONISTS",
+      "tip": "**\"Cholinergic = PNS = 'rest and digest' on overdrive.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Cholinergic Crisis — Symptoms (SLUDGE)",
+      "definition": "• Overstimulation of cholinergic receptors causing: **S**alivation, **L**acrimation, **U**rinary incontinence, **D**iarrhea, **G**I cramps, **E**mesis.\n• More severe: heart block, dyspnea, respiratory depression, circulatory collapse, cardiac arrest.",
+      "category": "CHOLINERGIC AGONISTS",
+      "tip": "**\"SLUDGE — everything is dripping and cramping. Antidote is atropine.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Bethanechol (Urecholine) — MOA",
+      "definition": "• **Direct-acting cholinergic agonist** that binds and activates cholinergic receptors.\n• Stimulates **bladder contraction** and promotes urination.",
+      "category": "CHOLINERGIC AGONISTS",
+      "tip": "**\"'Bethanechol makes you pee' — direct PNS receptor activator for urinary retention.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Bethanechol — Indications",
+      "definition": "• **Urinary retention** (non-obstructive).",
+      "category": "CHOLINERGIC AGONISTS",
+      "tip": "**\"One main use: can't pee? Bethanechol. Remember it directly activates the bladder.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Bethanechol — Nursing Considerations and Adverse Effects",
+      "definition": "• Monitor BP, pulse, and respirations; watch for **SLUDGE** symptoms.\n• **Use with caution** in patients with peptic ulcer disease, GI inflammation, asthma, or COPD (can worsen bronchoconstriction).",
+      "category": "CHOLINERGIC AGONISTS",
+      "tip": "**\"It's a PNS drug — COPD patients and GI disease patients are at risk because PNS tightens airways and stimulates GI.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Anticholinergic Drug Effects",
+      "definition": "• **Block acetylcholine** at muscarinic receptors.\n• Producing: **increased heart rate**, **bronchodilation**, **decreased** respiratory secretions, **decreased** GI motility, **decreased** bladder tone, **pupil dilation** (mydriasis), and dry mouth.",
+      "category": "ANTICHOLINERGIC DRUGS",
+      "tip": "**\"Anticholinergics block the 'rest and digest' system — everything dries up and speeds up. 'Can't see, can't pee, can't spit, can't sh**.'\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Anticholinergic Side Effects",
+      "definition": "• **Dry mouth, urinary retention, constipation**, blurred vision, tachycardia, confusion (especially in elderly), anhidrosis (inability to sweat), photophobia.",
+      "category": "ANTICHOLINERGIC DRUGS",
+      "tip": "**\"Same mnemonic — 'Can't see, can't pee, can't spit, can't defecate' plus a fast heart.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Atropine — MOA",
+      "definition": "• Anticholinergic (muscarinic receptor blocker) that **blocks the effects of acetylcholine**.\n• Results in **increasing heart rate** and **decreasing secretions**.",
+      "category": "ANTICHOLINERGIC DRUGS",
+      "tip": "**\"Atropine blocks ACh — blocks the brake on the heart, speeds it up.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Atropine — Indications",
+      "definition": "• **Bradycardia** (sinus node dysfunction, symptomatic second-degree heart block — IV push).\n• Suppressing secretions during surgery or hospice care, pupil dilation during eye exams.\n• **Antidote for cholinergic crisis**.",
+      "category": "ANTICHOLINERGIC DRUGS",
+      "tip": "**\"'Atropine attacks bradycardia.' Also the antidote when someone has a SLUDGE-y cholinergic crisis.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Atropine — Nursing Considerations",
+      "definition": "• Given **IV push** for cardiac emergencies.\n• Monitor heart rate closely. Watch for anticholinergic side effects.\n• Use caution in elderly (**high risk for confusion**).",
+      "category": "ANTICHOLINERGIC DRUGS",
+      "tip": "**\"Push it fast in a code for slow heart rate; watch for the 'dry-up' side effects everywhere else.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Lorazepam (Ativan) — MOA",
+      "definition": "• Benzodiazepine that potentiates the effects of **GABA** (an inhibitory neurotransmitter).\n• **Depresses CNS activity** in the brainstem and limbic system to reduce anxiety.",
+      "category": "CNS DRUGS — ANXIOLYTICS",
+      "tip": "**\"Benzo = boosts GABA = brakes on the brain. 'Lorazepam lowers anxiety by letting GABA win.'\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Lorazepam — Indications",
+      "definition": "• **Anxiety**, **seizure management** (acute), procedural sedation, alcohol withdrawal.",
+      "category": "CNS DRUGS — ANXIOLYTICS",
+      "tip": "**\"Ativan = anxiety and acute seizures. A versatile CNS depressant.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Lorazepam — Adverse Effects",
+      "definition": "• **Sedation**, **respiratory depression**, confusion, hypotension, nausea, vomiting.\n• Risk of **tolerance, dependence, and fetal harm**. Neonatal withdrawal if used in pregnancy.",
+      "category": "CNS DRUGS — ANXIOLYTICS",
+      "tip": "**\"CNS depression = the main risk. Respiratory depression is the most dangerous — especially with IV administration.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Lorazepam — Nursing Considerations",
+      "definition": "• Monitor respirations closely (especially IV).\n• Have antidote **flumazenil** available.\n• Avoid in pregnancy, assess for signs of CNS depression, **do not combine** with other CNS depressants or alcohol.",
+      "category": "CNS DRUGS — ANXIOLYTICS",
+      "tip": "**\"Antidote = Flumazenil. Always watch breathing with IV lorazepam.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Flumazenil",
+      "definition": "• **Benzodiazepine antagonist** used as the **antidote** for benzodiazepine overdose.\n• Reverses CNS and respiratory depression.",
+      "category": "CNS DRUGS — ANXIOLYTICS",
+      "tip": "**\"Flu-maze-nil — it unmazifies (reverses) the benzo.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Tricyclic Antidepressants (TCAs) — MOA",
+      "definition": "• **Block the reuptake of norepinephrine and serotonin** at nerve endings.\n• Causes accumulation of these neurotransmitters at the synapse. Considered second-line for depression.",
+      "category": "ANTIDEPRESSANTS",
+      "tip": "**\"TCAs block the reuptake vacuum — neurotransmitters pile up. Now replaced mostly by SSRIs.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "SSRIs — MOA",
+      "definition": "• **Selectively inhibit the reuptake of serotonin** into the presynaptic neuron.\n• Increases serotonin availability at the synapse. **First-line drugs** for depression.",
+      "category": "ANTIDEPRESSANTS",
+      "tip": "**\"SSRIs = Serotonin Stays. The reuptake transporter is blocked so serotonin lingers.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "SNRIs — MOA",
+      "definition": "• **Inhibit reuptake of both serotonin and norepinephrine**, increasing availability of both at the synapse.\n• Used for depression, anxiety, and pain syndromes.",
+      "category": "ANTIDEPRESSANTS",
+      "tip": "**\"SNRI = Serotonin + Norepinephrine Reuptake Inhibitors — double the blockade.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "MAOIs — MOA",
+      "definition": "• **Inhibit monoamine oxidase**, the enzyme that breaks down serotonin, norepinephrine, and dopamine.\n• Results in increasing levels of all three neurotransmitters.",
+      "category": "ANTIDEPRESSANTS",
+      "tip": "**\"MAO breaks down monoamines. MAOIs block that breakdown. More monoamines = antidepressant effect.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "MAOIs — Patient Teaching: Tyramine Restriction",
+      "definition": "• MAOIs block the breakdown of tyramine in the gut and liver.\n• Eating **tyramine-rich foods** (aged cheeses, cured or smoked meats, fermented foods, red wine, beer, soy sauce, fava beans) while on an MAOI causes a sudden, severe surge in norepinephrine leading to a **hypertensive crisis** — a life-threatening spike in blood pressure.",
+      "category": "ANTIDEPRESSANTS",
+      "tip": "**\"'Tyramine + MAOI = hypertensive crisis.' Teach patients to avoid anything aged, cured, fermented, or pickled. The classic example: aged cheese. 'No wine and cheese on MAOIs.'\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Serotonin Syndrome — Symptoms",
+      "definition": "• Too much serotonergic activity causing: **agitation, delirium, tachycardia, diaphoresis, myoclonus, hyperreflexia, shivering, coarse tremors**.\n• Severe: hyperthermia, seizures, rhabdomyolysis, renal failure, cardiac dysrhythmias, DIC.",
+      "category": "ANTIDEPRESSANTS",
+      "tip": "**\"Serotonin syndrome = everything is revved up and twitching. Think: 'too much sero = tremors, tachycardia, temperature spike.'\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Amitriptyline (Elavil) — MOA",
+      "definition": "• **TCA** that blocks reuptake of norepinephrine and serotonin.\n• Also has significant **anticholinergic** and **antihistamine** properties.",
+      "category": "ANTIDEPRESSANTS",
+      "tip": "**\"TCA = blocks reuptake + heavy anticholinergic side effects. Elavil elevates neurotransmitters.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Amitriptyline — Indications",
+      "definition": "• Depression (second-line), **neurogenic/neuropathic pain** (trigeminal neuralgia), anorexia nervosa, enuresis, OCD.",
+      "category": "ANTIDEPRESSANTS",
+      "tip": "**\"TCAs are versatile beyond depression: pain, bed-wetting, eating disorders. Think 'TCA does more.'\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Amitriptyline — Adverse Effects",
+      "definition": "• **Anticholinergic effects** (dry mouth, constipation, blurred vision, urinary retention), dysrhythmias, drowsiness, **orthostatic hypotension**, impotence.\n• **Contraindicated in pregnancy**. Must be weaned before surgery.",
+      "category": "ANTIDEPRESSANTS",
+      "tip": "**\"The 'anti-everything' side effects: anti-pee, anti-poop, anti-see, plus heart rhythm issues. Wean before surgery — interacts with anesthetics.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Fluoxetine (Prozac) — MOA",
+      "definition": "• Prototypical **SSRI**; selectively **blocks serotonin reuptake**, increasing serotonin at the synapse.",
+      "category": "ANTIDEPRESSANTS",
+      "tip": "**\"Prozac = the original SSRI. Everything SSRI you know starts with Prozac.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Fluoxetine — Indications",
+      "definition": "• **Major depressive disorder**, bulimia nervosa, OCD, panic disorder, premenstrual dysphoric disorder (PMDD).",
+      "category": "ANTIDEPRESSANTS",
+      "tip": "**\"Prozac is broad: depression, bulimia, OCD, panic, PMDD. Remember the '5 Ps.'\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Fluoxetine — Adverse Effects and Nursing Considerations",
+      "definition": "• Weight gain, **sexual dysfunction**, insomnia, headache, dizziness, drowsiness.\n• Risks: **suicidal ideation** (especially early treatment), **serotonin syndrome**, discontinuation syndrome.\n• **Contraindicated with MAOIs**. Takes 4-6 weeks for full effect.",
+      "category": "ANTIDEPRESSANTS",
+      "tip": "**\"The big three risks with SSRIs: suicide watch, serotonin syndrome, discontinuation syndrome. Never stop abruptly — taper.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Antidepressant Discontinuation Syndrome",
+      "definition": "• **Flu-like symptoms**, GI disturbance, dizziness, difficulty concentrating, and fainting.\n• Occurs when antidepressants are **stopped abruptly** rather than tapered.",
+      "category": "ANTIDEPRESSANTS",
+      "tip": "**\"'Don't stop cold turkey' — taper all antidepressants slowly to avoid this.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Venlafaxine (Effexor) — MOA",
+      "definition": "• **SNRI**; inhibits reuptake of **both serotonin and norepinephrine**, increasing availability of both at the synapse.",
+      "category": "ANTIDEPRESSANTS",
+      "tip": "**\"Effexor = effects both serotonin and norepinephrine. Double duty SNRI.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Venlafaxine — Indications",
+      "definition": "• Depression, generalized anxiety disorder (GAD), **diabetic peripheral neuropathy, fibromyalgia**.",
+      "category": "ANTIDEPRESSANTS",
+      "tip": "**\"Effexor is good for pain syndromes too — fibro and diabetic nerve pain. Depression + pain = think Effexor.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Venlafaxine — Adverse Effects",
+      "definition": "• Dizziness, drowsiness, headache, GI upset, anorexia, insomnia.\n• Also: **discontinuation syndrome**, **increased suicide risk**, **serotonin syndrome**.",
+      "category": "ANTIDEPRESSANTS",
+      "tip": "**\"Same big-three SSRI risks apply to SNRIs. Effexor especially notorious for discontinuation syndrome.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Lithium — MOA",
+      "definition": "• Complex mechanism; **alters neurotransmitter activity** in the brain and affects **sodium ion transport** across neuronal membranes.\n• Used to stabilize mood in bipolar disorder.",
+      "category": "MOOD STABILIZERS & CNS STIMULANTS",
+      "tip": "**\"Lithium's exact MOA is complex — just know it alters Na transport and neurotransmitters. It's the classic bipolar drug.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Lithium — Therapeutic Range",
+      "definition": "• **0.6 to 1.2 mEq/L.**\n• Narrow therapeutic window — levels must be monitored regularly to avoid toxicity.",
+      "category": "MOOD STABILIZERS & CNS STIMULANTS",
+      "tip": "**\"'0.6 to 1.2' — memorize this range. Lithium has one of the narrowest windows in pharmacology.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Lithium Toxicity — Signs and Causes",
+      "definition": "• GI discomfort, tremor, confusion, somnolence, seizures, and potentially death.\n• **Hyponatremia increases lithium toxicity** because sodium depletion causes the kidney to retain lithium instead.",
+      "category": "MOOD STABILIZERS & CNS STIMULANTS",
+      "tip": "**\"Low sodium = more lithium retained = toxicity. Keep sodium levels stable. Dehydration is dangerous on lithium.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Lithium — Nursing Considerations",
+      "definition": "• **Monitor serum levels** regularly, maintain **adequate sodium and fluid intake**.\n• **Avoid NSAIDs and diuretics** (increase lithium levels).\n• Assess for signs of toxicity, educate patient not to adjust dose without provider guidance.",
+      "category": "MOOD STABILIZERS & CNS STIMULANTS",
+      "tip": "**\"Lithium and sodium compete — keep the patient hydrated and sodium-stable. Watch for 'SLCT': Shaking, LOC changes, Confusion, Tremor.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "CNS Stimulants — MOA",
+      "definition": "• Stimulate specific areas of the brain by **mimicking SNS neurotransmitters** (norepinephrine, dopamine, serotonin).\n• Increases mental alertness, energy, and focus while **suppressing appetite**.",
+      "category": "MOOD STABILIZERS & CNS STIMULANTS",
+      "tip": "**\"CNS stimulants = more dopamine and norepinephrine = brain on high alert.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Methylphenidate (Ritalin) — MOA",
+      "definition": "• Amphetamine-class **CNS stimulant** that **blocks reuptake of dopamine and norepinephrine** in the brain.\n• Increases concentration and reduces hyperactivity in ADHD.",
+      "category": "MOOD STABILIZERS & CNS STIMULANTS",
+      "tip": "**\"Ritalin = reuptake blocker for dopamine/norepinephrine. More of those = better focus in ADHD.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Methylphenidate — Indications",
+      "definition": "• **ADHD** (primary), narcolepsy.",
+      "category": "MOOD STABILIZERS & CNS STIMULANTS",
+      "tip": "**\"Ritalin calms hyperactivity and keeps narcoleptics awake — opposite of what you'd expect from a stimulant in ADHD.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Methylphenidate — Adverse Effects",
+      "definition": "• Changes in mental status, **tachycardia, insomnia, loss of appetite**, physical dependence, seizures.\n• **Contraindicated** in cardiac disease, HTN, glaucoma, tic disorders, known drug allergy.",
+      "category": "MOOD STABILIZERS & CNS STIMULANTS",
+      "tip": "**\"Stimulant side effects = too much SNS: fast heart, no sleep, no appetite. Watch growth in kids (monitor height and weight).\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Methylphenidate — Nursing Considerations",
+      "definition": "• Monitor **cardiovascular status**, dietary intake, **weight, sleep patterns, and growth** in children.\n• Assess for signs of misuse or addiction. Avoid giving with MAOIs, caffeine, or other stimulants.\n• Administer in the **morning** to avoid insomnia.",
+      "category": "MOOD STABILIZERS & CNS STIMULANTS",
+      "tip": "**\"Morning dose only, monitor growth and heart rate. Parents often ask about appetite — reassure but track weight.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Psychosis",
+      "definition": "• A severe mental disorder characterized by **loss of contact with reality, hallucinations, delusions**, and impaired daily functioning.\n• Examples: schizophrenia, drug-induced psychosis.",
+      "category": "ANTIPSYCHOTICS",
+      "tip": "**\"Psychosis = detached from reality. Hallmark is hallucinations and delusions.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Antipsychotics — MOA",
+      "definition": "• **Block dopamine receptors** in the brain (particularly in the limbic system and basal ganglia).\n• Reduces dopamine activity and produces a tranquilizing effect. Newer atypical antipsychotics **also block serotonin** receptors.",
+      "category": "ANTIPSYCHOTICS",
+      "tip": "**\"Antipsychotics block dopamine. Too much dopamine = psychosis. Block the receptor = calm.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Risperidone — MOA",
+      "definition": "• **Atypical antipsychotic**; dopamine and serotonin receptor antagonist.\n• **Blocks both D2 and 5-HT2 receptors**, addressing both positive and negative symptoms of schizophrenia.",
+      "category": "ANTIPSYCHOTICS",
+      "tip": "**\"Risperdal = blocks dopamine AND serotonin. The dual blockade is what makes it 'atypical.'\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Risperidone — Indications",
+      "definition": "• **Schizophrenia**, mania in **bipolar disorder**.\n• Reduces excitement, paranoia, and negative behaviors.",
+      "category": "ANTIPSYCHOTICS",
+      "tip": "**\"Risperidone = schizophrenia + bipolar mania. Think 'Risperdal reins in the symptoms.'\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Risperidone — Adverse Effects",
+      "definition": "• Nausea, fatigue, dizziness, **orthostatic hypotension**, visual disturbances, **weight gain**, hyperglycemia, sexual dysfunction, menstrual disorders, **extrapyramidal symptoms (EPS)**.\n• **Black Box Warning:** increased risk of death in elderly patients with dementia-related psychosis.",
+      "category": "ANTIPSYCHOTICS",
+      "tip": "**\"EPS + metabolic effects + BBW in dementia. 'Risperdal — watch the elderly, the weight, and the movements.'\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Extrapyramidal Symptoms (EPS)",
+      "definition": "• Movement side effects caused by antipsychotics blocking dopamine in motor pathways.\n• Include **acute dystonia** (muscle spasms), **akathisia** (restlessness), **pseudoparkinsonism** (shuffling gait, tremor), and **tardive dyskinesia**.",
+      "category": "ANTIPSYCHOTICS",
+      "tip": "**\"EPS = dopamine blocked in the wrong place (motor areas). Tardive dyskinesia is the worst — often permanent lip smacking and tongue movements.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Tardive Dyskinesia",
+      "definition": "• Late-onset, **often irreversible EPS** characterized by **involuntary repetitive movements** of the face, lips, tongue, and extremities (lip smacking, tongue protrusion, facial grimacing) caused by long-term antipsychotic use.",
+      "category": "ANTIPSYCHOTICS",
+      "tip": "**\"'Tardive' = late. 'Dyskinesia' = bad movement. Lip smacking is the classic sign.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Neuroleptic Malignant Syndrome (NMS)",
+      "definition": "• A rare but life-threatening reaction to antipsychotics characterized by **high fever, severe muscle rigidity, unstable blood pressure**, altered mental status, and myoglobinemia.",
+      "category": "ANTIPSYCHOTICS",
+      "tip": "**\"NMS = 'FEVER + RIGID + CONFUSED' — a medical emergency. Distinguish from serotonin syndrome (NMS has rigidity and fever; SS has hyperreflexia and clonus).\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Agranulocytosis",
+      "definition": "• A **severe drop in white blood cells** (specifically granulocytes) that can occur as a blood dyscrasia with certain antipsychotics, **greatly increasing infection risk**.",
+      "category": "ANTIPSYCHOTICS",
+      "tip": "**\"Agran = no granulocytes = no immune defense. Monitor CBC. Associated with clozapine in particular.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Epilepsy",
+      "definition": "• A chronic neurological disorder characterized by **recurrent seizures** caused by **abnormal electrical activity** in the brain.",
+      "category": "ANTISEIZURE MEDICATIONS",
+      "tip": "**\"Epilepsy = recurrent, unprovoked seizures. Seizure = abnormal brain electricity.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Anticonvulsants — MOA (General)",
+      "definition": "• Suppress neuronal excitability by: **inhibiting sodium and/or calcium influx** into neurons, **enhancing GABA**, or **blocking glutamate**.",
+      "category": "ANTISEIZURE MEDICATIONS",
+      "tip": "**\"Three strategies: block Na/Ca channels, boost GABA (inhibitory), block glutamate (excitatory). All reduce abnormal firing.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Diazepam (Valium) — MOA",
+      "definition": "• **Benzodiazepine**; enhances **GABA activity** in the CNS.\n• Produces CNS depression and **stops seizure activity**.",
+      "category": "ANTISEIZURE MEDICATIONS",
+      "tip": "**\"Same as lorazepam — GABA booster. Valium is the go-to for status epilepticus.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Diazepam — Indications",
+      "definition": "• **Status epilepticus** (IV, rectal), short-term seizure control, anxiety.\n• Given IV, PO, or rectal suppository.",
+      "category": "ANTISEIZURE MEDICATIONS",
+      "tip": "**\"Status epilepticus = emergency seizure not stopping. Valium stops it. Short-term only — tolerance develops.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Diazepam — Adverse Effects and Nursing Considerations",
+      "definition": "• **Sedation, respiratory depression**, hypotension, tolerance, and dependency.\n• **Must not be combined** with alcohol or other CNS depressants. Not for long-term seizure control.",
+      "category": "ANTISEIZURE MEDICATIONS",
+      "tip": "**\"Benzo = CNS depression risk. Short-term only. Watch breathing. No alcohol.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Phenytoin (Dilantin) — MOA",
+      "definition": "• **Sodium channel blocker**; suppresses seizure activity by inhibiting sodium influx across neuronal membranes.\n• Stabilizes the electrical threshold against hyperexcitability.",
+      "category": "ANTISEIZURE MEDICATIONS",
+      "tip": "**\"Phenytoin plugs the Na channel — no sodium rush = no abnormal firing. 'Dilantin dulls the spark.'\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Phenytoin — Indications",
+      "definition": "• **First-line drug** for generalized and focal seizures.",
+      "category": "ANTISEIZURE MEDICATIONS",
+      "tip": "**\"Phenytoin = classic first-line seizure drug. If you see 'Dilantin,' think seizures first.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Phenytoin — Adverse Effects",
+      "definition": "• **Gingival hyperplasia** (gum overgrowth), rash, hirsutism, acne, hepatitis, blood dyscrasias, drowsiness, nystagmus.\n• **IV Black Box:** hypotension and cardiac dysrhythmias — **must infuse slowly** with cardiac monitoring. **Fetal harm**.",
+      "category": "ANTISEIZURE MEDICATIONS",
+      "tip": "**\"'Phenytoin makes your gums grow and your blood go wrong.' Gingival hyperplasia is the classic, unique adverse effect.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Valproic Acid (Depakote) — MOA",
+      "definition": "• Suppresses **sodium influx** across neuronal membranes (similar to phenytoin).\n• Also **enhances GABA activity**.",
+      "category": "ANTISEIZURE MEDICATIONS",
+      "tip": "**\"Depakote = double action: blocks Na channels AND boosts GABA. More than phenytoin.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Valproic Acid — Indications",
+      "definition": "• All seizure types, mood stabilizer in **bipolar disorder**, **migraine prophylaxis**.",
+      "category": "ANTISEIZURE MEDICATIONS",
+      "tip": "**\"Depakote does triple duty: seizures, bipolar, migraines. Very versatile.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Valproic Acid — Adverse Effects",
+      "definition": "• Skin rash, GI upset, **liver toxicity (hepatotoxicity)**, blood dyscrasias (thrombocytopenia), tremor, ataxia.\n• **Fetal harm (teratogenic — neural tube defects)**.",
+      "category": "ANTISEIZURE MEDICATIONS",
+      "tip": "**\"Big risks: liver toxicity and fetal harm. Monitor LFTs and avoid in pregnancy. Depakote is one of the most teratogenic drugs.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "General Anticonvulsant Nursing Considerations",
+      "definition": "• **Never stop antiseizure medications abruptly** (can precipitate seizures).\n• **Monitor drug levels**, assess for CNS depression, educate on fall risk, avoid alcohol.\n• Women of childbearing age need counseling on **fetal risks**.",
+      "category": "ANTISEIZURE MEDICATIONS",
+      "tip": "**\"Never stop cold turkey. Seizure drugs need level monitoring and slow tapering if discontinued.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Carbidopa-Levodopa (Sinemet) — MOA",
+      "definition": "• **Levodopa** is a dopamine precursor that crosses the blood-brain barrier and is converted to dopamine.\n• **Carbidopa** inhibits peripheral breakdown of levodopa, increasing its CNS availability.\n• Together they **restore dopamine levels** to reduce Parkinson's symptoms.",
+      "category": "PARKINSON'S & ALZHEIMER'S",
+      "tip": "**\"Levodopa = dopamine's 'passport' into the brain. Carbidopa = bodyguard that stops it from breaking down before it gets there.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Carbidopa-Levodopa — Indications",
+      "definition": "• **Parkinson's disease** — relieves motor symptoms such as tremor, rigidity, bradykinesia, and postural instability.",
+      "category": "PARKINSON'S & ALZHEIMER'S",
+      "tip": "**\"Parkinson's = not enough dopamine in the brain. Sinemet restores it.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Carbidopa-Levodopa — Adverse Effects",
+      "definition": "• Cardiac dysrhythmias, confusion and hallucinations (**psychosis**), involuntary movements (**dyskinesias**), **orthostatic hypotension**.\n• Contraindicated in glaucoma and melanoma.",
+      "category": "PARKINSON'S & ALZHEIMER'S",
+      "tip": "**\"Too much dopamine replacement = psychosis and involuntary movements. Watch for dyskinesias — a sign the dose may be too high.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Carbidopa-Levodopa — Patient Teaching",
+      "definition": "• May take **up to 6 months** for full therapeutic response.\n• **Avoid high-protein foods** (decrease absorption).\n• Urine and sweat may **darken** — this is normal. Rise slowly to prevent orthostatic hypotension. Do not stop abruptly.",
+      "category": "PARKINSON'S & ALZHEIMER'S",
+      "tip": "**\"'6 months, no protein, dark pee is okay, stand slow.' These are the classic teaching points for Sinemet.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Donepezil (Aricept) — MOA",
+      "definition": "• **Cholinesterase inhibitor**; blocks the enzyme acetylcholinesterase, which breaks down acetylcholine.\n• Resulting in **increased ACh concentration** at cholinergic synapses in the brain.",
+      "category": "PARKINSON'S & ALZHEIMER'S",
+      "tip": "**\"Donepezil = don't destroy ACh. More acetylcholine = better memory function (temporarily).\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Donepezil — Indications",
+      "definition": "• **Alzheimer's disease** — slows symptom progression but is **not a cure**.\n• Therapeutic effects may not appear for up to 6 weeks.",
+      "category": "PARKINSON'S & ALZHEIMER'S",
+      "tip": "**\"Aricept ≠ cure. It slows decline. Expect 6 weeks before seeing any benefit.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Donepezil — Adverse Effects",
+      "definition": "• GI: nausea, diarrhea. CV: fainting, hypotension, **bradycardia** (a priority finding).\n• CNS: abnormal dreams, insomnia, depression, irritability, headache.",
+      "category": "PARKINSON'S & ALZHEIMER'S",
+      "tip": "**\"Priority adverse effect = bradycardia. Cholinesterase inhibitors = more ACh = slowed heart. Report HR below 50.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Donepezil — Nursing Considerations",
+      "definition": "• Give **with food** to reduce GI upset, monitor weight, assess for GI bleeding.\n• Keep patient safe from falls (dizziness), **monitor heart rate**, report CNS changes.",
+      "category": "PARKINSON'S & ALZHEIMER'S",
+      "tip": "**\"Food, fall prevention, watch the heart rate. Six weeks before judging effectiveness.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Antacids — MOA",
+      "definition": "• **Neutralize existing stomach acid** (do not reduce production).\n• Work immediately but effects are short-lived.",
+      "category": "GI DRUGS — ACID CONTROL & BOWEL",
+      "tip": "**\"Antacids neutralize acid already in the stomach — they're reactive, not preventive.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Aluminum Hydroxide vs. Calcium Carbonate — Comparison",
+      "definition": "• Both are antacids that neutralize stomach acid and both cause **constipation**.\n• Key difference: calcium carbonate (Tums) carries additional risks of **hypercalcemia and renal calculi** with chronic overuse, while aluminum hydroxide (Amphojel) does not.\n• Magnesium-based antacids cause diarrhea and are combined with aluminum to balance GI effects.",
+      "category": "GI DRUGS — ACID CONTROL & BOWEL",
+      "tip": "**\"'Al and Ca both plug you up, but Ca can stone your kidneys over time.' Mag cancels out the constipation when combined.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Aluminum Hydroxide (Amphojel)",
+      "definition": "• Aluminum-based antacid that neutralizes gastric acid.\n• Main adverse effect: **constipation**. Decreases absorption of other medications — **take 1 hour apart** from other drugs.",
+      "category": "GI DRUGS — ACID CONTROL & BOWEL",
+      "tip": "**\"Aluminum = constipation. Think 'Al plugs you up.'\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Calcium Carbonate (Tums)",
+      "definition": "• Calcium-based antacid that neutralizes gastric acid.\n• Adverse effects: **constipation**, hypercalcemia, and **renal calculi** with overuse.",
+      "category": "GI DRUGS — ACID CONTROL & BOWEL",
+      "tip": "**\"Tums = too much calcium over time = kidney stones. Use as directed, not chronically.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Magnesium Hydroxide (Milk of Magnesia)",
+      "definition": "• Magnesium-based antacid. Adverse effect: **diarrhea**.\n• Often combined with aluminum products (Maalox, Mylanta) to **balance GI effects**.",
+      "category": "GI DRUGS — ACID CONTROL & BOWEL",
+      "tip": "**\"Magnesium = diarrhea (opposite of aluminum). 'Mag runs, Al plugs' — combined = balanced.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Antacids — General Nursing Considerations",
+      "definition": "• Take **1 hour before or 2 hours after** other medications (decreases absorption of quinolones, warfarin, digoxin).\n• Use PRN only. Prevent overuse.",
+      "category": "GI DRUGS — ACID CONTROL & BOWEL",
+      "tip": "**\"Antacids steal absorption from other drugs. Space them out at least 1 hour.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Famotidine (Pepcid) — MOA",
+      "definition": "• **H2 receptor blocker (H2RB)**; blocks histamine-2 receptors on parietal cells of the stomach, **reducing acid secretion**.",
+      "category": "GI DRUGS — ACID CONTROL & BOWEL",
+      "tip": "**\"Famotidine blocks H2 = fewer acid-producing signals to parietal cells. 'Pepcid prevents parietal cell pumping.'\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Famotidine — Indications and Adverse Effects",
+      "definition": "• GERD, gastritis, peptic ulcer disease.\n• Adverse effects are mild. Rare: **confusion in elderly** (high doses), impotence in men. **Smoking decreases effectiveness**.",
+      "category": "GI DRUGS — ACID CONTROL & BOWEL",
+      "tip": "**\"H2 blockers = well-tolerated. Biggest clinical concern: elderly confusion and tell smokers it won't work as well.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Omeprazole (Prilosec) — MOA",
+      "definition": "• **Proton pump inhibitor (PPI)**; irreversibly blocks the H+/K+ ATPase enzyme (proton pump) in parietal cells.\n• Produces the **most potent acid suppression** of all acid-controlling drug classes.",
+      "category": "GI DRUGS — ACID CONTROL & BOWEL",
+      "tip": "**\"PPI = most powerful acid blocker. Blocks the actual pump that makes acid. '-prazole' suffix = PPI.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Omeprazole — Indications",
+      "definition": "• GERD, peptic ulcer disease, erosive esophagitis.\n• **H. pylori eradication** (combined with antibiotics).",
+      "category": "GI DRUGS — ACID CONTROL & BOWEL",
+      "tip": "**\"PPIs are used for all acid-related conditions. H. pylori treatment = PPI + 2 antibiotics x 2 weeks.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Omeprazole — Adverse Effects",
+      "definition": "• Long-term risks: **C. difficile infection**, **osteoporosis and fractures**, hypomagnesemia, decreased B12 absorption.\n• Drug interactions: increases levels of diazepam and phenytoin; interferes with digoxin absorption.",
+      "category": "GI DRUGS — ACID CONTROL & BOWEL",
+      "tip": "**\"Long-term PPIs weaken bones, deplete magnesium, and allow C. diff to grow. Limit to 2 months when possible.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Omeprazole — Nursing Considerations",
+      "definition": "• Take on an **empty stomach** (food decreases absorption).\n• Use for shortest duration possible. Monitor for GI infections, assess bone density with long-term use.",
+      "category": "GI DRUGS — ACID CONTROL & BOWEL",
+      "tip": "**\"Empty stomach, short-term use. 'Prilosec on an empty stomach — prazoles need space.'\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Sucralfate (Carafate) — MOA",
+      "definition": "• **Coats and adheres** to eroded gastric mucosa.\n• Forms a **protective barrier** over ulcers to promote healing. Does not neutralize or reduce acid.",
+      "category": "GI DRUGS — ACID CONTROL & BOWEL",
+      "tip": "**\"Sucralfate = bandage on the ulcer. It coats, not neutralizes. Think 'Sue covers the sore.'\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Sucralfate — Indications and Administration",
+      "definition": "• Stress ulcers and peptic ulcer disease.\n• Taken as a tablet dissolved in water (slurry), QID, **one hour before meals and at bedtime**.",
+      "category": "GI DRUGS — ACID CONTROL & BOWEL",
+      "tip": "**\"'Slurry, QID, before meals and bedtime.' Sucralfate needs to coat before food arrives.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Peptic Ulcer Disease (PUD) — Treatment",
+      "definition": "• Combination of: **PPI** (to reduce acid), **two antibiotics** for 2 weeks (to eradicate H. pylori), and lifestyle modifications.",
+      "category": "GI DRUGS — ACID CONTROL & BOWEL",
+      "tip": "**\"PUD = PPI + 2 antibiotics x 2 weeks + lifestyle. The three-pronged attack on H. pylori.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "H. pylori Triple Therapy — Components",
+      "definition": "• **PPI (omeprazole)** plus **two antibiotics** — typically clarithromycin and amoxicillin (or metronidazole if penicillin-allergic).\n• Taken for 2 weeks to eradicate H. pylori and allow ulcer healing.",
+      "category": "GI DRUGS — ACID CONTROL & BOWEL",
+      "tip": "**\"'PAC for 2 weeks' — PPI, Amoxicillin, Clarithromycin. Penicillin allergy? Swap amoxicillin for metronidazole.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Diphenoxylate with Atropine (Lomotil) — MOA",
+      "definition": "• Diphenoxylate (opioid) **slows peristalsis** and reduces GI motility.\n• Atropine (anticholinergic) is added in subtherapeutic doses to **discourage abuse**.",
+      "category": "GI DRUGS — ACID CONTROL & BOWEL",
+      "tip": "**\"Lomotil = opioid that slows the gut + atropine to prevent misuse. Low abuse potential by design.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Diphenoxylate with Atropine — Nursing Considerations",
+      "definition": "• Avoid alcohol, prescription only, monitor for **anticholinergic effects** from atropine at higher doses, assess for signs of dependence.",
+      "category": "GI DRUGS — ACID CONTROL & BOWEL",
+      "tip": "**\"13+, prescription, no alcohol. The atropine makes overdose unpleasant — part of the anti-abuse design.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Psyllium (Metamucil) — MOA",
+      "definition": "• **Bulk-forming laxative**; absorbs water in the intestine to form a gel, increasing stool bulk and stimulating peristalsis.",
+      "category": "GI DRUGS — ACID CONTROL & BOWEL",
+      "tip": "**\"Psyllium = fiber supplement that bulks up stool. Must drink plenty of water with it.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Psyllium — Indications",
+      "definition": "• Acute and chronic **constipation, irritable bowel syndrome (IBS)**, diverticulosis.",
+      "category": "GI DRUGS — ACID CONTROL & BOWEL",
+      "tip": "**\"Metamucil = fiber for constipation, IBS, and diverticulosis. Natural, bulk-forming approach.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Psyllium and Bisacodyl — Drug-Specific Nursing Considerations",
+      "definition": "• **Psyllium (Metamucil):** must be taken with a full glass of water (8 oz minimum) and adequate daily fluid intake — without enough water it can cause esophageal or intestinal obstruction.\n• **Bisacodyl (Dulcolax):** do not crush or chew enteric-coated tablets, do not take within 1 hour of antacids or milk (dissolves the coating prematurely causing stomach irritation), onset is typically 6-12 hours orally.",
+      "category": "GI DRUGS — ACID CONTROL & BOWEL",
+      "tip": "**\"'Psyllium needs a flood — no water, no go, and possible blockage.' 'Dulcolax: don't break the coat, don't take with milk.'\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Polyethylene Glycol (Miralax) — MOA",
+      "definition": "• **Osmotic/hyperosmotic laxative**; draws water into the colon by osmosis, softening stool and stimulating bowel movement.",
+      "category": "GI DRUGS — ACID CONTROL & BOWEL",
+      "tip": "**\"Miralax pulls water into the bowel. 'Osmosis makes it go.' Used for chronic constipation and bowel prep.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Bisacodyl (Dulcolax) — MOA",
+      "definition": "• **Stimulant laxative**; directly stimulates the sensory nerve endings in the colonic mucosa, **increasing peristalsis**.",
+      "category": "GI DRUGS — ACID CONTROL & BOWEL",
+      "tip": "**\"Dulcolax = stimulates the bowel wall directly. Fast-acting. Used for acute constipation and surgical/diagnostic prep.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Docusate (Colace) — MOA",
+      "definition": "• **Emollient/stool softener**; acts as a surfactant to allow water and fats to penetrate the stool.\n• **Softens without stimulating peristalsis**.",
+      "category": "GI DRUGS — ACID CONTROL & BOWEL",
+      "tip": "**\"Colace = 'surfactant soap' for the stool. Softens without pushing. Best for prevention of straining (post-op, cardiac patients).\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Laxative Adverse Effects",
+      "definition": "• **Fluid imbalance, electrolyte imbalances**, decreased vitamin absorption, GI discomfort, abdominal cramping, diarrhea.",
+      "category": "GI DRUGS — ACID CONTROL & BOWEL",
+      "tip": "**\"Overuse of laxatives = electrolyte problems. Never use laxatives in acute abdomen.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Laxatives — Nursing Considerations",
+      "definition": "• Encourage **high fiber diet and adequate fluid intake** (especially with bulk-forming agents).\n• **Do not use in acute abdomen**, assess for overuse/dependence.",
+      "category": "GI DRUGS — ACID CONTROL & BOWEL",
+      "tip": "**\"Fluid and fiber first. No laxative if there's an acute abdomen — could mask or worsen the problem.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Ondansetron (Zofran) — MOA",
+      "definition": "• **Serotonin (5-HT3) receptor antagonist**; blocks serotonin receptors in the GI tract and the chemoreceptor trigger zone (CTZ) of the brain, preventing nausea and vomiting.",
+      "category": "ANTIEMETICS & TPN",
+      "tip": "**\"Zofran blocks serotonin in the gut and brain. 'Zofran zaps nausea via serotonin.'\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Ondansetron — Indications",
+      "definition": "• Chemotherapy-induced nausea and vomiting, post-operative nausea, radiation-induced nausea.\n• **Take 30-60 minutes before chemotherapy**.",
+      "category": "ANTIEMETICS & TPN",
+      "tip": "**\"Chemo patients get it before and after treatment. Timing is key — pretreat 30-60 min before.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Ondansetron — Adverse Effects",
+      "definition": "• Drowsiness, headache, diarrhea.\n• Risk for **cardiac dysrhythmias (prolonged QT interval)**.",
+      "category": "ANTIEMETICS & TPN",
+      "tip": "**\"QT prolongation is the serious cardiac risk. Avoid in patients with cardiac disorders or electrolyte disturbances.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Ondansetron — Nursing Considerations",
+      "definition": "• **Avoid in first trimester** of pregnancy (risk of cleft palate).\n• Take 30-60 minutes before chemotherapy. Monitor for sedation.",
+      "category": "ANTIEMETICS & TPN",
+      "tip": "**\"Pregnancy (first trimester) = avoid. Cardiac history = check QT before giving. 'Zofran and the heart — watch the QT.'\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "Total Parenteral Nutrition (TPN) — Purpose",
+      "definition": "• Supplies **complete nutrition** (glucose, amino acids, lipids, electrolytes, vitamins) **intravenously** to patients who cannot absorb nutrients via the GI tract.\n• Administered through a **central vein** for long-term use.",
+      "category": "ANTIEMETICS & TPN",
+      "tip": "**\"TPN bypasses the gut entirely — straight to the bloodstream. Central line for long-term, peripheral for short-term.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "TPN — Nursing Considerations: Monitoring",
+      "definition": "• Monitor weight, fluid balance, electrolytes, **blood glucose** (may need sliding scale insulin), liver/renal function, and **CBC** (infection surveillance).",
+      "category": "ANTIEMETICS & TPN",
+      "tip": "**\"TPN monitoring = weight, glucose, electrolytes, labs, and infection. Blood sugar spikes are common — have insulin coverage ready.\"**",
+      "source": "author-original"
+    },
+    {
+      "term": "TPN — Nursing Considerations: Administration",
+      "definition": "• Use **strict aseptic technique**, refrigerate TPN until 30 minutes before infusion.\n• Change IV site dressing per protocol, use an **infusion pump** for precise rate control.",
+      "category": "ANTIEMETICS & TPN",
+      "tip": "**\"Sterile technique, use the pump, refrigerate until near infusion time. TPN is a high infection risk — central line care is critical.\"**",
+      "source": "author-original"
+    }
+  ]
+}

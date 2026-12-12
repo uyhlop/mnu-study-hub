@@ -1,0 +1,1849 @@
+{
+ "schema": "mnu-hub/exam@1",
+ "id": "dosage-calculations/dosage-calc-practice",
+ "class": "Dosage Calculations",
+ "classSlug": "dosage-calculations",
+ "examTitle": "Dosage calculation practice",
+ "examSlug": "dosage-calc-practice",
+ "title": "Dosage Calculations Dosage calculation practice",
+ "status": "not-updated",
+ "disclaimer": "Built from this course's class materials. These questions have not been updated against current course objectives.",
+ "sources": [
+  "pens/Dosage Calculations/Dosage calc practice",
+  "pens/Uncategorized/extra questions"
+ ],
+ "exam": {
+  "mcq": [],
+  "sata": [],
+  "bowtie": [],
+  "match": [],
+  "fill": [],
+  "numeric": [
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-001",
+    "type": "NUMERIC",
+    "stem": "A nurse is preparing to administer naloxone 0.4 mg IV. Available is naloxone 1 mg/mL.",
+    "query": "How many mL should the nurse administer?",
+    "answer": 0.4,
+    "unit": "mL",
+    "rounding": "Round to the nearest tenth. Use a leading zero if it applies.",
+    "format": "basic",
+    "data": {
+     "order": 0.4,
+     "orderUnit": "mg",
+     "have": 1,
+     "haveUnit": "mg",
+     "vol": 1,
+     "volUnit": "mL"
+    },
+    "origin": {
+     "source": "pens/Dosage Calculations/Dosage calc practice",
+     "sourceId": "1"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-002",
+    "type": "NUMERIC",
+    "stem": "A nurse is preparing to administer omeprazole 40 mg PO. Available is omeprazole 20 mg/tablet.",
+    "query": "How many tablets should the nurse administer?",
+    "answer": 2,
+    "unit": "tablet(s)",
+    "rounding": "Round to the nearest whole number.",
+    "format": "basic",
+    "data": {
+     "order": 40,
+     "orderUnit": "mg",
+     "have": 20,
+     "haveUnit": "mg",
+     "vol": 1,
+     "volUnit": "tab"
+    },
+    "origin": {
+     "source": "pens/Dosage Calculations/Dosage calc practice",
+     "sourceId": "2"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-003",
+    "type": "NUMERIC",
+    "stem": "A nurse is preparing to administer gentamicin 5 mg/kg/day IV divided into three equal doses to a client who weighs 72 kg. The available concentration is gentamicin 40 mg/mL.",
+    "query": "How many mL should the nurse administer per dose?",
+    "answer": 3,
+    "unit": "mL",
+    "rounding": "Round to the nearest tenth.",
+    "format": "weight_divided",
+    "data": {
+     "mgKg": 5,
+     "kg": 72,
+     "doses": 3,
+     "have": 40,
+     "haveUnit": "mg",
+     "vol": 1,
+     "volUnit": "mL"
+    },
+    "origin": {
+     "source": "pens/Dosage Calculations/Dosage calc practice",
+     "sourceId": "3"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-004",
+    "type": "NUMERIC",
+    "stem": "A nurse is preparing to administer ketorolac 15 mg IV. Available is ketorolac 30 mg/mL.",
+    "query": "How many mL should the nurse administer?",
+    "answer": 0.5,
+    "unit": "mL",
+    "rounding": "Round to the nearest tenth.",
+    "format": "basic",
+    "data": {
+     "order": 15,
+     "orderUnit": "mg",
+     "have": 30,
+     "haveUnit": "mg",
+     "vol": 1,
+     "volUnit": "mL"
+    },
+    "origin": {
+     "source": "pens/Dosage Calculations/Dosage calc practice",
+     "sourceId": "4"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-005",
+    "type": "NUMERIC",
+    "stem": "A nurse is preparing to administer acetaminophen 650 mg PO. Available is acetaminophen oral solution 160 mg/5 mL.",
+    "query": "How many mL should the nurse administer?",
+    "answer": 20,
+    "unit": "mL",
+    "rounding": "Round to the nearest whole number.",
+    "format": "basic",
+    "data": {
+     "order": 650,
+     "orderUnit": "mg",
+     "have": 160,
+     "haveUnit": "mg",
+     "vol": 5,
+     "volUnit": "mL"
+    },
+    "origin": {
+     "source": "pens/Dosage Calculations/Dosage calc practice",
+     "sourceId": "5"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-006",
+    "type": "NUMERIC",
+    "stem": "A nurse is preparing to administer digoxin 125 mcg PO. Available is digoxin 0.25 mg tablets.",
+    "query": "How many tablets should the nurse administer?",
+    "answer": 0.5,
+    "unit": "tablet(s)",
+    "rounding": "Round to the nearest tenth.",
+    "format": "conversion_basic",
+    "data": {
+     "order": 125,
+     "orderUnit": "mcg",
+     "conv": 1000,
+     "convUnit": "mcg",
+     "convTo": "mg",
+     "have": 0.25,
+     "haveUnit": "mg",
+     "vol": 1,
+     "volUnit": "tab"
+    },
+    "origin": {
+     "source": "pens/Dosage Calculations/Dosage calc practice",
+     "sourceId": "6"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-007",
+    "type": "NUMERIC",
+    "stem": "A nurse is preparing to administer heparin 7,500 units SubQ. Available is heparin 10,000 units/mL.",
+    "query": "How many mL should the nurse administer?",
+    "answer": 0.8,
+    "unit": "mL",
+    "rounding": "Round to the nearest tenth.",
+    "format": "basic",
+    "data": {
+     "order": 7500,
+     "orderUnit": "units",
+     "have": 10000,
+     "haveUnit": "units",
+     "vol": 1,
+     "volUnit": "mL"
+    },
+    "origin": {
+     "source": "pens/Dosage Calculations/Dosage calc practice",
+     "sourceId": "7"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-008",
+    "type": "NUMERIC",
+    "stem": "A nurse is preparing to administer loratadine 10 mg PO daily. Available is loratadine 5 mg/5 mL.",
+    "query": "How many mL should the nurse administer?",
+    "answer": 10,
+    "unit": "mL",
+    "rounding": "Round to the nearest whole number.",
+    "format": "basic",
+    "data": {
+     "order": 10,
+     "orderUnit": "mg",
+     "have": 5,
+     "haveUnit": "mg",
+     "vol": 5,
+     "volUnit": "mL"
+    },
+    "origin": {
+     "source": "pens/Dosage Calculations/Dosage calc practice",
+     "sourceId": "8"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-009",
+    "type": "NUMERIC",
+    "stem": "A nurse is preparing to administer fluconazole 200 mg PO. Available is fluconazole 100 mg tablets.",
+    "query": "How many tablets should the nurse administer?",
+    "answer": 2,
+    "unit": "tablet(s)",
+    "rounding": "Round to the nearest whole number.",
+    "format": "basic",
+    "data": {
+     "order": 200,
+     "orderUnit": "mg",
+     "have": 100,
+     "haveUnit": "mg",
+     "vol": 1,
+     "volUnit": "tab"
+    },
+    "origin": {
+     "source": "pens/Dosage Calculations/Dosage calc practice",
+     "sourceId": "9"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-010",
+    "type": "NUMERIC",
+    "stem": "A nurse is preparing to administer ceftriaxone 1 g IM. After reconstituting a vial, the final concentration is 250 mg/mL.",
+    "query": "How many mL should the nurse administer?",
+    "answer": 4,
+    "unit": "mL",
+    "rounding": "Round to the nearest whole number.",
+    "format": "conversion_basic",
+    "data": {
+     "order": 1,
+     "orderUnit": "g",
+     "conv": 1,
+     "convUnit": "g",
+     "convTo": "1000 mg",
+     "have": 250,
+     "haveUnit": "mg",
+     "vol": 1,
+     "volUnit": "mL"
+    },
+    "origin": {
+     "source": "pens/Dosage Calculations/Dosage calc practice",
+     "sourceId": "10"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-011",
+    "type": "NUMERIC",
+    "stem": "A nurse is caring for a client who weighs 165 lb. What is the client’s weight in kg?",
+    "query": "What is the client’s weight in kg?",
+    "answer": 75,
+    "unit": "kg",
+    "rounding": "Round to the nearest tenth.",
+    "format": "lb_to_kg",
+    "data": {
+     "lb": 165
+    },
+    "origin": {
+     "source": "pens/Dosage Calculations/Dosage calc practice",
+     "sourceId": "11"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-012",
+    "type": "NUMERIC",
+    "stem": "A nurse is preparing to administer metoprolol 37.5 mg PO. Available is metoprolol 25 mg tablets.",
+    "query": "How many tablets should the nurse administer?",
+    "answer": 1.5,
+    "unit": "tablet(s)",
+    "rounding": "Round to the nearest tenth.",
+    "format": "basic",
+    "data": {
+     "order": 37.5,
+     "orderUnit": "mg",
+     "have": 25,
+     "haveUnit": "mg",
+     "vol": 1,
+     "volUnit": "tab"
+    },
+    "origin": {
+     "source": "pens/Dosage Calculations/Dosage calc practice",
+     "sourceId": "12"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-013",
+    "type": "NUMERIC",
+    "stem": "A nurse is preparing to administer lorazepam 1 mg PO. Available is lorazepam oral solution 2 mg/mL.",
+    "query": "How many mL should the nurse administer?",
+    "answer": 0.5,
+    "unit": "mL",
+    "rounding": "Round to the nearest tenth.",
+    "format": "basic",
+    "data": {
+     "order": 1,
+     "orderUnit": "mg",
+     "have": 2,
+     "haveUnit": "mg",
+     "vol": 1,
+     "volUnit": "mL"
+    },
+    "origin": {
+     "source": "pens/Dosage Calculations/Dosage calc practice",
+     "sourceId": "13"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-014",
+    "type": "NUMERIC",
+    "stem": "A nurse is preparing to administer ampicillin 500 mg IV. After reconstitution, the vial reads 250 mg/mL.",
+    "query": "How many mL should the nurse administer?",
+    "answer": 2,
+    "unit": "mL",
+    "rounding": "Round to the nearest whole number.",
+    "format": "basic",
+    "data": {
+     "order": 500,
+     "orderUnit": "mg",
+     "have": 250,
+     "haveUnit": "mg",
+     "vol": 1,
+     "volUnit": "mL"
+    },
+    "origin": {
+     "source": "pens/Dosage Calculations/Dosage calc practice",
+     "sourceId": "14"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-015",
+    "type": "NUMERIC",
+    "stem": "A nurse is preparing to administer docusate sodium 150 mg PO. Available is docusate sodium liquid 50 mg/5 mL.",
+    "query": "How many mL should the nurse administer?",
+    "answer": 15,
+    "unit": "mL",
+    "rounding": "Round to the nearest whole number.",
+    "format": "basic",
+    "data": {
+     "order": 150,
+     "orderUnit": "mg",
+     "have": 50,
+     "haveUnit": "mg",
+     "vol": 5,
+     "volUnit": "mL"
+    },
+    "origin": {
+     "source": "pens/Dosage Calculations/Dosage calc practice",
+     "sourceId": "15"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-016",
+    "type": "NUMERIC",
+    "stem": "A nurse is preparing to administer enoxaparin 40 mg SubQ. Available is enoxaparin 80 mg/0.8 mL.",
+    "query": "How many mL should the nurse administer?",
+    "answer": 0.4,
+    "unit": "mL",
+    "rounding": "Round to the nearest tenth.",
+    "format": "basic",
+    "data": {
+     "order": 40,
+     "orderUnit": "mg",
+     "have": 80,
+     "haveUnit": "mg",
+     "vol": 0.8,
+     "volUnit": "mL"
+    },
+    "origin": {
+     "source": "pens/Dosage Calculations/Dosage calc practice",
+     "sourceId": "16"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-017",
+    "type": "NUMERIC",
+    "stem": "A nurse is preparing to administer azithromycin 500 mg PO. Available is azithromycin 250 mg tablets.",
+    "query": "How many tablets should the nurse administer?",
+    "answer": 2,
+    "unit": "tablet(s)",
+    "rounding": "Round to the nearest whole number.",
+    "format": "basic",
+    "data": {
+     "order": 500,
+     "orderUnit": "mg",
+     "have": 250,
+     "haveUnit": "mg",
+     "vol": 1,
+     "volUnit": "tab"
+    },
+    "origin": {
+     "source": "pens/Dosage Calculations/Dosage calc practice",
+     "sourceId": "17"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-018",
+    "type": "NUMERIC",
+    "stem": "A nurse is preparing to administer insulin lispro 12 units SubQ. The vial is labeled 100 units/mL.",
+    "query": "How many mL should the nurse administer?",
+    "answer": 0.12,
+    "unit": "mL",
+    "rounding": "Round to the nearest hundredth.",
+    "format": "basic",
+    "data": {
+     "order": 12,
+     "orderUnit": "units",
+     "have": 100,
+     "haveUnit": "units",
+     "vol": 1,
+     "volUnit": "mL"
+    },
+    "origin": {
+     "source": "pens/Dosage Calculations/Dosage calc practice",
+     "sourceId": "18"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-019",
+    "type": "NUMERIC",
+    "stem": "A nurse is preparing to administer cephalexin 750 mg PO every 8 hr. Available is cephalexin oral suspension 250 mg/5 mL.",
+    "query": "How many mL should the nurse administer per dose?",
+    "answer": 15,
+    "unit": "mL",
+    "rounding": "Round to the nearest whole number.",
+    "format": "basic",
+    "data": {
+     "order": 750,
+     "orderUnit": "mg",
+     "have": 250,
+     "haveUnit": "mg",
+     "vol": 5,
+     "volUnit": "mL"
+    },
+    "origin": {
+     "source": "pens/Dosage Calculations/Dosage calc practice",
+     "sourceId": "19"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-020",
+    "type": "NUMERIC",
+    "stem": "A nurse is preparing to administer furosemide 60 mg IV. Available is furosemide injection 20 mg/2 mL.",
+    "query": "How many mL should the nurse administer?",
+    "answer": 6,
+    "unit": "mL",
+    "rounding": "Round to the nearest tenth.",
+    "format": "basic",
+    "data": {
+     "order": 60,
+     "orderUnit": "mg",
+     "have": 20,
+     "haveUnit": "mg",
+     "vol": 2,
+     "volUnit": "mL"
+    },
+    "origin": {
+     "source": "pens/Dosage Calculations/Dosage calc practice",
+     "sourceId": "20"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-021",
+    "type": "NUMERIC",
+    "stem": "A nurse is preparing to administer amoxicillin 30 mg/kg/day PO divided into two equal doses to a child who weighs 22 kg. Available is amoxicillin 250 mg/5 mL.",
+    "query": "How many mL should the nurse administer per dose?",
+    "answer": 7,
+    "unit": "mL",
+    "rounding": "Round to the nearest whole number.",
+    "format": "weight_divided",
+    "data": {
+     "mgKg": 30,
+     "kg": 22,
+     "doses": 2,
+     "have": 250,
+     "haveUnit": "mg",
+     "vol": 5,
+     "volUnit": "mL"
+    },
+    "origin": {
+     "source": "pens/Dosage Calculations/Dosage calc practice",
+     "sourceId": "21"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-022",
+    "type": "NUMERIC",
+    "stem": "A nurse is preparing to administer morphine 6 mg IV. Available is morphine injection 4 mg/mL.",
+    "query": "How many mL should the nurse administer?",
+    "answer": 1.5,
+    "unit": "mL",
+    "rounding": "Round to the nearest tenth.",
+    "format": "basic",
+    "data": {
+     "order": 6,
+     "orderUnit": "mg",
+     "have": 4,
+     "haveUnit": "mg",
+     "vol": 1,
+     "volUnit": "mL"
+    },
+    "origin": {
+     "source": "pens/Dosage Calculations/Dosage calc practice",
+     "sourceId": "22"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-023",
+    "type": "NUMERIC",
+    "stem": "A nurse is preparing to administer diazepam 4 mg PO. Available is diazepam oral solution 1 mg/mL.",
+    "query": "How many mL should the nurse administer?",
+    "answer": 4,
+    "unit": "mL",
+    "rounding": "Round to the nearest whole number.",
+    "format": "basic",
+    "data": {
+     "order": 4,
+     "orderUnit": "mg",
+     "have": 1,
+     "haveUnit": "mg",
+     "vol": 1,
+     "volUnit": "mL"
+    },
+    "origin": {
+     "source": "pens/Dosage Calculations/Dosage calc practice",
+     "sourceId": "23"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-024",
+    "type": "NUMERIC",
+    "stem": "A nurse is preparing to administer ibuprofen 400 mg PO. Available is ibuprofen 100 mg/5 mL suspension.",
+    "query": "How many mL should the nurse administer?",
+    "answer": 20,
+    "unit": "mL",
+    "rounding": "Round to the nearest whole number.",
+    "format": "basic",
+    "data": {
+     "order": 400,
+     "orderUnit": "mg",
+     "have": 100,
+     "haveUnit": "mg",
+     "vol": 5,
+     "volUnit": "mL"
+    },
+    "origin": {
+     "source": "pens/Dosage Calculations/Dosage calc practice",
+     "sourceId": "24"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-025",
+    "type": "NUMERIC",
+    "stem": "A nurse is preparing to administer cefazolin 500 mg IM. After reconstitution, the concentration is 200 mg/mL.",
+    "query": "How many mL should the nurse administer?",
+    "answer": 3,
+    "unit": "mL",
+    "rounding": "Round to the nearest whole number.",
+    "format": "basic",
+    "data": {
+     "order": 500,
+     "orderUnit": "mg",
+     "have": 200,
+     "haveUnit": "mg",
+     "vol": 1,
+     "volUnit": "mL"
+    },
+    "origin": {
+     "source": "pens/Dosage Calculations/Dosage calc practice",
+     "sourceId": "25"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-026",
+    "type": "NUMERIC",
+    "stem": "A nurse is preparing to administer potassium chloride 30 mEq PO. Available is potassium chloride 10 mEq tablets.",
+    "query": "How many tablets should the nurse administer?",
+    "answer": 3,
+    "unit": "tablet(s)",
+    "rounding": "Round to the nearest whole number.",
+    "format": "basic",
+    "data": {
+     "order": 30,
+     "orderUnit": "mEq",
+     "have": 10,
+     "haveUnit": "mEq",
+     "vol": 1,
+     "volUnit": "tab"
+    },
+    "origin": {
+     "source": "pens/Dosage Calculations/Dosage calc practice",
+     "sourceId": "26"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-027",
+    "type": "NUMERIC",
+    "stem": "A nurse is caring for a client who weighs 94 kg. What is the client’s weight in pounds?",
+    "query": "What is the client’s weight in pounds?",
+    "answer": 207,
+    "unit": "lb",
+    "rounding": "Round to the nearest whole number.",
+    "format": "kg_to_lb",
+    "data": {
+     "kg": 94
+    },
+    "origin": {
+     "source": "pens/Dosage Calculations/Dosage calc practice",
+     "sourceId": "27"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-028",
+    "type": "NUMERIC",
+    "stem": "A nurse is preparing to administer hydromorphone 1.2 mg IV. The vial is labeled 2 mg/mL.",
+    "query": "How many mL should the nurse administer?",
+    "answer": 0.6,
+    "unit": "mL",
+    "rounding": "Round to the nearest tenth.",
+    "format": "basic",
+    "data": {
+     "order": 1.2,
+     "orderUnit": "mg",
+     "have": 2,
+     "haveUnit": "mg",
+     "vol": 1,
+     "volUnit": "mL"
+    },
+    "origin": {
+     "source": "pens/Dosage Calculations/Dosage calc practice",
+     "sourceId": "28"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-029",
+    "type": "NUMERIC",
+    "stem": "A nurse is preparing to administer doxycycline 200 mg PO. Available is doxycycline 50 mg capsules.",
+    "query": "How many capsules should the nurse administer?",
+    "answer": 4,
+    "unit": "capsule(s)",
+    "rounding": "Round to the nearest whole number.",
+    "format": "basic",
+    "data": {
+     "order": 200,
+     "orderUnit": "mg",
+     "have": 50,
+     "haveUnit": "mg",
+     "vol": 1,
+     "volUnit": "cap"
+    },
+    "origin": {
+     "source": "pens/Dosage Calculations/Dosage calc practice",
+     "sourceId": "29"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-030",
+    "type": "NUMERIC",
+    "stem": "A nurse is preparing to administer phenobarbital 90 mg PO. Available is phenobarbital elixir 20 mg/5 mL.",
+    "query": "How many mL should the nurse administer?",
+    "answer": 23,
+    "unit": "mL",
+    "rounding": "Round to the nearest whole number.",
+    "format": "basic",
+    "data": {
+     "order": 90,
+     "orderUnit": "mg",
+     "have": 20,
+     "haveUnit": "mg",
+     "vol": 5,
+     "volUnit": "mL"
+    },
+    "origin": {
+     "source": "pens/Dosage Calculations/Dosage calc practice",
+     "sourceId": "30"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-031",
+    "type": "NUMERIC",
+    "stem": "A nurse is preparing to administer vancomycin 1 g IV over 2 hr. The IV bag contains 250 mL. At what rate should the nurse set the pump?",
+    "query": "At what rate should the nurse set the pump?",
+    "answer": 125,
+    "unit": "mL/hr",
+    "rounding": "Round to the nearest whole number.",
+    "format": "iv_rate",
+    "data": {
+     "vol": 250,
+     "volUnit": "mL",
+     "time": 2,
+     "timeUnit": "hr"
+    },
+    "origin": {
+     "source": "pens/Dosage Calculations/Dosage calc practice",
+     "sourceId": "31"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-032",
+    "type": "NUMERIC",
+    "stem": "A nurse is preparing to administer 1,000 mL of NS over 8 hr using tubing with a drop factor of 15 gtt/mL.",
+    "query": "How many gtt/min should the nurse set the IV to?",
+    "answer": 31,
+    "unit": "gtt/min",
+    "rounding": "Round to the nearest whole number.",
+    "format": "drop_rate",
+    "data": {
+     "vol": 1000,
+     "volUnit": "mL",
+     "hours": 8,
+     "factor": 15
+    },
+    "origin": {
+     "source": "pens/Dosage Calculations/Dosage calc practice",
+     "sourceId": "32"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-033",
+    "type": "NUMERIC",
+    "stem": "A nurse is preparing to administer metoclopramide 10 mg IV. Available is metoclopramide 5 mg/mL.",
+    "query": "How many mL should the nurse administer?",
+    "answer": 2,
+    "unit": "mL",
+    "rounding": "Round to the nearest whole number.",
+    "format": "basic",
+    "data": {
+     "order": 10,
+     "orderUnit": "mg",
+     "have": 5,
+     "haveUnit": "mg",
+     "vol": 1,
+     "volUnit": "mL"
+    },
+    "origin": {
+     "source": "pens/Dosage Calculations/Dosage calc practice",
+     "sourceId": "33"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-034",
+    "type": "NUMERIC",
+    "stem": "A nurse is preparing to administer diltiazem 60 mg PO. Available is diltiazem 30 mg tablets.",
+    "query": "How many tablets should the nurse administer?",
+    "answer": 2,
+    "unit": "tablet(s)",
+    "rounding": "Round to the nearest whole number.",
+    "format": "basic",
+    "data": {
+     "order": 60,
+     "orderUnit": "mg",
+     "have": 30,
+     "haveUnit": "mg",
+     "vol": 1,
+     "volUnit": "tab"
+    },
+    "origin": {
+     "source": "pens/Dosage Calculations/Dosage calc practice",
+     "sourceId": "34"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-035",
+    "type": "NUMERIC",
+    "stem": "A nurse is preparing to administer cefepime 2 g IV. After reconstitution, the vial reads 1 g/10 mL.",
+    "query": "How many mL should the nurse administer?",
+    "answer": 20,
+    "unit": "mL",
+    "rounding": "Round to the nearest whole number.",
+    "format": "basic",
+    "data": {
+     "order": 2,
+     "orderUnit": "g",
+     "have": 1,
+     "haveUnit": "g",
+     "vol": 10,
+     "volUnit": "mL"
+    },
+    "origin": {
+     "source": "pens/Dosage Calculations/Dosage calc practice",
+     "sourceId": "35"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-036",
+    "type": "NUMERIC",
+    "stem": "A nurse is preparing to administer oxacillin 400 mg IV. The vial concentration is 200 mg/mL after reconstitution.",
+    "query": "How many mL should the nurse withdraw?",
+    "answer": 2,
+    "unit": "mL",
+    "rounding": "Round to the nearest whole number.",
+    "format": "basic",
+    "data": {
+     "order": 400,
+     "orderUnit": "mg",
+     "have": 200,
+     "haveUnit": "mg",
+     "vol": 1,
+     "volUnit": "mL"
+    },
+    "origin": {
+     "source": "pens/Dosage Calculations/Dosage calc practice",
+     "sourceId": "36"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-037",
+    "type": "NUMERIC",
+    "stem": "A nurse is preparing to administer metronidazole 500 mg PO. Available is metronidazole 250 mg tablets.",
+    "query": "How many tablets should the nurse administer?",
+    "answer": 2,
+    "unit": "tablet(s)",
+    "rounding": "Round to the nearest whole number.",
+    "format": "basic",
+    "data": {
+     "order": 500,
+     "orderUnit": "mg",
+     "have": 250,
+     "haveUnit": "mg",
+     "vol": 1,
+     "volUnit": "tab"
+    },
+    "origin": {
+     "source": "pens/Dosage Calculations/Dosage calc practice",
+     "sourceId": "37"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-038",
+    "type": "NUMERIC",
+    "stem": "A nurse is preparing to administer magnesium sulfate 1 g IV. Available is magnesium sulfate 500 mg/mL.",
+    "query": "How many mL should the nurse administer?",
+    "answer": 2,
+    "unit": "mL",
+    "rounding": "Round to the nearest whole number.",
+    "format": "conversion_basic",
+    "data": {
+     "order": 1,
+     "orderUnit": "g",
+     "conv": 1,
+     "convUnit": "g",
+     "convTo": "1000 mg",
+     "have": 500,
+     "haveUnit": "mg",
+     "vol": 1,
+     "volUnit": "mL"
+    },
+    "origin": {
+     "source": "pens/Dosage Calculations/Dosage calc practice",
+     "sourceId": "38"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-039",
+    "type": "NUMERIC",
+    "stem": "A nurse is preparing to administer heparin 12,000 units SubQ. Available is heparin 20,000 units/mL.",
+    "query": "How many mL should the nurse administer?",
+    "answer": 0.6,
+    "unit": "mL",
+    "rounding": "Round to the nearest tenth.",
+    "format": "basic",
+    "data": {
+     "order": 12000,
+     "orderUnit": "units",
+     "have": 20000,
+     "haveUnit": "units",
+     "vol": 1,
+     "volUnit": "mL"
+    },
+    "origin": {
+     "source": "pens/Dosage Calculations/Dosage calc practice",
+     "sourceId": "39"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-040",
+    "type": "NUMERIC",
+    "stem": "A nurse is preparing to administer erythromycin 400 mg PO. Available is erythromycin suspension 200 mg/5 mL.",
+    "query": "How many mL should the nurse administer?",
+    "answer": 10,
+    "unit": "mL",
+    "rounding": "Round to the nearest whole number.",
+    "format": "basic",
+    "data": {
+     "order": 400,
+     "orderUnit": "mg",
+     "have": 200,
+     "haveUnit": "mg",
+     "vol": 5,
+     "volUnit": "mL"
+    },
+    "origin": {
+     "source": "pens/Dosage Calculations/Dosage calc practice",
+     "sourceId": "40"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-041",
+    "type": "NUMERIC",
+    "stem": "A nurse is preparing to administer ferrous sulfate 325 mg PO. Available is ferrous sulfate 65 mg elemental iron tablets.",
+    "query": "How many tablets should the nurse administer?",
+    "answer": 5,
+    "unit": "tablet(s)",
+    "rounding": "Round to the nearest whole number.",
+    "format": "basic",
+    "data": {
+     "order": 325,
+     "orderUnit": "mg",
+     "have": 65,
+     "haveUnit": "mg",
+     "vol": 1,
+     "volUnit": "tab"
+    },
+    "origin": {
+     "source": "pens/Dosage Calculations/Dosage calc practice",
+     "sourceId": "41"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-042",
+    "type": "NUMERIC",
+    "stem": "A nurse is preparing to administer ampicillin 750 mg PO. Available is ampicillin 250 mg capsules.",
+    "query": "How many capsules should the nurse administer?",
+    "answer": 3,
+    "unit": "capsule(s)",
+    "rounding": "Round to the nearest whole number.",
+    "format": "basic",
+    "data": {
+     "order": 750,
+     "orderUnit": "mg",
+     "have": 250,
+     "haveUnit": "mg",
+     "vol": 1,
+     "volUnit": "cap"
+    },
+    "origin": {
+     "source": "pens/Dosage Calculations/Dosage calc practice",
+     "sourceId": "42"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-043",
+    "type": "NUMERIC",
+    "stem": "A nurse is preparing to administer famotidine 20 mg IV. Available is famotidine injection 10 mg/mL.",
+    "query": "How many mL should the nurse administer?",
+    "answer": 2,
+    "unit": "mL",
+    "rounding": "Round to the nearest whole number.",
+    "format": "basic",
+    "data": {
+     "order": 20,
+     "orderUnit": "mg",
+     "have": 10,
+     "haveUnit": "mg",
+     "vol": 1,
+     "volUnit": "mL"
+    },
+    "origin": {
+     "source": "pens/Dosage Calculations/Dosage calc practice",
+     "sourceId": "43"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-044",
+    "type": "NUMERIC",
+    "stem": "A nurse is preparing to administer trimethoprim-sulfamethoxazole 160 mg trimethoprim PO. Available is TMP-SMX 80 mg/5 mL.",
+    "query": "How many mL should the nurse administer?",
+    "answer": 10,
+    "unit": "mL",
+    "rounding": "Round to the nearest whole number.",
+    "format": "basic",
+    "data": {
+     "order": 160,
+     "orderUnit": "mg",
+     "have": 80,
+     "haveUnit": "mg",
+     "vol": 5,
+     "volUnit": "mL"
+    },
+    "origin": {
+     "source": "pens/Dosage Calculations/Dosage calc practice",
+     "sourceId": "44"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-045",
+    "type": "NUMERIC",
+    "stem": "A nurse is preparing to administer prednisone 15 mg PO. Available is prednisone 5 mg tablets.",
+    "query": "How many tablets should the nurse administer?",
+    "answer": 3,
+    "unit": "tablet(s)",
+    "rounding": "Round to the nearest whole number.",
+    "format": "basic",
+    "data": {
+     "order": 15,
+     "orderUnit": "mg",
+     "have": 5,
+     "haveUnit": "mg",
+     "vol": 1,
+     "volUnit": "tab"
+    },
+    "origin": {
+     "source": "pens/Dosage Calculations/Dosage calc practice",
+     "sourceId": "45"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-046",
+    "type": "NUMERIC",
+    "stem": "A nurse is preparing to administer 30 mL of acetaminophen solution to a client. How many tbsp should the nurse administer? (1 tbsp = 15 mL)",
+    "query": "How many tbsp should the nurse administer?",
+    "answer": 2,
+    "unit": "tbsp",
+    "rounding": "Round to the nearest whole number.",
+    "format": "conversion_basic",
+    "data": {
+     "order": 30,
+     "orderUnit": "mL",
+     "conv": 1,
+     "convUnit": "mL",
+     "convTo": "1 mL",
+     "have": 15,
+     "haveUnit": "mL",
+     "vol": 1,
+     "volUnit": "tbsp"
+    },
+    "origin": {
+     "source": "pens/Dosage Calculations/Dosage calc practice",
+     "sourceId": "46"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-047",
+    "type": "NUMERIC",
+    "stem": "A nurse is preparing to administer clindamycin 450 mg PO. Available is clindamycin suspension 75 mg/5 mL.",
+    "query": "How many mL should the nurse administer?",
+    "answer": 30,
+    "unit": "mL",
+    "rounding": "Round to the nearest whole number.",
+    "format": "basic",
+    "data": {
+     "order": 450,
+     "orderUnit": "mg",
+     "have": 75,
+     "haveUnit": "mg",
+     "vol": 5,
+     "volUnit": "mL"
+    },
+    "origin": {
+     "source": "pens/Dosage Calculations/Dosage calc practice",
+     "sourceId": "47"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-048",
+    "type": "NUMERIC",
+    "stem": "A nurse is preparing to administer cefdinir 300 mg PO. Available is cefdinir oral suspension 125 mg/5 mL.",
+    "query": "How many mL should the nurse administer?",
+    "answer": 12,
+    "unit": "mL",
+    "rounding": "Round to the nearest whole number.",
+    "format": "basic",
+    "data": {
+     "order": 300,
+     "orderUnit": "mg",
+     "have": 125,
+     "haveUnit": "mg",
+     "vol": 5,
+     "volUnit": "mL"
+    },
+    "origin": {
+     "source": "pens/Dosage Calculations/Dosage calc practice",
+     "sourceId": "48"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-049",
+    "type": "NUMERIC",
+    "stem": "A nurse is preparing to administer linezolid 600 mg PO. Available is linezolid 300 mg tablets.",
+    "query": "How many tablets should the nurse administer?",
+    "answer": 2,
+    "unit": "tablet(s)",
+    "rounding": "Round to the nearest whole number.",
+    "format": "basic",
+    "data": {
+     "order": 600,
+     "orderUnit": "mg",
+     "have": 300,
+     "haveUnit": "mg",
+     "vol": 1,
+     "volUnit": "tab"
+    },
+    "origin": {
+     "source": "pens/Dosage Calculations/Dosage calc practice",
+     "sourceId": "49"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-050",
+    "type": "NUMERIC",
+    "stem": "A nurse is preparing to administer dexamethasone 8 mg IV. Available is dexamethasone 4 mg/mL.",
+    "query": "How many mL should the nurse administer?",
+    "answer": 2,
+    "unit": "mL",
+    "rounding": "Round to the nearest whole number.",
+    "format": "basic",
+    "data": {
+     "order": 8,
+     "orderUnit": "mg",
+     "have": 4,
+     "haveUnit": "mg",
+     "vol": 1,
+     "volUnit": "mL"
+    },
+    "origin": {
+     "source": "pens/Dosage Calculations/Dosage calc practice",
+     "sourceId": "50"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-051",
+    "type": "NUMERIC",
+    "stem": "Order: Vancomycin 750 mg IV to be infused over 45 minutes for a patient with MRSA pneumonia. Available: Premixed bag labeled Vancomycin 750 mg in 150 mL of normal saline.",
+    "query": "At what rate (in mL/hr) should the nurse set the pump?",
+    "answer": 200,
+    "unit": "mL/hr",
+    "rounding": "Round to the nearest whole number.",
+    "format": "iv_rate_min",
+    "data": {
+     "vol": 150,
+     "volUnit": "mL",
+     "min": 45
+    },
+    "origin": {
+     "source": "pens/Uncategorized/extra questions",
+     "sourceId": "1"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-052",
+    "type": "NUMERIC",
+    "stem": "Order: Ceftriaxone 1 g IV to be infused over 30 minutes. Available: Premixed minibag labeled Ceftriaxone 1 g in 50 mL of normal saline.",
+    "query": "At what rate (in mL/hr) should you set the IV pump?",
+    "answer": 100,
+    "unit": "mL/hr",
+    "rounding": "Round to the nearest whole number.",
+    "format": "iv_rate_min",
+    "data": {
+     "vol": 50,
+     "volUnit": "mL",
+     "min": 30
+    },
+    "origin": {
+     "source": "pens/Uncategorized/extra questions",
+     "sourceId": "2"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-053",
+    "type": "NUMERIC",
+    "stem": "Order: D5 ½ NS at 125 mL/hr for a postoperative patient. Available: Macrodrip tubing with a drop factor of 15 gtt/mL.",
+    "query": "What rate (in gtt/min) should you set for the IV to run correctly?",
+    "answer": 31,
+    "unit": "gtt/min",
+    "rounding": "Round to the nearest whole drop.",
+    "format": "drop_rate_hr",
+    "data": {
+     "rate": 125,
+     "factor": 15
+    },
+    "origin": {
+     "source": "pens/Uncategorized/extra questions",
+     "sourceId": "3"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-054",
+    "type": "NUMERIC",
+    "stem": "A patient is receiving Vancomycin IV, which is running at 200 mL/hr through tubing with a drop factor of 20 gtt/mL.",
+    "query": "What is the infusion rate in gtt/min?",
+    "answer": 67,
+    "unit": "gtt/min",
+    "rounding": "Round to the nearest whole drop.",
+    "format": "drop_rate_hr",
+    "data": {
+     "rate": 200,
+     "factor": 20
+    },
+    "origin": {
+     "source": "pens/Uncategorized/extra questions",
+     "sourceId": "4"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-055",
+    "type": "NUMERIC",
+    "stem": "Patient: 2-year-old child weighs 44 lb. Order: Amoxicillin 25 mg/kg PO for one dose.",
+    "query": "How many mg of amoxicillin should you give for this single dose?",
+    "answer": 500,
+    "unit": "mg",
+    "rounding": "Round to the nearest whole number.",
+    "format": "weight_simple",
+    "data": {
+     "lb": 44,
+     "dose": 25,
+     "doseUnit": "mg"
+    },
+    "origin": {
+     "source": "pens/Uncategorized/extra questions",
+     "sourceId": "5"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-056",
+    "type": "NUMERIC",
+    "stem": "Patient: 35-year-old adult patient weighs 176 lb. Order: Vancomycin 15 mg/kg IV every 8 hours.",
+    "query": "How many mg of vancomycin should the patient receive per dose?",
+    "answer": 1200,
+    "unit": "mg",
+    "rounding": "Round to the nearest whole number.",
+    "format": "weight_simple",
+    "data": {
+     "lb": 176,
+     "dose": 15,
+     "doseUnit": "mg"
+    },
+    "origin": {
+     "source": "pens/Uncategorized/extra questions",
+     "sourceId": "6"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-057",
+    "type": "NUMERIC",
+    "stem": "Patient: Child who weighs 44 lb. Order: Cefazolin 30 mg/kg IV every 8 hours. Available: Vial labeled 1 g = 10 mL after reconstitution (100 mg/mL).",
+    "query": "How many mL should the nurse draw up for one dose?",
+    "answer": 6,
+    "unit": "mL",
+    "rounding": "Round to the nearest whole number.",
+    "format": "weight_vol",
+    "data": {
+     "lb": 44,
+     "dose": 30,
+     "have": 100,
+     "haveUnit": "mg",
+     "vol": 1,
+     "volUnit": "mL"
+    },
+    "origin": {
+     "source": "pens/Uncategorized/extra questions",
+     "sourceId": "7"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-058",
+    "type": "NUMERIC",
+    "stem": "Patient: Patient who weighs 132 lb. Order: Acyclovir 10 mg/kg IV. Available: Vial labeled 500 mg/10 mL.",
+    "query": "How many mL should be administered per dose?",
+    "answer": 12,
+    "unit": "mL",
+    "rounding": "Round to the nearest whole number.",
+    "format": "weight_vol",
+    "data": {
+     "lb": 132,
+     "dose": 10,
+     "have": 500,
+     "haveUnit": "mg",
+     "vol": 10,
+     "volUnit": "mL"
+    },
+    "origin": {
+     "source": "pens/Uncategorized/extra questions",
+     "sourceId": "8"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-059",
+    "type": "NUMERIC",
+    "stem": "Order: Heparin 5,000 units IV. Available: Vial labeled 10,000 units/mL.",
+    "query": "How many mL should you draw up to administer the ordered dose?",
+    "answer": 0.5,
+    "unit": "mL",
+    "rounding": "Round to the nearest tenth.",
+    "format": "basic",
+    "data": {
+     "order": 5000,
+     "orderUnit": "units",
+     "have": 10000,
+     "haveUnit": "units",
+     "vol": 1,
+     "volUnit": "mL"
+    },
+    "origin": {
+     "source": "pens/Uncategorized/extra questions",
+     "sourceId": "9"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-060",
+    "type": "NUMERIC",
+    "stem": "Order: Heparin 1,500 units/hr via continuous IV. Available: Solution labeled 25,000 units in 250 mL NS.",
+    "query": "What mL/hr should you set the IV pump to deliver the correct dose?",
+    "answer": 15,
+    "unit": "mL/hr",
+    "rounding": "Round to the nearest whole mL/hr.",
+    "format": "basic",
+    "data": {
+     "order": 1500,
+     "orderUnit": "units/hr",
+     "have": 25000,
+     "haveUnit": "units",
+     "vol": 250,
+     "volUnit": "mL"
+    },
+    "origin": {
+     "source": "pens/Uncategorized/extra questions",
+     "sourceId": "10"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-061",
+    "type": "NUMERIC",
+    "stem": "Order: Metronidazole 500 mg IVPB to infuse over 20 minutes. Available: 500 mg in 100 mL.",
+    "query": "At what rate (in mL/hr) should the nurse set the pump?",
+    "answer": 300,
+    "unit": "mL/hr",
+    "rounding": "Round to the nearest whole number.",
+    "format": "iv_rate_min",
+    "data": {
+     "vol": 100,
+     "volUnit": "mL",
+     "min": 20
+    },
+    "origin": {
+     "source": "pens/Uncategorized/extra questions",
+     "sourceId": "11"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-062",
+    "type": "NUMERIC",
+    "stem": "Order: Magnesium Sulfate 4 g IV loading dose in 100 mL NS over 20 min.",
+    "query": "At what rate (in mL/hr) should the nurse set the pump?",
+    "answer": 300,
+    "unit": "mL/hr",
+    "rounding": "Round to the nearest whole number.",
+    "format": "iv_rate_min",
+    "data": {
+     "vol": 100,
+     "volUnit": "mL",
+     "min": 20
+    },
+    "origin": {
+     "source": "pens/Uncategorized/extra questions",
+     "sourceId": "12"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-063",
+    "type": "NUMERIC",
+    "stem": "Order: 0.9% Sodium Chloride at 75 mL/hr. Available: Microdrip tubing (60 gtt/mL).",
+    "query": "What is the flow rate in gtt/min?",
+    "answer": 75,
+    "unit": "gtt/min",
+    "rounding": "Round to the nearest whole drop.",
+    "format": "drop_rate_hr",
+    "data": {
+     "rate": 75,
+     "factor": 60
+    },
+    "origin": {
+     "source": "pens/Uncategorized/extra questions",
+     "sourceId": "13"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-064",
+    "type": "NUMERIC",
+    "stem": "Order: Infuse 100 mL of antibiotic over 1 hour. Tubing factor is 10 gtt/mL.",
+    "query": "What is the flow rate in gtt/min?",
+    "answer": 17,
+    "unit": "gtt/min",
+    "rounding": "Round to the nearest whole drop.",
+    "format": "drop_rate_hr",
+    "data": {
+     "rate": 100,
+     "factor": 10
+    },
+    "origin": {
+     "source": "pens/Uncategorized/extra questions",
+     "sourceId": "14"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-065",
+    "type": "NUMERIC",
+    "stem": "Patient: 110 lb. Order: Gentamicin 5 mg/kg IV daily.",
+    "query": "How many mg should the patient receive?",
+    "answer": 250,
+    "unit": "mg",
+    "rounding": "Round to the nearest whole number.",
+    "format": "weight_simple",
+    "data": {
+     "lb": 110,
+     "dose": 5,
+     "doseUnit": "mg"
+    },
+    "origin": {
+     "source": "pens/Uncategorized/extra questions",
+     "sourceId": "15"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-066",
+    "type": "NUMERIC",
+    "stem": "Patient: Child weighs 22 lb. Order: Acetaminophen 15 mg/kg PO. Available: 160 mg/5 mL.",
+    "query": "How many mL should you administer?",
+    "answer": 4.7,
+    "unit": "mL",
+    "rounding": "Round to the nearest tenth.",
+    "format": "weight_vol",
+    "data": {
+     "lb": 22,
+     "dose": 15,
+     "have": 160,
+     "haveUnit": "mg",
+     "vol": 5,
+     "volUnit": "mL"
+    },
+    "origin": {
+     "source": "pens/Uncategorized/extra questions",
+     "sourceId": "16"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-067",
+    "type": "NUMERIC",
+    "stem": "Order: Levothyroxine 100 mcg PO daily. Available: 0.05 mg tablets.",
+    "query": "How many tablets should the nurse administer?",
+    "answer": 2,
+    "unit": "tablet(s)",
+    "rounding": "Round to the nearest whole number.",
+    "format": "conversion_basic",
+    "data": {
+     "order": 100,
+     "orderUnit": "mcg",
+     "conv": 1000,
+     "convUnit": "mcg",
+     "convTo": "mg",
+     "have": 0.05,
+     "haveUnit": "mg",
+     "vol": 1,
+     "volUnit": "tab"
+    },
+    "origin": {
+     "source": "pens/Uncategorized/extra questions",
+     "sourceId": "17"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-068",
+    "type": "NUMERIC",
+    "stem": "Order: Amoxicillin/Clavulanate 375 mg PO. Available: Suspension labeled 250 mg/5 mL.",
+    "query": "How many mL should the nurse administer?",
+    "answer": 7.5,
+    "unit": "mL",
+    "rounding": "Round to the nearest tenth.",
+    "format": "basic",
+    "data": {
+     "order": 375,
+     "orderUnit": "mg",
+     "have": 250,
+     "haveUnit": "mg",
+     "vol": 5,
+     "volUnit": "mL"
+    },
+    "origin": {
+     "source": "pens/Uncategorized/extra questions",
+     "sourceId": "18"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-069",
+    "type": "NUMERIC",
+    "stem": "Patient: 176 lb. Order: Heparin IV bolus of 80 units/kg. Available: Heparin 1,000 units/mL.",
+    "query": "How many mL should you administer for the bolus?",
+    "answer": 6.4,
+    "unit": "mL",
+    "rounding": "Round to the nearest tenth.",
+    "format": "weight_vol",
+    "data": {
+     "lb": 176,
+     "dose": 80,
+     "have": 1000,
+     "haveUnit": "units",
+     "vol": 1,
+     "volUnit": "mL"
+    },
+    "origin": {
+     "source": "pens/Uncategorized/extra questions",
+     "sourceId": "19"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-070",
+    "type": "NUMERIC",
+    "stem": "Order: 1,000 mL of Lactated Ringer's to infuse at 125 mL/hr.",
+    "query": "How many hours will this infusion take?",
+    "answer": 8,
+    "unit": "hour(s)",
+    "rounding": "Round to the nearest whole number.",
+    "format": "basic",
+    "data": {
+     "order": 1000,
+     "orderUnit": "mL",
+     "have": 125,
+     "haveUnit": "mL",
+     "vol": 1,
+     "volUnit": "hr"
+    },
+    "origin": {
+     "source": "pens/Uncategorized/extra questions",
+     "sourceId": "20"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-071",
+    "type": "NUMERIC",
+    "stem": "Order: Penicillin G 500,000 units IM. Available: Vial labeled 1,000,000 units. Reconstitute with 4.6 mL to yield 200,000 units/mL.",
+    "query": "How many mL should the nurse administer?",
+    "answer": 2.5,
+    "unit": "mL",
+    "rounding": "Round to the nearest tenth.",
+    "format": "basic",
+    "data": {
+     "order": 500000,
+     "orderUnit": "units",
+     "have": 200000,
+     "haveUnit": "units",
+     "vol": 1,
+     "volUnit": "mL"
+    },
+    "origin": {
+     "source": "pens/Uncategorized/extra questions",
+     "sourceId": "21"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-072",
+    "type": "NUMERIC",
+    "stem": "Order: 35 units of NPH insulin SubQ. Available: U-100 insulin.",
+    "query": "How many mL is this dose?",
+    "answer": 0.35,
+    "unit": "mL",
+    "rounding": "Round to the nearest hundredth.",
+    "format": "basic",
+    "data": {
+     "order": 35,
+     "orderUnit": "units",
+     "have": 100,
+     "haveUnit": "units",
+     "vol": 1,
+     "volUnit": "mL"
+    },
+    "origin": {
+     "source": "pens/Uncategorized/extra questions",
+     "sourceId": "22"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-073",
+    "type": "NUMERIC",
+    "stem": "Order: Pantoprazole 40 mg IV daily. Reconstitute with 10 mL NS to yield 4 mg/mL.",
+    "query": "How many mL should the nurse administer?",
+    "answer": 10,
+    "unit": "mL",
+    "rounding": "Round to the nearest whole number.",
+    "format": "basic",
+    "data": {
+     "order": 40,
+     "orderUnit": "mg",
+     "have": 4,
+     "haveUnit": "mg",
+     "vol": 1,
+     "volUnit": "mL"
+    },
+    "origin": {
+     "source": "pens/Uncategorized/extra questions",
+     "sourceId": "23"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-074",
+    "type": "NUMERIC",
+    "stem": "Order: Warfarin 7.5 mg PO. Available: 5 mg tablets.",
+    "query": "How many tablets should the nurse administer?",
+    "answer": 1.5,
+    "unit": "tablet(s)",
+    "rounding": "Round to the nearest tenth.",
+    "format": "basic",
+    "data": {
+     "order": 7.5,
+     "orderUnit": "mg",
+     "have": 5,
+     "haveUnit": "mg",
+     "vol": 1,
+     "volUnit": "tab"
+    },
+    "origin": {
+     "source": "pens/Uncategorized/extra questions",
+     "sourceId": "24"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-075",
+    "type": "NUMERIC",
+    "stem": "Order: Potassium Chloride 40 mEq PO. Available: Liquid 20 mEq/15 mL.",
+    "query": "How many mL should the nurse administer?",
+    "answer": 30,
+    "unit": "mL",
+    "rounding": "Round to the nearest whole number.",
+    "format": "basic",
+    "data": {
+     "order": 40,
+     "orderUnit": "mEq",
+     "have": 20,
+     "haveUnit": "mEq",
+     "vol": 15,
+     "volUnit": "mL"
+    },
+    "origin": {
+     "source": "pens/Uncategorized/extra questions",
+     "sourceId": "25"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-076",
+    "type": "NUMERIC",
+    "stem": "A nurse is preparing to infuse 500 mL of 0.9% sodium chloride over 4 hr. The tubing has a drop factor of 20 gtt/mL.",
+    "query": "How many gtt/min should the nurse set the IV to?",
+    "answer": 42,
+    "unit": "gtt/min",
+    "rounding": "Round to the nearest whole drop.",
+    "format": "drop_rate",
+    "data": {
+     "vol": 500,
+     "volUnit": "mL",
+     "hours": 4,
+     "factor": 20
+    },
+    "rationale": "Drop rate (gtt/min) = volume (mL) × drop factor (gtt/mL) ÷ time (min). Time: 4 hr × 60 = 240 min. 500 mL × 20 gtt/mL ÷ 240 min = 41.67, which rounds to 42 gtt/min.",
+    "origin": {
+     "source": "hub/drop-rate-set-2026-11-25",
+     "sourceId": "76"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-077",
+    "type": "NUMERIC",
+    "stem": "Order: 250 mL of D5W over 2 hr. Available: tubing with a drop factor of 15 gtt/mL.",
+    "query": "How many gtt/min should the nurse set the IV to?",
+    "answer": 31,
+    "unit": "gtt/min",
+    "rounding": "Round to the nearest whole drop.",
+    "format": "drop_rate",
+    "data": {
+     "vol": 250,
+     "volUnit": "mL",
+     "hours": 2,
+     "factor": 15
+    },
+    "rationale": "Drop rate (gtt/min) = volume (mL) × drop factor (gtt/mL) ÷ time (min). Time: 2 hr × 60 = 120 min. 250 mL × 15 gtt/mL ÷ 120 min = 31.25, which rounds to 31 gtt/min.",
+    "origin": {
+     "source": "hub/drop-rate-set-2026-11-25",
+     "sourceId": "77"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-078",
+    "type": "NUMERIC",
+    "stem": "Order: 1,000 mL of lactated Ringer's over 10 hr. Available: macrodrip tubing with a drop factor of 10 gtt/mL.",
+    "query": "How many gtt/min should the nurse set the IV to?",
+    "answer": 17,
+    "unit": "gtt/min",
+    "rounding": "Round to the nearest whole drop.",
+    "format": "drop_rate",
+    "data": {
+     "vol": 1000,
+     "volUnit": "mL",
+     "hours": 10,
+     "factor": 10
+    },
+    "rationale": "Drop rate (gtt/min) = volume (mL) × drop factor (gtt/mL) ÷ time (min). Time: 10 hr × 60 = 600 min. 1,000 mL × 10 gtt/mL ÷ 600 min = 16.67, which rounds to 17 gtt/min.",
+    "origin": {
+     "source": "hub/drop-rate-set-2026-11-25",
+     "sourceId": "78"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-079",
+    "type": "NUMERIC",
+    "stem": "Order: Cefazolin 1 g in 50 mL of NS over 30 min. Available: tubing with a drop factor of 20 gtt/mL.",
+    "query": "How many gtt/min should the nurse set the IV to?",
+    "answer": 33,
+    "unit": "gtt/min",
+    "rounding": "Round to the nearest whole drop.",
+    "format": "drop_rate_min",
+    "data": {
+     "vol": 50,
+     "volUnit": "mL",
+     "minutes": 30,
+     "factor": 20
+    },
+    "rationale": "Drop rate (gtt/min) = volume (mL) × drop factor (gtt/mL) ÷ time (min). Time: 30 min. 50 mL × 20 gtt/mL ÷ 30 min = 33.33, which rounds to 33 gtt/min.",
+    "origin": {
+     "source": "hub/drop-rate-set-2026-11-25",
+     "sourceId": "79"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-080",
+    "type": "NUMERIC",
+    "stem": "Order: Metronidazole 500 mg in 100 mL over 40 min. Available: tubing with a drop factor of 10 gtt/mL.",
+    "query": "How many gtt/min should the nurse set the IV to?",
+    "answer": 25,
+    "unit": "gtt/min",
+    "rounding": "Round to the nearest whole drop.",
+    "format": "drop_rate_min",
+    "data": {
+     "vol": 100,
+     "volUnit": "mL",
+     "minutes": 40,
+     "factor": 10
+    },
+    "rationale": "Drop rate (gtt/min) = volume (mL) × drop factor (gtt/mL) ÷ time (min). Time: 40 min. 100 mL × 10 gtt/mL ÷ 40 min = 25 gtt/min.",
+    "origin": {
+     "source": "hub/drop-rate-set-2026-11-25",
+     "sourceId": "80"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-081",
+    "type": "NUMERIC",
+    "stem": "Order: 0.45% sodium chloride at 150 mL/hr. Available: tubing with a drop factor of 20 gtt/mL.",
+    "query": "How many gtt/min should the nurse set the IV to?",
+    "answer": 50,
+    "unit": "gtt/min",
+    "rounding": "Round to the nearest whole drop.",
+    "format": "drop_rate_hr",
+    "data": {
+     "rate": 150,
+     "factor": 20
+    },
+    "rationale": "Drop rate (gtt/min) = volume (mL) × drop factor (gtt/mL) ÷ time (min). Time: 60 min (1 hr). 150 mL × 20 gtt/mL ÷ 60 min = 50 gtt/min.",
+    "origin": {
+     "source": "hub/drop-rate-set-2026-11-25",
+     "sourceId": "81"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-082",
+    "type": "NUMERIC",
+    "stem": "Order: D5W at 80 mL/hr. Available: microdrip tubing (60 gtt/mL).",
+    "query": "How many gtt/min should the nurse set the IV to?",
+    "answer": 80,
+    "unit": "gtt/min",
+    "rounding": "Round to the nearest whole drop.",
+    "format": "drop_rate_hr",
+    "data": {
+     "rate": 80,
+     "factor": 60
+    },
+    "rationale": "Drop rate (gtt/min) = volume (mL) × drop factor (gtt/mL) ÷ time (min). Time: 60 min (1 hr). 80 mL × 60 gtt/mL ÷ 60 min = 80 gtt/min.",
+    "origin": {
+     "source": "hub/drop-rate-set-2026-11-25",
+     "sourceId": "82"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-083",
+    "type": "NUMERIC",
+    "stem": "Order: 1,200 mL of NS over 12 hr. Available: tubing with a drop factor of 15 gtt/mL.",
+    "query": "How many gtt/min should the nurse set the IV to?",
+    "answer": 25,
+    "unit": "gtt/min",
+    "rounding": "Round to the nearest whole drop.",
+    "format": "drop_rate",
+    "data": {
+     "vol": 1200,
+     "volUnit": "mL",
+     "hours": 12,
+     "factor": 15
+    },
+    "rationale": "Drop rate (gtt/min) = volume (mL) × drop factor (gtt/mL) ÷ time (min). Time: 12 hr × 60 = 720 min. 1,200 mL × 15 gtt/mL ÷ 720 min = 25 gtt/min.",
+    "origin": {
+     "source": "hub/drop-rate-set-2026-11-25",
+     "sourceId": "83"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-084",
+    "type": "NUMERIC",
+    "stem": "Order: 250 mL of packed red blood cells over 3 hr. Available: blood tubing with a drop factor of 10 gtt/mL.",
+    "query": "How many gtt/min should the nurse set the IV to?",
+    "answer": 14,
+    "unit": "gtt/min",
+    "rounding": "Round to the nearest whole drop.",
+    "format": "drop_rate",
+    "data": {
+     "vol": 250,
+     "volUnit": "mL",
+     "hours": 3,
+     "factor": 10
+    },
+    "rationale": "Drop rate (gtt/min) = volume (mL) × drop factor (gtt/mL) ÷ time (min). Time: 3 hr × 60 = 180 min. 250 mL × 10 gtt/mL ÷ 180 min = 13.89, which rounds to 14 gtt/min.",
+    "origin": {
+     "source": "hub/drop-rate-set-2026-11-25",
+     "sourceId": "84"
+    }
+   },
+   {
+    "id": "DOSE-DOSAGE-CALC-PRACTICE-NUM-085",
+    "type": "NUMERIC",
+    "stem": "Order: 500 mL of D5 ½ NS over 6 hr for a pediatric patient. Available: microdrip tubing (60 gtt/mL).",
+    "query": "How many gtt/min should the nurse set the IV to?",
+    "answer": 83,
+    "unit": "gtt/min",
+    "rounding": "Round to the nearest whole drop.",
+    "format": "drop_rate",
+    "data": {
+     "vol": 500,
+     "volUnit": "mL",
+     "hours": 6,
+     "factor": 60
+    },
+    "rationale": "Drop rate (gtt/min) = volume (mL) × drop factor (gtt/mL) ÷ time (min). Time: 6 hr × 60 = 360 min. 500 mL × 60 gtt/mL ÷ 360 min = 83.33, which rounds to 83 gtt/min.",
+    "origin": {
+     "source": "hub/drop-rate-set-2026-11-25",
+     "sourceId": "85"
+    }
+   }
+  ]
+ },
+ "matching": {
+  "pairs": []
+ }
+}

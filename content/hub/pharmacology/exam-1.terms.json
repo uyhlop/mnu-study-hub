@@ -1,0 +1,5165 @@
+{
+ "schema": "mnu-hub/terms@1",
+ "id": "pharmacology/exam-1",
+ "class": "Pharmacology",
+ "classSlug": "pharmacology",
+ "examTitle": "Exam 1",
+ "examSlug": "exam-1",
+ "title": "Pharmacology Exam 1 terms",
+ "status": "aligned-pending",
+ "disclaimer": null,
+ "sources": [
+  "pens/Pharmacology/Pharm Exam 1 Practice questions",
+  "pens/Pharmacology/Pharm Exam 1 terms",
+  "pens/Pharmacology/harder pharm exam 1",
+  "pens/Pharmacology/pharm practice 2 exam 1"
+ ],
+ "flashcards": [
+  {
+   "id": "PHARM-EXAM-1-FC-001",
+   "front": "Morphine: MOA",
+   "back": "Strong Opioid Agonist. Binds to Mu receptors in the CNS to alter the perception and response to pain.",
+   "hint": "Mu = Morphine.",
+   "topic": "drug_profiles",
+   "rationale": "It mimics endogenous endorphins at the Mu receptor.",
+   "model": "MOA",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "morph1"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-002",
+   "front": "Morphine: Indication",
+   "back": "Indicated for severe acute and chronic pain.",
+   "hint": "Gold standard for severe pain.",
+   "topic": "drug_profiles",
+   "rationale": "Schedule II drug for high-level pain.",
+   "model": "Indication",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "morph2"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-003",
+   "front": "Morphine: Adverse Effects",
+   "back": "**Respiratory Depression**, constipation, orthostatic hypotension, urinary retention, sedation.",
+   "hint": "The Killer Side Effect.",
+   "topic": "drug_profiles",
+   "rationale": "Suppresses the brainstem respiratory drive.",
+   "model": "Adverse Effect",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "morph3"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-004",
+   "front": "Morphine: Nursing Implications",
+   "back": "Assess RR before admin (hold if <12). Fall precautions. Assess pain scale. Use naloxone for toxicity.",
+   "hint": "Count breaths first.",
+   "topic": "drug_profiles",
+   "rationale": "Safety priority: Airway/Breathing.",
+   "model": "Nursing",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "morph4"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-005",
+   "front": "Buprenorphine: MOA",
+   "back": "Mixed Opioid Agonist-Antagonist. Partial agonist at Mu receptors; antagonist at Kappa receptors.",
+   "hint": "Partial power.",
+   "topic": "drug_profiles",
+   "rationale": "Partial activation creates a ceiling effect.",
+   "model": "MOA",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "bup1"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-006",
+   "front": "Buprenorphine: Indication",
+   "back": "Moderate to severe pain; Treatment of opioid dependence (suppresses withdrawal).",
+   "hint": "Bridge off opioids.",
+   "topic": "drug_profiles",
+   "rationale": "Reduces cravings with less euphoria.",
+   "model": "Indication",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "bup2"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-007",
+   "front": "Buprenorphine: Adverse Effects",
+   "back": "Similar to opioids but with a **ceiling effect** for respiratory depression. Can precipitate withdrawal if given to someone on full agonists.",
+   "hint": "Ceiling = Safety Cap.",
+   "topic": "drug_profiles",
+   "rationale": "Safer in overdose than Morphine.",
+   "model": "Adverse Effect",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "bup3"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-008",
+   "front": "Buprenorphine: Nursing Implications",
+   "back": "Watch for withdrawal symptoms if switching from full agonist. Monitor for unauthorized use.",
+   "hint": "Don't mix types.",
+   "topic": "drug_profiles",
+   "rationale": "It knocks the full agonist off the receptor.",
+   "model": "Nursing",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "bup4"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-009",
+   "front": "Acetaminophen: MOA",
+   "back": "Inhibits prostaglandin synthesis in the CNS only. Analgesic and Antipyretic. **NO** anti-inflammatory effect.",
+   "hint": "Pain & Fever Only.",
+   "topic": "drug_profiles",
+   "rationale": "It works centrally, not peripherally.",
+   "model": "MOA",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "acet1"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-010",
+   "front": "Acetaminophen: Indication",
+   "back": "Mild to moderate pain, Fever.",
+   "hint": "Tylenol = Temp.",
+   "topic": "drug_profiles",
+   "rationale": "Excellent antipyretic.",
+   "model": "Indication",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "acet2"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-011",
+   "front": "Acetaminophen: Adverse Effects",
+   "back": "**Hepatotoxicity** (Liver necrosis) in overdose. Generally well-tolerated otherwise.",
+   "hint": "Liver Lover.",
+   "topic": "drug_profiles",
+   "rationale": "Toxic metabolite damages liver cells.",
+   "model": "Adverse Effect",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "acet3"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-012",
+   "front": "Acetaminophen: Nursing Implications",
+   "back": "Max daily dose 3000mg (healthy), 2000mg (elderly/liver disease). Antidote: Acetylcysteine.",
+   "hint": "Watch the milligrams.",
+   "topic": "drug_profiles",
+   "rationale": "Prevent toxicity.",
+   "model": "Nursing",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "acet4"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-013",
+   "front": "Ibuprofen: MOA",
+   "back": "NSAID. Inhibits COX-1 and COX-2 enzymes, blocking prostaglandin formation.",
+   "hint": "COX Blocker.",
+   "topic": "drug_profiles",
+   "rationale": "Stops the inflammatory cascade.",
+   "model": "MOA",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "ibu1"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-014",
+   "front": "Ibuprofen: Indication",
+   "back": "Mild to moderate pain, Fever, **Inflammation** (Arthritis).",
+   "hint": "Swelling reducer.",
+   "topic": "drug_profiles",
+   "rationale": "Arthritis, sprains, etc.",
+   "model": "Indication",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "ibu2"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-015",
+   "front": "Ibuprofen: Adverse Effects",
+   "back": "**GI Ulcers/Bleeding**, **Renal impairment**, Cardiovascular thrombotic events (Black Box).",
+   "hint": "Stomach Burn.",
+   "topic": "drug_profiles",
+   "rationale": "COX-1 inhibition removes stomach lining protection.",
+   "model": "Adverse Effect",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "ibu3"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-016",
+   "front": "Ibuprofen: Nursing Implications",
+   "back": "Administer with food to reduce GI upset. Monitor BUN/Creatinine (Kidneys). Watch for bloody stools.",
+   "hint": "Always with food.",
+   "topic": "drug_profiles",
+   "rationale": "Buffers the stomach mucosa.",
+   "model": "Nursing",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "ibu4"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-017",
+   "front": "Sumatriptan: MOA",
+   "back": "Serotonin (5-HT) receptor agonist. Causes **vasoconstriction** of cranial blood vessels.",
+   "hint": "Triptan = Tighten.",
+   "topic": "drug_profiles",
+   "rationale": "Migraines are caused by vasodilation; this reverses it.",
+   "model": "MOA",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "sum1"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-018",
+   "front": "Sumatriptan: Indication",
+   "back": "Acute treatment (abortive) of Migraine headaches. NOT for prevention.",
+   "hint": "Stop it now.",
+   "topic": "drug_profiles",
+   "rationale": "Abortive therapy only.",
+   "model": "Indication",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "sum2"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-019",
+   "front": "Sumatriptan: Adverse Effects",
+   "back": "Chest pressure ('heavy arms'), coronary vasospasm, dizziness.",
+   "hint": "Chest heaviness.",
+   "topic": "drug_profiles",
+   "rationale": "Systemic vasoconstriction can affect the heart.",
+   "model": "Adverse Effect",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "sum3"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-020",
+   "front": "Sumatriptan: Nursing Implications",
+   "back": "**Contraindicated in CAD, uncontrolled HTN, or history of stroke**. Monitor BP.",
+   "hint": "Don't clamp a bad heart.",
+   "topic": "drug_profiles",
+   "rationale": "Risk of MI due to vasoconstriction.",
+   "model": "Nursing",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "sum4"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-021",
+   "front": "Midazolam: MOA",
+   "back": "Benzodiazepine. Enhances GABA (inhibitory neurotransmitter) in the CNS.",
+   "hint": "Benzo = GABA.",
+   "topic": "drug_profiles",
+   "rationale": "GABA calms the brain.",
+   "model": "MOA",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "mid1"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-022",
+   "front": "Midazolam: Indication",
+   "back": "Conscious sedation, Pre-op sedation, Induction of anesthesia.",
+   "hint": "Versed = Verse Forgotten.",
+   "topic": "drug_profiles",
+   "rationale": "Patients forget the procedure.",
+   "model": "Indication",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "mid2"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-023",
+   "front": "Midazolam: Adverse Effects",
+   "back": "Respiratory depression, hypotension, paradoxical agitation.",
+   "hint": "Watch the airway.",
+   "topic": "drug_profiles",
+   "rationale": "CNS depression can stop breathing.",
+   "model": "Adverse Effect",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "mid3"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-024",
+   "front": "Midazolam: Nursing Implications",
+   "back": "Monitor O2 sat/RR continuously. Have **Flumazenil** (antidote) ready. Ensure discharge criteria met.",
+   "hint": "Flu-mazenil.",
+   "topic": "drug_profiles",
+   "rationale": "Reverses benzo sedation.",
+   "model": "Nursing",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "mid4"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-025",
+   "front": "Lidocaine: MOA",
+   "back": "Blocks Sodium (Na+) channels, stopping nerve impulse conduction.",
+   "hint": "Stops the signal.",
+   "topic": "drug_profiles",
+   "rationale": "Nerves need Na+ to fire.",
+   "model": "MOA",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "lido1"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-026",
+   "front": "Lidocaine: Indication",
+   "back": "Local anesthesia (infiltration, nerve block, topical). Also IV for dysrhythmias.",
+   "hint": "Numb it up.",
+   "topic": "drug_profiles",
+   "rationale": "Numbing agent.",
+   "model": "Indication",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "lido2"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-027",
+   "front": "Lidocaine: Adverse Effects",
+   "back": "Systemic toxicity (CNS excitation, seizures), hypotension, spinal headache (if spinal).",
+   "hint": "Numb brain = Seizure.",
+   "topic": "drug_profiles",
+   "rationale": "CNS excitation leads to seizures.",
+   "model": "Adverse Effect",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "lido3"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-028",
+   "front": "Lidocaine: Nursing Implications",
+   "back": "**Do NOT use Epi-containing lidocaine on fingers/toes/nose/penis** (ischemia). Protect numb areas from injury.",
+   "hint": "No Epi on Tips.",
+   "topic": "drug_profiles",
+   "rationale": "Vasoconstriction can kill the tissue (gangrene).",
+   "model": "Nursing",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "lido4"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-029",
+   "front": "Dantrolene: MOA",
+   "back": "Peripherally acting muscle relaxant. Acts directly on skeletal muscle to block Calcium release.",
+   "hint": "Direct Dan.",
+   "topic": "drug_profiles",
+   "rationale": "Direct action on the muscle fiber.",
+   "model": "MOA",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "dan1"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-030",
+   "front": "Dantrolene: Indication",
+   "back": "Chronic spasticity (CP, MS, spinal cord injury) AND **Malignant Hyperthermia**.",
+   "hint": "MH Antidote.",
+   "topic": "drug_profiles",
+   "rationale": "Stops the hypermetabolic state.",
+   "model": "Indication",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "dan2"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-031",
+   "front": "Dantrolene: Adverse Effects",
+   "back": "**Hepatotoxicity** (fatal liver damage), muscle weakness, drowsiness.",
+   "hint": "Dan damages Liver.",
+   "topic": "drug_profiles",
+   "rationale": "Liver damage risk.",
+   "model": "Adverse Effect",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "dan3"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-032",
+   "front": "Dantrolene: Nursing Implications",
+   "back": "Monitor LFTs (Liver Function Tests). Assist with ambulation (weakness).",
+   "hint": "Check the Liver.",
+   "topic": "drug_profiles",
+   "rationale": "Detect liver injury early.",
+   "model": "Nursing",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "dan4"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-033",
+   "front": "Baclofen: MOA",
+   "back": "Centrally acting muscle relaxant. Mimics GABA in the spinal cord to suppress hyperactive reflexes.",
+   "hint": "Back-lofen = Spine.",
+   "topic": "drug_profiles",
+   "rationale": "Centrally acting.",
+   "model": "MOA",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "bac1"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-034",
+   "front": "Baclofen: Indication",
+   "back": "Relief of spasticity related to MS, CP, and spinal cord injuries.",
+   "hint": "Chronic spasms.",
+   "topic": "drug_profiles",
+   "rationale": "Neurological spasticity.",
+   "model": "Indication",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "bac2"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-035",
+   "front": "Baclofen: Adverse Effects",
+   "back": "CNS depression (drowsiness, dizziness), fatigue. **Abrupt withdrawal** causes hallucinations/seizures.",
+   "hint": "Don't stop cold turkey.",
+   "topic": "drug_profiles",
+   "rationale": "Withdrawal is dangerous.",
+   "model": "Adverse Effect",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "bac3"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-036",
+   "front": "Baclofen: Nursing Implications",
+   "back": "Taper dose gradually. Teach patient to avoid alcohol/driving. Fall precautions.",
+   "hint": "Safety first.",
+   "topic": "drug_profiles",
+   "rationale": "Additive sedation.",
+   "model": "Nursing",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "bac4"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-037",
+   "front": "Propofol: MOA",
+   "back": "General anesthetic (sedative-hypnotic). Potentiates GABA (inhibitory neurotransmitter) to depress CNS.",
+   "hint": "Milk of Amnesia = GABA.",
+   "topic": "drug_profiles",
+   "rationale": "GABA is the primary inhibitory neurotransmitter.",
+   "model": "MOA",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "prop1"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-038",
+   "front": "Propofol: Indication",
+   "back": "Induction and maintenance of general anesthesia; Sedation for mechanically ventilated patients (ICU).",
+   "hint": "ICU Sedation.",
+   "topic": "drug_profiles",
+   "rationale": "Rapid onset sedation.",
+   "model": "Indication",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "prop2"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-039",
+   "front": "Propofol: Adverse Effects",
+   "back": " profound **Respiratory Depression**, **Hypotension**, Propofol Infusion Syndrome (PRIS). Bacterial infection risk.",
+   "hint": "Propofol drops pressure.",
+   "topic": "drug_profiles",
+   "rationale": "Causes vasodilation and myocardial depression.",
+   "model": "Adverse Effect",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "prop3"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-040",
+   "front": "Propofol: Nursing Implications",
+   "back": "Change tubing every **12 hours** (lipid base grows bacteria). Monitor BP and RR continuously.",
+   "hint": "12h Tubing Change.",
+   "topic": "drug_profiles",
+   "rationale": "Lipids support rapid bacterial growth.",
+   "model": "Nursing",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "prop4"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-041",
+   "front": "Succinylcholine: MOA",
+   "back": "Depolarizing Neuromuscular Blocker (NMBD). Binds to ACh receptors causing depolarization -> Constant state of paralysis.",
+   "hint": "Succ = Stuck (Depolarized).",
+   "topic": "drug_profiles",
+   "rationale": "It fires the muscle then keeps it paralyzed.",
+   "model": "MOA",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "succ1"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-042",
+   "front": "Succinylcholine: Indication",
+   "back": "Adjunct to general anesthesia to facilitate endotracheal intubation; Skeletal muscle relaxation during surgery.",
+   "hint": "Tube insertion.",
+   "topic": "drug_profiles",
+   "rationale": "Paralyzes vocal cords/muscles quickly.",
+   "model": "Indication",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "succ2"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-043",
+   "front": "Succinylcholine: Adverse Effects",
+   "back": "**Malignant Hyperthermia** (genetic), **Hyperkalemia** (high K+), muscle pain, respiratory arrest.",
+   "hint": "High K+ = No Succ.",
+   "topic": "drug_profiles",
+   "rationale": "It releases more Potassium, causing cardiac arrest.",
+   "model": "Adverse Effect",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "succ3"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-044",
+   "front": "Succinylcholine: Nursing Implications",
+   "back": "Assess for history of Malignant Hyperthermia. Monitor Electrolytes (K+). Patient must be sedated (does not affect consciousness).",
+   "hint": "Check Genetics/History.",
+   "topic": "drug_profiles",
+   "rationale": "It is a genetic condition.",
+   "model": "Nursing",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "succ4"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-045",
+   "front": "FDA",
+   "back": "Protects public health by ensuring safety, efficacy, and security of drugs.",
+   "hint": "Approval & Safety.",
+   "topic": "legal",
+   "rationale": "Food & Drug Administration.",
+   "model": "Legal",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "leg1"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-046",
+   "front": "DEA",
+   "back": "Enforces controlled substance laws and regulations.",
+   "hint": "Enforcement.",
+   "topic": "legal",
+   "rationale": "Drug Enforcement Agency.",
+   "model": "Legal",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "leg2"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-047",
+   "front": "Schedule I",
+   "back": "High abuse potential, NO accepted medical use (Heroin, LSD).",
+   "hint": "One = None.",
+   "topic": "legal",
+   "rationale": "Illegal.",
+   "model": "Legal",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "leg3"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-048",
+   "front": "Schedule II",
+   "back": "High abuse potential, Accepted use. No refills (Morphine, Oxycodone).",
+   "hint": "Strictly Controlled.",
+   "topic": "legal",
+   "rationale": "High addiction risk.",
+   "model": "Legal",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "leg4"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-049",
+   "front": "Schedule III-V",
+   "back": "Decreasing levels of abuse potential (Codeine blends -> Benzos -> Cough syrup).",
+   "hint": "5 = Low.",
+   "topic": "legal",
+   "rationale": "Least restrictive.",
+   "model": "Legal",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "leg5"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-050",
+   "front": "Phase 1 Study",
+   "back": "Small group of HEALTHY volunteers. Tests safety/dosage.",
+   "hint": "1 = Healthy.",
+   "topic": "legal",
+   "rationale": "Safety check.",
+   "model": "Legal",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "leg6"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-051",
+   "front": "Phase 2 Study",
+   "back": "Small number of volunteers **with the disease**. Tests efficacy and dosage range.",
+   "hint": "2 = Sick volunteers.",
+   "topic": "legal",
+   "rationale": "Testing if it actually helps the condition.",
+   "model": "Legal",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "leg_ph2"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-052",
+   "front": "Phase 3 Study",
+   "back": "Large group of PATIENTS. Confirms efficacy/side effects.",
+   "hint": "3 = Thousands.",
+   "topic": "legal",
+   "rationale": "Does it work?",
+   "model": "Legal",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "leg7"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-053",
+   "front": "Phase 4 Study",
+   "back": "Post-marketing surveillance. Data gathered after drug is released to general public (long-term effects).",
+   "hint": "4 = Forever/Public.",
+   "topic": "legal",
+   "rationale": "Long term surveillance.",
+   "model": "Legal",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "leg_ph4"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-054",
+   "front": "Pharmaceutics",
+   "back": "The science of preparing and dispensing drugs, including dosage form design (e.g., how a tablet dissolves).",
+   "hint": "Form & Prep.",
+   "topic": "fundamentals",
+   "rationale": "How the drug is built.",
+   "model": "Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "fund_new1"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-055",
+   "front": "Generic vs. Trade Name",
+   "back": "**Generic:** Non-proprietary, lowercase (e.g., acetaminophen). **Trade:** Brand name, Capitalized (e.g., Tylenol).",
+   "hint": "Generic = General; Trade = Trademark.",
+   "topic": "fundamentals",
+   "rationale": "Owned by the company.",
+   "model": "Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "fund_new2"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-056",
+   "front": "Therapeutic vs. Pharm Class",
+   "back": "**Therapeutic:** Clinical use (e.g., Antihypertensive). **Pharmacologic:** Mechanism of action (e.g., Beta-blocker).",
+   "hint": "What it treats vs. How it works.",
+   "topic": "fundamentals",
+   "rationale": "Describes how it works.",
+   "model": "Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "fund_new3"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-057",
+   "front": "Onset, Peak, Duration",
+   "back": "**Onset:** Time to start working. **Peak:** Time to max effect. **Duration:** Time drug concentration is sufficient.",
+   "hint": "Start, Max, Length.",
+   "topic": "fundamentals",
+   "rationale": "Highest effect.",
+   "model": "Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "fund_new4"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-058",
+   "front": "Pharmacokinetics",
+   "back": "What the body does to the drug (ADME).",
+   "hint": "ADME.",
+   "topic": "kinetics",
+   "rationale": "Movement through body.",
+   "model": "Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "leg8"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-059",
+   "front": "Pharmacodynamics",
+   "back": "What the drug does to the body (Receptors).",
+   "hint": "D = Drug does.",
+   "topic": "fundamentals",
+   "rationale": "Dynamics = Power.",
+   "model": "Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "leg9"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-060",
+   "front": "First-Pass Effect",
+   "back": "Metabolism of oral drugs by liver before circulation.",
+   "hint": "Liver Tax.",
+   "topic": "kinetics",
+   "rationale": "Goes to liver first.",
+   "model": "Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "leg10"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-061",
+   "front": "Bioavailability",
+   "back": "% of drug reaching systemic circulation.",
+   "hint": "Total access.",
+   "topic": "kinetics",
+   "rationale": "Directly into blood.",
+   "model": "Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "leg11"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-062",
+   "front": "Protein Binding",
+   "back": "Bound drug = Inactive. Free drug = Active.",
+   "hint": "Free to work.",
+   "topic": "kinetics",
+   "rationale": "Bound drugs are stuck on albumin.",
+   "model": "Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "leg12"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-063",
+   "front": "Half-Life",
+   "back": "Time to eliminate 50% of drug.",
+   "hint": "Frequency.",
+   "topic": "kinetics",
+   "rationale": "How long it lasts.",
+   "model": "Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "leg13"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-064",
+   "front": "Parenteral Route",
+   "back": "Injections (IV, IM, SC). Fastest delivery (IV is immediate), 100% bioavailability, but irreversible and infection risk.",
+   "hint": "Needle = Now.",
+   "topic": "fundamentals",
+   "rationale": "Goes straight to blood.",
+   "model": "Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "route1"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-065",
+   "front": "Enteral Route",
+   "back": "Via GI tract (Oral, NG tube). Safer, convenient. Subject to **First-Pass Effect** and variable absorption.",
+   "hint": "Gut = Slow & Safe.",
+   "topic": "fundamentals",
+   "rationale": "Liver metabolizes it first.",
+   "model": "Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "route2"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-066",
+   "front": "Topical Route",
+   "back": "Skin/Mucous membranes. Slower onset, prolonged duration, avoids first-pass effect.",
+   "hint": "Surface = Slow.",
+   "topic": "fundamentals",
+   "rationale": "Slow absorption over time.",
+   "model": "Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "route3"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-067",
+   "front": "5 Rights",
+   "back": "Patient, Medication, Dose, Route, Time.",
+   "hint": "Standard Safety.",
+   "topic": "fundamentals",
+   "rationale": "PM-DRT.",
+   "model": "Safety",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "leg14"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-068",
+   "front": "Medication Error",
+   "back": "Assess patient first, then report.",
+   "hint": "Assess then Confess.",
+   "topic": "scenarios",
+   "rationale": "Patient safety first.",
+   "model": "Safety",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "leg15"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-069",
+   "front": "Acute Pain",
+   "back": "Sudden, limited duration, subsides with healing.",
+   "hint": "Short term.",
+   "topic": "concepts",
+   "rationale": "Temporary.",
+   "model": "Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "pc1"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-070",
+   "front": "Chronic Pain",
+   "back": "Persistent, >3-6 months, hard to treat.",
+   "hint": "Long haul.",
+   "topic": "concepts",
+   "rationale": "Persistent.",
+   "model": "Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "pc2"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-071",
+   "front": "Somatic Pain",
+   "back": "Sharp, localized (Muscle/Bone).",
+   "hint": "Body pain.",
+   "topic": "concepts",
+   "rationale": "Structural.",
+   "model": "Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "pc3"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-072",
+   "front": "Visceral Pain",
+   "back": "Dull, cramping, deep (Organs).",
+   "hint": "Deep ache.",
+   "topic": "concepts",
+   "rationale": "Organ/Gut.",
+   "model": "Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "pc4"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-073",
+   "front": "Neuropathic Pain",
+   "back": "Burning, shooting, tingling (Nerves).",
+   "hint": "Electric.",
+   "topic": "concepts",
+   "rationale": "Nerve damage.",
+   "model": "Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "pc5"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-074",
+   "front": "Mu Receptors",
+   "back": "Primary opioid target. Analgesia + Resp Depression.",
+   "hint": "Mu for Morphine.",
+   "topic": "concepts",
+   "rationale": "Main pain receptor.",
+   "model": "Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "pc6"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-075",
+   "front": "Tolerance",
+   "back": "Need more drug for same effect.",
+   "hint": "Used to it.",
+   "topic": "concepts",
+   "rationale": "Adaptation.",
+   "model": "Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "pc7"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-076",
+   "front": "Physical Dependence",
+   "back": "Withdrawal symptoms if stopped.",
+   "hint": "Body needs it.",
+   "topic": "concepts",
+   "rationale": "Physiological reliance.",
+   "model": "Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "pc8"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-077",
+   "front": "Addiction",
+   "back": "Compulsive use despite harm.",
+   "hint": "Craving/Harm.",
+   "topic": "concepts",
+   "rationale": "Behavioral disorder.",
+   "model": "Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "pc9"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-078",
+   "front": "Opioid Withdrawal",
+   "back": "Flu-like symptoms (Anxiety, Diarrhea, Chills).",
+   "hint": "Flu.",
+   "topic": "concepts",
+   "rationale": "Rebound effect.",
+   "model": "Safety",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "pc10"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-079",
+   "front": "General Anesthesia",
+   "back": "Unconscious, Paralyzed, Ventilated.",
+   "hint": "Total knockout.",
+   "topic": "concepts",
+   "rationale": "Loss of respiratory drive.",
+   "model": "Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "ac1"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-080",
+   "front": "Local Anesthesia",
+   "back": "Loss of sensation in small area only.",
+   "hint": "Numb spot.",
+   "topic": "concepts",
+   "rationale": "Specific spot.",
+   "model": "Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "ac2"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-081",
+   "front": "Conscious Sedation",
+   "back": "Sedated but maintains airway.",
+   "hint": "Awake but groggy.",
+   "topic": "concepts",
+   "rationale": "Responsive sedation.",
+   "model": "Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "ac3"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-082",
+   "front": "Malignant Hyperthermia",
+   "back": "Genetic. Rigid muscles, High Fever.",
+   "hint": "Hot & Rigid.",
+   "topic": "concepts",
+   "rationale": "Metabolic crisis.",
+   "model": "Safety",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "ac4"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-083",
+   "front": "NMBDs",
+   "back": "Paralysis WITHOUT sedation.",
+   "hint": "Frozen but Awake.",
+   "topic": "concepts",
+   "rationale": "Must give sedative too.",
+   "model": "Safety",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "ac5"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-084",
+   "front": "Enteric Coated",
+   "back": "Do not crush.",
+   "hint": "No Crush.",
+   "topic": "scenarios",
+   "rationale": "Protect stomach.",
+   "model": "Safety",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "sc1"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-085",
+   "front": "Grapefruit",
+   "back": "Inhibits metabolism -> Toxicity.",
+   "hint": "Toxic Fruit.",
+   "topic": "scenarios",
+   "rationale": "Stops enzymes.",
+   "model": "Safety",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "sc2"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-086",
+   "front": "Error Prevention",
+   "back": "Tall man lettering, Barcodes.",
+   "hint": "Look closely.",
+   "topic": "scenarios",
+   "rationale": "Visual distinction.",
+   "model": "Safety",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "sc3"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-087",
+   "front": "Teach-Back",
+   "back": "Verify understanding.",
+   "hint": "Show me.",
+   "topic": "scenarios",
+   "rationale": "Active confirmation.",
+   "model": "Safety",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "sc4"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-088",
+   "front": "Absorption",
+   "back": "Movement of drug from site of administration into the bloodstream. Primary factor determining onset of action.",
+   "hint": "A = Access (Getting in).",
+   "topic": "kinetics",
+   "rationale": "The drug must get into the blood to start working.",
+   "model": "Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "kin_abs"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-089",
+   "front": "Distribution",
+   "back": "Transport of a drug by the bloodstream to its site of action. Heavily influenced by protein-binding and blood flow.",
+   "hint": "D = Delivery.",
+   "topic": "kinetics",
+   "rationale": "Proteins like albumin transport drugs through blood.",
+   "model": "Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "kin_dist"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-090",
+   "front": "Metabolism",
+   "back": "Biochemical alteration of a drug (Biotransformation). Primary organ is the Liver. Converts lipophilic drugs to hydrophilic for excretion.",
+   "hint": "M = Modification (Change).",
+   "topic": "kinetics",
+   "rationale": "Hepatic enzymes convert drugs to inactive forms.",
+   "model": "Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "kin_met"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-091",
+   "front": "Excretion",
+   "back": "Elimination of drugs from the body. Primary organ is the Kidney. Evaluation of kidney function (BUN/Creatinine) is crucial.",
+   "hint": "E = Exit.",
+   "topic": "kinetics",
+   "rationale": "These labs specifically measure kidney function.",
+   "model": "Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "kin_exc"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-092",
+   "front": "Cognitive Domain",
+   "back": "Learning involving mental processes, thinking, and knowledge storage. (e.g., Patient explains the side effects of a drug).",
+   "hint": "Brain/Thinking.",
+   "topic": "scenarios",
+   "rationale": "Involves thinking and knowledge storage.",
+   "model": "Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "teach_cog"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-093",
+   "front": "Psychomotor Domain",
+   "back": "Learning involving physical skills and 'doing.' (e.g., Patient demonstrates how to self-inject insulin).",
+   "hint": "Motor/Doing.",
+   "topic": "scenarios",
+   "rationale": "Involves physical skill and muscle memory.",
+   "model": "Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "teach_psy"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-094",
+   "front": "Affective Domain",
+   "back": "Learning involving feelings, values, and beliefs. (e.g., Patient expresses acceptance of their new diagnosis).",
+   "hint": "Affection/Feelings.",
+   "topic": "scenarios",
+   "rationale": "Involves emotions, values, and beliefs.",
+   "model": "Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "teach_aff"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-095",
+   "front": "Kappa Receptors",
+   "back": "Opioid receptor causing analgesia and sedation, but with less respiratory depression than Mu. Can cause psychotomimetic effects (hallucinations).",
+   "hint": "Kappa = Kinda crazy (Hallucinations).",
+   "topic": "concepts",
+   "rationale": "It uses a different pathway, but carries a risk of hallucinations.",
+   "model": "Concept",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "pc_kappa"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-096",
+   "front": "Opioid Dependence Treatment",
+   "back": "Methadone (Full agonist for maintenance), Buprenorphine (Partial agonist for tapering), Naltrexone (Antagonist to block euphoria).",
+   "hint": "Maintenance vs. Taper vs. Block.",
+   "topic": "scenarios",
+   "rationale": "Prevents withdrawal without the high of heroin.",
+   "model": "Safety",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "safe_dep"
+   }
+  },
+  {
+   "id": "PHARM-EXAM-1-FC-097",
+   "front": "Causes of Med Errors",
+   "back": "Distractions (phone/alarms), Fatigue, System failures, Look-alike/Sound-alike drugs (LASA), Poor communication.",
+   "hint": "Distractions = Danger.",
+   "topic": "scenarios",
+   "rationale": "Interruptions break the nurse's focus during administration.",
+   "model": "Safety",
+   "origin": {
+    "source": "pens/Pharmacology/Pharm Exam 1 terms",
+    "sourceId": "safe_err"
+   }
+  }
+ ],
+ "quiz": {
+  "mcq": [
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-001",
+    "type": "MCQ",
+    "topic": "drug_profiles",
+    "stem": "What is the Mechanism of Action for Morphine?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-001-O1",
+      "letter": "A",
+      "text": "Binds to Mu Receptors",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-001-O2",
+      "letter": "B",
+      "text": "Inhibits COX enzymes",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-001-O3",
+      "letter": "C",
+      "text": "Blocks Calcium channels",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-001-O4",
+      "letter": "D",
+      "text": "Blocks Sodium channels",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-001-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "It mimics endogenous endorphins at the Mu receptor.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "morph1"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-002",
+    "type": "MCQ",
+    "topic": "drug_profiles",
+    "stem": "What is the primary indication for Morphine?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-002-O1",
+      "letter": "A",
+      "text": "Severe Pain",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-002-O2",
+      "letter": "B",
+      "text": "Mild fever",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-002-O3",
+      "letter": "C",
+      "text": "Muscle spasms",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-002-O4",
+      "letter": "D",
+      "text": "Local anesthesia",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-002-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Schedule II drug for high-level pain.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "morph2"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-003",
+    "type": "MCQ",
+    "topic": "drug_profiles",
+    "stem": "Which is the most life-threatening adverse effect of Morphine?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-003-O1",
+      "letter": "A",
+      "text": "Respiratory Depression",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-003-O2",
+      "letter": "B",
+      "text": "Constipation",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-003-O3",
+      "letter": "C",
+      "text": "Itching",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-003-O4",
+      "letter": "D",
+      "text": "Nausea",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-003-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Suppresses the brainstem respiratory drive.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "morph3"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-004",
+    "type": "MCQ",
+    "topic": "drug_profiles",
+    "stem": "Before administering Morphine, the nurse must assess:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-004-O1",
+      "letter": "A",
+      "text": "Respiratory Rate",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-004-O2",
+      "letter": "B",
+      "text": "Blood glucose",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-004-O3",
+      "letter": "C",
+      "text": "Temperature",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-004-O4",
+      "letter": "D",
+      "text": "Reflexes",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-004-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Safety priority: Airway/Breathing.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "morph4"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-005",
+    "type": "MCQ",
+    "topic": "drug_profiles",
+    "stem": "Buprenorphine acts as a:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-005-O1",
+      "letter": "A",
+      "text": "Partial Mu Agonist",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-005-O2",
+      "letter": "B",
+      "text": "Full Mu Agonist",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-005-O3",
+      "letter": "C",
+      "text": "COX Inhibitor",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-005-O4",
+      "letter": "D",
+      "text": "Beta Blocker",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-005-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Partial activation creates a ceiling effect.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "bup1"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-006",
+    "type": "MCQ",
+    "topic": "drug_profiles",
+    "stem": "Buprenorphine is often used to treat:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-006-O1",
+      "letter": "A",
+      "text": "Opioid Dependence",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-006-O2",
+      "letter": "B",
+      "text": "Hypertension",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-006-O3",
+      "letter": "C",
+      "text": "Infection",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-006-O4",
+      "letter": "D",
+      "text": "Anxiety",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-006-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Reduces cravings with less euphoria.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "bup2"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-007",
+    "type": "MCQ",
+    "topic": "drug_profiles",
+    "stem": "A unique characteristic of Buprenorphine's safety profile is:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-007-O1",
+      "letter": "A",
+      "text": "Ceiling effect for Resp Depression",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-007-O2",
+      "letter": "B",
+      "text": "High risk of seizures",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-007-O3",
+      "letter": "C",
+      "text": "No side effects",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-007-O4",
+      "letter": "D",
+      "text": "Infinite potency",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-007-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Safer in overdose than Morphine.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "bup3"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-008",
+    "type": "MCQ",
+    "topic": "drug_profiles",
+    "stem": "If Buprenorphine is given to a patient dependent on Heroin (full agonist), it may cause:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-008-O1",
+      "letter": "A",
+      "text": "Immediate Withdrawal",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-008-O2",
+      "letter": "B",
+      "text": "Deep sedation",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-008-O3",
+      "letter": "C",
+      "text": "Euphoria",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-008-O4",
+      "letter": "D",
+      "text": "Coma",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-008-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "It knocks the full agonist off the receptor.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "bup4"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-009",
+    "type": "MCQ",
+    "topic": "drug_profiles",
+    "stem": "Acetaminophen differs from NSAIDs because it lacks:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-009-O1",
+      "letter": "A",
+      "text": "Anti-inflammatory properties",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-009-O2",
+      "letter": "B",
+      "text": "Analgesic properties",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-009-O3",
+      "letter": "C",
+      "text": "Antipyretic properties",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-009-O4",
+      "letter": "D",
+      "text": "Oral formulation",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-009-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "It works centrally, not peripherally.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "acet1"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-010",
+    "type": "MCQ",
+    "topic": "drug_profiles",
+    "stem": "Acetaminophen is the drug of choice for:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-010-O1",
+      "letter": "A",
+      "text": "Fever reduction",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-010-O2",
+      "letter": "B",
+      "text": "Severe inflammation",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-010-O3",
+      "letter": "C",
+      "text": "Neuropathic pain",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-010-O4",
+      "letter": "D",
+      "text": "Deep sedation",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-010-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Excellent antipyretic.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "acet2"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-011",
+    "type": "MCQ",
+    "topic": "drug_profiles",
+    "stem": "The primary organ damaged by Acetaminophen overdose is:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-011-O1",
+      "letter": "A",
+      "text": "Liver",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-011-O2",
+      "letter": "B",
+      "text": "Kidney",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-011-O3",
+      "letter": "C",
+      "text": "Heart",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-011-O4",
+      "letter": "D",
+      "text": "Stomach",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-011-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Toxic metabolite damages liver cells.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "acet3"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-012",
+    "type": "MCQ",
+    "topic": "drug_profiles",
+    "stem": "The nurse must ensure total daily Acetaminophen does not exceed:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-012-O1",
+      "letter": "A",
+      "text": "3000mg (Healthy adults)",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-012-O2",
+      "letter": "B",
+      "text": "5000mg",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-012-O3",
+      "letter": "C",
+      "text": "1000mg",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-012-O4",
+      "letter": "D",
+      "text": "8000mg",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-012-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Prevent toxicity.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "acet4"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-013",
+    "type": "MCQ",
+    "topic": "drug_profiles",
+    "stem": "Ibuprofen reduces pain and inflammation by inhibiting:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-013-O1",
+      "letter": "A",
+      "text": "Cyclooxygenase (COX)",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-013-O2",
+      "letter": "B",
+      "text": "Mu receptors",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-013-O3",
+      "letter": "C",
+      "text": "Dopamine",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-013-O4",
+      "letter": "D",
+      "text": "Histamine",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-013-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Stops the inflammatory cascade.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "ibu1"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-014",
+    "type": "MCQ",
+    "topic": "drug_profiles",
+    "stem": "Ibuprofen is indicated for conditions involving:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-014-O1",
+      "letter": "A",
+      "text": "Inflammation",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-014-O2",
+      "letter": "B",
+      "text": "Opioid withdrawal",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-014-O3",
+      "letter": "C",
+      "text": "Sedation",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-014-O4",
+      "letter": "D",
+      "text": "Anesthesia",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-014-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Arthritis, sprains, etc.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "ibu2"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-015",
+    "type": "MCQ",
+    "topic": "drug_profiles",
+    "stem": "A major adverse effect of chronic Ibuprofen use is:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-015-O1",
+      "letter": "A",
+      "text": "GI Bleeding/Ulcers",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-015-O2",
+      "letter": "B",
+      "text": "Liver failure",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-015-O3",
+      "letter": "C",
+      "text": "Respiratory depression",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-015-O4",
+      "letter": "D",
+      "text": "Addiction",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-015-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "COX-1 inhibition removes stomach lining protection.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "ibu3"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-016",
+    "type": "MCQ",
+    "topic": "drug_profiles",
+    "stem": "To prevent GI upset, the nurse should administer Ibuprofen with:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-016-O1",
+      "letter": "A",
+      "text": "Food or Milk",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-016-O2",
+      "letter": "B",
+      "text": "Citrus juice",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-016-O3",
+      "letter": "C",
+      "text": "Empty stomach",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-016-O4",
+      "letter": "D",
+      "text": "Antacids only",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-016-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Buffers the stomach mucosa.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "ibu4"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-017",
+    "type": "MCQ",
+    "topic": "drug_profiles",
+    "stem": "Sumatriptan relieves migraines by causing:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-017-O1",
+      "letter": "A",
+      "text": "Cranial Vasoconstriction",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-017-O2",
+      "letter": "B",
+      "text": "Cranial Vasodilation",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-017-O3",
+      "letter": "C",
+      "text": "Muscle Paralysis",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-017-O4",
+      "letter": "D",
+      "text": "Sedation",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-017-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Migraines are caused by vasodilation; this reverses it.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "sum1"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-018",
+    "type": "MCQ",
+    "topic": "drug_profiles",
+    "stem": "Sumatriptan is indicated for:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-018-O1",
+      "letter": "A",
+      "text": "Stopping an acute migraine",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-018-O2",
+      "letter": "B",
+      "text": "Preventing migraines daily",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-018-O3",
+      "letter": "C",
+      "text": "Treating tension headaches",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-018-O4",
+      "letter": "D",
+      "text": "Treating seizures",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-018-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Abortive therapy only.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "sum2"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-019",
+    "type": "MCQ",
+    "topic": "drug_profiles",
+    "stem": "A serious cardiovascular adverse effect of Sumatriptan is:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-019-O1",
+      "letter": "A",
+      "text": "Coronary Vasospasm",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-019-O2",
+      "letter": "B",
+      "text": "Hypotension",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-019-O3",
+      "letter": "C",
+      "text": "Bradycardia",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-019-O4",
+      "letter": "D",
+      "text": "Liver failure",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-019-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Systemic vasoconstriction can affect the heart.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "sum3"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-020",
+    "type": "MCQ",
+    "topic": "drug_profiles",
+    "stem": "Sumatriptan is contraindicated in patients with a history of:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-020-O1",
+      "letter": "A",
+      "text": "Coronary Artery Disease (CAD)",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-020-O2",
+      "letter": "B",
+      "text": "Asthma",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-020-O3",
+      "letter": "C",
+      "text": "Diabetes",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-020-O4",
+      "letter": "D",
+      "text": "Glaucoma",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-020-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Risk of MI due to vasoconstriction.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "sum4"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-021",
+    "type": "MCQ",
+    "topic": "drug_profiles",
+    "stem": "Midazolam works by enhancing the effects of:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-021-O1",
+      "letter": "A",
+      "text": "GABA",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-021-O2",
+      "letter": "B",
+      "text": "Serotonin",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-021-O3",
+      "letter": "C",
+      "text": "Dopamine",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-021-O4",
+      "letter": "D",
+      "text": "Acetylcholine",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-021-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "GABA calms the brain.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "mid1"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-022",
+    "type": "MCQ",
+    "topic": "drug_profiles",
+    "stem": "Midazolam is primarily used in procedures to produce:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-022-O1",
+      "letter": "A",
+      "text": "Sedation and Amnesia",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-022-O2",
+      "letter": "B",
+      "text": "Pain relief",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-022-O3",
+      "letter": "C",
+      "text": "Paralysis",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-022-O4",
+      "letter": "D",
+      "text": "Anti-inflammation",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-022-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Patients forget the procedure.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "mid2"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-023",
+    "type": "MCQ",
+    "topic": "drug_profiles",
+    "stem": "A life-threatening adverse effect of Midazolam is:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-023-O1",
+      "letter": "A",
+      "text": "Respiratory Depression/Arrest",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-023-O2",
+      "letter": "B",
+      "text": "Hypertensive crisis",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-023-O3",
+      "letter": "C",
+      "text": "Malignant Hyperthermia",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-023-O4",
+      "letter": "D",
+      "text": "Liver failure",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-023-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "CNS depression can stop breathing.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "mid3"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-024",
+    "type": "MCQ",
+    "topic": "drug_profiles",
+    "stem": "The specific antidote for Midazolam (Benzodiazepine) overdose is:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-024-O1",
+      "letter": "A",
+      "text": "Flumazenil",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-024-O2",
+      "letter": "B",
+      "text": "Naloxone",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-024-O3",
+      "letter": "C",
+      "text": "Protamine Sulfate",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-024-O4",
+      "letter": "D",
+      "text": "Vitamin K",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-024-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Reverses benzo sedation.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "mid4"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-025",
+    "type": "MCQ",
+    "topic": "drug_profiles",
+    "stem": "Lidocaine produces local anesthesia by blocking:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-025-O1",
+      "letter": "A",
+      "text": "Sodium Channels",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-025-O2",
+      "letter": "B",
+      "text": "Calcium Channels",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-025-O3",
+      "letter": "C",
+      "text": "Potassium Channels",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-025-O4",
+      "letter": "D",
+      "text": "Opioid Receptors",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-025-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Nerves need Na+ to fire.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "lido1"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-026",
+    "type": "MCQ",
+    "topic": "drug_profiles",
+    "stem": "Lidocaine is used for:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-026-O1",
+      "letter": "A",
+      "text": "Local Anesthesia",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-026-O2",
+      "letter": "B",
+      "text": "General Anesthesia",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-026-O3",
+      "letter": "C",
+      "text": "Muscle Relaxation",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-026-O4",
+      "letter": "D",
+      "text": "Sedation",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-026-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Numbing agent.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "lido2"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-027",
+    "type": "MCQ",
+    "topic": "drug_profiles",
+    "stem": "A sign of systemic Lidocaine toxicity ('LAST') is:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-027-O1",
+      "letter": "A",
+      "text": "Seizures/Confusion",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-027-O2",
+      "letter": "B",
+      "text": "Hypertension",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-027-O3",
+      "letter": "C",
+      "text": "Hyperthermia",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-027-O4",
+      "letter": "D",
+      "text": "Cough",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-027-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "CNS excitation leads to seizures.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "lido3"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-028",
+    "type": "MCQ",
+    "topic": "drug_profiles",
+    "stem": "Lidocaine with Epinephrine should NOT be used on:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-028-O1",
+      "letter": "A",
+      "text": "Fingers/Toes",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-028-O2",
+      "letter": "B",
+      "text": "Scalp",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-028-O3",
+      "letter": "C",
+      "text": "Abdomen",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-028-O4",
+      "letter": "D",
+      "text": "Back",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-028-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Vasoconstriction can kill the tissue (gangrene).",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "lido4"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-029",
+    "type": "MCQ",
+    "topic": "drug_profiles",
+    "stem": "Dantrolene causes muscle relaxation by:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-029-O1",
+      "letter": "A",
+      "text": "Blocking Calcium release in muscle",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-029-O2",
+      "letter": "B",
+      "text": "Depressing the CNS",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-029-O3",
+      "letter": "C",
+      "text": "Blocking nerve impulses",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-029-O4",
+      "letter": "D",
+      "text": "Enhancing GABA",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-029-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Direct action on the muscle fiber.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "dan1"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-030",
+    "type": "MCQ",
+    "topic": "drug_profiles",
+    "stem": "Dantrolene is the life-saving antidote for:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-030-O1",
+      "letter": "A",
+      "text": "Malignant Hyperthermia",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-030-O2",
+      "letter": "B",
+      "text": "Serotonin Syndrome",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-030-O3",
+      "letter": "C",
+      "text": "Opioid Overdose",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-030-O4",
+      "letter": "D",
+      "text": "Hypertensive Crisis",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-030-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Stops the hypermetabolic state.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "dan2"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-031",
+    "type": "MCQ",
+    "topic": "drug_profiles",
+    "stem": "A serious black-box warning for Dantrolene concerns:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-031-O1",
+      "letter": "A",
+      "text": "Hepatotoxicity",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-031-O2",
+      "letter": "B",
+      "text": "Renal failure",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-031-O3",
+      "letter": "C",
+      "text": "Stroke",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-031-O4",
+      "letter": "D",
+      "text": "Diabetes",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-031-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Liver damage risk.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "dan3"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-032",
+    "type": "MCQ",
+    "topic": "drug_profiles",
+    "stem": "What lab values must be monitored in patients taking Dantrolene?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-032-O1",
+      "letter": "A",
+      "text": "Liver Function Tests (LFTs)",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-032-O2",
+      "letter": "B",
+      "text": "Kidney Function",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-032-O3",
+      "letter": "C",
+      "text": "Blood Sugar",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-032-O4",
+      "letter": "D",
+      "text": "Thyroid levels",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-032-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Detect liver injury early.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "dan4"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-033",
+    "type": "MCQ",
+    "topic": "drug_profiles",
+    "stem": "Baclofen reduces muscle spasticity by acting on the:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-033-O1",
+      "letter": "A",
+      "text": "Central Nervous System (CNS)",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-033-O2",
+      "letter": "B",
+      "text": "Direct Muscle Tissue",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-033-O3",
+      "letter": "C",
+      "text": "Peripheral Nerves",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-033-O4",
+      "letter": "D",
+      "text": "Pain Receptors",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-033-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Centrally acting.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "bac1"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-034",
+    "type": "MCQ",
+    "topic": "drug_profiles",
+    "stem": "Baclofen is most effective for spasticity caused by:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-034-O1",
+      "letter": "A",
+      "text": "Multiple Sclerosis/Spinal Injury",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-034-O2",
+      "letter": "B",
+      "text": "Muscle overuse",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-034-O3",
+      "letter": "C",
+      "text": "Arthritis",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-034-O4",
+      "letter": "D",
+      "text": "Fibromyalgia",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-034-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Neurological spasticity.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "bac2"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-035",
+    "type": "MCQ",
+    "topic": "drug_profiles",
+    "stem": "Abruptly stopping Baclofen can cause:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-035-O1",
+      "letter": "A",
+      "text": "Seizures/Hallucinations",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-035-O2",
+      "letter": "B",
+      "text": "Deep sleep",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-035-O3",
+      "letter": "C",
+      "text": "Muscle growth",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-035-O4",
+      "letter": "D",
+      "text": "Hypertension",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-035-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Withdrawal is dangerous.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "bac3"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-036",
+    "type": "MCQ",
+    "topic": "drug_profiles",
+    "stem": "A key teaching point for Baclofen is:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-036-O1",
+      "letter": "A",
+      "text": "Do not drive/Avoid Alcohol",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-036-O2",
+      "letter": "B",
+      "text": "Take on empty stomach",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-036-O3",
+      "letter": "C",
+      "text": "Increase fiber",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-036-O4",
+      "letter": "D",
+      "text": "Monitor pulse",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-036-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Additive sedation.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "bac4"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-037",
+    "type": "MCQ",
+    "topic": "drug_profiles",
+    "stem": "Propofol causes sedation by potentiating:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-037-O1",
+      "letter": "A",
+      "text": "GABA",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-037-O2",
+      "letter": "B",
+      "text": "Dopamine",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-037-O3",
+      "letter": "C",
+      "text": "Serotonin",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-037-O4",
+      "letter": "D",
+      "text": "Histamine",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-037-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "GABA is the primary inhibitory neurotransmitter.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "prop1"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-038",
+    "type": "MCQ",
+    "topic": "drug_profiles",
+    "stem": "Propofol is commonly used for:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-038-O1",
+      "letter": "A",
+      "text": "Induction of Anesthesia/Sedation",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-038-O2",
+      "letter": "B",
+      "text": "Long-term pain relief",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-038-O3",
+      "letter": "C",
+      "text": "Local numbing",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-038-O4",
+      "letter": "D",
+      "text": "Muscle building",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-038-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Rapid onset sedation.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "prop2"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-039",
+    "type": "MCQ",
+    "topic": "drug_profiles",
+    "stem": "A major cardiovascular adverse effect of Propofol is:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-039-O1",
+      "letter": "A",
+      "text": "Hypotension",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-039-O2",
+      "letter": "B",
+      "text": "Hypertension",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-039-O3",
+      "letter": "C",
+      "text": "Tachycardia",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-039-O4",
+      "letter": "D",
+      "text": "Hyperthermia",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-039-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Causes vasodilation and myocardial depression.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "prop3"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-040",
+    "type": "MCQ",
+    "topic": "drug_profiles",
+    "stem": "Due to its lipid base, Propofol tubing must be changed every:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-040-O1",
+      "letter": "A",
+      "text": "12 Hours",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-040-O2",
+      "letter": "B",
+      "text": "24 Hours",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-040-O3",
+      "letter": "C",
+      "text": "48 Hours",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-040-O4",
+      "letter": "D",
+      "text": "72 Hours",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-040-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Lipids support rapid bacterial growth.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "prop4"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-041",
+    "type": "MCQ",
+    "topic": "drug_profiles",
+    "stem": "Succinylcholine differs from other paralytics because it is:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-041-O1",
+      "letter": "A",
+      "text": "Depolarizing",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-041-O2",
+      "letter": "B",
+      "text": "Non-depolarizing",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-041-O3",
+      "letter": "C",
+      "text": "Sedating",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-041-O4",
+      "letter": "D",
+      "text": "Analgesic",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-041-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "It fires the muscle then keeps it paralyzed.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "succ1"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-042",
+    "type": "MCQ",
+    "topic": "drug_profiles",
+    "stem": "Succinylcholine is primarily used to:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-042-O1",
+      "letter": "A",
+      "text": "Facilitate Intubation",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-042-O2",
+      "letter": "B",
+      "text": "Relieve pain",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-042-O3",
+      "letter": "C",
+      "text": "Sedate anxiety",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-042-O4",
+      "letter": "D",
+      "text": "Treat depression",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-042-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Paralyzes vocal cords/muscles quickly.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "succ2"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-043",
+    "type": "MCQ",
+    "topic": "drug_profiles",
+    "stem": "Succinylcholine is contraindicated in patients with:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-043-O1",
+      "letter": "A",
+      "text": "Hyperkalemia",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-043-O2",
+      "letter": "B",
+      "text": "Hypokalemia",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-043-O3",
+      "letter": "C",
+      "text": "Hypertension",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-043-O4",
+      "letter": "D",
+      "text": "Diabetes",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-043-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "It releases more Potassium, causing cardiac arrest.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "succ3"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-044",
+    "type": "MCQ",
+    "topic": "drug_profiles",
+    "stem": "Before administering Succinylcholine, the nurse acts to prevent Malignant Hyperthermia by:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-044-O1",
+      "letter": "A",
+      "text": "Assessing family history",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-044-O2",
+      "letter": "B",
+      "text": "Giving Tylenol",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-044-O3",
+      "letter": "C",
+      "text": "Cooling the room",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-044-O4",
+      "letter": "D",
+      "text": "Hydrating",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-044-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "It is a genetic condition.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "succ4"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-045",
+    "type": "MCQ",
+    "topic": "legal",
+    "stem": "Which agency approves new drugs in the US?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-045-O1",
+      "letter": "A",
+      "text": "FDA",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-045-O2",
+      "letter": "B",
+      "text": "DEA",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-045-O3",
+      "letter": "C",
+      "text": "CDC",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-045-O4",
+      "letter": "D",
+      "text": "EPA",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-045-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Food & Drug Administration.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "leg1"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-046",
+    "type": "MCQ",
+    "topic": "legal",
+    "stem": "Which agency regulates controlled substances?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-046-O1",
+      "letter": "A",
+      "text": "DEA",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-046-O2",
+      "letter": "B",
+      "text": "FDA",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-046-O3",
+      "letter": "C",
+      "text": "FBI",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-046-O4",
+      "letter": "D",
+      "text": "CIA",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-046-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Drug Enforcement Agency.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "leg2"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-047",
+    "type": "MCQ",
+    "topic": "legal",
+    "stem": "Schedule I drugs have:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-047-O1",
+      "letter": "A",
+      "text": "No accepted medical use",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-047-O2",
+      "letter": "B",
+      "text": "Accepted use with restrictions",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-047-O3",
+      "letter": "C",
+      "text": "Low abuse potential",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-047-O4",
+      "letter": "D",
+      "text": "OTC availability",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-047-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Illegal.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "leg3"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-048",
+    "type": "MCQ",
+    "topic": "legal",
+    "stem": "Schedule II drugs require:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-048-O1",
+      "letter": "A",
+      "text": "A new prescription for every refill",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-048-O2",
+      "letter": "B",
+      "text": "No prescription",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-048-O3",
+      "letter": "C",
+      "text": "Phone-in refills",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-048-O4",
+      "letter": "D",
+      "text": "Automatic refills",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-048-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "High addiction risk.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "leg4"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-049",
+    "type": "MCQ",
+    "topic": "legal",
+    "stem": "Schedule V drugs have the:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-049-O1",
+      "letter": "A",
+      "text": "Lowest abuse potential",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-049-O2",
+      "letter": "B",
+      "text": "Highest abuse potential",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-049-O3",
+      "letter": "C",
+      "text": "Same risk as Schedule I",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-049-O4",
+      "letter": "D",
+      "text": "No medical use",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-049-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Least restrictive.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "leg5"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-050",
+    "type": "MCQ",
+    "topic": "legal",
+    "stem": "Phase 1 clinical trials test on:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-050-O1",
+      "letter": "A",
+      "text": "Healthy Volunteers",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-050-O2",
+      "letter": "B",
+      "text": "Sick patients",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-050-O3",
+      "letter": "C",
+      "text": "Animals",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-050-O4",
+      "letter": "D",
+      "text": "Large populations",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-050-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Safety check.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "leg6"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-051",
+    "type": "MCQ",
+    "topic": "legal",
+    "stem": "Phase 2 clinical trials involve:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-051-O1",
+      "letter": "A",
+      "text": "Volunteers with the disease",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-051-O2",
+      "letter": "B",
+      "text": "Healthy volunteers",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-051-O3",
+      "letter": "C",
+      "text": "Large populations",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-051-O4",
+      "letter": "D",
+      "text": "Animals",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-051-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Testing if it actually helps the condition.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "leg_ph2"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-052",
+    "type": "MCQ",
+    "topic": "legal",
+    "stem": "Phase 3 trials involve:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-052-O1",
+      "letter": "A",
+      "text": "Large patient groups",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-052-O2",
+      "letter": "B",
+      "text": "Healthy volunteers",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-052-O3",
+      "letter": "C",
+      "text": "Lab rats",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-052-O4",
+      "letter": "D",
+      "text": "Post-marketing",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-052-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Does it work?",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "leg7"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-053",
+    "type": "MCQ",
+    "topic": "legal",
+    "stem": "Phase 4 studies occur:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-053-O1",
+      "letter": "A",
+      "text": "After FDA approval (Post-market)",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-053-O2",
+      "letter": "B",
+      "text": "Before animal testing",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-053-O3",
+      "letter": "C",
+      "text": "During safety checks",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-053-O4",
+      "letter": "D",
+      "text": "Before Phase 1",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-053-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Long term surveillance.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "leg_ph4"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-054",
+    "type": "MCQ",
+    "topic": "fundamentals",
+    "stem": "Pharmaceutics deals with:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-054-O1",
+      "letter": "A",
+      "text": "Dosage form design",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-054-O2",
+      "letter": "B",
+      "text": "Drug reception",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-054-O3",
+      "letter": "C",
+      "text": "Drug excretion",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-054-O4",
+      "letter": "D",
+      "text": "Drug marketing",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-054-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "How the drug is built.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "fund_new1"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-055",
+    "type": "MCQ",
+    "topic": "fundamentals",
+    "stem": "Which name is capitalized and proprietary?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-055-O1",
+      "letter": "A",
+      "text": "Trade Name",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-055-O2",
+      "letter": "B",
+      "text": "Generic Name",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-055-O3",
+      "letter": "C",
+      "text": "Chemical Name",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-055-O4",
+      "letter": "D",
+      "text": "Scientific Name",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-055-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Owned by the company.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "fund_new2"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-056",
+    "type": "MCQ",
+    "topic": "fundamentals",
+    "stem": "'Beta-blocker' is an example of a:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-056-O1",
+      "letter": "A",
+      "text": "Pharmacologic Classification",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-056-O2",
+      "letter": "B",
+      "text": "Therapeutic Classification",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-056-O3",
+      "letter": "C",
+      "text": "Generic Name",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-056-O4",
+      "letter": "D",
+      "text": "Trade Name",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-056-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Describes how it works.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "fund_new3"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-057",
+    "type": "MCQ",
+    "topic": "fundamentals",
+    "stem": "The time it takes for a drug to reach its maximum therapeutic response is:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-057-O1",
+      "letter": "A",
+      "text": "Peak",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-057-O2",
+      "letter": "B",
+      "text": "Onset",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-057-O3",
+      "letter": "C",
+      "text": "Duration",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-057-O4",
+      "letter": "D",
+      "text": "Half-life",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-057-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Highest effect.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "fund_new4"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-058",
+    "type": "MCQ",
+    "topic": "kinetics",
+    "stem": "Pharmacokinetics involves:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-058-O1",
+      "letter": "A",
+      "text": "Absorption, Distribution, Metabolism, Excretion",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-058-O2",
+      "letter": "B",
+      "text": "Binding, Action, Effect",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-058-O3",
+      "letter": "C",
+      "text": "Prescribing, Administering",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-058-O4",
+      "letter": "D",
+      "text": "Manufacturing",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-058-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Movement through body.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "leg8"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-059",
+    "type": "MCQ",
+    "topic": "fundamentals",
+    "stem": "Pharmacodynamics studies:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-059-O1",
+      "letter": "A",
+      "text": "Drug effect on body",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-059-O2",
+      "letter": "B",
+      "text": "Body effect on drug",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-059-O3",
+      "letter": "C",
+      "text": "Cost of drug",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-059-O4",
+      "letter": "D",
+      "text": "Drug packaging",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-059-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Dynamics = Power.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "leg9"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-060",
+    "type": "MCQ",
+    "topic": "kinetics",
+    "stem": "The First-Pass effect reduces the bioavailability of:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-060-O1",
+      "letter": "A",
+      "text": "Oral drugs",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-060-O2",
+      "letter": "B",
+      "text": "IV drugs",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-060-O3",
+      "letter": "C",
+      "text": "Sublingual drugs",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-060-O4",
+      "letter": "D",
+      "text": "Patches",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-060-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Goes to liver first.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "leg10"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-061",
+    "type": "MCQ",
+    "topic": "kinetics",
+    "stem": "IV drugs have a bioavailability of:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-061-O1",
+      "letter": "A",
+      "text": "100%",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-061-O2",
+      "letter": "B",
+      "text": "50%",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-061-O3",
+      "letter": "C",
+      "text": "80%",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-061-O4",
+      "letter": "D",
+      "text": "Variable",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-061-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Directly into blood.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "leg11"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-062",
+    "type": "MCQ",
+    "topic": "kinetics",
+    "stem": "Only ____ drug molecules can exert a therapeutic effect.",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-062-O1",
+      "letter": "A",
+      "text": "Free (Unbound)",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-062-O2",
+      "letter": "B",
+      "text": "Protein-bound",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-062-O3",
+      "letter": "C",
+      "text": "Excreted",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-062-O4",
+      "letter": "D",
+      "text": "Metabolized",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-062-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Bound drugs are stuck on albumin.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "leg12"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-063",
+    "type": "MCQ",
+    "topic": "kinetics",
+    "stem": "Half-life determines:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-063-O1",
+      "letter": "A",
+      "text": "Dosing frequency",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-063-O2",
+      "letter": "B",
+      "text": "Drug potency",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-063-O3",
+      "letter": "C",
+      "text": "Drug route",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-063-O4",
+      "letter": "D",
+      "text": "Drug cost",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-063-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "How long it lasts.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "leg13"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-064",
+    "type": "MCQ",
+    "topic": "fundamentals",
+    "stem": "Which route offers 100% bioavailability?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-064-O1",
+      "letter": "A",
+      "text": "Intravenous (IV)",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-064-O2",
+      "letter": "B",
+      "text": "Oral",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-064-O3",
+      "letter": "C",
+      "text": "Topical",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-064-O4",
+      "letter": "D",
+      "text": "Rectal",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-064-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Goes straight to blood.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "route1"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-065",
+    "type": "MCQ",
+    "topic": "fundamentals",
+    "stem": "A major disadvantage of the Enteral route is:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-065-O1",
+      "letter": "A",
+      "text": "First-Pass Effect",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-065-O2",
+      "letter": "B",
+      "text": "Immediate onset",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-065-O3",
+      "letter": "C",
+      "text": "Infection risk",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-065-O4",
+      "letter": "D",
+      "text": "Painful",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-065-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Liver metabolizes it first.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "route2"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-066",
+    "type": "MCQ",
+    "topic": "fundamentals",
+    "stem": "Transdermal patches allow for:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-066-O1",
+      "letter": "A",
+      "text": "Prolonged systemic effect",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-066-O2",
+      "letter": "B",
+      "text": "Immediate bolus",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-066-O3",
+      "letter": "C",
+      "text": "First-pass metabolism",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-066-O4",
+      "letter": "D",
+      "text": "Rapid excretion",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-066-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Slow absorption over time.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "route3"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-067",
+    "type": "MCQ",
+    "topic": "fundamentals",
+    "stem": "Which is NOT one of the 5 rights?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-067-O1",
+      "letter": "A",
+      "text": "Right Doctor",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-067-O2",
+      "letter": "B",
+      "text": "Right Dose",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-067-O3",
+      "letter": "C",
+      "text": "Right Time",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-067-O4",
+      "letter": "D",
+      "text": "Right Route",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-067-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "PM-DRT.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "leg14"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-068",
+    "type": "MCQ",
+    "topic": "scenarios",
+    "stem": "First action after a med error:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-068-O1",
+      "letter": "A",
+      "text": "Assess Patient",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-068-O2",
+      "letter": "B",
+      "text": "Call doctor",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-068-O3",
+      "letter": "C",
+      "text": "Write report",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-068-O4",
+      "letter": "D",
+      "text": "Tell charge nurse",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-068-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Patient safety first.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "leg15"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-069",
+    "type": "MCQ",
+    "topic": "concepts",
+    "stem": "Pain that is sudden and short-term is:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-069-O1",
+      "letter": "A",
+      "text": "Acute",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-069-O2",
+      "letter": "B",
+      "text": "Chronic",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-069-O3",
+      "letter": "C",
+      "text": "Neuropathic",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-069-O4",
+      "letter": "D",
+      "text": "Phantom",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-069-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Temporary.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "pc1"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-070",
+    "type": "MCQ",
+    "topic": "concepts",
+    "stem": "Chronic pain lasts longer than:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-070-O1",
+      "letter": "A",
+      "text": "3-6 Months",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-070-O2",
+      "letter": "B",
+      "text": "1 week",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-070-O3",
+      "letter": "C",
+      "text": "1 year",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-070-O4",
+      "letter": "D",
+      "text": "10 years",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-070-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Persistent.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "pc2"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-071",
+    "type": "MCQ",
+    "topic": "concepts",
+    "stem": "Pain in bones or muscles is:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-071-O1",
+      "letter": "A",
+      "text": "Somatic",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-071-O2",
+      "letter": "B",
+      "text": "Visceral",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-071-O3",
+      "letter": "C",
+      "text": "Neuropathic",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-071-O4",
+      "letter": "D",
+      "text": "Psychogenic",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-071-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Structural.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "pc3"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-072",
+    "type": "MCQ",
+    "topic": "concepts",
+    "stem": "Organ pain is described as:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-072-O1",
+      "letter": "A",
+      "text": "Visceral",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-072-O2",
+      "letter": "B",
+      "text": "Somatic",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-072-O3",
+      "letter": "C",
+      "text": "Superficial",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-072-O4",
+      "letter": "D",
+      "text": "Cutaneous",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-072-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Organ/Gut.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "pc4"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-073",
+    "type": "MCQ",
+    "topic": "concepts",
+    "stem": "Burning/Shooting pain indicates:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-073-O1",
+      "letter": "A",
+      "text": "Neuropathic Pain",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-073-O2",
+      "letter": "B",
+      "text": "Somatic Pain",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-073-O3",
+      "letter": "C",
+      "text": "Visceral Pain",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-073-O4",
+      "letter": "D",
+      "text": "Acute Pain",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-073-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Nerve damage.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "pc5"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-074",
+    "type": "MCQ",
+    "topic": "concepts",
+    "stem": "Opioids primarily bind to:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-074-O1",
+      "letter": "A",
+      "text": "Mu Receptors",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-074-O2",
+      "letter": "B",
+      "text": "Beta Receptors",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-074-O3",
+      "letter": "C",
+      "text": "Alpha Receptors",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-074-O4",
+      "letter": "D",
+      "text": "H1 Receptors",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-074-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Main pain receptor.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "pc6"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-075",
+    "type": "MCQ",
+    "topic": "concepts",
+    "stem": "Needing higher doses over time is:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-075-O1",
+      "letter": "A",
+      "text": "Tolerance",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-075-O2",
+      "letter": "B",
+      "text": "Addiction",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-075-O3",
+      "letter": "C",
+      "text": "Withdrawal",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-075-O4",
+      "letter": "D",
+      "text": "Toxicity",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-075-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Adaptation.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "pc7"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-076",
+    "type": "MCQ",
+    "topic": "concepts",
+    "stem": "Physical dependence is marked by:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-076-O1",
+      "letter": "A",
+      "text": "Withdrawal symptoms",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-076-O2",
+      "letter": "B",
+      "text": "Cravings",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-076-O3",
+      "letter": "C",
+      "text": "Drug seeking",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-076-O4",
+      "letter": "D",
+      "text": "Euphoria",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-076-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Physiological reliance.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "pc8"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-077",
+    "type": "MCQ",
+    "topic": "concepts",
+    "stem": "Psychological compulsion to use a drug is:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-077-O1",
+      "letter": "A",
+      "text": "Addiction",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-077-O2",
+      "letter": "B",
+      "text": "Tolerance",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-077-O3",
+      "letter": "C",
+      "text": "Dependence",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-077-O4",
+      "letter": "D",
+      "text": "Taphylaxis",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-077-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Behavioral disorder.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "pc9"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-078",
+    "type": "MCQ",
+    "topic": "concepts",
+    "stem": "Opioid withdrawal presents as:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-078-O1",
+      "letter": "A",
+      "text": "Flu-like symptoms",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-078-O2",
+      "letter": "B",
+      "text": "Coma",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-078-O3",
+      "letter": "C",
+      "text": "Constipation",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-078-O4",
+      "letter": "D",
+      "text": "Respiratory depression",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-078-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Rebound effect.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "pc10"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-079",
+    "type": "MCQ",
+    "topic": "concepts",
+    "stem": "General anesthesia requires:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-079-O1",
+      "letter": "A",
+      "text": "Ventilator Support",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-079-O2",
+      "letter": "B",
+      "text": "Patient waking up",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-079-O3",
+      "letter": "C",
+      "text": "Local numbing",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-079-O4",
+      "letter": "D",
+      "text": "Oral meds",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-079-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Loss of respiratory drive.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "ac1"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-080",
+    "type": "MCQ",
+    "topic": "concepts",
+    "stem": "Lidocaine injection for stitches is:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-080-O1",
+      "letter": "A",
+      "text": "Local Anesthesia",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-080-O2",
+      "letter": "B",
+      "text": "General Anesthesia",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-080-O3",
+      "letter": "C",
+      "text": "Conscious Sedation",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-080-O4",
+      "letter": "D",
+      "text": "Regional Block",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-080-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Specific spot.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "ac2"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-081",
+    "type": "MCQ",
+    "topic": "concepts",
+    "stem": "In conscious sedation, the patient:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-081-O1",
+      "letter": "A",
+      "text": "Maintains own airway",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-081-O2",
+      "letter": "B",
+      "text": "Is intubated",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-081-O3",
+      "letter": "C",
+      "text": "Is paralyzed",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-081-O4",
+      "letter": "D",
+      "text": "Feels no pain",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-081-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Responsive sedation.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "ac3"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-082",
+    "type": "MCQ",
+    "topic": "concepts",
+    "stem": "Sign of Malignant Hyperthermia:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-082-O1",
+      "letter": "A",
+      "text": "Rigid muscles/Fever",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-082-O2",
+      "letter": "B",
+      "text": "Low temp",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-082-O3",
+      "letter": "C",
+      "text": "Flaccid muscles",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-082-O4",
+      "letter": "D",
+      "text": "Slow heart rate",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-082-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Metabolic crisis.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "ac4"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-083",
+    "type": "MCQ",
+    "topic": "concepts",
+    "stem": "NMBDs (Paralytics) do NOT cause:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-083-O1",
+      "letter": "A",
+      "text": "Sedation/Unconsciousness",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-083-O2",
+      "letter": "B",
+      "text": "Paralysis",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-083-O3",
+      "letter": "C",
+      "text": "Muscle relaxation",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-083-O4",
+      "letter": "D",
+      "text": "Apnea",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-083-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Must give sedative too.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "ac5"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-084",
+    "type": "MCQ",
+    "topic": "scenarios",
+    "stem": "Action for EC pill if patient can't swallow:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-084-O1",
+      "letter": "A",
+      "text": "Call pharmacy for liquid",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-084-O2",
+      "letter": "B",
+      "text": "Crush it",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-084-O3",
+      "letter": "C",
+      "text": "Dissolve it",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-084-O4",
+      "letter": "D",
+      "text": "Give IV",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-084-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Protect stomach.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "sc1"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-085",
+    "type": "MCQ",
+    "topic": "scenarios",
+    "stem": "Grapefruit juice causes:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-085-O1",
+      "letter": "A",
+      "text": "Drug Toxicity",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-085-O2",
+      "letter": "B",
+      "text": "Drug failure",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-085-O3",
+      "letter": "C",
+      "text": "Faster excretion",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-085-O4",
+      "letter": "D",
+      "text": "Less absorption",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-085-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Stops enzymes.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "sc2"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-086",
+    "type": "MCQ",
+    "topic": "scenarios",
+    "stem": "Strategy to reduce errors:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-086-O1",
+      "letter": "A",
+      "text": "Tall Man Lettering",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-086-O2",
+      "letter": "B",
+      "text": "Speed",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-086-O3",
+      "letter": "C",
+      "text": "Memorizing",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-086-O4",
+      "letter": "D",
+      "text": "Verbal orders",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-086-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Visual distinction.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "sc3"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-087",
+    "type": "MCQ",
+    "topic": "scenarios",
+    "stem": "Best way to check patient learning:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-087-O1",
+      "letter": "A",
+      "text": "Teach-Back",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-087-O2",
+      "letter": "B",
+      "text": "Ask 'Do you understand?'",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-087-O3",
+      "letter": "C",
+      "text": "Nodding",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-087-O4",
+      "letter": "D",
+      "text": "Written test",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-087-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Active confirmation.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "sc4"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-088",
+    "type": "MCQ",
+    "topic": "kinetics",
+    "stem": "Which pharmacokinetic phase determines the onset of action?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-088-O1",
+      "letter": "A",
+      "text": "Absorption",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-088-O2",
+      "letter": "B",
+      "text": "Distribution",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-088-O3",
+      "letter": "C",
+      "text": "Metabolism",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-088-O4",
+      "letter": "D",
+      "text": "Excretion",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-088-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "The drug must get into the blood to start working.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "kin_abs"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-089",
+    "type": "MCQ",
+    "topic": "kinetics",
+    "stem": "Protein-binding primarily affects which pharmacokinetic phase?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-089-O1",
+      "letter": "A",
+      "text": "Distribution",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-089-O2",
+      "letter": "B",
+      "text": "Absorption",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-089-O3",
+      "letter": "C",
+      "text": "Excretion",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-089-O4",
+      "letter": "D",
+      "text": "Dissolution",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-089-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Proteins like albumin transport drugs through blood.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "kin_dist"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-090",
+    "type": "MCQ",
+    "topic": "kinetics",
+    "stem": "The primary organ responsible for drug biotransformation is:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-090-O1",
+      "letter": "A",
+      "text": "Liver",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-090-O2",
+      "letter": "B",
+      "text": "Kidney",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-090-O3",
+      "letter": "C",
+      "text": "Stomach",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-090-O4",
+      "letter": "D",
+      "text": "Lungs",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-090-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Hepatic enzymes convert drugs to inactive forms.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "kin_met"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-091",
+    "type": "MCQ",
+    "topic": "kinetics",
+    "stem": "To assess a patient's ability to excrete drugs, the nurse checks:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-091-O1",
+      "letter": "A",
+      "text": "BUN and Creatinine",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-091-O2",
+      "letter": "B",
+      "text": "Liver enzymes (ALT/AST)",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-091-O3",
+      "letter": "C",
+      "text": "Heart rate",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-091-O4",
+      "letter": "D",
+      "text": "Oxygen saturation",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-091-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "These labs specifically measure kidney function.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "kin_exc"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-092",
+    "type": "MCQ",
+    "topic": "scenarios",
+    "stem": "A patient explaining side effects back to the nurse demonstrates:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-092-O1",
+      "letter": "A",
+      "text": "Cognitive Learning",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-092-O2",
+      "letter": "B",
+      "text": "Psychomotor Learning",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-092-O3",
+      "letter": "C",
+      "text": "Affective Learning",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-092-O4",
+      "letter": "D",
+      "text": "Physical Learning",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-092-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Involves thinking and knowledge storage.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "teach_cog"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-093",
+    "type": "MCQ",
+    "topic": "scenarios",
+    "stem": "Teaching a patient to inject insulin involves the:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-093-O1",
+      "letter": "A",
+      "text": "Psychomotor Domain",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-093-O2",
+      "letter": "B",
+      "text": "Cognitive Domain",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-093-O3",
+      "letter": "C",
+      "text": "Affective Domain",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-093-O4",
+      "letter": "D",
+      "text": "Spiritual Domain",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-093-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Involves physical skill and muscle memory.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "teach_psy"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-094",
+    "type": "MCQ",
+    "topic": "scenarios",
+    "stem": "A patient expressing acceptance of their new diagnosis represents the:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-094-O1",
+      "letter": "A",
+      "text": "Affective Domain",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-094-O2",
+      "letter": "B",
+      "text": "Cognitive Domain",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-094-O3",
+      "letter": "C",
+      "text": "Psychomotor Domain",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-094-O4",
+      "letter": "D",
+      "text": "Technical Domain",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-094-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Involves emotions, values, and beliefs.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "teach_aff"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-095",
+    "type": "MCQ",
+    "topic": "concepts",
+    "stem": "Activation of Kappa receptors differs from Mu receptors because it causes:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-095-O1",
+      "letter": "A",
+      "text": "Less respiratory depression",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-095-O2",
+      "letter": "B",
+      "text": "More euphoria",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-095-O3",
+      "letter": "C",
+      "text": "Total paralysis",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-095-O4",
+      "letter": "D",
+      "text": "Constipation only",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-095-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "It uses a different pathway, but carries a risk of hallucinations.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "pc_kappa"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-096",
+    "type": "MCQ",
+    "topic": "scenarios",
+    "stem": "Which drug is a full agonist used for long-term maintenance of opioid addiction?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-096-O1",
+      "letter": "A",
+      "text": "Methadone",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-096-O2",
+      "letter": "B",
+      "text": "Naltrexone",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-096-O3",
+      "letter": "C",
+      "text": "Naloxone",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-096-O4",
+      "letter": "D",
+      "text": "Acetaminophen",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-096-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Prevents withdrawal without the high of heroin.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "safe_dep"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-1-TQ-MCQ-097",
+    "type": "MCQ",
+    "topic": "scenarios",
+    "stem": "A leading environmental cause of medication errors is:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-097-O1",
+      "letter": "A",
+      "text": "Distractions/Interruptions",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-097-O2",
+      "letter": "B",
+      "text": "Patient refusal",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-097-O3",
+      "letter": "C",
+      "text": "Equipment failure",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-1-TQ-MCQ-097-O4",
+      "letter": "D",
+      "text": "Lack of supply",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-1-TQ-MCQ-097-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Interruptions break the nurse's focus during administration.",
+    "origin": {
+     "source": "pens/Pharmacology/Pharm Exam 1 terms",
+     "sourceId": "safe_err"
+    }
+   }
+  ],
+  "sata": []
+ }
+}

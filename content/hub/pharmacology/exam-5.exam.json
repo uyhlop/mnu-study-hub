@@ -1,0 +1,4733 @@
+{
+ "schema": "mnu-hub/exam@1",
+ "id": "pharmacology/exam-5",
+ "class": "Pharmacology",
+ "classSlug": "pharmacology",
+ "examTitle": "Exam 5",
+ "examSlug": "exam-5",
+ "title": "Pharmacology Exam 5",
+ "status": "aligned-pending",
+ "disclaimer": null,
+ "sources": [
+  "pens/Pharmacology/pharm exam 5 med match",
+  "pens/Pharmacology/pharm exam 5 practice",
+  "pens/Pharmacology/pharm exam 5 terms",
+  "pens/Uncategorized/practice save"
+ ],
+ "exam": {
+  "mcq": [
+   {
+    "id": "PHARM-EXAM-5-MCQ-001",
+    "type": "MCQ",
+    "topic": "Reproductive",
+    "stem": "NEXT-GEN ATI - Priority Action: A 43-year-old woman on combined oral contraceptives (COCs) presents with sudden right calf pain, swelling, and redness. She smokes half a pack per day. BP 140/90, HR 104, SpO2 97%. Which action should the nurse take FIRST?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-001-O1",
+      "letter": "A",
+      "text": "Reassure the patient that leg cramps are a known COC side effect and offer ibuprofen",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-001-O2",
+      "letter": "B",
+      "text": "Schedule a routine Doppler ultrasound for next week",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-001-O3",
+      "letter": "C",
+      "text": "Notify the provider immediately and discontinue the COC",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-001-O4",
+      "letter": "D",
+      "text": "Educate the patient to elevate the leg and use warm compresses",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-001-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "A suspected DVT is a medical emergency requiring immediate provider notification and discontinuation of the COC. Do not reassure or delay.",
+    "takeaway": "DVT in COC users = Medical Emergency (Stop COC immediately).",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "2"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-002",
+    "type": "MCQ",
+    "topic": "Reproductive",
+    "stem": "NEXT-GEN ATI - Prioritization:\nPatient A: 57-year-old male on sildenafil with a painful erection lasting 3.5 hours.\nPatient B: 64-year-old male on finasteride reporting decreased libido for 3 weeks.\nPatient C: 71-year-old male on testosterone gel with a hematocrit of 48%.\nWhich patient requires the MOST immediate intervention?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-002-O1",
+      "letter": "A",
+      "text": "Patient A",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-002-O2",
+      "letter": "B",
+      "text": "Patient B",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-002-O3",
+      "letter": "C",
+      "text": "Patient C",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-002-O4",
+      "letter": "D",
+      "text": "All three require simultaneous urgent intervention",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-002-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Priapism (erection > 4 hours) is a urological emergency that requires immediate treatment to prevent tissue ischemia and permanent erectile dysfunction. B is a known side effect, C is a normal lab.",
+    "takeaway": "Priapism = Urological Emergency (Risk of permanent ischemia).",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "3"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-003",
+    "type": "MCQ",
+    "topic": "Diabetes",
+    "stem": "NEXT-GEN ATI - Clinical Judgment: A patient with Type 2 DM is scheduled for a CT scan with iodinated contrast. Their current medication list includes metformin, glipizide, and lisinopril. Which action is the priority to prevent a life-threatening complication?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-003-O1",
+      "letter": "A",
+      "text": "Hold the glipizide to prevent hypoglycemia during the NPO period",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-003-O2",
+      "letter": "B",
+      "text": "Hold the metformin before the procedure to prevent lactic acidosis",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-003-O3",
+      "letter": "C",
+      "text": "Administer all medications as ordered with a sip of water",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-003-O4",
+      "letter": "D",
+      "text": "Switch the patient to sliding-scale regular insulin",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-003-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Metformin must be held prior to contrast dye due to the severe risk of lactic acidosis if renal clearance is impaired by the dye.",
+    "takeaway": "Metformin + Contrast Dye = Hold Metformin (Lactic Acidosis Risk).",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "4"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-004",
+    "type": "MCQ",
+    "topic": "Endocrine/Thyroid",
+    "stem": "NEXT-GEN ATI - Clinical Evaluation: A patient prescribed levothyroxine for primary hypothyroidism has follow-up labs: TSH is 0.08 mIU/L (Low) and Free T4 is 3.4 ng/dL (High). The patient reports insomnia, tremors, and a heart rate of 110 bpm. What does the nurse conclude?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-004-O1",
+      "letter": "A",
+      "text": "The patient is experiencing iatrogenic hyperthyroidism (overmedication)",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-004-O2",
+      "letter": "B",
+      "text": "The patient is experiencing worsening hypothyroidism (undermedication)",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-004-O3",
+      "letter": "C",
+      "text": "The patient's underlying disease has resolved",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-004-O4",
+      "letter": "D",
+      "text": "The patient requires an additional dose of levothyroxine",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-004-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Suppressed TSH and high Free T4 coupled with palpitations and tremors indicate iatrogenic hyperthyroidism (overmedication of levothyroxine).",
+    "takeaway": "Levothyroxine Overdose = Symptoms of Hyperthyroidism.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "5"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-005",
+    "type": "MCQ",
+    "topic": "Endocrine/Thyroid",
+    "stem": "Complete the following: In PTU therapy, which lab must be monitored specifically for hepatotoxicity—a risk not shared equally by methimazole?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-005-O1",
+      "letter": "A",
+      "text": "Complete blood count (CBC)",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-005-O2",
+      "letter": "B",
+      "text": "Serum creatinine",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-005-O3",
+      "letter": "C",
+      "text": "Thyroid-stimulating hormone",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-005-O4",
+      "letter": "D",
+      "text": "Liver function tests (AST/ALT)",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-005-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "Liver function tests (AST/ALT) must be monitored for PTU-specific hepatotoxicity.",
+    "takeaway": "PTU = Black Box Warning for severe Hepatotoxicity.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "6"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-006",
+    "type": "MCQ",
+    "topic": "Diabetes",
+    "stem": "A patient's A1C is 6.2%. The nurse should classify this result as:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-006-O1",
+      "letter": "A",
+      "text": "Normal (non-diabetic range)",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-006-O2",
+      "letter": "B",
+      "text": "Prediabetes",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-006-O3",
+      "letter": "C",
+      "text": "Diagnostic of diabetes mellitus",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-006-O4",
+      "letter": "D",
+      "text": "Critically abnormal",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-006-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "An A1C of 5.7% to 6.4% falls exactly into the prediabetes range. Diabetes is diagnosed at 6.5% or higher.",
+    "takeaway": "Prediabetes A1C Range = 5.7% to 6.4%.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "7"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-007",
+    "type": "MCQ",
+    "topic": "Diabetes",
+    "stem": "Semaglutide reduces postprandial glucose spikes partly by slowing _______________, which delays glucose absorption from the gut.",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-007-O1",
+      "letter": "A",
+      "text": "Renal glucose reabsorption",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-007-O2",
+      "letter": "B",
+      "text": "Hepatic glycogen storage",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-007-O3",
+      "letter": "C",
+      "text": "Gastric emptying",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-007-O4",
+      "letter": "D",
+      "text": "Insulin receptor binding",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-007-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "GLP-1 agonists slow gastric emptying, which makes the patient feel full and delays glucose entering the bloodstream.",
+    "takeaway": "Semaglutide = Slows gastric emptying.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "8"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-008",
+    "type": "MCQ",
+    "topic": "Diabetes",
+    "stem": "Regular insulin must be given _______________ before a meal, while insulin lispro may be given immediately before eating.",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-008-O1",
+      "letter": "A",
+      "text": "5 to 10 minutes",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-008-O2",
+      "letter": "B",
+      "text": "30 minutes",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-008-O3",
+      "letter": "C",
+      "text": "15 minutes",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-008-O4",
+      "letter": "D",
+      "text": "2 hours",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-008-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Regular insulin has a 30-to-60-minute onset and must be given 30 minutes prior to a meal.",
+    "takeaway": "Regular Insulin = Administer 30 minutes prior to eating.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "9"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-009",
+    "type": "MCQ",
+    "topic": "Reproductive",
+    "stem": "A patient taking COCs is also prescribed rifampin for TB. The nurse should counsel the patient that rifampin will _______________ the effectiveness of the contraceptive.",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-009-O1",
+      "letter": "A",
+      "text": "Increase",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-009-O2",
+      "letter": "B",
+      "text": "Not change",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-009-O3",
+      "letter": "C",
+      "text": "Temporarily enhance",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-009-O4",
+      "letter": "D",
+      "text": "Decrease",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-009-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "Rifampin is a potent CYP450 inducer that increases the metabolism of contraceptives, thereby lowering their effectiveness.",
+    "takeaway": "Rifampin + COCs = Decreased Effectiveness (Use backup!).",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "10"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-010",
+    "type": "MCQ",
+    "topic": "Diabetes",
+    "stem": "Insulin with a flat, peakless profile lasting approximately 24 hours is best described as:",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-010-O1",
+      "letter": "A",
+      "text": "Insulin lispro (Humalog)",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-010-O2",
+      "letter": "B",
+      "text": "NPH insulin",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-010-O3",
+      "letter": "C",
+      "text": "Regular insulin",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-010-O4",
+      "letter": "D",
+      "text": "Insulin glargine (Lantus)",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-010-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "Insulin glargine provides steady 24-hour peakless basal coverage.",
+    "takeaway": "Insulin Glargine = Long-acting, Peakless, lasts 24 hours.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "11"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-011",
+    "type": "MCQ",
+    "topic": "Endocrine/Thyroid",
+    "stem": "To maximize absorption, levothyroxine should be taken on an empty stomach _______________ before food or other medications.",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-011-O1",
+      "letter": "A",
+      "text": "10 to 15 minutes",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-011-O2",
+      "letter": "B",
+      "text": "30 to 60 minutes",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-011-O3",
+      "letter": "C",
+      "text": "2 hours",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-011-O4",
+      "letter": "D",
+      "text": "4 hours",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-011-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Levothyroxine absorption is maximized when taken strictly on an empty stomach, 30-60 mins before food.",
+    "takeaway": "Levothyroxine = Empty stomach, 30-60 mins before meals.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "12"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-012",
+    "type": "MCQ",
+    "topic": "Endocrine/Thyroid",
+    "stem": "The hallmark lab pattern for primary hypothyroidism is _______________ TSH and _______________ Free T4.",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-012-O1",
+      "letter": "A",
+      "text": "High; High",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-012-O2",
+      "letter": "B",
+      "text": "Low; Low",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-012-O3",
+      "letter": "C",
+      "text": "High; Low",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-012-O4",
+      "letter": "D",
+      "text": "Low; High",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-012-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "High TSH with low Free T4 is the classic diagnostic pattern for primary hypothyroidism. The pituitary shouts louder because T4 is low.",
+    "takeaway": "Primary Hypothyroidism = High TSH, Low Free T4.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "13"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-013",
+    "type": "MCQ",
+    "topic": "Diabetes",
+    "stem": "SGLT2 inhibitors like canagliflozin lower blood glucose by preventing glucose reabsorption in the _______________.",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-013-O1",
+      "letter": "A",
+      "text": "Pancreatic beta cells",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-013-O2",
+      "letter": "B",
+      "text": "Liver",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-013-O3",
+      "letter": "C",
+      "text": "Proximal renal tubules",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-013-O4",
+      "letter": "D",
+      "text": "Distal collecting ducts",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-013-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "SGLT2 inhibitors block reabsorption specifically in the proximal renal tubule, causing glucose to be spilled into the urine.",
+    "takeaway": "SGLT2 Inhibitor MOA = Blocks proximal renal tubule reabsorption.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "14"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-014",
+    "type": "MCQ",
+    "topic": "Reproductive",
+    "stem": "Finasteride treats BPH by inhibiting 5-alpha reductase, which blocks the conversion of testosterone to _______________.",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-014-O1",
+      "letter": "A",
+      "text": "Estrogen",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-014-O2",
+      "letter": "B",
+      "text": "DHT",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-014-O3",
+      "letter": "C",
+      "text": "Progesterone",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-014-O4",
+      "letter": "D",
+      "text": "LH",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-014-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Finasteride blocks the conversion to DHT (dihydrotestosterone), which is the active hormone that causes prostate growth.",
+    "takeaway": "Finasteride blocks DHT conversion, shrinking the prostate over time.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "15"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-015",
+    "type": "MCQ",
+    "topic": "Diabetes",
+    "stem": "A patient receiving an IV infusion of insulin for severe hyperglycemia is receiving _______________ insulin, as it is the only type approved for this route.",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-015-O1",
+      "letter": "A",
+      "text": "NPH",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-015-O2",
+      "letter": "B",
+      "text": "Glargine",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-015-O3",
+      "letter": "C",
+      "text": "Regular",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-015-O4",
+      "letter": "D",
+      "text": "Lispro",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-015-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Regular insulin is the only insulin formulation approved for intravenous (IV) administration.",
+    "takeaway": "Regular Insulin = The ONLY insulin approved for IV use.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "16"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-016",
+    "type": "MCQ",
+    "topic": "Endocrine/Thyroid",
+    "stem": "A nurse is teaching a patient starting desmopressin (DDAVP). Which statement indicates a need for further teaching?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-016-O1",
+      "letter": "A",
+      "text": "'I will weigh myself daily and report sudden weight gain.'",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-016-O2",
+      "letter": "B",
+      "text": "'I can drink as much fluid as I want since I have a water problem.'",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-016-O3",
+      "letter": "C",
+      "text": "'I should report confusion, headache, or muscle cramps right away.'",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-016-O4",
+      "letter": "D",
+      "text": "'I will carry medical identification stating I have diabetes insipidus.'",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-016-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Free fluid intake worsens hyponatremia risk. Patients on DDAVP must follow strict fluid restrictions to prevent water intoxication.",
+    "takeaway": "DDAVP Care = Strict fluid restriction to prevent water intoxication.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "17"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-017",
+    "type": "MCQ",
+    "topic": "Endocrine/Thyroid",
+    "stem": "A nurse is teaching a patient about levothyroxine interactions. Which statement shows correct understanding?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-017-O1",
+      "letter": "A",
+      "text": "'I will take my iron supplement right after my thyroid pill each morning.'",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-017-O2",
+      "letter": "B",
+      "text": "'My calcium antacid is fine to take at the same time as levothyroxine.'",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-017-O3",
+      "letter": "C",
+      "text": "'Aluminum antacids do not affect thyroid medication absorption.'",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-017-O4",
+      "letter": "D",
+      "text": "'I will take calcium and iron at least 4 hours after my levothyroxine.'",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-017-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "Calcium, iron, and antacids heavily bind to levothyroxine in the gut and must be separated by at least 4 hours.",
+    "takeaway": "Separate Calcium, Iron, and Antacids from Levothyroxine by 4 hours.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "18"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-018",
+    "type": "MCQ",
+    "topic": "Endocrine/Thyroid",
+    "stem": "A nurse is teaching a patient prescribed PTU. Which statement requires follow-up?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-018-O1",
+      "letter": "A",
+      "text": "'Since I feel better I can stop taking this medication on my own.'",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-018-O2",
+      "letter": "B",
+      "text": "'I will report yellowing of my skin or dark-colored urine right away.'",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-018-O3",
+      "letter": "C",
+      "text": "'I will avoid foods that are very high in iodine while on this drug.'",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-018-O4",
+      "letter": "D",
+      "text": "'I will call the clinic if I develop a sore throat and fever.'",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-018-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "PTU must not be stopped abruptly due to the severe risk of rebound hyperthyroidism (thyroid storm).",
+    "takeaway": "Never stop antithyroid medications abruptly without provider guidance.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "19"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-019",
+    "type": "MCQ",
+    "topic": "Diabetes",
+    "stem": "A nurse is teaching a patient starting metformin. Which statement shows correct understanding of common side effects?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-019-O1",
+      "letter": "A",
+      "text": "'I should expect my urine to turn orange while on this medication.'",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-019-O2",
+      "letter": "B",
+      "text": "'I may have nausea and diarrhea at first, especially before my body adjusts.'",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-019-O3",
+      "letter": "C",
+      "text": "'I need to check blood sugar every hour because severe lows are very common.'",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-019-O4",
+      "letter": "D",
+      "text": "'I should avoid all exercise since this medication causes muscle breakdown.'",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-019-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "GI upset (nausea, diarrhea) is the most common side effect when starting metformin and generally improves over time.",
+    "takeaway": "Metformin = GI upset (Nausea/Diarrhea) is common initially.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "20"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-020",
+    "type": "MCQ",
+    "topic": "Diabetes",
+    "stem": "A nurse is teaching a patient starting semaglutide (Ozempic). Which statement shows correct understanding?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-020-O1",
+      "letter": "A",
+      "text": "'I will give myself this injection under the skin once a week.'",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-020-O2",
+      "letter": "B",
+      "text": "'I should take this pill every morning before breakfast.'",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-020-O3",
+      "letter": "C",
+      "text": "'I inject this directly into my vein for full effect.'",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-020-O4",
+      "letter": "D",
+      "text": "'I should stop the drug immediately if I feel nauseated.'",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-020-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Semaglutide is administered via subcutaneous injection once weekly. Nausea is common but not a reason to stop abruptly.",
+    "takeaway": "Semaglutide (Ozempic) = Subcutaneous injection ONCE WEEKLY.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "21"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-021",
+    "type": "MCQ",
+    "topic": "Diabetes",
+    "stem": "A nurse is teaching a patient starting canagliflozin. Which patient statement shows correct understanding?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-021-O1",
+      "letter": "A",
+      "text": "'I will limit fluids to prevent the drug from flushing out of my kidneys.'",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-021-O2",
+      "letter": "B",
+      "text": "'I should apply antifungal cream daily to prevent infection proactively.'",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-021-O3",
+      "letter": "C",
+      "text": "'I need to stop this medication if I notice any changes in my urine output.'",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-021-O4",
+      "letter": "D",
+      "text": "'I should practice good genital hygiene to help prevent yeast infections.'",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-021-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "Good genital hygiene is the best defense against yeast infections caused by glucosuria.",
+    "takeaway": "SGLT2 Yeast Infection Prevention = Excellent genital hygiene.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "22"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-022",
+    "type": "MCQ",
+    "topic": "Diabetes",
+    "stem": "A nurse is teaching a patient about glipizide safety. Which patient statement needs further teaching?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-022-O1",
+      "letter": "A",
+      "text": "'I will always carry fast-acting carbs in case my blood sugar drops.'",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-022-O2",
+      "letter": "B",
+      "text": "'I can skip meals as long as I take my medication at the same time each day.'",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-022-O3",
+      "letter": "C",
+      "text": "'I should take this medication 30 minutes before I eat.'",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-022-O4",
+      "letter": "D",
+      "text": "'I will report frequent low blood sugars to my provider.'",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-022-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Skipping meals on a sulfonylurea like glipizide causes severe hypoglycemia because the drug forces insulin release regardless of food intake.",
+    "takeaway": "Sulfonylureas mandate strict meal adherence to prevent hypoglycemia.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "23"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-023",
+    "type": "MCQ",
+    "topic": "Diabetes",
+    "stem": "A nurse is teaching a patient prescribed pioglitazone. Which statement shows correct understanding?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-023-O1",
+      "letter": "A",
+      "text": "'I should expect to lose significant weight while on this medication.'",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-023-O2",
+      "letter": "B",
+      "text": "'This drug will crash my blood sugar if I skip a meal.'",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-023-O3",
+      "letter": "C",
+      "text": "'I only take this on days when my blood sugar is elevated.'",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-023-O4",
+      "letter": "D",
+      "text": "'I need to call my doctor right away if I notice leg swelling or trouble breathing.'",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-023-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "Leg swelling and SOB are signs of fluid retention leading to heart failure—the major Black Box Warning for pioglitazone.",
+    "takeaway": "Pioglitazone (Actos) = Report swelling and SOB immediately (Heart Failure risk).",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "24"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-024",
+    "type": "MCQ",
+    "topic": "Diabetes",
+    "stem": "A patient with Type 2 DM on insulin asks about home hypoglycemia management. Which statement shows correct understanding?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-024-O1",
+      "letter": "A",
+      "text": "'I will eat a large high-fat meal to bring my sugar up quickly.'",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-024-O2",
+      "letter": "B",
+      "text": "'Going to bed when I feel shaky is the safest thing to do.'",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-024-O3",
+      "letter": "C",
+      "text": "'Taking an extra insulin dose will stabilize my blood glucose faster.'",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-024-O4",
+      "letter": "D",
+      "text": "'I will drink 4 ounces of juice and recheck my blood sugar in 15 minutes.'",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-024-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "This correctly identifies the 15-15 rule. High-fat meals slow glucose absorption and are inappropriate for acute lows.",
+    "takeaway": "The 15-15 Rule = 15g fast carbs (4oz juice), recheck in 15 mins.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "25"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-025",
+    "type": "MCQ",
+    "topic": "Reproductive",
+    "stem": "A nurse is educating a patient starting estrogen therapy. Which patient statement requires follow-up?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-025-O1",
+      "letter": "A",
+      "text": "'I will not smoke while taking this medication.'",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-025-O2",
+      "letter": "B",
+      "text": "'I will attend regular breast and pelvic exams during therapy.'",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-025-O3",
+      "letter": "C",
+      "text": "'I will report chest pain, leg swelling, or sudden shortness of breath right away.'",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-025-O4",
+      "letter": "D",
+      "text": "'As long as I feel better I can keep taking this indefinitely without monitoring.'",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-025-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "Estrogen therapy requires continuous monitoring and should only be used at the lowest effective dose for the shortest duration.",
+    "takeaway": "Estrogen Therapy = Lowest dose for the shortest duration possible.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "26"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-026",
+    "type": "MCQ",
+    "topic": "Reproductive",
+    "stem": "A patient on COCs asks what to do if she misses a pill. Which response is most appropriate?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-026-O1",
+      "letter": "A",
+      "text": "'Missing one pill has no impact as long as all others are taken on schedule.'",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-026-O2",
+      "letter": "B",
+      "text": "'Take the missed pill as soon as you remember and use a backup method for 7 days if you missed more than one.'",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-026-O3",
+      "letter": "C",
+      "text": "'Stop the current pack and start a new pack at your next cycle.'",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-026-O4",
+      "letter": "D",
+      "text": "'You only need to worry if you miss 3 or more pills in a row.'",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-026-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Take it as soon as remembered. If more than one is missed, backup contraception is mandatory for 7 days.",
+    "takeaway": "Missed COC Pill = Take ASAP, use backup if multiple missed.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "27"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-027",
+    "type": "MCQ",
+    "topic": "Reproductive",
+    "stem": "A pregnant nurse aide will administer medications including finasteride. Which instruction is most important?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-027-O1",
+      "letter": "A",
+      "text": "'Finasteride is safe to handle for all healthcare workers.'",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-027-O2",
+      "letter": "B",
+      "text": "'Crush the tablet for easier swallowing - it is safe to handle.'",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-027-O3",
+      "letter": "C",
+      "text": "'Standard gloves are sufficient; use the same precautions as all oral medications.'",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-027-O4",
+      "letter": "D",
+      "text": "'If pregnant or possibly pregnant, never handle crushed or broken finasteride tablets.'",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-027-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "Finasteride is highly teratogenic to male fetuses. Pregnant staff must strictly avoid skin contact with crushed or broken tablets.",
+    "takeaway": "Finasteride = Teratogenic. Pregnant staff must NEVER handle crushed tablets.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "28"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-028",
+    "type": "MCQ",
+    "topic": "Reproductive",
+    "stem": "A nurse is providing discharge teaching for a patient prescribed sildenafil. Which statement by the patient requires immediate follow-up?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-028-O1",
+      "letter": "A",
+      "text": "'I will take this on an empty stomach about 1 hour before activity.'",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-028-O2",
+      "letter": "B",
+      "text": "'I will avoid grapefruit juice while taking this medication.'",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-028-O3",
+      "letter": "C",
+      "text": "'I take my nitroglycerin spray for chest pain—I can use both if needed.'",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-028-O4",
+      "letter": "D",
+      "text": "'I know I need to go to the ER if I have an erection lasting more than 4 hours.'",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-028-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Combining sildenafil with nitroglycerin is absolutely contraindicated due to the risk of severe, fatal hypotension.",
+    "takeaway": "Sildenafil + Nitrates = Absolutely Contraindicated (Fatal Hypotension).",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "29"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-029",
+    "type": "MCQ",
+    "topic": "Reproductive",
+    "stem": "A male patient uses transdermal testosterone gel. Which instruction is most critical to prevent harm to others?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-029-O1",
+      "letter": "A",
+      "text": "'Apply the gel vigorously to increase the absorption rate.'",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-029-O2",
+      "letter": "B",
+      "text": "'Apply the gel to the face for the best systemic absorption.'",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-029-O3",
+      "letter": "C",
+      "text": "'Women and children must not contact the application site; cover it after applying.'",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-029-O4",
+      "letter": "D",
+      "text": "'Use the same site daily to ensure consistent drug levels.'",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-029-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Secondary exposure causes virilization in women and premature puberty in children. The site must be covered.",
+    "takeaway": "Testosterone Gel = Prevent secondary exposure (cover site, wash hands).",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "30"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-030",
+    "type": "MCQ",
+    "topic": "Reproductive",
+    "stem": "A patient asks when they will notice improvement in BPH symptoms from finasteride. Which response is most accurate?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-030-O1",
+      "letter": "A",
+      "text": "'You should feel full relief within 48 to 72 hours of starting the drug.'",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-030-O2",
+      "letter": "B",
+      "text": "'Improvement in BPH symptoms typically takes up to 6 months of consistent therapy.'",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-030-O3",
+      "letter": "C",
+      "text": "'Finasteride provides immediate relief of urinary symptoms on the first dose.'",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-030-O4",
+      "letter": "D",
+      "text": "'Results are typically seen within 2 weeks of starting the medication.'",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-030-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Finasteride takes months of consistent therapy to actually shrink the prostate gland.",
+    "takeaway": "Finasteride = Takes up to 6 months for BPH symptom relief.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "31"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-031",
+    "type": "MCQ",
+    "topic": "Endocrine/Thyroid",
+    "stem": "A patient is starting levothyroxine. Which statement indicates the need for further teaching?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-031-O1",
+      "letter": "A",
+      "text": "'I will take this medication first thing in the morning.'",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-031-O2",
+      "letter": "B",
+      "text": "'I will take it with breakfast to improve stomach tolerance.'",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-031-O3",
+      "letter": "C",
+      "text": "'I will take it with a full glass of water.'",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-031-O4",
+      "letter": "D",
+      "text": "'I will separate it from my iron pills by 4 hours.'",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-031-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Levothyroxine must be taken on an empty stomach. Taking it with breakfast will prevent its absorption.",
+    "takeaway": "Levothyroxine must NEVER be taken with food.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "32"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-032",
+    "type": "MCQ",
+    "topic": "Diabetes",
+    "stem": "A patient on metformin asks how to minimize GI upset. Which instruction is best?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-032-O1",
+      "letter": "A",
+      "text": "Take the medication on an empty stomach.",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-032-O2",
+      "letter": "B",
+      "text": "Take the medication with meals.",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-032-O3",
+      "letter": "C",
+      "text": "Take the medication only at bedtime.",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-032-O4",
+      "letter": "D",
+      "text": "Crush the extended-release tablet and mix it in applesauce.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-032-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Taking metformin with meals significantly reduces the common side effects of nausea and diarrhea.",
+    "takeaway": "Metformin GI Upset = Take with meals to minimize.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "33"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-033",
+    "type": "MCQ",
+    "topic": "Endocrine/Thyroid",
+    "stem": "Diabetes insipidus results from which underlying pathophysiologic mechanism?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-033-O1",
+      "letter": "A",
+      "text": "Deficiency of ADH causing large volumes of dilute urine",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-033-O2",
+      "letter": "B",
+      "text": "Autoimmune destruction of pancreatic beta cells",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-033-O3",
+      "letter": "C",
+      "text": "Excess ADH causing fluid retention and concentrated urine",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-033-O4",
+      "letter": "D",
+      "text": "Overproduction of T3 and T4 by the thyroid gland",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-033-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "DI is a lack of ADH, causing the kidneys to release massive amounts of dilute water.",
+    "takeaway": "Diabetes Insipidus = ADH Deficiency.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "56"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-034",
+    "type": "MCQ",
+    "topic": "Diabetes",
+    "stem": "A patient with Type 2 DM asks why their cells don't respond to insulin. Which response is most accurate?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-034-O1",
+      "letter": "A",
+      "text": "'Your pancreas produces no insulin at all due to autoimmune damage.'",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-034-O2",
+      "letter": "B",
+      "text": "'Your body makes insulin but your cells have become resistant to its effects.'",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-034-O3",
+      "letter": "C",
+      "text": "'Your kidneys are excreting insulin before it can reach your cells.'",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-034-O4",
+      "letter": "D",
+      "text": "'Your immune system destroyed the cells that make insulin.'",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-034-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Type 2 DM is primarily a disease of insulin resistance at the cellular level.",
+    "takeaway": "Type 2 DM = Insulin Resistance.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "57"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-035",
+    "type": "MCQ",
+    "topic": "Endocrine/Thyroid",
+    "stem": "Which lab pattern is consistent with primary hypothyroidism?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-035-O1",
+      "letter": "A",
+      "text": "Low TSH, high Free T4",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-035-O2",
+      "letter": "B",
+      "text": "Normal TSH, elevated T3 only",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-035-O3",
+      "letter": "C",
+      "text": "High TSH, high Free T4",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-035-O4",
+      "letter": "D",
+      "text": "High TSH, low Free T4",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-035-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "The pituitary produces high TSH trying to stimulate a failing thyroid gland that is producing low T4.",
+    "takeaway": "Primary Hypothyroidism = High TSH, Low Free T4.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "58"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-036",
+    "type": "MCQ",
+    "topic": "Endocrine/Thyroid",
+    "stem": "Which feature most clearly distinguishes diabetes insipidus from diabetes mellitus?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-036-O1",
+      "letter": "A",
+      "text": "Normal blood glucose with large volumes of dilute urine in DI",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-036-O2",
+      "letter": "B",
+      "text": "Elevated blood glucose occurring in DI but not DM",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-036-O3",
+      "letter": "C",
+      "text": "Ketone production in DI but not in Type 2 DM",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-036-O4",
+      "letter": "D",
+      "text": "Polyuria occurring only in DI and not DM",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-036-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "DI involves water balance (normal glucose), while DM involves glucose balance.",
+    "takeaway": "Diabetes Insipidus = Normal Blood Glucose.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "59"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-037",
+    "type": "MCQ",
+    "topic": "Endocrine/Thyroid",
+    "stem": "In hypothyroidism, why does the pituitary increase TSH secretion?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-037-O1",
+      "letter": "A",
+      "text": "Elevated T4 signals the pituitary to produce more TSH",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-037-O2",
+      "letter": "B",
+      "text": "TSH directly stimulates T3 production in peripheral tissues",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-037-O3",
+      "letter": "C",
+      "text": "Low T4 removes negative feedback, causing the pituitary to release more TSH",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-037-O4",
+      "letter": "D",
+      "text": "Low ADH triggers compensatory TSH secretion",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-037-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Low thyroid hormone removes the 'stop' signal, causing the pituitary to pump out more TSH.",
+    "takeaway": "Low Thyroid Hormones = Loss of negative feedback = High TSH.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "60"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-038",
+    "type": "MCQ",
+    "topic": "Diabetes",
+    "stem": "Which mechanism explains why Type 1 diabetes requires lifelong insulin therapy?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-038-O1",
+      "letter": "A",
+      "text": "Peripheral cells develop permanent resistance to all forms of insulin",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-038-O2",
+      "letter": "B",
+      "text": "Renal tubules lose the ability to reabsorb glucose effectively",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-038-O3",
+      "letter": "C",
+      "text": "The liver produces excess glucose that overwhelms available insulin",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-038-O4",
+      "letter": "D",
+      "text": "Autoimmune destruction of beta cells eliminates endogenous insulin production",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-038-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "Without beta cells, the body produces absolute zero insulin, requiring lifelong replacement.",
+    "takeaway": "Type 1 DM = Absolute insulin deficiency.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "61"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-039",
+    "type": "MCQ",
+    "topic": "Endocrine/Thyroid",
+    "stem": "Which mechanism of action explains how desmopressin treats diabetes insipidus?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-039-O1",
+      "letter": "A",
+      "text": "Stimulates pancreatic beta cells to release insulin",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-039-O2",
+      "letter": "B",
+      "text": "Blocks aldosterone receptors in the distal tubule",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-039-O3",
+      "letter": "C",
+      "text": "Inhibits ADH breakdown by hypothalamic enzymes",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-039-O4",
+      "letter": "D",
+      "text": "Acts on renal collecting duct V2 receptors to increase water reabsorption",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-039-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "Desmopressin acts directly on the kidneys to hold onto water.",
+    "takeaway": "DDAVP MOA = Increases water reabsorption in renal collecting ducts.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "62"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-040",
+    "type": "MCQ",
+    "topic": "Endocrine/Thyroid",
+    "stem": "Which route of administration is NOT available for desmopressin (DDAVP)?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-040-O1",
+      "letter": "A",
+      "text": "Oral tablet",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-040-O2",
+      "letter": "B",
+      "text": "Intravenous infusion",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-040-O3",
+      "letter": "C",
+      "text": "Intramuscular injection",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-040-O4",
+      "letter": "D",
+      "text": "Intranasal spray",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-040-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "IM is not a standard route. PO, IV, and Intranasal are common.",
+    "takeaway": "DDAVP Routes = PO, Intranasal, SQ, IV. (Not IM).",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "63"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-041",
+    "type": "MCQ",
+    "topic": "Endocrine/Thyroid",
+    "stem": "The Black Box Warning for desmopressin specifically warns of which complication?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-041-O1",
+      "letter": "A",
+      "text": "Agranulocytosis and bone marrow suppression",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-041-O2",
+      "letter": "B",
+      "text": "Severe hyponatremia from water retention",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-041-O3",
+      "letter": "C",
+      "text": "Risk of thyroid C-cell tumor development",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-041-O4",
+      "letter": "D",
+      "text": "Hepatotoxicity and liver failure",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-041-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Water retention dilutes the blood, dropping sodium to dangerously low levels.",
+    "takeaway": "DDAVP = Hyponatremia Risk.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "64"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-042",
+    "type": "MCQ",
+    "topic": "Endocrine/Thyroid",
+    "stem": "Before administering desmopressin, which assessment is most critical for the nurse to complete first?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-042-O1",
+      "letter": "A",
+      "text": "Baseline serum sodium and fluid status",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-042-O2",
+      "letter": "B",
+      "text": "Fasting blood glucose and HbA1c",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-042-O3",
+      "letter": "C",
+      "text": "Liver enzymes and bilirubin levels",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-042-O4",
+      "letter": "D",
+      "text": "Platelet count and coagulation studies",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-042-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "You must know the baseline sodium before giving a drug that lowers sodium.",
+    "takeaway": "Always assess baseline serum sodium before DDAVP.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "65"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-043",
+    "type": "MCQ",
+    "topic": "Endocrine/Thyroid",
+    "stem": "Methimazole treats hyperthyroidism by which mechanism?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-043-O1",
+      "letter": "A",
+      "text": "Destroying existing thyroid follicles through oxidative damage",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-043-O2",
+      "letter": "B",
+      "text": "Blocking TSH receptors on thyroid cells",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-043-O3",
+      "letter": "C",
+      "text": "Inhibiting thyroid peroxidase to block T3 and T4 synthesis",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-043-O4",
+      "letter": "D",
+      "text": "Increasing renal clearance of circulating thyroid hormones",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-043-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "It blocks the enzyme that builds thyroid hormones, preventing new synthesis.",
+    "takeaway": "Methimazole = Blocks synthesis by inhibiting thyroid peroxidase.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "66"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-044",
+    "type": "MCQ",
+    "topic": "Endocrine/Thyroid",
+    "stem": "A patient on methimazole develops a fever of 101.6 F and sore throat. Which is the priority nursing action?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-044-O1",
+      "letter": "A",
+      "text": "Hold the medication and notify the provider immediately",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-044-O2",
+      "letter": "B",
+      "text": "Administer acetaminophen and reassess in 4 hours",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-044-O3",
+      "letter": "C",
+      "text": "Reassure the patient that infections are expected on antithyroid drugs",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-044-O4",
+      "letter": "D",
+      "text": "Document and continue the current medication schedule",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-044-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "This is the hallmark sign of agranulocytosis (loss of white blood cells).",
+    "takeaway": "Methimazole/PTU = Agranulocytosis Risk (Monitor for fever/sore throat).",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "67"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-045",
+    "type": "MCQ",
+    "topic": "Endocrine/Thyroid",
+    "stem": "Which adverse effect is uniquely associated with PTU but not methimazole?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-045-O1",
+      "letter": "A",
+      "text": "Rash and skin hypersensitivity",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-045-O2",
+      "letter": "B",
+      "text": "Blood dyscrasia and agranulocytosis",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-045-O3",
+      "letter": "C",
+      "text": "Overmedication causing hypothyroid symptoms",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-045-O4",
+      "letter": "D",
+      "text": "Serious hepatotoxicity and liver failure",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-045-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "PTU has a Black Box Warning for severe liver injury.",
+    "takeaway": "PTU = Black Box for Hepatotoxicity.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "68"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-046",
+    "type": "MCQ",
+    "topic": "Endocrine/Thyroid",
+    "stem": "A pregnant patient in the first trimester is diagnosed with hyperthyroidism. Which antithyroid medication is preferred?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-046-O1",
+      "letter": "A",
+      "text": "Methimazole, due to lower teratogenic risk in early pregnancy",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-046-O2",
+      "letter": "B",
+      "text": "Propylthiouracil, which is preferred in the first trimester",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-046-O3",
+      "letter": "C",
+      "text": "Radioactive iodine, because it is safe at low doses in pregnancy",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-046-O4",
+      "letter": "D",
+      "text": "Levothyroxine, to counterbalance excess thyroid hormone",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-046-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "PTU is safer in the first trimester; methimazole is associated with scalp defects.",
+    "takeaway": "PTU = Preferred antithyroid for 1st Trimester Pregnancy.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "69"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-047",
+    "type": "MCQ",
+    "topic": "Endocrine/Thyroid",
+    "stem": "What additional mechanism does PTU have that methimazole does not?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-047-O1",
+      "letter": "A",
+      "text": "Destroys thyroid follicles to reduce gland size",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-047-O2",
+      "letter": "B",
+      "text": "Suppresses pituitary TSH secretion directly",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-047-O3",
+      "letter": "C",
+      "text": "Blocks peripheral conversion of T4 to the active T3",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-047-O4",
+      "letter": "D",
+      "text": "Promotes iodine excretion through renal clearance",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-047-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "PTU blocks T4 from turning into the more potent T3 out in the body tissues.",
+    "takeaway": "PTU = Blocks peripheral T4 to T3 conversion.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "70"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-048",
+    "type": "MCQ",
+    "topic": "Endocrine/Thyroid",
+    "stem": "A patient on methimazole should have which lab monitored regularly to detect agranulocytosis?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-048-O1",
+      "letter": "A",
+      "text": "Liver function tests (AST/ALT)",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-048-O2",
+      "letter": "B",
+      "text": "Serum thyroid-stimulating hormone (TSH)",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-048-O3",
+      "letter": "C",
+      "text": "Serum creatinine and BUN",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-048-O4",
+      "letter": "D",
+      "text": "Complete blood count (CBC)",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-048-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "A CBC will show if the white blood cell count is dropping dangerously low.",
+    "takeaway": "Agranulocytosis = Monitor CBC for low WBC count.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "71"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-049",
+    "type": "MCQ",
+    "topic": "Endocrine/Thyroid",
+    "stem": "Which statement correctly compares methimazole and PTU?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-049-O1",
+      "letter": "A",
+      "text": "PTU is preferred over methimazole in all clinical situations",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-049-O2",
+      "letter": "B",
+      "text": "Methimazole carries the same hepatotoxicity risk as PTU",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-049-O3",
+      "letter": "C",
+      "text": "Methimazole is preferred in most cases except first-trimester pregnancy and thyroid storm",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-049-O4",
+      "letter": "D",
+      "text": "PTU does not require CBC monitoring unlike methimazole",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-049-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Methimazole is the standard of care due to daily dosing and less liver toxicity, except in specific cases.",
+    "takeaway": "Methimazole is generally preferred over PTU (except 1st trimester & thyroid storm).",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "72"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-050",
+    "type": "MCQ",
+    "topic": "Diabetes",
+    "stem": "A patient's HbA1c is 7.8%. How should the nurse interpret this for a Type 2 DM patient?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-050-O1",
+      "letter": "A",
+      "text": "Normal range; no medication adjustment needed",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-050-O2",
+      "letter": "B",
+      "text": "Prediabetes range; lifestyle coaching only",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-050-O3",
+      "letter": "C",
+      "text": "Critically elevated requiring immediate hospitalization",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-050-O4",
+      "letter": "D",
+      "text": "Above the typical goal of less than 7%; adjustment may be needed",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-050-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "Most diabetics target an A1C of < 7%. 7.8% indicates a need for therapy adjustment.",
+    "takeaway": "Goal A1C for Diabetics = Less than 7%.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "73"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-051",
+    "type": "MCQ",
+    "topic": "Diabetes",
+    "stem": "Which A1C value meets the diagnostic threshold for diabetes mellitus?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-051-O1",
+      "letter": "A",
+      "text": "6.6%",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-051-O2",
+      "letter": "B",
+      "text": "5.4%",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-051-O3",
+      "letter": "C",
+      "text": "6.1%",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-051-O4",
+      "letter": "D",
+      "text": "6.4%",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-051-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Diabetes is diagnosed at an A1C of 6.5% or higher.",
+    "takeaway": "A1C >= 6.5% = Diagnostic for Diabetes Mellitus.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "74"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-052",
+    "type": "MCQ",
+    "topic": "Diabetes",
+    "stem": "A patient's blood glucose is 162 mg/dL two hours after eating. How should the nurse interpret this?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-052-O1",
+      "letter": "A",
+      "text": "Dangerously high; immediate insulin required",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-052-O2",
+      "letter": "B",
+      "text": "Below the postprandial goal; hypoglycemia risk present",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-052-O3",
+      "letter": "C",
+      "text": "Within the acceptable postprandial goal of less than 180 mg/dL",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-052-O4",
+      "letter": "D",
+      "text": "Suggests the patient skipped preprandial insulin",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-052-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Post-meal sugars should be under 180 mg/dL. 162 is within the goal.",
+    "takeaway": "Postprandial Glucose Target = Less than 180 mg/dL.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "75"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-053",
+    "type": "MCQ",
+    "topic": "Diabetes",
+    "stem": "What is the correct fasting blood glucose target range for most DM patients?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-053-O1",
+      "letter": "A",
+      "text": "60 to 80 mg/dL",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-053-O2",
+      "letter": "B",
+      "text": "80 to 130 mg/dL",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-053-O3",
+      "letter": "C",
+      "text": "140 to 180 mg/dL",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-053-O4",
+      "letter": "D",
+      "text": "100 to 160 mg/dL",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-053-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "80-130 mg/dL is the standard ADA fasting goal.",
+    "takeaway": "Fasting Glucose Target = 80 to 130 mg/dL.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "76"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-054",
+    "type": "MCQ",
+    "topic": "Diabetes",
+    "stem": "Metformin is contraindicated when a patient's GFR falls below which threshold?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-054-O1",
+      "letter": "A",
+      "text": "90 mL/min",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-054-O2",
+      "letter": "B",
+      "text": "45 mL/min",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-054-O3",
+      "letter": "C",
+      "text": "60 mL/min",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-054-O4",
+      "letter": "D",
+      "text": "30 mL/min",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-054-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "A GFR below 45 mL/min severely increases the risk of lactic acidosis.",
+    "takeaway": "Metformin Contraindication = GFR < 45 mL/min.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "77"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-055",
+    "type": "MCQ",
+    "topic": "Diabetes",
+    "stem": "Long-term metformin use should prompt periodic screening for deficiency of which nutrient?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-055-O1",
+      "letter": "A",
+      "text": "Vitamin D",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-055-O2",
+      "letter": "B",
+      "text": "Vitamin C",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-055-O3",
+      "letter": "C",
+      "text": "Vitamin K",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-055-O4",
+      "letter": "D",
+      "text": "Vitamin B12",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-055-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "Metformin blocks B12 absorption in the ileum over time.",
+    "takeaway": "Long-term Metformin = Vitamin B12 Deficiency Risk.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "78"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-056",
+    "type": "MCQ",
+    "topic": "Diabetes",
+    "stem": "Which rare but life-threatening adverse effect is most specifically associated with metformin?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-056-O1",
+      "letter": "A",
+      "text": "Lactic acidosis from drug accumulation",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-056-O2",
+      "letter": "B",
+      "text": "Pancreatitis from GLP-1 pathway stimulation",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-056-O3",
+      "letter": "C",
+      "text": "Agranulocytosis from bone marrow suppression",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-056-O4",
+      "letter": "D",
+      "text": "Hepatotoxicity from first-pass liver metabolism",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-056-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Lactic acidosis is the Black Box Warning for Metformin.",
+    "takeaway": "Metformin = Lactic Acidosis Risk.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "79"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-057",
+    "type": "MCQ",
+    "topic": "Diabetes",
+    "stem": "Semaglutide (Ozempic) belongs to which drug class?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-057-O1",
+      "letter": "A",
+      "text": "SGLT2 inhibitor",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-057-O2",
+      "letter": "B",
+      "text": "Sulfonylurea",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-057-O3",
+      "letter": "C",
+      "text": "Thiazolidinedione",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-057-O4",
+      "letter": "D",
+      "text": "GLP-1 receptor agonist (incretin mimetic)",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-057-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "It mimics incretin to enhance insulin release and slow gastric emptying.",
+    "takeaway": "Semaglutide = GLP-1 Agonist = Incretin Mimetic.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "80"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-058",
+    "type": "MCQ",
+    "topic": "Diabetes",
+    "stem": "Before starting semaglutide, the nurse must screen for which contraindication?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-058-O1",
+      "letter": "A",
+      "text": "Personal or family history of medullary thyroid carcinoma or MEN 2 syndrome",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-058-O2",
+      "letter": "B",
+      "text": "History of hypertension or heart failure",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-058-O3",
+      "letter": "C",
+      "text": "Prior use of metformin or other oral antidiabetics",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-058-O4",
+      "letter": "D",
+      "text": "Age over 65 or history of osteoporosis",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-058-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "This is the critical Black Box Warning screening question for all GLP-1s.",
+    "takeaway": "GLP-1 Agonist Contraindication = Family history of medullary thyroid cancer.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "81"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-059",
+    "type": "MCQ",
+    "topic": "Diabetes",
+    "stem": "A patient on semaglutide calls reporting severe abdominal pain radiating to the back. Which complication should the nurse suspect first?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-059-O1",
+      "letter": "A",
+      "text": "Constipation from slowed gastric emptying",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-059-O2",
+      "letter": "B",
+      "text": "Pancreatitis from GLP-1 receptor stimulation",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-059-O3",
+      "letter": "C",
+      "text": "Lactic acidosis from renal accumulation",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-059-O4",
+      "letter": "D",
+      "text": "Gastroesophageal reflux from increased acid production",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-059-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Severe back-radiating abdominal pain is the classic presentation of acute pancreatitis.",
+    "takeaway": "GLP-1 Agonists = Risk of Pancreatitis.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "82"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-060",
+    "type": "MCQ",
+    "topic": "Diabetes",
+    "stem": "A patient asks why semaglutide causes less hypoglycemia than glipizide. Which explanation is most accurate?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-060-O1",
+      "letter": "A",
+      "text": "Semaglutide blocks glucose absorption in the intestines entirely",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-060-O2",
+      "letter": "B",
+      "text": "Semaglutide stimulates glucagon, which balances the insulin it releases",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-060-O3",
+      "letter": "C",
+      "text": "Semaglutide works exclusively on the liver and not the pancreas",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-060-O4",
+      "letter": "D",
+      "text": "Semaglutide only enhances insulin release when blood glucose is elevated",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-060-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "GLP-1s are 'glucose-dependent', meaning they only tell the pancreas to work if blood sugar is currently high.",
+    "takeaway": "GLP-1 Agonists = Glucose-dependent insulin release = Low Hypo Risk.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "83"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-061",
+    "type": "MCQ",
+    "topic": "Diabetes",
+    "stem": "A patient on canagliflozin has nausea, vomiting, and fatigue with a blood glucose of 145 mg/dL. Which serious complication should the nurse suspect?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-061-O1",
+      "letter": "A",
+      "text": "Hypoglycemia from excessive insulin release",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-061-O2",
+      "letter": "B",
+      "text": "Lactic acidosis from renal clearance failure",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-061-O3",
+      "letter": "C",
+      "text": "Euglycemic diabetic ketoacidosis",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-061-O4",
+      "letter": "D",
+      "text": "Pancreatitis from incretin stimulation",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-061-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "SGLT2s can cause DKA even when blood glucose is normal (euglycemic DKA).",
+    "takeaway": "SGLT2 Inhibitors = Risk of Euglycemic DKA (Normal BG).",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "84"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-062",
+    "type": "MCQ",
+    "topic": "Diabetes",
+    "stem": "A patient on canagliflozin reports recurrent genital itching and discharge. The nurse recognizes this as which expected side effect?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-062-O1",
+      "letter": "A",
+      "text": "Genital yeast infection due to sugar in the urine",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-062-O2",
+      "letter": "B",
+      "text": "Urinary tract infection from altered urine pH",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-062-O3",
+      "letter": "C",
+      "text": "Drug-induced vaginitis from estrogen suppression",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-062-O4",
+      "letter": "D",
+      "text": "A sign of euglycemic diabetic ketoacidosis",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-062-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Dumping glucose into the urine creates a perfect environment for yeast to grow.",
+    "takeaway": "SGLT2 Inhibitor (-gliflozin) = Glucosuria = Yeast Infections.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "85"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-063",
+    "type": "MCQ",
+    "topic": "Diabetes",
+    "stem": "Beyond glucose lowering, SGLT2 inhibitors like canagliflozin provide which additional benefit?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-063-O1",
+      "letter": "A",
+      "text": "Pancreatic beta cell regeneration over time",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-063-O2",
+      "letter": "B",
+      "text": "Thyroid C-cell tumor prevention",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-063-O3",
+      "letter": "C",
+      "text": "Direct reduction of LDL cholesterol levels",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-063-O4",
+      "letter": "D",
+      "text": "Cardioprotective effects and reduction of diabetic nephropathy progression",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-063-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "SGLT2s protect the heart and kidneys, making them a top choice for patients with CVD or CKD.",
+    "takeaway": "SGLT2 Inhibitors = Cardioprotective and Renoprotective benefits.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "86"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-064",
+    "type": "MCQ",
+    "topic": "Diabetes",
+    "stem": "Glipizide lowers blood glucose through which mechanism?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-064-O1",
+      "letter": "A",
+      "text": "Improves insulin receptor sensitivity in adipose tissue",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-064-O2",
+      "letter": "B",
+      "text": "Promotes renal glucose excretion through SGLT2 inhibition",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-064-O3",
+      "letter": "C",
+      "text": "Stimulates insulin release from pancreatic beta cells",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-064-O4",
+      "letter": "D",
+      "text": "Mimics GLP-1 to suppress glucagon after meals",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-064-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Sulfonylureas squeeze the pancreas to release insulin continuously.",
+    "takeaway": "Sulfonylureas = Stimulate pancreatic insulin release.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "87"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-065",
+    "type": "MCQ",
+    "topic": "Diabetes",
+    "stem": "Before administering the morning dose of glimepiride, the nurse notes a blood glucose of 54 mg/dL. Which action is correct?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-065-O1",
+      "letter": "A",
+      "text": "Administer the dose and offer a snack immediately after",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-065-O2",
+      "letter": "B",
+      "text": "Administer half the prescribed dose and recheck in one hour",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-065-O3",
+      "letter": "C",
+      "text": "Document the finding and administer when glucose reaches 70 mg/dL",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-065-O4",
+      "letter": "D",
+      "text": "Hold the dose, treat the hypoglycemia, and notify the provider",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-065-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "Never give an insulin secretagogue to a patient who is already hypoglycemic.",
+    "takeaway": "Hold Sulfonylurea if BG is < 70 mg/dL.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "88"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-066",
+    "type": "MCQ",
+    "topic": "Diabetes",
+    "stem": "Which effect on body weight is most associated with sulfonylurea therapy?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-066-O1",
+      "letter": "A",
+      "text": "Weight gain from increased insulin secretion and anabolic effects",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-066-O2",
+      "letter": "B",
+      "text": "Significant weight loss from appetite suppression",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-066-O3",
+      "letter": "C",
+      "text": "No clinically significant change in body weight",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-066-O4",
+      "letter": "D",
+      "text": "Fluid-related weight loss from mild diuretic effect",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-066-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Insulin is a storage hormone; squeezing more of it out causes weight gain.",
+    "takeaway": "Sulfonylureas = Weight Gain.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "89"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-067",
+    "type": "MCQ",
+    "topic": "Diabetes",
+    "stem": "Pioglitazone reduces insulin resistance through which mechanism?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-067-O1",
+      "letter": "A",
+      "text": "Stimulates pancreatic beta cells to secrete more insulin",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-067-O2",
+      "letter": "B",
+      "text": "Activates PPAR-gamma receptors, increasing insulin sensitivity in muscle, fat, and liver",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-067-O3",
+      "letter": "C",
+      "text": "Blocks SGLT2 to promote urinary glucose excretion",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-067-O4",
+      "letter": "D",
+      "text": "Inhibits hepatic gluconeogenesis by activating AMP kinase",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-067-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "TZDs make the body's cells more sensitive to the insulin that is already there.",
+    "takeaway": "TZDs (Pioglitazone) = Increase Insulin Sensitivity.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "90"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-068",
+    "type": "MCQ",
+    "topic": "Diabetes",
+    "stem": "Which adverse effect is the most clinically significant concern limiting pioglitazone use?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-068-O1",
+      "letter": "A",
+      "text": "Severe hypoglycemia from insulin over-secretion",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-068-O2",
+      "letter": "B",
+      "text": "Agranulocytosis from white blood cell suppression",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-068-O3",
+      "letter": "C",
+      "text": "Fluid retention leading to heart failure exacerbation",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-068-O4",
+      "letter": "D",
+      "text": "Lactic acidosis from drug accumulation in tissues",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-068-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "TZDs cause massive fluid retention, which can throw a patient into heart failure.",
+    "takeaway": "Pioglitazone (Actos) = Fluid Retention = Heart Failure Risk.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "91"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-069",
+    "type": "MCQ",
+    "topic": "Diabetes",
+    "stem": "A patient on pioglitazone is also treated for osteoporosis. Which additional risk should the nurse discuss with the provider?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-069-O1",
+      "letter": "A",
+      "text": "Pioglitazone is associated with increased bone fracture risk",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-069-O2",
+      "letter": "B",
+      "text": "Pioglitazone prevents all forms of calcium absorption",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-069-O3",
+      "letter": "C",
+      "text": "Pioglitazone is contraindicated with all bisphosphonate therapy",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-069-O4",
+      "letter": "D",
+      "text": "Pioglitazone reverses osteoporosis over time",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-069-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "TZDs increase the risk of bone fractures, especially in women.",
+    "takeaway": "Pioglitazone = Increased Bone Fracture Risk.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "92"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-070",
+    "type": "MCQ",
+    "topic": "Diabetes",
+    "stem": "A patient receives insulin lispro at 0745 with breakfast. At which time should the nurse most closely monitor for hypoglycemia?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-070-O1",
+      "letter": "A",
+      "text": "0750 (within 5 minutes)",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-070-O2",
+      "letter": "B",
+      "text": "0815 to 0915 (during the 30 to 90-minute peak window)",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-070-O3",
+      "letter": "C",
+      "text": "1145 (at the 4-hour mark)",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-070-O4",
+      "letter": "D",
+      "text": "1445 (at the 7-hour mark)",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-070-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Lispro peaks in 30-90 minutes. You must monitor during the peak.",
+    "takeaway": "Lispro Peak = 30-90 minutes. Monitor for hypoglycemia during this window.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "93"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-071",
+    "type": "MCQ",
+    "topic": "Diabetes",
+    "stem": "Regular insulin differs from all other insulin types in which important way?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-071-O1",
+      "letter": "A",
+      "text": "It is the only insulin with a completely flat, peakless action",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-071-O2",
+      "letter": "B",
+      "text": "It is the only insulin approved for subcutaneous use only",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-071-O3",
+      "letter": "C",
+      "text": "It is the only insulin that requires refrigeration",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-071-O4",
+      "letter": "D",
+      "text": "It is the only insulin that can be administered intravenously",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-071-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "Never give any other insulin IV. Regular insulin is safe for IV DKA protocols.",
+    "takeaway": "Regular Insulin = Only insulin approved for IV administration.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "94"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-072",
+    "type": "MCQ",
+    "topic": "Diabetes",
+    "stem": "NPH insulin is given at 0800. At which time is the patient at highest risk for hypoglycemia?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-072-O1",
+      "letter": "A",
+      "text": "1200 to 2000 (during the 4 to 12-hour peak window)",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-072-O2",
+      "letter": "B",
+      "text": "0815 to 0900 (within the first hour)",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-072-O3",
+      "letter": "C",
+      "text": "0200 the next morning (during the long tail of action)",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-072-O4",
+      "letter": "D",
+      "text": "Immediately upon injection before distribution occurs",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-072-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "NPH has a pronounced peak 4 to 12 hours after injection.",
+    "takeaway": "NPH Peak = 4 to 12 hours.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "95"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-073",
+    "type": "MCQ",
+    "topic": "Diabetes",
+    "stem": "What is the key pharmacokinetic difference between insulin glargine and NPH?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-073-O1",
+      "letter": "A",
+      "text": "Glargine peaks at 4 to 12 hours while NPH has no peak",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-073-O2",
+      "letter": "B",
+      "text": "NPH lasts 24 hours while glargine only lasts 12 hours",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-073-O3",
+      "letter": "C",
+      "text": "Both are peakless but NPH has a shorter duration",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-073-O4",
+      "letter": "D",
+      "text": "Glargine is peakless and lasts 24 hours while NPH has a pronounced peak",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-073-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "Glargine mimics the body's steady basal rate, while NPH peaks and drops off.",
+    "takeaway": "Glargine = Peakless. NPH = Pronounced Peak (4-12 hrs).",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "96"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-074",
+    "type": "MCQ",
+    "topic": "Diabetes",
+    "stem": "A nurse is preparing NPH insulin. Which action is correct before drawing the dose?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-074-O1",
+      "letter": "A",
+      "text": "Shake the vial vigorously to fully mix the suspension",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-074-O2",
+      "letter": "B",
+      "text": "Draw the dose immediately after removing from the refrigerator",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-074-O3",
+      "letter": "C",
+      "text": "Gently roll the vial between palms to re-suspend the cloudy particles",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-074-O4",
+      "letter": "D",
+      "text": "Clear the vial with warm water before use",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-074-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "NPH is a suspension. Rolling mixes it without creating bubbles that would alter the dose.",
+    "takeaway": "NPH Insulin = Cloudy, Must be rolled gently.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "97"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-075",
+    "type": "MCQ",
+    "topic": "Diabetes",
+    "stem": "Which insulin requires no rolling or mixing before use because it is a clear solution with no suspended particles?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-075-O1",
+      "letter": "A",
+      "text": "Insulin glargine (Lantus)",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-075-O2",
+      "letter": "B",
+      "text": "NPH insulin",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-075-O3",
+      "letter": "C",
+      "text": "Premixed 70/30 insulin",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-075-O4",
+      "letter": "D",
+      "text": "Neutral protamine Hagedorn with lispro",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-075-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Glargine is clear and does not need to be rolled.",
+    "takeaway": "Insulin Glargine = Clear, peakless basal insulin.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "98"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-076",
+    "type": "MCQ",
+    "topic": "Diabetes",
+    "stem": "A patient reports a blood glucose of 52 mg/dL and is awake and alert. Which intervention should the nurse implement first?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-076-O1",
+      "letter": "A",
+      "text": "Administer subcutaneous glucagon immediately",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-076-O2",
+      "letter": "B",
+      "text": "Give 15 to 20 grams of fast-acting carbohydrate orally",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-076-O3",
+      "letter": "C",
+      "text": "Start a dextrose IV infusion at 50 mL/hr",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-076-O4",
+      "letter": "D",
+      "text": "Notify the provider and await orders before acting",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-076-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Always use oral carbs first if the patient is alert and can swallow safely.",
+    "takeaway": "Alert Hypoglycemia = 15g fast-acting carbs (e.g., 4 oz juice).",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "99"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-077",
+    "type": "MCQ",
+    "topic": "Diabetes",
+    "stem": "An unresponsive patient has a blood glucose of 28 mg/dL and no IV access is available. Which intervention is the priority?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-077-O1",
+      "letter": "A",
+      "text": "Place oral glucose gel between the cheek and gum",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-077-O2",
+      "letter": "B",
+      "text": "Insert an IV line and begin 50% dextrose",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-077-O3",
+      "letter": "C",
+      "text": "Perform a fingerstick recheck before any treatment",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-077-O4",
+      "letter": "D",
+      "text": "Administer subcutaneous or intramuscular glucagon",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-077-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "Glucagon is the emergency treatment of choice when a patient cannot swallow and lacks IV access.",
+    "takeaway": "Unresponsive Hypoglycemia (No IV) = IM/SQ Glucagon.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "100"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-078",
+    "type": "MCQ",
+    "topic": "Diabetes",
+    "stem": "Which option is the most appropriate treatment for a blood glucose of 61 mg/dL in an alert, conscious patient?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-078-O1",
+      "letter": "A",
+      "text": "Peanut butter and whole grain crackers",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-078-O2",
+      "letter": "B",
+      "text": "Four ounces of regular (not diet) fruit juice",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-078-O3",
+      "letter": "C",
+      "text": "A glass of whole milk with a protein bar",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-078-O4",
+      "letter": "D",
+      "text": "A handful of mixed nuts and cheese",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-078-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Fats and complex carbs slow absorption. You need pure, fast-acting sugar.",
+    "takeaway": "Best Hypoglycemia Treatment = Pure fast-acting carbs (juice, glucose tabs).",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "101"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-079",
+    "type": "MCQ",
+    "topic": "Reproductive",
+    "stem": "Conjugated estrogens produce therapeutic effects through which mechanism?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-079-O1",
+      "letter": "A",
+      "text": "Suppressing FSH and LH release to prevent ovulation",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-079-O2",
+      "letter": "B",
+      "text": "Stimulating progesterone receptors to thicken the endometrium",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-079-O3",
+      "letter": "C",
+      "text": "Binding to estrogen receptors to restore hormonal balance in deficient states",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-079-O4",
+      "letter": "D",
+      "text": "Blocking androgen receptors to reduce virilization",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-079-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "They simply replace the estrogen that the menopausal body is no longer making.",
+    "takeaway": "Conjugated Estrogens MOA = Bind estrogen receptors to replace deficiency.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "102"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-080",
+    "type": "MCQ",
+    "topic": "Reproductive",
+    "stem": "A postmenopausal woman with an intact uterus is prescribed conjugated estrogens. Which additional medication should the nurse expect?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-080-O1",
+      "letter": "A",
+      "text": "A progestogen to protect the endometrium from cancer risk",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-080-O2",
+      "letter": "B",
+      "text": "A beta-blocker to reduce cardiovascular risk from estrogen",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-080-O3",
+      "letter": "C",
+      "text": "An anticoagulant to counteract estrogen-related clot promotion",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-080-O4",
+      "letter": "D",
+      "text": "A bisphosphonate to offset bone resorption caused by estrogen",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-080-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Unopposed estrogen thickens the uterine lining and causes cancer. Progestogen sheds it safely.",
+    "takeaway": "Estrogen + Intact Uterus = Must add Progestogen.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "103"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-081",
+    "type": "MCQ",
+    "topic": "Reproductive",
+    "stem": "Combined oral contraceptives primarily prevent pregnancy through which mechanism?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-081-O1",
+      "letter": "A",
+      "text": "Destroying sperm in the cervical canal through local enzymes",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-081-O2",
+      "letter": "B",
+      "text": "Suppressing FSH and LH from the pituitary, inhibiting ovulation",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-081-O3",
+      "letter": "C",
+      "text": "Stimulating endometrial proliferation to prevent fertilization",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-081-O4",
+      "letter": "D",
+      "text": "Blocking progesterone receptors to prevent implantation",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-081-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "By shutting down FSH and LH, the ovaries never release an egg.",
+    "takeaway": "COC MOA = Suppresses FSH/LH to prevent ovulation.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "104"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-082",
+    "type": "MCQ",
+    "topic": "Reproductive",
+    "stem": "A 39-year-old female who smokes 1 pack per day requests combined oral contraceptives. The nurse recognizes which priority concern?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-082-O1",
+      "letter": "A",
+      "text": "Smoking over age 35 combined with COCs significantly increases thromboembolic risk",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-082-O2",
+      "letter": "B",
+      "text": "Smoking decreases estrogen metabolism, increasing COC hormone levels",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-082-O3",
+      "letter": "C",
+      "text": "Smoking is only a relative contraindication in patients over 45",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-082-O4",
+      "letter": "D",
+      "text": "There is no documented safety concern with smoking and COC use",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-082-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "This combination drastically increases the risk of stroke, DVT, and PE.",
+    "takeaway": "Age >35 + Smoking = Absolute Contraindication for COCs.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "105"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-083",
+    "type": "MCQ",
+    "topic": "Reproductive",
+    "stem": "Before initiating testosterone replacement therapy, which assessment is most critical?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-083-O1",
+      "letter": "A",
+      "text": "Fasting blood glucose and complete metabolic panel",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-083-O2",
+      "letter": "B",
+      "text": "Serum sodium, potassium, and bicarbonate levels",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-083-O3",
+      "letter": "C",
+      "text": "Thyroid function tests including TSH and Free T4",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-083-O4",
+      "letter": "D",
+      "text": "Prostate-specific antigen (PSA) and digital rectal exam",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-083-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "Testosterone feeds prostate cancer. You must ensure the patient doesn't have it before starting therapy.",
+    "takeaway": "Testosterone Therapy = Screen for Prostate Cancer first.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "106"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-084",
+    "type": "MCQ",
+    "topic": "Reproductive",
+    "stem": "A patient on finasteride has a PSA of 1.8 ng/mL, down from 3.6 ng/mL before starting the drug. How should the nurse interpret this?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-084-O1",
+      "letter": "A",
+      "text": "This confirms prostate cancer is responding to finasteride treatment",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-084-O2",
+      "letter": "B",
+      "text": "This is a lab error; finasteride has no effect on PSA",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-084-O3",
+      "letter": "C",
+      "text": "This indicates the patient's BPH has been fully resolved",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-084-O4",
+      "letter": "D",
+      "text": "This is expected; finasteride suppresses PSA by about 50%, which can mask prostate cancer",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-084-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "Providers must double the resulting PSA number to get the true value when a patient is on Finasteride.",
+    "takeaway": "Finasteride = Artificially lowers PSA levels by 50%.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "107"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-085",
+    "type": "MCQ",
+    "topic": "Reproductive",
+    "stem": "Sildenafil produces an erection by which mechanism?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-085-O1",
+      "letter": "A",
+      "text": "Directly stimulates penile nerve fibers causing smooth muscle contraction",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-085-O2",
+      "letter": "B",
+      "text": "Blocks androgen receptors to reduce DHT in cavernosal tissue",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-085-O3",
+      "letter": "C",
+      "text": "Inhibits PDE5 to increase cGMP, causing smooth muscle relaxation and increased penile blood flow",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-085-O4",
+      "letter": "D",
+      "text": "Stimulates nitric oxide synthesis from scratch without requiring sexual stimulation",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-085-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "PDE5 normally destroys cGMP. Sildenafil stops this, keeping cGMP high and blood vessels open.",
+    "takeaway": "Sildenafil MOA = PDE5 Inhibitor (Increases cGMP & blood flow).",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "108"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-086",
+    "type": "MCQ",
+    "topic": "Reproductive",
+    "stem": "A patient prescribed sildenafil also takes isosorbide mononitrate for angina. Which is the correct nursing action?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-086-O1",
+      "letter": "A",
+      "text": "Hold sildenafil and notify the provider; this combination is absolutely contraindicated",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-086-O2",
+      "letter": "B",
+      "text": "Administer both and monitor blood pressure every 15 minutes",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-086-O3",
+      "letter": "C",
+      "text": "Reduce the sildenafil dose by half when taking nitrates together",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-086-O4",
+      "letter": "D",
+      "text": "Separate the doses by at least 4 hours to minimize the interaction",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-086-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Both drugs cause massive vasodilation. Taking them together causes lethal hypotension.",
+    "takeaway": "Sildenafil + Nitrates = Absolutely Contraindicated (Fatal Hypotension).",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "109"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-MCQ-087",
+    "type": "MCQ",
+    "topic": "Diabetes",
+    "stem": "Which antidiabetic medication carries the HIGHEST risk of hypoglycemia when used as the only antidiabetic drug?",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MCQ-087-O1",
+      "letter": "A",
+      "text": "Metformin",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-087-O2",
+      "letter": "B",
+      "text": "Glipizide",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-087-O3",
+      "letter": "C",
+      "text": "Canagliflozin",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-MCQ-087-O4",
+      "letter": "D",
+      "text": "Pioglitazone",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PHARM-EXAM-5-MCQ-087-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Glipizide (a sulfonylurea) forces insulin secretion regardless of blood sugar levels, causing high hypo risk.",
+    "takeaway": "Sulfonylureas = Highest oral risk of hypoglycemia.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "110"
+    }
+   }
+  ],
+  "sata": [
+   {
+    "id": "PHARM-EXAM-5-SATA-001",
+    "type": "SATA",
+    "topic": "Endocrine/Thyroid",
+    "stem": "A nurse is planning care for a patient on desmopressin (DDAVP). Which interventions are appropriate? (Select all that apply)",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-SATA-001-O1",
+      "letter": "A",
+      "text": "Monitor serum sodium levels regularly",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-001-O2",
+      "letter": "B",
+      "text": "Encourage the patient to drink freely beyond their thirst",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-001-O3",
+      "letter": "C",
+      "text": "Record daily weights and intake and output",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-001-O4",
+      "letter": "D",
+      "text": "Assess for signs of water intoxication such as seizures",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-001-O5",
+      "letter": "E",
+      "text": "Review cardiovascular history before administration",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "PHARM-EXAM-5-SATA-001-O1",
+     "PHARM-EXAM-5-SATA-001-O3",
+     "PHARM-EXAM-5-SATA-001-O4",
+     "PHARM-EXAM-5-SATA-001-O5"
+    ],
+    "rationale": "Fluid restriction, not free drinking, is required to prevent water intoxication and hyponatremia.",
+    "takeaway": "DDAVP Care: Strict I&O, monitor sodium, enforce fluid restrictions.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "34"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-SATA-002",
+    "type": "SATA",
+    "topic": "Endocrine/Thyroid",
+    "stem": "A nurse is teaching a patient newly started on methimazole. Which points should be included? (Select all that apply)",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-SATA-002-O1",
+      "letter": "A",
+      "text": "Report sore throat, fever, or unusual bruising immediately",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-002-O2",
+      "letter": "B",
+      "text": "Avoid high-iodine foods such as kelp and iodized salt",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-002-O3",
+      "letter": "C",
+      "text": "Take with food to reduce GI upset",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-002-O4",
+      "letter": "D",
+      "text": "Use reliable contraception (Category D in pregnancy)",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-002-O5",
+      "letter": "E",
+      "text": "Hair loss is a normal side effect requiring no reporting",
+      "correct": false
+     }
+    ],
+    "correctOptionIds": [
+     "PHARM-EXAM-5-SATA-002-O1",
+     "PHARM-EXAM-5-SATA-002-O2",
+     "PHARM-EXAM-5-SATA-002-O3",
+     "PHARM-EXAM-5-SATA-002-O4"
+    ],
+    "rationale": "Hair loss is not a normal, unreportable side effect. All other points are correct teachings for antithyroid medications.",
+    "takeaway": "Methimazole = Category D, Avoid Iodine, Report Sore Throat immediately.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "35"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-SATA-003",
+    "type": "SATA",
+    "topic": "Diabetes",
+    "stem": "A nurse is reviewing discharge teaching for a patient starting metformin. Which instructions are correct? (Select all that apply)",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-SATA-003-O1",
+      "letter": "A",
+      "text": "Take metformin with meals to reduce GI upset",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-003-O2",
+      "letter": "B",
+      "text": "Inform all providers about metformin before any imaging with contrast dye",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-003-O3",
+      "letter": "C",
+      "text": "This medication causes severe hypoglycemia when used as the only diabetes drug",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-003-O4",
+      "letter": "D",
+      "text": "Report unusual muscle pain, difficulty breathing, or stomach pain with dizziness",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-003-O5",
+      "letter": "E",
+      "text": "Continue metformin during all surgical procedures without notification",
+      "correct": false
+     }
+    ],
+    "correctOptionIds": [
+     "PHARM-EXAM-5-SATA-003-O1",
+     "PHARM-EXAM-5-SATA-003-O2",
+     "PHARM-EXAM-5-SATA-003-O4"
+    ],
+    "rationale": "Metformin alone does not cause severe hypoglycemia. It must be held prior to surgery and contrast dye.",
+    "takeaway": "Metformin Education: Take with food, hold for contrast, watch for lactic acidosis.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "36"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-SATA-004",
+    "type": "SATA",
+    "topic": "Diabetes",
+    "stem": "Which nursing actions are appropriate when caring for a patient newly started on canagliflozin? (Select all that apply)",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-SATA-004-O1",
+      "letter": "A",
+      "text": "Assess renal function before initiating therapy",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-004-O2",
+      "letter": "B",
+      "text": "Educate the patient to stay well hydrated",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-004-O3",
+      "letter": "C",
+      "text": "Instruct the patient to rise slowly to prevent orthostatic hypotension",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-004-O4",
+      "letter": "D",
+      "text": "Tell the patient that ketoacidosis only occurs when glucose exceeds 300 mg/dL",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-004-O5",
+      "letter": "E",
+      "text": "Monitor for signs of urinary tract infection",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "PHARM-EXAM-5-SATA-004-O1",
+     "PHARM-EXAM-5-SATA-004-O2",
+     "PHARM-EXAM-5-SATA-004-O3",
+     "PHARM-EXAM-5-SATA-004-O5"
+    ],
+    "rationale": "Euglycemic DKA can occur with normal glucose levels on SGLT2 inhibitors. Rise slowly due to diuretic effect.",
+    "takeaway": "SGLT2 Care: Hydrate, monitor BP, watch for yeast/UTIs.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "37"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-SATA-005",
+    "type": "SATA",
+    "topic": "Diabetes",
+    "stem": "A nurse is monitoring a patient on pioglitazone. Which findings require immediate provider notification? (Select all that apply)",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-SATA-005-O1",
+      "letter": "A",
+      "text": "Sudden weight gain of 3 pounds in 48 hours",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-005-O2",
+      "letter": "B",
+      "text": "Bilateral lower extremity edema",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-005-O3",
+      "letter": "C",
+      "text": "New onset or worsening shortness of breath",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-005-O4",
+      "letter": "D",
+      "text": "Fasting blood glucose of 118 mg/dL",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-005-O5",
+      "letter": "E",
+      "text": "Mild headache reported once this week",
+      "correct": false
+     }
+    ],
+    "correctOptionIds": [
+     "PHARM-EXAM-5-SATA-005-O1",
+     "PHARM-EXAM-5-SATA-005-O2",
+     "PHARM-EXAM-5-SATA-005-O3"
+    ],
+    "rationale": "These are signs of heart failure exacerbation, which is a Black Box Warning for TZDs.",
+    "takeaway": "Report signs of Heart Failure (Edema, SOB, sudden weight gain) with TZDs.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "38"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-SATA-006",
+    "type": "SATA",
+    "topic": "Diabetes",
+    "stem": "A nurse is providing hypoglycemia education to a patient taking glipizide. Which teaching points should be included? (Select all that apply)",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-SATA-006-O1",
+      "letter": "A",
+      "text": "Always carry fast-acting carbohydrates such as glucose tablets or juice",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-006-O2",
+      "letter": "B",
+      "text": "Never skip meals after taking this medication",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-006-O3",
+      "letter": "C",
+      "text": "Wear or carry medical identification stating you have diabetes",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-006-O4",
+      "letter": "D",
+      "text": "Treat low blood sugar with a high-fat meal for sustained energy",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-006-O5",
+      "letter": "E",
+      "text": "Recheck blood glucose 15 minutes after treating a low",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "PHARM-EXAM-5-SATA-006-O1",
+     "PHARM-EXAM-5-SATA-006-O2",
+     "PHARM-EXAM-5-SATA-006-O3",
+     "PHARM-EXAM-5-SATA-006-O5"
+    ],
+    "rationale": "High-fat meals delay glucose absorption and are dangerous during active hypoglycemia. Use fast-acting simple carbs.",
+    "takeaway": "Glipizide Education: Prevent Hypoglycemia, strictly adhere to meals.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "39"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-SATA-007",
+    "type": "SATA",
+    "topic": "Reproductive",
+    "stem": "A nurse is teaching a patient about COC warning signs using the ACHES mnemonic. Which signs should be included? (Select all that apply)",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-SATA-007-O1",
+      "letter": "A",
+      "text": "Abdominal pain",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-007-O2",
+      "letter": "B",
+      "text": "Chest pain",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-007-O3",
+      "letter": "C",
+      "text": "Headache that is severe or unusual",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-007-O4",
+      "letter": "D",
+      "text": "Eye problems or sudden vision changes",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-007-O5",
+      "letter": "E",
+      "text": "Severe leg pain or swelling",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "PHARM-EXAM-5-SATA-007-O1",
+     "PHARM-EXAM-5-SATA-007-O2",
+     "PHARM-EXAM-5-SATA-007-O3",
+     "PHARM-EXAM-5-SATA-007-O4",
+     "PHARM-EXAM-5-SATA-007-O5"
+    ],
+    "rationale": "All five options are part of the ACHES mnemonic, indicating severe thromboembolic complications.",
+    "takeaway": "ACHES Mnemonic = Dangerous thromboembolic complications of COCs.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "40"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-SATA-008",
+    "type": "SATA",
+    "topic": "Reproductive",
+    "stem": "A nurse is reviewing adverse effects of testosterone therapy with a patient. Which effects should be discussed? (Select all that apply)",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-SATA-008-O1",
+      "letter": "A",
+      "text": "Fluid retention and edema",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-008-O2",
+      "letter": "B",
+      "text": "Acne and skin irritation at application sites",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-008-O3",
+      "letter": "C",
+      "text": "Stimulation of undiagnosed prostate cancer growth",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-008-O4",
+      "letter": "D",
+      "text": "Virilization in women or children from secondary exposure",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-008-O5",
+      "letter": "E",
+      "text": "Immediate permanent cure of hypogonadism after one dose",
+      "correct": false
+     }
+    ],
+    "correctOptionIds": [
+     "PHARM-EXAM-5-SATA-008-O1",
+     "PHARM-EXAM-5-SATA-008-O2",
+     "PHARM-EXAM-5-SATA-008-O3",
+     "PHARM-EXAM-5-SATA-008-O4"
+    ],
+    "rationale": "Testosterone therapy is an ongoing treatment, not a permanent cure.",
+    "takeaway": "Testosterone Adverse Effects = Edema, Acne, Prostate CA risk, Virilization.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "41"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-SATA-009",
+    "type": "SATA",
+    "topic": "Endocrine/Thyroid",
+    "stem": "A patient with untreated hyperthyroidism would most likely exhibit which findings? (Select all that apply)",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-SATA-009-O1",
+      "letter": "A",
+      "text": "Tachycardia",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-009-O2",
+      "letter": "B",
+      "text": "Weight loss",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-009-O3",
+      "letter": "C",
+      "text": "Cold intolerance",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-009-O4",
+      "letter": "D",
+      "text": "Heat intolerance",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-009-O5",
+      "letter": "E",
+      "text": "Tremors",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "PHARM-EXAM-5-SATA-009-O1",
+     "PHARM-EXAM-5-SATA-009-O2",
+     "PHARM-EXAM-5-SATA-009-O4",
+     "PHARM-EXAM-5-SATA-009-O5"
+    ],
+    "rationale": "Hyperthyroidism produces a hypermetabolic state resulting in heat intolerance, tachycardia, and weight loss.",
+    "takeaway": "Hyperthyroidism = Hypermetabolism (Tachycardia, Heat Intolerance, Weight Loss).",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "42"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-SATA-010",
+    "type": "SATA",
+    "topic": "Endocrine/Thyroid",
+    "stem": "Which of the following are potential signs of hyponatremia caused by desmopressin water intoxication? (Select all that apply)",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-SATA-010-O1",
+      "letter": "A",
+      "text": "Confusion",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-010-O2",
+      "letter": "B",
+      "text": "Hyperglycemia",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-010-O3",
+      "letter": "C",
+      "text": "Headache",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-010-O4",
+      "letter": "D",
+      "text": "Muscle cramps",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-010-O5",
+      "letter": "E",
+      "text": "Constipation",
+      "correct": false
+     }
+    ],
+    "correctOptionIds": [
+     "PHARM-EXAM-5-SATA-010-O1",
+     "PHARM-EXAM-5-SATA-010-O3",
+     "PHARM-EXAM-5-SATA-010-O4"
+    ],
+    "rationale": "Confusion, headaches, and muscle cramps are neurological/muscular signs of brain swelling from hyponatremia.",
+    "takeaway": "Hyponatremia Signs = Confusion, headache, muscle cramps.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "43"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-SATA-011",
+    "type": "SATA",
+    "topic": "Endocrine/Thyroid",
+    "stem": "A patient on levothyroxine develops signs of overdose. Which symptoms would the nurse expect? (Select all that apply)",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-SATA-011-O1",
+      "letter": "A",
+      "text": "Palpitations",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-011-O2",
+      "letter": "B",
+      "text": "Bradycardia",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-011-O3",
+      "letter": "C",
+      "text": "Insomnia",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-011-O4",
+      "letter": "D",
+      "text": "Tremors",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-011-O5",
+      "letter": "E",
+      "text": "Weight gain",
+      "correct": false
+     }
+    ],
+    "correctOptionIds": [
+     "PHARM-EXAM-5-SATA-011-O1",
+     "PHARM-EXAM-5-SATA-011-O3",
+     "PHARM-EXAM-5-SATA-011-O4"
+    ],
+    "rationale": "Levothyroxine overdose pushes the body into an iatrogenic hyperthyroid state (palpitations, insomnia, tremors).",
+    "takeaway": "Levothyroxine Overdose = Symptoms of Hyperthyroidism.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "44"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-SATA-012",
+    "type": "SATA",
+    "topic": "Endocrine/Thyroid",
+    "stem": "Which adverse effects are shared by BOTH methimazole and propylthiouracil (PTU)? (Select all that apply)",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-SATA-012-O1",
+      "letter": "A",
+      "text": "Rash and skin hypersensitivity",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-012-O2",
+      "letter": "B",
+      "text": "Agranulocytosis",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-012-O3",
+      "letter": "C",
+      "text": "Hepatotoxicity",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-012-O4",
+      "letter": "D",
+      "text": "Overmedication causing hypothyroid symptoms",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-012-O5",
+      "letter": "E",
+      "text": "Peripheral conversion blockade of T4 to T3",
+      "correct": false
+     }
+    ],
+    "correctOptionIds": [
+     "PHARM-EXAM-5-SATA-012-O1",
+     "PHARM-EXAM-5-SATA-012-O2",
+     "PHARM-EXAM-5-SATA-012-O4"
+    ],
+    "rationale": "Hepatotoxicity and peripheral blockade are specific to PTU. Both cause rash, agranulocytosis, and potential overtreatment.",
+    "takeaway": "Both Methimazole & PTU = Risk of Agranulocytosis.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "45"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-SATA-013",
+    "type": "SATA",
+    "topic": "Diabetes",
+    "stem": "Metformin lowers blood glucose through which of the following mechanisms? (Select all that apply)",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-SATA-013-O1",
+      "letter": "A",
+      "text": "Improving insulin receptor sensitivity",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-013-O2",
+      "letter": "B",
+      "text": "Reducing hepatic glucose production",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-013-O3",
+      "letter": "C",
+      "text": "Promoting urinary glucose excretion",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-013-O4",
+      "letter": "D",
+      "text": "Stimulating beta cells to release more insulin",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-013-O5",
+      "letter": "E",
+      "text": "Decreasing intestinal glucose absorption",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "PHARM-EXAM-5-SATA-013-O1",
+     "PHARM-EXAM-5-SATA-013-O2",
+     "PHARM-EXAM-5-SATA-013-O5"
+    ],
+    "rationale": "Metformin improves sensitivity and reduces liver production. It does not stimulate insulin or excrete glucose in urine.",
+    "takeaway": "Metformin = Decreases hepatic glucose production + Increases sensitivity.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "46"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-SATA-014",
+    "type": "SATA",
+    "topic": "Diabetes",
+    "stem": "Which of the following are contraindications or cautions for semaglutide use? (Select all that apply)",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-SATA-014-O1",
+      "letter": "A",
+      "text": "Personal history of medullary thyroid carcinoma",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-014-O2",
+      "letter": "B",
+      "text": "Family history of MEN 2 syndrome",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-014-O3",
+      "letter": "C",
+      "text": "Severe gastrointestinal disease",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-014-O4",
+      "letter": "D",
+      "text": "History of hypertension",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-014-O5",
+      "letter": "E",
+      "text": "Age over 65",
+      "correct": false
+     }
+    ],
+    "correctOptionIds": [
+     "PHARM-EXAM-5-SATA-014-O1",
+     "PHARM-EXAM-5-SATA-014-O2"
+    ],
+    "rationale": "The Black Box Warning strictly contraindicates use in patients with a history of medullary thyroid cancer or MEN 2.",
+    "takeaway": "Semaglutide = Risk of Thyroid C-cell Tumors.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "47"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-SATA-015",
+    "type": "SATA",
+    "topic": "Diabetes",
+    "stem": "A patient taking canagliflozin should be monitored for which of the following adverse effects? (Select all that apply)",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-SATA-015-O1",
+      "letter": "A",
+      "text": "Genital yeast infections",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-015-O2",
+      "letter": "B",
+      "text": "Lactic acidosis",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-015-O3",
+      "letter": "C",
+      "text": "Bone fractures",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-015-O4",
+      "letter": "D",
+      "text": "Hypoglycemia (when used alone)",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-015-O5",
+      "letter": "E",
+      "text": "Euglycemic diabetic ketoacidosis",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "PHARM-EXAM-5-SATA-015-O1",
+     "PHARM-EXAM-5-SATA-015-O3",
+     "PHARM-EXAM-5-SATA-015-O5"
+    ],
+    "rationale": "Lactic acidosis is metformin. SGLT2s do not cause solo hypoglycemia. They do cause yeast infections, bone fractures, and euglycemic DKA.",
+    "takeaway": "SGLT2 Inhibitors = Yeast Infections, Bone Fractures, Euglycemic DKA.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "48"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-SATA-016",
+    "type": "SATA",
+    "topic": "Diabetes",
+    "stem": "Pioglitazone is known to cause or worsen which of the following conditions? (Select all that apply)",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-SATA-016-O1",
+      "letter": "A",
+      "text": "Heart failure",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-016-O2",
+      "letter": "B",
+      "text": "Pancreatitis",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-016-O3",
+      "letter": "C",
+      "text": "Fluid retention",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-016-O4",
+      "letter": "D",
+      "text": "Osteoporosis (increased fracture risk)",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-016-O5",
+      "letter": "E",
+      "text": "Agranulocytosis",
+      "correct": false
+     }
+    ],
+    "correctOptionIds": [
+     "PHARM-EXAM-5-SATA-016-O1",
+     "PHARM-EXAM-5-SATA-016-O3",
+     "PHARM-EXAM-5-SATA-016-O4"
+    ],
+    "rationale": "TZDs cause severe fluid retention leading to heart failure, and increase the risk of bone fractures.",
+    "takeaway": "Pioglitazone = Increased Heart Failure and Bone Fracture Risk.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "49"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-SATA-017",
+    "type": "SATA",
+    "topic": "Diabetes",
+    "stem": "Which statements correctly describe the pharmacokinetics of insulin glargine? (Select all that apply)",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-SATA-017-O1",
+      "letter": "A",
+      "text": "It has an onset of 1 to 2 hours.",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-017-O2",
+      "letter": "B",
+      "text": "It has a pronounced peak at 4 to 12 hours.",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-017-O3",
+      "letter": "C",
+      "text": "It lasts approximately 24 hours.",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-017-O4",
+      "letter": "D",
+      "text": "It should be given immediately before meals.",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-017-O5",
+      "letter": "E",
+      "text": "It does not have a pronounced peak.",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "PHARM-EXAM-5-SATA-017-O1",
+     "PHARM-EXAM-5-SATA-017-O3",
+     "PHARM-EXAM-5-SATA-017-O5"
+    ],
+    "rationale": "Glargine is a peakless, long-acting basal insulin lasting 24 hours.",
+    "takeaway": "Insulin Glargine = Long-acting, Peakless, lasts 24 hours.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "50"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-SATA-018",
+    "type": "SATA",
+    "topic": "Diabetes",
+    "stem": "Which of the following symptoms represent the adrenergic or neuroglycopenic signs of hypoglycemia? (Select all that apply)",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-SATA-018-O1",
+      "letter": "A",
+      "text": "Shakiness",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-018-O2",
+      "letter": "B",
+      "text": "Diaphoresis (sweating)",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-018-O3",
+      "letter": "C",
+      "text": "Confusion",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-018-O4",
+      "letter": "D",
+      "text": "Polyuria",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-018-O5",
+      "letter": "E",
+      "text": "Deep, rapid respirations (Kussmaul)",
+      "correct": false
+     }
+    ],
+    "correctOptionIds": [
+     "PHARM-EXAM-5-SATA-018-O1",
+     "PHARM-EXAM-5-SATA-018-O2",
+     "PHARM-EXAM-5-SATA-018-O3"
+    ],
+    "rationale": "Polyuria and Kussmaul respirations are signs of hyperglycemia/DKA, not hypoglycemia.",
+    "takeaway": "Hypoglycemia = Adrenergic (sweating/shaking) + Neuroglycopenic (confusion).",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "51"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-SATA-019",
+    "type": "SATA",
+    "topic": "Reproductive",
+    "stem": "Which risks are specifically highlighted in the Black Box Warning for conjugated estrogens? (Select all that apply)",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-SATA-019-O1",
+      "letter": "A",
+      "text": "Endometrial cancer (with unopposed use)",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-019-O2",
+      "letter": "B",
+      "text": "Cardiovascular events (stroke, MI)",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-019-O3",
+      "letter": "C",
+      "text": "Dementia in postmenopausal women",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-019-O4",
+      "letter": "D",
+      "text": "Medullary thyroid cancer",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-019-O5",
+      "letter": "E",
+      "text": "Lactic acidosis",
+      "correct": false
+     }
+    ],
+    "correctOptionIds": [
+     "PHARM-EXAM-5-SATA-019-O1",
+     "PHARM-EXAM-5-SATA-019-O2",
+     "PHARM-EXAM-5-SATA-019-O3"
+    ],
+    "rationale": "The BBW for Premarin covers Endometrial Cancer, Cardiovascular events, and Dementia.",
+    "takeaway": "Conjugated Estrogens = Cardiovascular Risk, Endometrial Cancer, Dementia.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "52"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-SATA-020",
+    "type": "SATA",
+    "topic": "Reproductive",
+    "stem": "Combined oral contraceptives (COCs) are contraindicated in which of the following patients? (Select all that apply)",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-SATA-020-O1",
+      "letter": "A",
+      "text": "A 38-year-old who smokes 1 pack per day",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-020-O2",
+      "letter": "B",
+      "text": "A 25-year-old with a history of deep vein thrombosis",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-020-O3",
+      "letter": "C",
+      "text": "A 30-year-old with a history of estrogen-dependent breast cancer",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-020-O4",
+      "letter": "D",
+      "text": "A 22-year-old with primary dysmenorrhea",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-020-O5",
+      "letter": "E",
+      "text": "A 40-year-old with untreated severe hypertension",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "PHARM-EXAM-5-SATA-020-O1",
+     "PHARM-EXAM-5-SATA-020-O2",
+     "PHARM-EXAM-5-SATA-020-O3",
+     "PHARM-EXAM-5-SATA-020-O5"
+    ],
+    "rationale": "Hypertension, age >35 with smoking, prior DVT, and estrogen-dependent cancers are all strict contraindications.",
+    "takeaway": "Age >35 + Smoking = Absolute Contraindication for COCs.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "53"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-SATA-021",
+    "type": "SATA",
+    "topic": "Reproductive",
+    "stem": "Sildenafil (Viagra) is contraindicated in patients taking which of the following medications due to the risk of severe hypotension? (Select all that apply)",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-SATA-021-O1",
+      "letter": "A",
+      "text": "Nitroglycerin",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-021-O2",
+      "letter": "B",
+      "text": "Isosorbide mononitrate",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-021-O3",
+      "letter": "C",
+      "text": "Levothyroxine",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-021-O4",
+      "letter": "D",
+      "text": "Metformin",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-021-O5",
+      "letter": "E",
+      "text": "Isosorbide dinitrate",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "PHARM-EXAM-5-SATA-021-O1",
+     "PHARM-EXAM-5-SATA-021-O2",
+     "PHARM-EXAM-5-SATA-021-O5"
+    ],
+    "rationale": "All nitrate-based medications are absolutely contraindicated with PDE5 inhibitors.",
+    "takeaway": "Sildenafil + Nitrates = Fatal Hypotension.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "54"
+    }
+   },
+   {
+    "id": "PHARM-EXAM-5-SATA-022",
+    "type": "SATA",
+    "topic": "Reproductive",
+    "stem": "Testosterone replacement therapy promotes which of the following physiological effects? (Select all that apply)",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-SATA-022-O1",
+      "letter": "A",
+      "text": "Male sex characteristics",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-022-O2",
+      "letter": "B",
+      "text": "Protein synthesis in muscle and bone",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-022-O3",
+      "letter": "C",
+      "text": "Erythropoiesis (increased RBC production)",
+      "correct": true
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-022-O4",
+      "letter": "D",
+      "text": "Shrinkage of the prostate gland",
+      "correct": false
+     },
+     {
+      "id": "PHARM-EXAM-5-SATA-022-O5",
+      "letter": "E",
+      "text": "Inhibition of 5-alpha reductase",
+      "correct": false
+     }
+    ],
+    "correctOptionIds": [
+     "PHARM-EXAM-5-SATA-022-O1",
+     "PHARM-EXAM-5-SATA-022-O2",
+     "PHARM-EXAM-5-SATA-022-O3"
+    ],
+    "rationale": "Testosterone binds androgen receptors to promote sex characteristics, protein synthesis, and RBC production. It GROWS the prostate, it doesn't shrink it.",
+    "takeaway": "Testosterone MOA = Promotes male sex characteristics and erythropoiesis.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "55"
+    }
+   }
+  ],
+  "bowtie": [],
+  "match": [
+   {
+    "id": "PHARM-EXAM-5-MATCH-001",
+    "type": "MATCH",
+    "topic": "Diabetes",
+    "stem": "NEXT-GEN ATI - Cue Interpretation: A patient with Type 1 DM received NPH insulin at 0800. At 1300, the patient reports shakiness, sweating, and confusion. Blood glucose is 58 mg/dL. The last meal was a light breakfast at 0730. For each cue, select whether it supports hypoglycemia (H) or is unrelated (U).",
+    "options": [
+     {
+      "id": "PHARM-EXAM-5-MATCH-001-O1",
+      "text": "Hypoglycemia (H)"
+     },
+     {
+      "id": "PHARM-EXAM-5-MATCH-001-O2",
+      "text": "Unrelated (U)"
+     }
+    ],
+    "premises": [
+     {
+      "id": "PHARM-EXAM-5-MATCH-001-R1",
+      "text": "A. Blood glucose of 58 mg/dL",
+      "correctOptionId": "PHARM-EXAM-5-MATCH-001-O1"
+     },
+     {
+      "id": "PHARM-EXAM-5-MATCH-001-R2",
+      "text": "B. Shakiness and diaphoresis",
+      "correctOptionId": "PHARM-EXAM-5-MATCH-001-O1"
+     },
+     {
+      "id": "PHARM-EXAM-5-MATCH-001-R3",
+      "text": "C. Confusion at 1300",
+      "correctOptionId": "PHARM-EXAM-5-MATCH-001-O1"
+     },
+     {
+      "id": "PHARM-EXAM-5-MATCH-001-R4",
+      "text": "D. NPH given 5 hours ago",
+      "correctOptionId": "PHARM-EXAM-5-MATCH-001-O1"
+     },
+     {
+      "id": "PHARM-EXAM-5-MATCH-001-R5",
+      "text": "E. Light breakfast before the NPH peak",
+      "correctOptionId": "PHARM-EXAM-5-MATCH-001-O1"
+     }
+    ],
+    "rationale": "All cues actively confirm hypoglycemia. NPH peaks at 4-12 hours, meaning the 1300 timeframe is the exact window of highest danger.",
+    "takeaway": "Hypoglycemia = BG < 70 + Adrenergic (shaking) & Neuroglycopenic (confusion) symptoms.",
+    "origin": {
+     "source": "pens/Pharmacology/pharm exam 5 practice",
+     "sourceId": "1"
+    }
+   }
+  ],
+  "fill": [],
+  "numeric": []
+ },
+ "matching": {
+  "pairs": []
+ }
+}

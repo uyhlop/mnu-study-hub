@@ -1,0 +1,2034 @@
+{
+ "schema": "mnu-hub/terms@1",
+ "id": "fundamentals/exam-3",
+ "class": "Fundamentals",
+ "classSlug": "fundamentals",
+ "examTitle": "Exam 3",
+ "examSlug": "exam-3",
+ "title": "Fundamentals Exam 3 terms",
+ "status": "not-updated",
+ "disclaimer": "Built from this course's class materials. These questions have not been updated against current course objectives.",
+ "sources": [
+  "pens/Fundamentals of Nursing/Funds EX-3 Clinical quiz",
+  "pens/Fundamentals of Nursing/Funds EX-3 terms"
+ ],
+ "flashcards": [
+  {
+   "id": "FUND-EXAM-3-FC-001",
+   "front": "Prescriber",
+   "back": "The healthcare provider (Physician, APN, PA, Dentist) whose role includes obtaining patient history, making a diagnosis, prescribing medications, and monitoring the patient's response.",
+   "hint": "Think \"Prescriber\" = \"Prescribes.\" They are the origin of the medication order.",
+   "topic": "safe_med_admin",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc1"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-002",
+   "front": "Pharmacist",
+   "back": "Their role is to prepare and distribute medications, often using unit-dose or automated medication dispensing systems (AMDS).",
+   "hint": "Think \"Pharmacist\" = \"Pharmacy.\" They are the medication experts and the guardians of the supply, double-checking the prescriber's order.",
+   "topic": "safe_med_admin",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc2"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-003",
+   "front": "Unit-Dose / AMDS",
+   "back": "Systems used by pharmacists to prepare and distribute medications. Unit-dose means medications are packaged individually. AMDS (Automated Medication Dispensing System) is a computerized cabinet like a Pyxis.",
+   "hint": "These systems are designed to reduce errors by having the pharmacist review the order and by dispensing the specific dose needed for one patient.",
+   "topic": "safe_med_admin",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc3"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-004",
+   "front": "Nurse (Role in Med Admin)",
+   "back": "Responsibilities include understanding laws, preparing/administering/evaluating meds, maintaining knowledge, ensuring order accuracy, safeguarding drugs, and reporting errors.",
+   "hint": "The nurse is the final checkpoint and the patient's last line of defense. You are responsible for everything you give.",
+   "topic": "safe_med_admin",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc4"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-005",
+   "front": "Nurse Practice Act",
+   "back": "The laws that define the scope of nursing practice and responsibilities for medication administration within a specific state.",
+   "hint": "This is your legal \"rulebook.\" It dictates what you can and cannot do as a nurse in your state (e.g., in most states, RNs cannot prescribe).",
+   "topic": "safe_med_admin",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc5"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-006",
+   "front": "Pharmacokinetics",
+   "back": "Refers to how medications travel through the body. It involves four phases: Absorption, Distribution, Metabolism, and Excretion.",
+   "hint": "Think \"Kinetics\" = \"Movement.\" This is what the body does to the drug. Remember the acronym ADME.",
+   "topic": "sci_knowledge",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc6"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-007",
+   "front": "Absorption (Pharmacokinetics)",
+   "back": "The transmission of a medication from the site of administration (e.g., GI tract, muscle) into the bloodstream.",
+   "hint": "This is the \"entry\" phase. The route (PO, IV, IM) dictates the speed. IV is the fastest (100% absorption) because it's directly in the blood.",
+   "topic": "sci_knowledge",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc7"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-008",
+   "front": "Rate of Absorption",
+   "back": "Determines the medication's onset (how fast it starts to work).",
+   "hint": "Think \"Rate\" = \"Race.\" How fast does the drug win the race to the bloodstream?",
+   "topic": "sci_knowledge",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc8"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-009",
+   "front": "Amount of Absorption",
+   "back": "Determines the medication's intensity (how strong the effect will be).",
+   "hint": "\"Amount\" = \"Intensity.\" A larger amount absorbed leads to a more intense response.",
+   "topic": "sci_knowledge",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc9"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-010",
+   "front": "Distribution (Pharmacokinetics)",
+   "back": "The transportation of medications by bodily fluids to their sites of action, influenced by circulation, membrane permeability, and plasma protein binding.",
+   "hint": "This is the \"delivery\" phase. Think of a package being distributed by a mail truck (the bloodstream). If circulation is bad, delivery is slow.",
+   "topic": "sci_knowledge",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc10"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-011",
+   "front": "Plasma Protein Binding",
+   "back": "An influence on distribution where medication molecules bind to proteins in the blood (like albumin). Bound medication is inactive.",
+   "hint": "Think of \"protein binding\" as a \"taxi cab.\" The drug can only work after it gets out of the cab. Patients with low protein (malnutrition) have more \"free\" (active) drug, increasing the risk of toxicity.",
+   "topic": "sci_knowledge",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc11"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-012",
+   "front": "Metabolism (Biotransformation)",
+   "back": "The process of changing medications into less active or inactive forms, primarily by enzymes in the liver.",
+   "hint": "This is the \"breakdown\" phase. Think \"Metabolism\" = \"Metabolize\" = \"Break down.\" The liver is the primary \"processing plant.\" Liver disease = high risk of toxicity.",
+   "topic": "sci_knowledge",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc12"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-013",
+   "front": "Excretion (Pharmacokinetics)",
+   "back": "The elimination of medications from the body, primarily through the kidneys.",
+   "hint": "This is the \"exit\" phase. Think \"Excretion\" = \"Exit.\" The kidneys are the primary \"filter.\" Kidney disease = high risk of toxicity.",
+   "topic": "sci_knowledge",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc13"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-014",
+   "front": "First-Pass Effect",
+   "back": "Some oral medications are inactivated when they pass through the liver for the first time, requiring a higher dose than other routes (like IV or SL).",
+   "hint": "Think of it as a \"liver tax\" on oral meds. The liver takes a \"first pass\" and inactivates some before it can work. This is why PO doses are often much higher than IV doses of the same drug.",
+   "topic": "sci_knowledge",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc14"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-015",
+   "front": "Pharmacodynamics",
+   "back": "The interaction between medications and the body's target cells, systems, or organs to produce an effect.",
+   "hint": "Think \"Dynamics\" = \"Power.\" This is what the drug does to the body. (Kinetics is body-on-drug, Dynamics is drug-on-body).",
+   "topic": "sci_knowledge",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc15"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-016",
+   "front": "Agonist",
+   "back": "A medication that binds to a receptor and activates it, producing a response.",
+   "hint": "Think \"Agonist\" = \"Activates.\" It's the \"key\" that fits the lock (receptor) and turns it to open the door.",
+   "topic": "sci_knowledge",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc16"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-017",
+   "front": "Antagonist",
+   "back": "A medication that binds to a receptor and blocks it, preventing a response.",
+   "hint": "Think \"Antagonist\" = \"Anti-agonist\" = \"Blocks.\" It's the \"wrong key\" that fits in the lock but won't turn, preventing the right key from getting in. (Example: Narcan).",
+   "topic": "sci_knowledge",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc17"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-018",
+   "front": "Therapeutic Range",
+   "back": "The plasma medication level that is effective but not toxic.",
+   "hint": "This is the \"sweet spot\" or the \"Goldilocks zone.\" Below it, the drug doesn't work. Above it, it's poison.",
+   "topic": "sci_knowledge",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc18"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-019",
+   "front": "Half-Life (T1/2)",
+   "back": "The time it takes for the medication concentration in the body to drop by 50%.",
+   "hint": "A short half-life = drug leaves fast (needs frequent dosing). A long half-life = drug stays long (less frequent dosing, higher risk of toxicity).",
+   "topic": "sci_knowledge",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc19"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-020",
+   "front": "Chemical Name",
+   "back": "Provides the exact chemical composition (e.g., N-acetyl-para-aminophenol).",
+   "hint": "This is the \"chemist's name.\" You'll rarely use it, but know it's the most complex one.",
+   "topic": "sci_knowledge",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc20"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-021",
+   "front": "Generic Name",
+   "back": "The official name, with only one per drug (e.g., acetaminophen).",
+   "hint": "This is the \"universal\" name (always lowercase). It's the only name you should use in clinicals and on the NCLEX.",
+   "topic": "sci_knowledge",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc21"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-022",
+   "front": "Trade/Brand Name",
+   "back": "The name under which a manufacturer markets the medication (e.g., Tylenol).",
+   "hint": "This is the \"marketing\" name (Capitalized, ® symbol). Think \"T\" for \"Trade\" and \"T\" for \"Tylenol.\"",
+   "topic": "sci_knowledge",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc22"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-023",
+   "front": "Components of a Prescription",
+   "back": "A valid prescription must include: Client's full name, Date/time, Med name, Strength/dosage, Route, Time/frequency, Quantity/refills, Provider's signature.",
+   "hint": "If any of these are missing, the order is incomplete and unsafe. You must call the prescriber for clarification.",
+   "topic": "prescriptions_safety",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc23"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-024",
+   "front": "Routine/Standing Order",
+   "back": "Administered on a regular schedule (e.g., \"once every day\").",
+   "hint": "This is the \"default\" order. It stands until it's canceled.",
+   "topic": "prescriptions_safety",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc24"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-025",
+   "front": "Single (One-Time) Order",
+   "back": "To be given only once at a specific time.",
+   "hint": "Exactly what it sounds like: one time and done. (e.g., a pre-operative antibiotic).",
+   "topic": "prescriptions_safety",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc25"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-026",
+   "front": "Stat Order",
+   "back": "To be given once and immediately.",
+   "hint": "Think \"Stat\" = \"Immediately!\" This is the highest priority. Drop everything (safely) and give this med.",
+   "topic": "prescriptions_safety",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc26"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-027",
+   "front": "Now Order",
+   "back": "To be given once, but up to 90 minutes from when the order was received.",
+   "hint": "It's urgent, but not a \"drop everything\" emergency like 'Stat'. Think \"Now-ish.\"",
+   "topic": "prescriptions_safety",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc27"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-028",
+   "front": "PRN (pro re nata) Order",
+   "back": "Given as needed, based on specific conditions (e.g., \"PRN pain\") and the nurse's clinical judgment.",
+   "hint": "\"PRN\" = \"Patient Requires N-something.\" The patient's symptoms and the nurse's assessment trigger the med. You must document why you gave it (e.g., \"patient reports 8/10 pain\").",
+   "topic": "prescriptions_safety",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc28"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-029",
+   "front": "Telephone Order (T.O.)",
+   "back": "An order received over the phone; must be \"read back\" to the provider to verify. The provider must sign it, typically within 24 hours.",
+   "hint": "The key safety step is \"Read Back and Verify.\" This closes the communication loop and prevents errors.",
+   "topic": "prescriptions_safety",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc29"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-030",
+   "front": "The \"Six Rights\" of Medication Administration",
+   "back": "The standard for ensuring medication safety: Right Patient, Right Medication, Right Dose, Right Route, Right Time, Right Documentation.",
+   "hint": "Memorize these. They are your foundational safety net. Some agencies add more (Right to Refuse, Right Education).",
+   "topic": "prescriptions_safety",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc30"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-031",
+   "front": "Right Patient",
+   "back": "Use at least two client identifiers (e.g., name, date of birth, assigned ID number) and check for allergies.",
+   "hint": "Two identifiers every single time. Asking \"Are you Mr. Smith?\" is not enough (it's a yes/no question). Ask them to state their name and DOB.",
+   "topic": "prescriptions_safety",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc31"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-032",
+   "front": "Right Medication",
+   "back": "Perform three checks of the medication label against the Medication Administration Record (MAR) and check the expiration date.",
+   "hint": "This right involves two key actions: the Three Checks and checking the Expiration Date.",
+   "topic": "prescriptions_safety",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc32"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-033",
+   "front": "Three Checks (of Right Medication)",
+   "back": "1. When removing the drug from storage. 2. When preparing the drug. 3. At the patient's bedside before administering.",
+   "hint": "This three-step habit is your single best tool to prevent giving the wrong med.",
+   "topic": "prescriptions_safety",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc33"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-034",
+   "front": "Right Dose",
+   "back": "Confirm the dose is appropriate for the patient, perform any necessary calculations, and check if the medication can be cut or crushed.",
+   "hint": "Always double-check your math, especially for high-alert meds. If a pill isn't scored, you can't cut it. If an order seems unusual (e.g., 5 tablets), stop and question it.",
+   "topic": "prescriptions_safety",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc34"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-035",
+   "front": "Right Route",
+   "back": "Confirm the medication can be given by the ordered route.",
+   "hint": "Never assume. A PO (oral) med cannot be given IV. A \"liquid\" med for a G-tube is not the same as a sterile \"liquid\" for injection.",
+   "topic": "prescriptions_safety",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc35"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-036",
+   "front": "Right Time",
+   "back": "Administer on time to maintain therapeutic blood levels.",
+   "hint": "This isn't just about convenience; it's about keeping the drug in its Therapeutic Range. See \"Time-critical\" vs. \"Non-time-critical.\"",
+   "topic": "prescriptions_safety",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc36"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-037",
+   "front": "Time-critical medications",
+   "back": "Medications (e.g., antibiotics) that should be given within 30 minutes (before or after) of the scheduled time.",
+   "hint": "30-minute rule is key for meds where levels matter, like antibiotics (to prevent resistance) and insulin (to match meals).",
+   "topic": "prescriptions_safety",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc37"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-038",
+   "front": "Non-time-critical medications",
+   "back": "Medications (e.g., once daily) that can be given within 1 to 2 hours (before or after) of the scheduled time.",
+   "hint": "These are generally maintenance meds, like a daily vitamin or stool softener, where exact timing is less crucial.",
+   "topic": "prescriptions_safety",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc38"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-039",
+   "front": "Right Documentation",
+   "back": "Document immediately after administration, never before. Document any refusals or omissions.",
+   "hint": "If you didn't chart it, you didn't do it. If you chart it before you do it, and the patient refuses, you've falsified a record. Document after.",
+   "topic": "prescriptions_safety",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc39"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-040",
+   "front": "Patient Right to be Informed",
+   "back": "Patients have the right to be informed about a medication, including its purpose, effects, etc.",
+   "hint": "This is the \"why\" you give a med. It's the core of informed consent.",
+   "topic": "prescriptions_safety",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc40"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-041",
+   "front": "Patient Right to Refuse",
+   "back": "Patients have the right to refuse a medication, even after being informed.",
+   "hint": "This is a key autonomy right. Your job is to educate them on the risks of refusal, notify the provider, and document the refusal and all actions taken.",
+   "topic": "prescriptions_safety",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc41"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-042",
+   "front": "Patient Right to Medication History",
+   "back": "Patients have the right to have a thorough medication history taken by a qualified person.",
+   "hint": "This is the foundation for Medication Reconciliation.",
+   "topic": "prescriptions_safety",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc42"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-043",
+   "front": "Patient Right to Not Receive Unnecessary Medications",
+   "back": "Patients have the right to not be given medications that are not needed.",
+   "hint": "This protects patients from overuse of meds, chemical restraints, or redundant drugs.",
+   "topic": "prescriptions_safety",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc43"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-044",
+   "front": "Medication Reconciliation",
+   "back": "The process of compiling a complete list of all medications a patient is taking (prescription, OTC, herbal) and comparing it against new orders to resolve discrepancies.",
+   "hint": "This is a \"med detective\" process. It must be done at every transition of care (admission, transfer, and discharge) to prevent errors.",
+   "topic": "prescriptions_safety",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc44"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-045",
+   "front": "Common Causes of Med Errors",
+   "back": "Frequent causes include a rushed/busy environment, poor/illegible handwriting, missed orders, and similar drug names.",
+   "hint": "Notice most causes are system failures, not just individual failures. A \"culture of safety\" (like avoiding distractions) is the best prevention.",
+   "topic": "prescriptions_safety",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc45"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-046",
+   "front": "Error-Prone Abbreviations (Do Not Use List)",
+   "back": "A list of banned abbreviations, including \"U\" (use \"units\"), \"IU\" (use \"International Units\"), \"Q.D.\" (use \"daily\"), and \"Q.O.D.\" (use \"every other day\"), \"MS\", \"MgSO4\".",
+   "hint": "Just memorize them. They are always wrong. Always write out the full word.",
+   "topic": "prescriptions_safety",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc46"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-047",
+   "front": "Leading vs. Trailing Zeros",
+   "back": "Always use a leading zero before a decimal (e.g., 0.5 mg). Never use a trailing zero (e.g., 1 mg, not 1.0 mg).",
+   "hint": "Mnemonic: \"Lead, don't trail.\" A leading zero (0.5) prevents it from being read as .5 or 5. A trailing zero (1.0) causes it to be read as 10.",
+   "topic": "prescriptions_safety",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc47"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-048",
+   "front": "Look-Alike, Sound-Alike (LASA) Drugs",
+   "back": "Drugs that have similar names, which can cause errors (e.g., hydrOXYzine and hydrALAzine).",
+   "hint": "Always pause when you see one. Using \"Tall Man Letters\" helps distinguish them.",
+   "topic": "prescriptions_safety",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc48"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-049",
+   "front": "\"Tall Man Letters\"",
+   "back": "A strategy to distinguish LASA drugs by capitalizing the parts of the names that are different (e.g., hydrOXYzine vs. hydrALAzine).",
+   "hint": "The capital letters are your visual \"Stop!\" sign to double-check you have the right drug.",
+   "topic": "prescriptions_safety",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc49"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-050",
+   "front": "Med Error Prevention Strategies",
+   "back": "Includes following the Six Rights, avoiding distractions, preparing meds for one patient at a time, and not administering meds prepared by others.",
+   "hint": "The \"no distraction zone\" (e.g., a red sash) and \"one patient at a time\" are key workflow habits to build.",
+   "topic": "prescriptions_safety",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc50"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-051",
+   "front": "\"Never administer a medication you did not prepare.\"",
+   "back": "A cardinal rule of med safety. You are responsible for what you give, so you must be the one to prepare it.",
+   "hint": "The only exception is in a true code/emergency situation where meds are drawn up and handed to you and you verbally confirm the drug and dose.",
+   "topic": "prescriptions_safety",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc51"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-052",
+   "front": "High-Alert Medications",
+   "back": "Medications (e.g., insulin, heparin) that have a high risk of causing significant patient harm when used in error.",
+   "hint": "These always require an independent double-check with another nurse.",
+   "topic": "prescriptions_safety",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc52"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-053",
+   "front": "What to Do If an Error Occurs",
+   "back": "1. Assess the patient immediately (patient safety is the first priority). 2. Notify the provider and charge nurse. 3. Complete an incident report.",
+   "hint": "Assess first! Your priority is the patient, not the paperwork.",
+   "topic": "prescriptions_safety",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc53"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-054",
+   "front": "Incident Report (Occurrence Report)",
+   "back": "A confidential report completed after an error, per facility policy (usually within 24 hours).",
+   "hint": "Two rules: 1. Patient first! Assess, then report. 2. Never document \"incident report completed\" in the patient's chart. The chart is for patient care; the report is for facility quality improvement.",
+   "topic": "prescriptions_safety",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc54"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-055",
+   "front": "Oral (PO)",
+   "back": "The easiest and most common route of administration (by mouth).",
+   "hint": "Subject to the First-Pass Effect.",
+   "topic": "routes_admin",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc55"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-056",
+   "front": "Sublingual (SL)",
+   "back": "Placed under the tongue. Bypasses the first-pass effect. Do not eat or drink until dissolved.",
+   "hint": "\"Sub\" = under, \"Lingual\" = tongue. It's fast because it absorbs directly into the rich blood supply there (e.g., nitroglycerin).",
+   "topic": "routes_admin",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc56"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-057",
+   "front": "Buccal",
+   "back": "Placed between the cheek and the gum. Bypasses the first-pass effect.",
+   "hint": "Think \"Buccal\" = \"Bubblegum\" (in the cheek).",
+   "topic": "routes_admin",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc57"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-058",
+   "front": "Enteral (NG/G-Tube) Administration",
+   "back": "Administering meds through a feeding tube.",
+   "hint": "Key rules: 1. Elevate head of bed (aspiration risk). 2. Never crush enteric-coated or time-release meds. 3. Flush (15-30mL), Med, Flush (15-30mL). 4. Give each med separately.",
+   "topic": "routes_admin",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc58"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-059",
+   "front": "Transdermal Patch",
+   "back": "Apply to clean, dry, hairless skin. Remove the old patch, rotate sites, and document the location of the new patch.",
+   "hint": "Remove the old before applying the new! A common error is leaving the old one on, leading to overdose. Always write the date/time/initials on the new patch.",
+   "topic": "routes_admin",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc59"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-060",
+   "front": "Eye (Ophthalmic) Administration",
+   "back": "Drop medication into the conjunctival sac. Apply gentle pressure to the nasolacrimal duct for 30-60 seconds. Wait 5 minutes between different eye meds.",
+   "hint": "Pull down the lower lid to make a \"sac.\" Pressure on the duct (inner corner of the eye) prevents the med from going systemic (and causing a bad taste).",
+   "topic": "routes_admin",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc60"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-061",
+   "front": "Ear (Otic) Administration",
+   "back": "Use sterile solutions at room temperature (cold drops cause dizziness). Straighten the ear canal.",
+   "hint": "Mnemonic for pulling the ear: Adult = Pull auricle upward and outward (Adults are \"grown up\"). Child (< 3 years) = Pull auricle down and back.",
+   "topic": "routes_admin",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc61"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-062",
+   "front": "Rectal (PR) Administration",
+   "back": "Position patient in left lateral or Sims' position. Insert suppository just past the internal sphincter.",
+   "hint": "Sims' position (left side, right knee up) is best. The suppository must go past the internal sphincter, or it will just be pushed back out.",
+   "topic": "routes_admin",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc62"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-063",
+   "front": "Metered-Dose Inhaler (MDI)",
+   "back": "Shake the inhaler 5-6 times. Press the inhaler while taking a slow, deep breath. Hold breath for 10 seconds.",
+   "hint": "Shake, Spacer, Slow breath. The spacer is not optional for many; it ensures the med gets to the lungs, not the back of the throat.",
+   "topic": "routes_admin",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc63"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-064",
+   "front": "Spacer (Inhaler)",
+   "back": "A device used with an MDI to increase the amount of medication delivered to the lungs.",
+   "hint": "A spacer \"holds\" the medication cloud, making it easier to inhale. It's essential for kids and anyone with poor coordination.",
+   "topic": "routes_admin",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc64"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-065",
+   "front": "Dry-Powder Inhaler (DPI)",
+   "back": "Do not shake. Inhale deeply and forcefully.",
+   "hint": "Don't shake, Fast breath. The patient's own breath activates the powder. (MDI is slow, DPI is fast).",
+   "topic": "routes_admin",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc65"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-066",
+   "front": "Inhaled Corticosteroids",
+   "back": "Instruct the patient to rinse their mouth with water after use.",
+   "hint": "Rinse to prevent thrush! The steroid can cause a fungal infection (oral candidiasis) if left in the mouth.",
+   "topic": "routes_admin",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc66"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-067",
+   "front": "Preparing from a Vial",
+   "back": "A container with a self-sealing stopper. To withdraw liquid, first inject an equal amount of air into the vial.",
+   "hint": "Air in, med out. You're replacing the volume you're taking to prevent a vacuum from forming.",
+   "topic": "injections",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc67"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-068",
+   "front": "Reconstitution",
+   "back": "The process of adding a sterile diluent (like sterile water or normal saline) to a powder to create a liquid medication.",
+   "hint": "Think \"re-constitute\" = \"re-build.\" You are rebuilding the liquid medication from the powder.",
+   "topic": "injections",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc68"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-069",
+   "front": "Removing Air Bubbles",
+   "back": "Tap the syringe barrel so bubbles rise to the top. Pull back slightly on the plunger, then push forward to eject the air.",
+   "hint": "Tapping the barrel is key. Small bubbles aren't dangerous in an IM/Sub-Q shot, but large ones waste medication and affect dose accuracy.",
+   "topic": "injections",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc69"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-070",
+   "front": "Ampule",
+   "back": "A glass, single-use container.",
+   "hint": "Safety steps: 1. Tap the top. 2. Break it away from you. 3. Use a filter needle to draw up (to prevent glass shards). 4. Change the needle before injecting.",
+   "topic": "injections",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc70"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-071",
+   "front": "Filter Needle",
+   "back": "A needle with a built-in filter used to draw medication from an ampule.",
+   "hint": "Ampule = Filter Needle. You must use a filter needle to draw up, then discard it and put on a new, sterile needle for the injection.",
+   "topic": "injections",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc71"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-072",
+   "front": "Criteria for Needle/Syringe Selection",
+   "back": "Depends on the route, viscosity of the solution, quantity (volume), patient's body size, and type of medication.",
+   "hint": "Example: Thick, oily med (viscosity) needs a large gauge (like 18g). A large volume (3mL) needs an IM route, not Sub-Q.",
+   "topic": "injections",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc72"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-073",
+   "front": "Parts of a Syringe",
+   "back": "Plunger (used to push medication), Barrel (holds the medication and has markings), and Tip (where the needle connects).",
+   "hint": "The inside of the barrel, the plunger shaft, and the tip must all remain sterile.",
+   "topic": "injections",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc73"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-074",
+   "front": "Parts of a Needle",
+   "back": "Hub (fits onto the syringe), Shaft (the long part), Bevel (the slanted tip), and Lumen (the hollow inside).",
+   "hint": "The bevel should always be up for ID injections and IV starts.",
+   "topic": "injections",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc74"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-075",
+   "front": "Needle Gauge",
+   "back": "The diameter of the needle. It is an inverse relationship: the smaller the gauge number, the larger the needle diameter.",
+   "hint": "Gauge is Girth. An 18-gauge is a large needle (for trauma/blood). A 25-gauge is a small needle (for Sub-Q).",
+   "topic": "injections",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc75"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-076",
+   "front": "Parenteral Routes",
+   "back": "Includes all routes other than the GI tract (e.g., Sub-Q, IM, ID, IV).",
+   "hint": "\"Para-\" = beside, \"enteral\" = intestine. It's a route beside the intestine.",
+   "topic": "injections",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc76"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-077",
+   "front": "Intradermal (ID)",
+   "back": "Injection into the dermis. Used for TB/allergy tests. Volume: 0.01-0.1 mL. Angle: 5° to 15°, bevel up. Has the longest absorption time.",
+   "hint": "ID = Bleb. It's the shallowest injection. A small \"bleb\" (blister) should form. Do not massage the site.",
+   "topic": "injections",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc77"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-078",
+   "front": "Bleb",
+   "back": "A small blister or wheal that should form under the skin during an Intradermal (ID) injection.",
+   "hint": "If a bleb does not form, you likely went too deep (into the Sub-Q tissue), and the test may be inaccurate.",
+   "topic": "injections",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc78"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-079",
+   "front": "Subcutaneous (Sub-Q)",
+   "back": "Injection into the adipose (fat) tissue. Used for insulin/heparin. Volume: No more than 1.5 mL. Angle: 45° to 90°.",
+   "hint": "Sub-Q = Fat. Think of \"pinching an inch.\" If you can pinch 2 inches, go in at 90°. If you can only pinch 1 inch, go at 45°. Common sites: abdomen, back of arm, thighs.",
+   "topic": "injections",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc79"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-080",
+   "front": "Insulin Syringe",
+   "back": "A dedicated syringe (e.g., U-100) that is measured in units, not mL.",
+   "hint": "Never use any other syringe (like a TB syringe) to measure insulin. This is a major cause of dosing errors.",
+   "topic": "injections",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc80"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-081",
+   "front": "Mixing Insulins",
+   "back": "When mixing Regular (short-acting) and NPH (intermediate-acting) insulin.",
+   "hint": "Mnemonic: \"Clear day (Clear) before cloudy night (Cloudy).\" Draw up the clear (Regular) insulin first, then the cloudy (NPH) second. (You don't want to get cloudy NPH into the clear Regular vial).",
+   "topic": "injections",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc81"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-082",
+   "front": "Long-Acting Insulin",
+   "back": "Insulins glargine (Lantus) and detemir (Levemir).",
+   "hint": "They are \"long-acting\" and lonely. They cannot be mixed with any other insulin in the same syringe.",
+   "topic": "injections",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc82"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-083",
+   "front": "Intramuscular (IM)",
+   "back": "Injection into the muscle. Faster absorption than Sub-Q. Used for irritating meds/larger volumes. Angle: 90°.",
+   "hint": "IM = Muscle. Goes straight in at 90°. This is for vaccines, hormones, and irritating meds.",
+   "topic": "injections",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc83"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-084",
+   "front": "Ventrogluteal Site",
+   "back": "The preferred and safest IM site for adults (up to 3 mL). Located on the hip (gluteus medius).",
+   "hint": "Landmark: Palm on greater trochanter, index finger on anterior superior iliac crest (ASIS), middle finger spread back. Inject in the \"V\" formed by your fingers.",
+   "topic": "injections",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc84"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-085",
+   "front": "Vastus Lateralis Site",
+   "back": "The preferred IM site for infants 1 year and younger.",
+   "hint": "This is the large outer thigh muscle. \"Vastus\" = \"Vast\" (large). It's the most developed muscle on a baby.",
+   "topic": "injections",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc85"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-086",
+   "front": "Deltoid Site",
+   "back": "IM site in the upper arm. Used for smaller volumes (1-2 mL max).",
+   "hint": "Easy to access, but small. Think vaccines (like flu shot). Not for large or irritating meds.",
+   "topic": "injections",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc86"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-087",
+   "front": "Dorsogluteal Site",
+   "back": "The \"buttocks\" site. NO LONGER RECOMMENDED.",
+   "hint": "Don't use it! This is the site you see in old movies. It has a high risk of hitting the sciatic nerve. Use Ventrogluteal instead.",
+   "topic": "injections",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc87"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-088",
+   "front": "IM Volume Guidelines",
+   "back": "Max volumes: Adults (2-3 mL), Children/Older/Thin (up to 2 mL), Small Children/Older Infants (up to 1 mL), Smaller Infants (up to 0.5 mL).",
+   "hint": "Just remember 3 mL is the general max for a large adult muscle (ventrogluteal), and it gets smaller from there.",
+   "topic": "injections",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc88"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-089",
+   "front": "Z-Track Method",
+   "back": "An IM technique for irritating or staining medications (e.g., iron). Pull the skin laterally, inject, wait 10 sec, withdraw needle, then release skin.",
+   "hint": "Think of the letter \"Z\". You pull the skin, inject, and when you let go, the \"track\" seals itself in a \"Z\" pattern, trapping the med in the muscle.",
+   "topic": "injections",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc89"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-090",
+   "front": "Needlestick Safety and Prevention Act",
+   "back": "A law that addresses the problem of needlestick injuries (600k-1M annually) by mandating safety devices.",
+   "hint": "This is why all your needles have safety guards, and sharps containers are required.",
+   "topic": "injections",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc90"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-091",
+   "front": "Needlestick Prevention",
+   "back": "Safety measures including NEVER recapping a used needle, engaging safety guards, and using sharps containers.",
+   "hint": "Never, ever, ever recap a dirty needle. \"Scoop\" method is only for a clean, unused needle (e.g., when preparing).",
+   "topic": "injections",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc91"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-092",
+   "front": "Patient Comfort (Injections)",
+   "back": "Techniques like using the smallest suitable needle, diverting attention, inserting quickly, and injecting slowly.",
+   "hint": "\"Insert quickly, inject slowly\" is the key motion. A quick \"dart-like\" motion for IM is less painful than a slow push.",
+   "topic": "injections",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc92"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-093",
+   "front": "Documentation (Injections)",
+   "back": "Must document the medication, dosage, route, time, administrator, and the site used.",
+   "hint": "Documenting the site is critical for rotation (like with insulin) and for assessing adverse reactions.",
+   "topic": "injections",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc93"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-094",
+   "front": "Purpose of IV Therapy",
+   "back": "To administer medications, blood products, supplemental fluids, fluid replacement, electrolytes, and nutrients (parenteral nutrition).",
+   "hint": "Think of the IV as a \"direct highway\" into the body for anything that needs to work fast, is in a large volume, or would be destroyed by the gut.",
+   "topic": "iv_therapy",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc94"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-095",
+   "front": "IV Advantages",
+   "back": "Rapid absorption and onset, constant therapeutic blood levels, and less irritation to tissue.",
+   "hint": "It's the fastest route. Straight into the \"venous\" highway.",
+   "topic": "iv_therapy",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc95"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-096",
+   "front": "IV Disadvantages",
+   "back": "Risk of circulatory fluid overload, rapid onset of adverse reactions, and high risk of infection.",
+   "hint": "It's the fastest route, which means there's no recall. Once it's in, it's in. Errors are immediate and dangerous.",
+   "topic": "iv_therapy",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc96"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-097",
+   "front": "Continuous Infusion",
+   "back": "The infusion runs without interruption (e.g., LR at 75 mL/hr).",
+   "hint": "This is the \"drip\" that runs all day, often called \"maintenance fluids.\"",
+   "topic": "iv_therapy",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc97"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-098",
+   "front": "IV Bolus",
+   "back": "A large volume of fluid given in a short time (e.g., 1000 mL over 1 hr) to rapidly replace fluid loss.",
+   "hint": "Think \"Bolus\" = \"Big Gulp.\" Giving 500mL or 1L quickly to \"fill the tank\" (e.g., for dehydration or shock).",
+   "topic": "iv_therapy",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc98"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-099",
+   "front": "IV Push (IVP)",
+   "back": "A single dose of medication injected over a short time directly into the IV line.",
+   "hint": "You are \"pushing\" the med from a syringe. Crucial to check the correct push rate. Pushing too fast (e.g., Lasix) can be fatal.",
+   "topic": "iv_therapy",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc99"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-100",
+   "front": "IV Piggyback (IVPB)",
+   "back": "An intermittent infusion of a smaller volume (e.g., antibiotics in 100 mL).",
+   "hint": "The smaller bag \"piggybacks\" on the main line. Hang the IVPB higher than the primary fluid bag so gravity makes it infuse first.",
+   "topic": "iv_therapy",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc100"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-101",
+   "front": "IV Flow Rate Calculation (mL/hr)",
+   "back": "The formula for an infusion pump: Total Volume (mL) ÷ Total Time (hr) = Rate (mL/hr).",
+   "hint": "Always convert minutes to hours! 30 minutes = 0.5 hours. 15 minutes = 0.25 hours. (e.g., 100 mL / 0.5 hr = 200 mL/hr).",
+   "topic": "iv_therapy",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc101"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-102",
+   "front": "Peripheral IV (PIV)",
+   "back": "A short (0.75-2.0 inch) catheter placed in a peripheral vein (e.g., hand or arm).",
+   "hint": "This is the standard, \"regular\" IV you'll place most often.",
+   "topic": "iv_therapy",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc102"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-103",
+   "front": "IV Catheter Gauge Selection",
+   "back": "16-Gauge (Trauma/Rapid Volume), 18-Gauge (Surgery/Blood Transfusions), 20- to 24-Gauge (Short-term/Children/Older Adults).",
+   "hint": "\"The smaller the number, the bigger the straw.\" 18g (green) is large. 20g (pink) is standard. 22g (blue) is small.",
+   "topic": "iv_therapy",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc103"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-104",
+   "front": "Central Venous Access Devices (CVADs)",
+   "back": "A catheter where the tip terminates in a large central vein (e.g., superior vena cava).",
+   "hint": "\"Central\" means the tip is in a central vein near the heart.",
+   "topic": "iv_therapy",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc104"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-105",
+   "front": "Indications for CVAD",
+   "back": "Used for long-term therapy, vesicants (like chemotherapy), parenteral nutrition (TPN), or central venous pressure monitoring.",
+   "hint": "Use a CVAD when the peripheral veins can't handle it (long-term use) or the drug is too harsh (vesicant).",
+   "topic": "iv_therapy",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc105"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-106",
+   "front": "Non-tunneled CVAD",
+   "back": "A CVAD used for short-term therapy, inserted directly into a large vein (like the internal jugular or subclavian).",
+   "hint": "These are often placed at the bedside in an emergency or ICU. They have a higher infection risk than tunneled lines.",
+   "topic": "iv_therapy",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc106"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-107",
+   "front": "Peripherally Inserted Central Catheter (PICC)",
+   "back": "A long catheter inserted into a peripheral vein in the arm (e.g., basilic) and threaded all the way to the central vein.",
+   "hint": "It's \"Peripherally Inserted\" (in the arm) but it's a \"Central Catheter\" (tip is in the vena cava).",
+   "topic": "iv_therapy",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc107"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-108",
+   "front": "Tunneled CVAD",
+   "back": "A CVAD used for long-term therapy; a portion of the catheter is \"tunneled\" under the skin to reduce infection risk.",
+   "hint": "The \"tunnel\" under the skin acts as a barrier against bacteria.",
+   "topic": "iv_therapy",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc108"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-109",
+   "front": "Implanted Port (Port-a-Cath)",
+   "back": "A surgically implanted device under the skin.",
+   "hint": "This is the one you can't see, only feel. It requires a special non-coring (Huber) needle to access.",
+   "topic": "iv_therapy",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc109"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-110",
+   "front": "Non-coring (Huber) needle",
+   "back": "The special needle used to access an implanted port. It has a deflected tip that slices the port's septum without \"coring\" out a piece, allowing it to reseal.",
+   "hint": "Port = Huber Needle. Using a regular needle will destroy the port.",
+   "topic": "iv_therapy",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc110"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-111",
+   "front": "CVAD Lumens",
+   "back": "CVADs can be single or multi-lumen. Solutions in multi-lumen ports do not mix.",
+   "hint": "A triple-lumen catheter is like a 3-lane highway. You can run incompatible drugs (like TPN and blood) at the same time because they exit at different points.",
+   "topic": "iv_therapy",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc111"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-112",
+   "front": "IV Start Kit (Equipment)",
+   "back": "Includes a tourniquet, antiseptic swabs, transparent dressing, tape, gauze, IV catheter, saline flush, tubing, and gloves.",
+   "hint": "Gather all your supplies before you stick the patient.",
+   "topic": "iv_therapy",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc112"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-113",
+   "front": "IV Vein Selection",
+   "back": "Start with distal veins first on the non-dominant hand. Choose a vein that is soft, bouncy, and resilient.",
+   "hint": "\"Start low, go high.\" Save the \"good\" veins in the AC (antecubital) for blood draws. Never use an arm with a fistula, PICC, or history of mastectomy/lymph node removal.",
+   "topic": "iv_therapy",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc113"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-114",
+   "front": "IV Vein Selection (Special Populations)",
+   "back": "Older Adults: Use a BP cuff (not tourniquet), avoid slapping, use 22-24g. Obese Clients: Use anatomical landmarks.",
+   "hint": "For older adults, be gentle! Their veins are fragile and \"roll.\" Using a BP cuff inflated to just below diastolic pressure is a great trick.",
+   "topic": "iv_therapy",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc114"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-115",
+   "front": "IV Insertion Procedure Steps",
+   "back": "Apply tourniquet → Select vein → Release tourniquet → Cleanse site (let air dry) → Reapply tourniquet → Anchor vein → Insert at 10-30° (bevel up) → Look for \"flashback\" → Lower angle & advance catheter → Release tourniquet → Apply pressure above site → Remove needle → Connect tubing → Secure.",
+   "hint": "The key moment: Once you see flashback, STOP pushing the needle. LOWER your angle (almost flat). ADVANCE the plastic catheter off the needle.",
+   "topic": "iv_therapy",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc115"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-116",
+   "front": "IV Insertion Flashback",
+   "back": "The \"flashback\" of blood into the catheter chamber seen when the needle enters the vein.",
+   "hint": "This is your \"green light\" that you're in the vein.",
+   "topic": "iv_therapy",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc116"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-117",
+   "front": "Documentation (IV Initiation)",
+   "back": "Record the date/time, insertion site, catheter size (gauge), type of dressing, fluid/rate (if any), number of attempts, and the client's response.",
+   "hint": "\"Two attempts\" is the standard policy. After two misses, you should get another nurse to try.",
+   "topic": "iv_therapy",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc117"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-118",
+   "front": "Discontinuing an IV",
+   "back": "Clamp tubing → Remove dressing (stabilize catheter) → Place gauze over site (no pressure yet) → Withdraw catheter (pull straight back, parallel) → Apply pressure (2-3 min) → Examine catheter tip to ensure it is intact.",
+   "hint": "The most important safety step: Check the catheter tip to make sure it's intact and no piece broke off (catheter embolus).",
+   "topic": "iv_therapy",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc118"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-119",
+   "front": "Infiltration",
+   "back": "Leak of a non-vesicant (non-damaging) fluid into the surrounding tissue. Findings: Cool skin, pallor (pale), local swelling, damp dressing, slowed infusion.",
+   "hint": "\"Infiltration\" = \"Escaped.\" The IV is outside the vein. Think \"Infiltration\" = \"Cool\" (like a cool, damp cave). Treatment: Stop, remove, elevate, apply warm or cool compress.",
+   "topic": "iv_complications",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc119"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-120",
+   "front": "Extravasation",
+   "back": "Leak of a vesicant (tissue-damaging) solution (e.g., chemotherapy, vancomycin) into the tissue. Findings: Pain, burning, redness, blistering, and potential tissue necrosis.",
+   "hint": "This is infiltration with a dangerous drug. It's an emergency. Think \"Extra\" = \"Extreme\" damage. Stop the infusion immediately and may need to aspirate/give an antidote before removing the IV.",
+   "topic": "iv_complications",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc120"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-121",
+   "front": "Phlebitis / Thrombophlebitis",
+   "back": "Inflammation of the vein, often with a clot. Findings: Warmth, erythema (redness), pain/burning, edema, and often a palpable red line (cord) up the arm.",
+   "hint": "\"Phlebitis\" = \"Inflammation.\" Think \"Phlebitis\" = \"Fire\" (hot, red, painful). Treatment: Stop, remove, elevate, apply warm compress.",
+   "topic": "iv_complications",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc121"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-122",
+   "front": "Cellulitis (IV complication)",
+   "back": "Infection of the skin/tissue at the IV site. Findings: Pain, warmth, edema, induration, red streaking, fever, chills.",
+   "hint": "This is phlebitis + systemic infection. The key difference is the systemic signs (fever/chills) and streaking.",
+   "topic": "iv_complications",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc122"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-123",
+   "front": "CLABSI",
+   "back": "Central Line-Associated Bloodstream Infection.",
+   "hint": "A major, preventable hospital-acquired infection. Prevention is key (see CLABSI Bundle, \"Scrub the Hub\").",
+   "topic": "iv_complications",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc123"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-124",
+   "front": "CLABSI Bundle",
+   "back": "A set of prevention steps: strict hand hygiene, chlorhexidine skin prep, full-barrier precautions during insertion, avoiding the femoral vein, and removing unnecessary lines.",
+   "hint": "This \"bundle\" of steps, when used together, dramatically reduces CLABSI rates.",
+   "topic": "iv_complications",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc124"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-125",
+   "front": "IV Site Maintenance (Tubing Changes)",
+   "back": "Change continuous tubing q96h (every 4 days) and intermittent tubing (IVPB) q24h (every day). Change IV sites per policy (usually q72-96h).",
+   "hint": "Intermittent tubing is a higher infection risk because it's being connected/disconnected, so it's changed daily.",
+   "topic": "iv_complications",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc125"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-126",
+   "front": "\"Scrub the Hub\"",
+   "back": "The practice of wiping all IV ports (hubs) with an alcohol or antiseptic swab before every access.",
+   "hint": "This is the single most important action a nurse can take to prevent CLABSI.",
+   "topic": "iv_complications",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc126"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-127",
+   "front": "Fluid Overload (Hypervolemia)",
+   "back": "Systemic complication from infusing too much fluid too rapidly. Findings: Distended neck veins (JVD), increased blood pressure, tachycardia (bounding), shortness of breath, and crackles in the lungs.",
+   "hint": "The patient is \"drowning\" in fluid. Think of a \"water-logged\" person. First action: Slow the IV and raise the head of the bed.",
+   "topic": "iv_complications",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc127"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-128",
+   "front": "Catheter Embolus",
+   "back": "A systemic complication where a piece of the IV catheter breaks off and travels in the bloodstream. Findings: Missing catheter tip on removal, severe pain at the site.",
+   "hint": "A medical emergency. Apply a tourniquet high on the arm to trap the piece and call for help. This is why you always check the tip after removal.",
+   "topic": "iv_complications",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc128"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-129",
+   "front": "Medication Category/Classification",
+   "back": "A medication's group, which can be based on its pharmacological action, therapeutic use, body system target, or chemical makeup.",
+   "hint": "Think of this as the \"family\" the drug belongs to. Example: Lisinopril is in the antihypertensive family (therapeutic use) and the ACE inhibitor family (pharmacological action).",
+   "topic": "sci_knowledge",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc129"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-130",
+   "front": "Mechanism of Action",
+   "back": "How the medication produces its therapeutic (expected) effect in the body.",
+   "hint": "This is the \"how it works\" card. Example: Glipizide stimulates the pancreas to release insulin.",
+   "topic": "sci_knowledge",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc130"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-131",
+   "front": "Therapeutic Effect",
+   "back": "The expected or predicted physiological response for which a medication is administered.",
+   "hint": "This is the \"what it's supposed to do.\" One drug can have multiple therapeutic effects (e.g., diphenhydramine for allergies or for sleep).",
+   "topic": "sci_knowledge",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc131"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-132",
+   "front": "Side Effect",
+   "back": "A predictable and often unavoidable secondary effect produced by a medication at a usual therapeutic dose.",
+   "hint": "This is the \"nuisance\" effect that's expected. Example: Drowsiness from an antihistamine.",
+   "topic": "sci_knowledge",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc132"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-133",
+   "front": "Adverse Effect",
+   "back": "An undesirable, inadvertent, and potentially dangerous response to a medication.",
+   "hint": "This is worse than a side effect. It's the \"uh-oh\" effect. Example: An antibiotic (gentamicin) causing hearing loss.",
+   "topic": "sci_knowledge",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc133"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-134",
+   "front": "Toxic Effect",
+   "back": "A cumulative effect of a medication that can develop due to prolonged intake or impaired metabolism/excretion.",
+   "hint": "This is the \"poison\" level. It's what happens when the drug accumulates (e.g., from kidney failure).",
+   "topic": "sci_knowledge",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc134"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-135",
+   "front": "Medication Interactions",
+   "back": "When one medication modifies the action of another, resulting in beneficial or harmful effects.",
+   "hint": "This is the \"teamwork\" (or \"sabotage\") card. Drugs can interact with other drugs or even food (like grapefruit juice).",
+   "topic": "sci_knowledge",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc135"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-136",
+   "front": "Precautions/Contraindications",
+   "back": "Conditions (diseases, age, pregnancy) that make it risky or completely unsafe for clients to take a specific medication.",
+   "hint": "Precaution = \"Be careful.\" Contraindication = \"Stop! Do not give.\" (e.g., Tetracycline is contraindicated in children <8 due to teeth staining).",
+   "topic": "sci_knowledge",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc136"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-137",
+   "front": "Partial Agonist",
+   "back": "A medication that acts as both an agonist and an antagonist; it binds to a receptor and causes a limited response.",
+   "hint": "Think of it as a \"dimmer switch\" instead of an \"on/off\" switch. It partially activates a receptor.",
+   "topic": "sci_knowledge",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc137"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-138",
+   "front": "Minimum Effective Concentration (MEC)",
+   "back": "The plasma medication level below which therapeutic effects will not occur.",
+   "hint": "This is the \"bare minimum.\" The drug level must be above the MEC to work.",
+   "topic": "sci_knowledge",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc138"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-139",
+   "front": "Toxic Concentration",
+   "back": "The plasma medication level at which toxic effects begin to appear.",
+   "hint": "This is the \"toxic ceiling.\" The drug level must stay below this to be safe. The \"Therapeutic Range\" is the sweet spot between the MEC and Toxic Concentration.",
+   "topic": "sci_knowledge",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc139"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-140",
+   "front": "Therapeutic Index (TI)",
+   "back": "A safety gauge of a medication; medications with a high TI have a wide safety margin, while those with a low TI require close monitoring.",
+   "hint": "High TI = Safe (like ibuprofen). Low TI = Dangerous (like warfarin or digoxin), requiring frequent blood-level checks.",
+   "topic": "sci_knowledge",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc140"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-141",
+   "front": "Peak Level",
+   "back": "The highest plasma level of a medication, which occurs when absorption equals elimination.",
+   "hint": "This is the \"mountain peak.\" Blood is drawn at a specific time after the drug is given (e.g., 10 min for IV, 1-3 hr for PO) to check for toxicity.",
+   "topic": "sci_knowledge",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc141"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-142",
+   "front": "Trough Level",
+   "back": "The lowest plasma level of a medication, obtained in a blood sample immediately before the next scheduled dose.",
+   "hint": "This is the \"valley low.\" It's drawn before the next dose to ensure the drug is still at a therapeutic level (above the MEC).",
+   "topic": "sci_knowledge",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc142"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-143",
+   "front": "Plateau (Medication)",
+   "back": "A medication concentration in plasma that is maintained during a series of fixed doses.",
+   "hint": "This is the \"steady state\" or \"cruise control\" you reach after about four to five half-lives.",
+   "topic": "sci_knowledge",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc143"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-144",
+   "front": "Metric System (Med Admin)",
+   "back": "The most logically organized and most common system of medication measurement, using units like meter, liter, and gram.",
+   "hint": "This is the standard in healthcare. Remember the conversions: 1 g = 1000 mg; 1 L = 1000 mL.",
+   "topic": "systems_legal",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc144"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-145",
+   "front": "Household System (Med Admin)",
+   "back": "A system of measurement familiar to individuals (e.g., teaspoons, tablespoons, cups) that is less accurate than the metric system.",
+   "hint": "Used for patient teaching at home, but avoided in the clinical setting due to its inaccuracy.",
+   "topic": "systems_legal",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc145"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-146",
+   "front": "Over-the-counter (OTC) Medications",
+   "back": "Medications that can be obtained without a prescription.",
+   "hint": "Just because it's OTC doesn't mean it's \"safe.\" OTC meds (like Tylenol) can have serious side effects and interactions.",
+   "topic": "systems_legal",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc146"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-147",
+   "front": "Prescription Medications",
+   "back": "Medications that require supervision from a provider and can be habit-forming, have harmful effects, or require monitoring.",
+   "hint": "These are \"prescribed\" and dispensed by a pharmacist.",
+   "topic": "systems_legal",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc147"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-148",
+   "front": "Uncontrolled Substances",
+   "back": "Prescription medications that require monitoring by a provider but do not generally pose a risk of misuse or addiction (e.g., antibiotics).",
+   "hint": "This is a \"regular\" prescription medication.",
+   "topic": "systems_legal",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc148"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-149",
+   "front": "Controlled Substances",
+   "back": "Medications that have a potential for misuse and dependence and are categorized by \"schedule\" (Schedule I-V).",
+   "hint": "These require strict tracking, secure storage (double lock), and witnessed \"wasting.\" Schedule I (heroin) has no medical use, while Schedules II-V have decreasing risks of dependence (e.g., Morphine is Schedule II).",
+   "topic": "systems_legal",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc149"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-150",
+   "front": "Institute for Safe Medication Practices (ISMP)",
+   "back": "A nonprofit organization that educates healthcare providers and consumers about safe medication practices.",
+   "hint": "They are famous for publishing the \"Do Not Use\" abbreviation list and \"Look-Alike, Sound-Alike\" drug list.",
+   "topic": "systems_legal",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc150"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-151",
+   "front": "Assessment/Data Collection (Nursing Process)",
+   "back": "Gathering necessary information before initiating medication therapy, including health history, allergies, current condition, and pre-administration data (vitals, labs).",
+   "hint": "This is the \"look before you leap\" step. Example: You must check the apical heart rate before giving digoxin.",
+   "topic": "nursing_process",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc151"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-152",
+   "front": "Planning (Nursing Process)",
+   "back": "Organizing care activities to ensure safe administration, setting goals, and prioritizing which medications to give first (e.g., critical meds).",
+   "hint": "This is the \"what's my game plan?\" step. You plan to give pain meds before a painful dressing change or antibiotics on time.",
+   "topic": "nursing_process",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc152"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-153",
+   "front": "Evaluation (Nursing Process)",
+   "back": "Following up with the client to verify therapeutic effects (Did the pain med work?) and detect adverse effects.",
+   "hint": "This is the \"did it work and is the patient safe?\" step. It involves checking vital signs, rating scales, and patient statements.",
+   "topic": "nursing_process",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc153"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-154",
+   "front": "Right Client Education",
+   "back": "A patient right. Inform clients about the medication: its purpose, what to expect, how to take it, and what to report.",
+   "hint": "This is a key \"Right\" of med admin. Teaching should be individualized to what the patient needs to know.",
+   "topic": "nursing_process",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc154"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-155",
+   "front": "Right Assessment",
+   "back": "A patient right. Collecting essential data before and after administering any medication.",
+   "hint": "This is a \"Right\" that protects the patient. Example: Assessing respiratory rate before giving morphine.",
+   "topic": "nursing_process",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc155"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-156",
+   "front": "Right Evaluation",
+   "back": "A patient right. Following up with clients to verify therapeutic effects as well as adverse effects.",
+   "hint": "This \"Right\" ensures you follow through. Example: Evaluating the patient's pain level 30 minutes after giving an analgesic.",
+   "topic": "nursing_process",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc156"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-157",
+   "front": "Right to be advised about experimental medication",
+   "back": "A patient's right to be properly advised about the experimental nature of a medication.",
+   "hint": "This is a core component of informed consent for research.",
+   "topic": "nursing_process",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc157"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-158",
+   "front": "Right to receive labeled medications safely",
+   "back": "A patient's right to have all medications labeled, and for them to be administered following safety protocols.",
+   "hint": "This is why you never leave unlabeled meds at a bedside.",
+   "topic": "nursing_process",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc158"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-159",
+   "front": "Right to receive appropriate supportive therapy",
+   "back": "A patient's right to receive therapies that support them during medication administration.",
+   "hint": "Example: Receiving an anti-nausea medication (supportive therapy) along with chemotherapy.",
+   "topic": "nursing_process",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc159"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-160",
+   "front": "Right to be informed if meds are part of a research study",
+   "back": "A patient's right to know if a medication they are receiving is part of a research study.",
+   "hint": "This is another key part of informed consent and patient autonomy.",
+   "topic": "nursing_process",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc160"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-161",
+   "front": "Common Medication Errors (Types)",
+   "back": "The most common types of errors include giving the wrong medication, incorrect dose, wrong client, wrong route, or wrong time.",
+   "hint": "This is different from the causes (like being rushed). This is the what that went wrong.",
+   "topic": "nursing_process",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc161"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-162",
+   "front": "Patient Teaching (Med Admin)",
+   "back": "Instructing the patient to take medication as prescribed, not to alter dosages, and not to share medications.",
+   "hint": "This is a key nursing responsibility, especially for discharge.",
+   "topic": "nursing_process",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc162"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-163",
+   "front": "Aspiration Precautions",
+   "back": "Safety measures for oral administration, such as having the client sit upright at a 90° angle to facilitate swallowing and reduce choking risk.",
+   "hint": "Always check the gag reflex and level of consciousness before giving PO meds.",
+   "topic": "routes_admin",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc163"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-164",
+   "front": "Enteral Feeding (Med Admin Guidelines)",
+   "back": "Guidelines for G-tubes: Use liquids when possible , flush with 15-30mL of water before and after each med, and do not mix meds with feedings.",
+   "hint": "Remember: Flush, Med, Flush. If med is given on an empty stomach, stop the feeding for at least 30 minutes before and after.",
+   "topic": "routes_admin",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc164"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-165",
+   "front": "Topical Administration (General)",
+   "back": "Applying medications to skin or mucous membranes; requires using gloves and sterile technique for open wounds.",
+   "hint": "Always wear gloves! Clean the skin first to remove old medication.",
+   "topic": "routes_admin",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc165"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-166",
+   "front": "Nasal Instillation",
+   "back": "Administering drops or sprays into the nares.",
+   "hint": "Patient should be supine. For sprays, point the nozzle away from the center (septum). Instruct the patient not to blow their nose for 5 minutes.",
+   "topic": "routes_admin",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc166"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-167",
+   "front": "Intraocular Instillation",
+   "back": "Administering a medication disk (resembling a contact lens) into the patient's eye.",
+   "hint": "This is different from eye drops. The disk remains in the eye and provides continuous medication.",
+   "topic": "routes_admin",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc167"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-168",
+   "front": "Vaginal Instillation",
+   "back": "Administering a suppository, cream, or foam into the vagina.",
+   "hint": "Patient should be in a supine or dorsal recumbent position. Instruct them to remain supine for at least 5 minutes after.",
+   "topic": "routes_admin",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc168"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-169",
+   "front": "Prefilled Cartridge/Syringe",
+   "back": "A single-dose medication cartridge that is placed into a reusable holder (like a Carpuject) for administration.",
+   "hint": "This is a common system for IV push or IM narcotics. It reduces preparation errors.",
+   "topic": "injections",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc169"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-170",
+   "front": "Insulin Classification (Onset, Peak, Duration)",
+   "back": "Insulins are classified by their rate of action: Rapid, Short, Intermediate, and Long-acting. The nurse must know the onset (when it starts), peak (when it's strongest), and duration (how long it lasts).",
+   "hint": "Peak time is the most dangerous time for hypoglycemia (low blood sugar).",
+   "topic": "injections",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc170"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-171",
+   "front": "Minimizing Patient Discomfort (Injections)",
+   "back": "Using techniques like a sharp, small-gauge needle, applying vapocoolant spray, diverting attention, inserting quickly, and injecting slowly.",
+   "hint": "Mnemonic: \"Insert fast, inject slow.\"",
+   "topic": "injections",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc171"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-172",
+   "front": "Medical Record Documentation (Injections)",
+   "back": "Must include the name of the medication, dosage, route, time, administrator, and the specific site used for the injection.",
+   "hint": "Documenting the site (e.g., \"Left deltoid\") is crucial for site rotation and assessing for complications.",
+   "topic": "injections",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc172"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-173",
+   "front": "CLABSI Bundle (Specific Steps)",
+   "back": "A set of 5 evidence-based practices to prevent CLABSI: 1. Appropriate hand hygiene , 2. Chlorhexidine skin preparation , 3. Full-barrier precautions during insertion , 4. Avoid using the femoral vein , 5. Remove unnecessary lines.",
+   "hint": "This is a key safety bundle. Every step is critical for preventing bloodstream infections.",
+   "topic": "iv_complications",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc173"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-174",
+   "front": "Intermittent Infusion",
+   "back": "An infusion of a small amount of solution (e.g., 25-250 mL) given \"intermittently\" or on a schedule (like an IV Piggyback).",
+   "hint": "This is in contrast to a continuous (\"maintenance\") infusion.",
+   "topic": "iv_therapy",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc174"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-175",
+   "front": "Maintaining IV Patency",
+   "back": "Keeping the IV line open and flowing. This involves not stopping continuous infusions, flushing intermittent catheters (e.g., every 8-12 hours), and instructing the patient not to lie on the tubing.",
+   "hint": "\"Patency\" = \"Open.\" A clotted line is no longer patent.",
+   "topic": "iv_therapy",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc175"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-176",
+   "front": "Safe IV Medication Administration (Guidelines)",
+   "back": "Key rules for IV meds: Use an infusion pump for high-alert meds (like Potassium), never give them IV bolus, and always check compatibility with IV fluids.",
+   "hint": "Never IV push Potassium! This is a fatal error. Always check compatibility—you don't want to turn the IV fluid into \"milk.\"",
+   "topic": "iv_therapy",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc176"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-177",
+   "front": "Fluid Volume Deficit (FVD) / Hypovolemia",
+   "back": "A lack of both water and electrolytes, causing a decrease in circulating blood volume. Can lead to hypovolemic shock.",
+   "hint": "Think \"Deficit\" = \"Down.\" Everything is low and depleted. Caused by vomiting, diarrhea, hemorrhage, etc..",
+   "topic": "fluid_imbalances",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc177"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-178",
+   "front": "FVD/Hypovolemia (Expected Findings)",
+   "back": "Tachycardia (fast heart rate), thready pulse, hypotension (low BP), orthostatic hypotension, tachypnea (fast breathing), dizziness, weakness, thirst, dry mucous membranes, and decreased skin turgor.",
+   "hint": "The body is \"dry.\" The heart beats fast (tachycardia) to compensate for the low volume/pressure (hypotension).",
+   "topic": "fluid_imbalances",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc178"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-179",
+   "front": "FVD/Hypovolemia (Lab Tests)",
+   "back": "Lab results show hemoconcentration: Increased Hct, Increased blood osmolarity (>295), Increased urine specific gravity (>1.030), and Increased blood sodium (>145).",
+   "hint": "Think of it like \"dried-out soup.\" There's less water (plasma), so the \"stuff\" (Hct, sodium) is more concentrated.",
+   "topic": "fluid_imbalances",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc1G1"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-180",
+   "front": "Dehydration",
+   "back": "A lack of fluid in the body from insufficient intake or excessive loss; can be \"actual\" (lack of fluid) or \"relative\" (a shift of water from plasma to interstitial space).",
+   "hint": "This is often used interchangeably with FVD, but FVD (hypovolemia) specifically means a lack of both water and electrolytes.",
+   "topic": "fluid_imbalances",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc180"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-181",
+   "front": "Fluid Volume Excess (FVE) / Hypervolemia",
+   "back": "An excess of water and electrolytes (still in the right proportion), leading to an increased circulating blood volume. Can lead to pulmonary edema and heart failure.",
+   "hint": "Think \"Excess\" = \"Elevated.\" The patient is \"water-logged.\" Caused by heart failure, kidney failure, or excessive sodium intake.",
+   "topic": "fluid_imbalances",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc181"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-182",
+   "front": "FVE/Hypervolemia (Expected Findings)",
+   "back": "Tachycardia (fast heart rate), bounding pulse, hypertension (high BP), tachypnea, confusion, muscle weakness, dyspnea (shortness of breath), crackles in lungs, JVD (distended neck veins), and pitting edema.",
+   "hint": "The body is \"drowning.\" The key signs are JVD, crackles, and edema—all signs of too much fluid in the system.",
+   "topic": "fluid_imbalances",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc182"
+   }
+  },
+  {
+   "id": "FUND-EXAM-3-FC-183",
+   "front": "FVE/Hypervolemia (Lab Tests)",
+   "back": "Lab results show hemodilution: Decreased Hct, Decreased blood osmolarity (<280), and Decreased urine specific gravity (<1.010).",
+   "hint": "Think of it like \"watered-down soup.\" There's too much water (plasma), so the \"stuff\" (Hct) is more dilute.",
+   "topic": "fluid_imbalances",
+   "origin": {
+    "source": "pens/Fundamentals of Nursing/Funds EX-3 terms",
+    "sourceId": "fc183"
+   }
+  }
+ ],
+ "quiz": {
+  "mcq": [],
+  "sata": []
+ }
+}

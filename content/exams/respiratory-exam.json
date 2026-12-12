@@ -1,0 +1,238 @@
+{
+  "year": 1,
+  "semester": "spring",
+  "course": "health-restoration",
+  "courseLabel": "Health Restoration Nursing",
+  "examId": "respiratory-exam",
+  "examName": "ABG & COPD & Emergencies",
+  "subject": "Health Restoration Nursing",
+  "examDate": "",
+  "targetQuestions": 100,
+  "questions": [
+    {
+      "id": "RESP-001",
+      "category": "ABG",
+      "difficulty": "medium",
+      "stem": "A patient's ABG shows pH 7.30, PaCO2 55 mmHg, HCO3 24 mEq/L. What is the primary acid-base disorder?",
+      "options": [
+        "Respiratory alkalosis",
+        "Metabolic alkalosis",
+        "Respiratory acidosis",
+        "Metabolic acidosis"
+      ],
+      "correctIndex": 2,
+      "rationale": "pH 7.30 is acidotic. PaCO2 55 is elevated (respiratory acid), and HCO3 24 is normal. ==The elevated PaCO2 matches the acidotic pH, indicating respiratory acidosis.== HCO3 is not yet elevated, so this is acute (uncompensated).",
+      "source": "author-original"
+    },
+    {
+      "id": "RESP-002",
+      "category": "ABG",
+      "difficulty": "hard",
+      "stem": "A patient with COPD has ABG: pH 7.35, PaCO2 58, HCO3 32. How would you interpret this?",
+      "options": [
+        "Chronic respiratory acidosis with metabolic compensation",
+        "Mixed respiratory and metabolic acidosis",
+        "Acute respiratory acidosis",
+        "Metabolic alkalosis with respiratory compensation"
+      ],
+      "correctIndex": 0,
+      "rationale": "pH 7.35 is at the low end of normal. PaCO2 58 is elevated (respiratory acid). HCO3 32 is elevated (metabolic compensation). ==This pattern indicates chronic respiratory acidosis — the kidneys have had time to retain bicarbonate.== In acute respiratory acidosis, HCO3 would be near normal.",
+      "source": "author-original"
+    },
+    {
+      "id": "RESP-003",
+      "category": "COPD",
+      "difficulty": "medium",
+      "stem": "A patient with COPD has an SpO2 of 86% on room air. What is the nurse's priority action?",
+      "options": [
+        "Apply high-flow oxygen at 10 L/min via non-rebreather mask",
+        "Begin BiPAP immediately",
+        "Administer a nebulized bronchodilator first",
+        "Apply low-flow oxygen at 1-2 L/min via nasal cannula"
+      ],
+      "correctIndex": 3,
+      "rationale": "COPD patients rely on hypoxic drive. ==High-flow oxygen can suppress breathing and cause CO2 retention.== Start with low-flow oxygen (1-2 L NC) targeting SpO2 88-92%. Titrate up gradually if needed while monitoring ABGs and mental status.",
+      "source": "author-original"
+    },
+    {
+      "id": "RESP-004",
+      "category": "Emergencies",
+      "difficulty": "hard",
+      "stem": "After a motor vehicle accident, a patient has absent breath sounds on the left, tracheal deviation to the right, and hypotension. What is the priority intervention?",
+      "options": [
+        "Insert a chest tube on the left side",
+        "Begin CPR immediately",
+        "Obtain a chest X-ray before any intervention",
+        "Perform needle decompression at the second intercostal space, midclavicular line"
+      ],
+      "correctIndex": 3,
+      "rationale": "Absent breath sounds + tracheal deviation away from injury + hypotension = tension pneumothorax. This is a clinical diagnosis — do NOT wait for X-ray. ==Needle decompression immediately relieves pressure.== Chest tube follows.",
+      "source": "author-original"
+    },
+    {
+      "id": "RESP-005",
+      "category": "PE",
+      "difficulty": "medium",
+      "stem": "A postoperative patient suddenly develops pleuritic chest pain, tachypnea (RR 32), and SpO2 88%. The nurse suspects pulmonary embolism. What is the priority intervention?",
+      "options": [
+        "Have the patient perform incentive spirometry",
+        "Administer aspirin and obtain a D-dimer",
+        "Begin thrombolytic therapy immediately",
+        "Apply supplemental oxygen, notify provider, and prepare for imaging"
+      ],
+      "correctIndex": 3,
+      "rationale": "==Suspected PE requires immediate oxygen, provider notification, and diagnostic workup (Wells score, D-dimer or CTPA).== Thrombolytics are only given for massive PE with hemodynamic compromise after confirmation. Incentive spirometry is not appropriate for acute PE.",
+      "source": "author-original"
+    },
+    {
+      "id": "RESP-006",
+      "category": "Asthma",
+      "difficulty": "medium",
+      "stem": "A patient with asthma is using albuterol every 2 hours for symptom relief but reports frequent nighttime awakenings. What does this indicate about their asthma control?",
+      "options": [
+        "Poor control requiring step-up in therapy with daily inhaled corticosteroids",
+        "Good control with appropriate PRN use",
+        "Need for allergy testing only",
+        "Albuterol overuse requiring discontinuation"
+      ],
+      "correctIndex": 0,
+      "rationale": "Using SABA more than twice weekly, nighttime symptoms, or needing SABA for daily control indicates poor asthma control. ==Per GINA guidelines, the patient needs step-up therapy with daily inhaled corticosteroids (ICS), not just PRN bronchodilators.== SABA-only is no longer recommended.",
+      "source": "author-original"
+    },
+    {
+      "id": "RESP-007",
+      "category": "Ventilation",
+      "difficulty": "hard",
+      "stem": "A patient on mechanical ventilation has peak airway pressures increasing from 25 to 45 cmH2O. What is the nurse's priority assessment?",
+      "options": [
+        "Decrease the tidal volume",
+        "Switch from volume control to pressure control mode",
+        "Increase the sedation dose",
+        "Check for tubing kinks, secretions, bronchospasm, or pneumothorax"
+      ],
+      "correctIndex": 3,
+      "rationale": "Increased peak pressure indicates increased airway resistance or decreased compliance. ==Systematic assessment: check tubing for kinks, suction for secretions, listen for bronchospasm/wheezing, assess for pneumothorax, check patient-ventilator synchrony.== Fix the cause before adjusting settings.",
+      "source": "author-original"
+    },
+    {
+      "id": "RESP-008",
+      "category": "ARDS",
+      "difficulty": "hard",
+      "stem": "A patient with ARDS is on mechanical ventilation. Which ventilator strategy is most appropriate?",
+      "options": [
+        "Low tidal volume (6 mL/kg) with adequate PEEP",
+        "High FiO2 (100%) continuously to maintain SpO2 >98%",
+        "High tidal volume (12 mL/kg) to maximize lung expansion",
+        "No sedation to allow spontaneous breathing at all times"
+      ],
+      "correctIndex": 0,
+      "rationale": "==ARDSNET protocol uses low tidal volume (6 mL/kg predicted body weight) to prevent volutrauma and barotrauma.== PEEP recruits alveoli. High tidal volumes worsen lung injury. FiO2 should be weaned to maintain SpO2 88-95%. Sedation is needed for ventilator synchrony.",
+      "source": "author-original"
+    },
+    {
+      "id": "RESP-009",
+      "category": "Assessment",
+      "difficulty": "medium",
+      "stem": "A patient's pulse oximeter reads 94% but the patient is restless, confused, and tachycardic. What is the nurse's best action?",
+      "options": [
+        "Obtain an arterial blood gas to verify oxygenation status",
+        "Document SpO2 94% as acceptable and continue monitoring",
+        "Administer a sedative for agitation",
+        "Increase the oxygen flow rate to raise SpO2"
+      ],
+      "correctIndex": 0,
+      "rationale": "==Pulse oximeters can be inaccurate with poor perfusion, motion, or dark skin.== Clinical signs of hypoxemia (restlessness, confusion, tachycardia) should always override a normal SpO2. ABG provides direct measurement of PaO2 and SaO2.",
+      "source": "author-original"
+    },
+    {
+      "id": "RESP-010",
+      "category": "Infections",
+      "difficulty": "medium",
+      "stem": "A patient with pneumonia has crackles, fever 101.8°F, and productive cough with rusty sputum. Which organism is most likely?",
+      "options": [
+        "Mycoplasma pneumoniae",
+        "Staphylococcus aureus",
+        "Streptococcus pneumoniae",
+        "Pseudomonas aeruginosa"
+      ],
+      "correctIndex": 2,
+      "rationale": "==Rusty sputum is classic for Streptococcus pneumoniae (pneumococcal pneumonia), the most common cause of community-acquired pneumonia.== Pseudomonas and Staph aureus are more common in hospital-acquired or ventilator-associated pneumonia. Mycoplasma causes atypical 'walking' pneumonia.",
+      "source": "author-original"
+    },
+    {
+      "id": "RESP-011",
+      "category": "Non-Invasive Ventilation",
+      "difficulty": "medium",
+      "stem": "A patient with acute COPD exacerbation has respiratory acidosis (pH 7.28, PaCO2 65) but is alert and cooperative. What is the most appropriate initial therapy?",
+      "options": [
+        "CPAP alone",
+        "BiPAP with appropriate IPAP/EPAP settings",
+        "Immediate endotracheal intubation",
+        "High-flow nasal cannula at 40 L/min"
+      ],
+      "correctIndex": 1,
+      "rationale": "==BiPAP is first-line for COPD exacerbation with respiratory acidosis in alert patients.== IPAP reduces work of breathing and improves tidal volume; EPAP prevents airway collapse. It avoids intubation in many cases. CPAP alone does not augment tidal volume.",
+      "source": "author-original"
+    },
+    {
+      "id": "RESP-012",
+      "category": "Heart Failure",
+      "difficulty": "medium",
+      "stem": "A patient with left-sided heart failure reports waking breathless at night and needing to sit upright to breathe. What term describes this symptom?",
+      "options": [
+        "Paroxysmal nocturnal dyspnea",
+        "Cheyne-Stokes respirations",
+        "Kussmaul respirations",
+        "Orthopnea"
+      ],
+      "correctIndex": 0,
+      "rationale": "==Paroxysmal nocturnal dyspnea (PND) = sudden breathlessness at night that awakens the patient, requiring upright positioning.== Caused by reabsorption of interstitial fluid into circulation when supine. Orthopnea = dyspnea when lying flat (relieved by pillows). Kussmaul = deep rapid breathing (DKA).",
+      "source": "author-original"
+    },
+    {
+      "id": "RESP-013",
+      "category": "Medication Administration",
+      "difficulty": "easy",
+      "stem": "A patient is prescribed fluticasone (ICS) via MDI. What is the most important nursing teaching point?",
+      "options": [
+        "Use the inhaler only when experiencing wheezing",
+        "Hold breath for 2 seconds after inhalation",
+        "Rinse mouth after each use to prevent oral candidiasis",
+        "Use a spacer only with rescue inhalers"
+      ],
+      "correctIndex": 2,
+      "rationale": "Inhaled corticosteroids suppress local immunity, causing oral thrush. ==Rinsing mouth and spitting after each use prevents candidiasis.== ICS must be used daily for control, not PRN. Spacers improve delivery for ALL MDIs. Hold breath 10 seconds, not 2.",
+      "source": "author-original"
+    },
+    {
+      "id": "RESP-014",
+      "category": "Trauma",
+      "difficulty": "hard",
+      "stem": "A trauma patient has multiple left rib fractures and paradoxical inward movement of a chest segment during inspiration. What is the priority nursing intervention?",
+      "options": [
+        "Apply tight chest binder to stabilize the flail segment",
+        "Position the patient on the injured side to splint the chest",
+        "Provide adequate analgesia and consider positive pressure ventilation",
+        "Perform needle decompression immediately"
+      ],
+      "correctIndex": 2,
+      "rationale": "Flail chest causes paradoxical movement and severe pain, leading to splinting and atelectasis. Adequate analgesia (epidural, nerve blocks, or systemic) is critical to allow deep breathing. External binding worsens restrictive physiology. ==Positive pressure ventilation stabilizes the segment.== Positioning on the injured side is not standard.",
+      "source": "author-original"
+    },
+    {
+      "id": "RESP-015",
+      "category": "ABG",
+      "difficulty": "medium",
+      "stem": "A patient has DKA with Kussmaul respirations. What acid-base disorder is the body trying to compensate for?",
+      "options": [
+        "Metabolic acidosis",
+        "Respiratory acidosis",
+        "Metabolic alkalosis",
+        "Respiratory alkalosis"
+      ],
+      "correctIndex": 0,
+      "rationale": "==DKA causes metabolic acidosis from ketoacid accumulation.== Kussmaul respirations (deep, rapid breathing) are compensatory hyperventilation — blowing off CO2 to raise pH. The primary disorder is metabolic acidosis; the respiratory response is compensation.",
+      "source": "author-original"
+    }
+  ]
+}

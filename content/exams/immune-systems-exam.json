@@ -1,0 +1,238 @@
+{
+  "year": 1,
+  "semester": "spring",
+  "course": "health-restoration",
+  "courseLabel": "Health Restoration Nursing",
+  "examId": "immune-systems-exam",
+  "examName": "Infection Control & Immunology",
+  "subject": "Health Restoration Nursing",
+  "examDate": "",
+  "targetQuestions": 100,
+  "questions": [
+    {
+      "id": "IMM-001",
+      "category": "Immunology",
+      "difficulty": "medium",
+      "stem": "A patient receives the influenza vaccine. Two weeks later, they are exposed to influenza and do not become ill. What type of immunity has developed?",
+      "options": [
+        "Natural active immunity",
+        "Artificial active immunity",
+        "Natural passive immunity",
+        "Artificial passive immunity"
+      ],
+      "correctIndex": 1,
+      "rationale": "==Vaccines provide artificial active immunity — the body is exposed to antigen artificially (via injection) and produces its own antibodies and memory cells.== Natural active immunity follows infection. Passive immunity involves receiving pre-formed antibodies.",
+      "source": "author-original"
+    },
+    {
+      "id": "IMM-002",
+      "category": "Infection Control",
+      "difficulty": "medium",
+      "stem": "A patient is diagnosed with active pulmonary tuberculosis. Which transmission-based precautions are required?",
+      "options": [
+        "Airborne precautions with negative pressure room and N95 respirator",
+        "Droplet precautions only",
+        "Standard precautions only",
+        "Contact precautions only"
+      ],
+      "correctIndex": 0,
+      "rationale": "TB is transmitted via airborne route — tiny droplet nuclei that remain suspended in air. ==Requires airborne precautions: negative pressure room, N95 or PAPR respirator, and door kept closed.== Contact and droplet precautions are insufficient.",
+      "source": "author-original"
+    },
+    {
+      "id": "IMM-003",
+      "category": "Sepsis",
+      "difficulty": "hard",
+      "stem": "A patient has suspected sepsis with temperature 102.4°F, HR 118, RR 26, and BP 88/52. Lactate is 4.2 mmol/L. What is the priority nursing intervention in the first hour?",
+      "options": [
+        "Administer vasopressors before giving fluids",
+        "Begin fluid resuscitation with 30 mL/kg crystalloids and obtain blood cultures",
+        "Wait for blood culture results before starting antibiotics",
+        "Obtain a CT scan to locate the infection source"
+      ],
+      "correctIndex": 1,
+      "rationale": "Surviving Sepsis Campaign 1-hour bundle: ==measure lactate, obtain blood cultures BEFORE antibiotics (but do not delay antibiotics >1 hour), give 30 mL/kg crystalloids for hypotension or lactate ≥4, and== start broad-spectrum antibiotics. Vasopressors after adequate fluid resuscitation.",
+      "source": "author-original"
+    },
+    {
+      "id": "IMM-004",
+      "category": "Infection Control",
+      "difficulty": "medium",
+      "stem": "A nurse is caring for a patient with C. difficile infection. Which hand hygiene method is most effective?",
+      "options": [
+        "Chlorhexidine gluconate hand wash",
+        "Alcohol-based hand sanitizer",
+        "Any method is equally effective",
+        "Soap and water with vigorous friction for at least 20 seconds"
+      ],
+      "correctIndex": 3,
+      "rationale": "C. difficile forms spores that are resistant to alcohol-based sanitizers. ==Soap and water with mechanical friction physically removes spores.== This is the only exception where soap and water is superior to alcohol sanitizer for hand hygiene.",
+      "source": "author-original"
+    },
+    {
+      "id": "IMM-005",
+      "category": "Immunology",
+      "difficulty": "medium",
+      "stem": "A patient with HIV has a CD4 count of 180 cells/mm³. What does this indicate?",
+      "options": [
+        "AIDS-defining condition requiring prophylaxis for opportunistic infections",
+        "Immune reconstitution inflammatory syndrome",
+        "Early HIV infection with good immune function",
+        "Seroconversion phase"
+      ],
+      "correctIndex": 0,
+      "rationale": "CD4 <200 cells/mm³ defines AIDS. ==At this level, patients require PCP prophylaxis (trimethoprim-sulfamethoxazole) and are at risk for opportunistic infections (TB, toxoplasmosis, cryptococcal meningitis).== Antiretroviral therapy is essential.",
+      "source": "author-original"
+    },
+    {
+      "id": "IMM-006",
+      "category": "Infections",
+      "difficulty": "medium",
+      "stem": "A patient develops a surgical site infection 10 days post-operatively. The wound is erythematous, warm, and draining purulent fluid. Which organism is most likely?",
+      "options": [
+        "Streptococcus pneumoniae",
+        "Clostridioides difficile",
+        "Staphylococcus aureus or MRSA",
+        "Pseudomonas aeruginosa"
+      ],
+      "correctIndex": 2,
+      "rationale": "==Surgical site infections are most commonly caused by skin flora — Staphylococcus aureus (including MRSA) and coagulase-negative staphylococci.== Presentation within 10 days with local signs of infection is classic. C. diff causes GI symptoms, not wound infection.",
+      "source": "author-original"
+    },
+    {
+      "id": "IMM-007",
+      "category": "Emergencies",
+      "difficulty": "hard",
+      "stem": "A patient receives penicillin and immediately develops wheezing, hypotension, and urticaria. What is the first-line treatment?",
+      "options": [
+        "Epinephrine 0.3-0.5 mg IM in the anterolateral thigh",
+        "Methylprednisolone IV",
+        "Albuterol nebulizer",
+        "Diphenhydramine IV push"
+      ],
+      "correctIndex": 0,
+      "rationale": "Anaphylaxis is a medical emergency. Epinephrine is the first-line treatment for all anaphylaxis — it reverses bronchoconstriction and vasodilation. Antihistamines and steroids are adjuncts only. ==IM epinephrine in the thigh has better absorption than subcutaneous or deltoid.==",
+      "source": "author-original"
+    },
+    {
+      "id": "IMM-008",
+      "category": "Infection Control",
+      "difficulty": "medium",
+      "stem": "Which action best demonstrates the principle of standard precautions?",
+      "options": [
+        "Wearing a gown only when caring for patients with known infections",
+        "Using a mask only for patients with respiratory symptoms",
+        "Washing hands only after removing gloves",
+        "Wearing gloves for contact with all blood, body fluids, and mucous membranes"
+      ],
+      "correctIndex": 3,
+      "rationale": "Standard precautions apply to ALL patients. ==Gloves are worn for any anticipated contact with blood, body fluids, mucous membranes, or non-intact skin.== Hand hygiene is performed before AND after glove use. PPE is selected based on anticipated exposure, not known diagnosis.",
+      "source": "author-original"
+    },
+    {
+      "id": "IMM-009",
+      "category": "Immunology",
+      "difficulty": "hard",
+      "stem": "A patient with systemic lupus erythematosus (SLE) has a positive ANA test. What type of hypersensitivity reaction is SLE?",
+      "options": [
+        "Type IV delayed hypersensitivity",
+        "Type I immediate hypersensitivity",
+        "Type III immune complex hypersensitivity",
+        "Type II cytotoxic hypersensitivity"
+      ],
+      "correctIndex": 2,
+      "rationale": "==SLE is a Type III hypersensitivity disease.== Autoantibodies form immune complexes that deposit in tissues (kidneys, skin, joints), activating complement and causing inflammation. Type I is IgE-mediated (allergies). Type II attacks cell surfaces. Type IV is T-cell delayed (TB skin test).",
+      "source": "author-original"
+    },
+    {
+      "id": "IMM-010",
+      "category": "Infection Control",
+      "difficulty": "medium",
+      "stem": "A nurse is preparing to insert a Foley catheter. Which intervention is most important for preventing catheter-associated urinary tract infection (CAUTI)?",
+      "options": [
+        "Irrigating the catheter daily with normal saline",
+        "Using a larger catheter size to prevent leakage",
+        "Maintaining a closed drainage system and securing the catheter",
+        "Changing the catheter every 3 days routinely"
+      ],
+      "correctIndex": 2,
+      "rationale": "==Closed drainage systems and proper securing prevent reflux and bacterial entry.== Routine irrigation and scheduled changes increase infection risk. Larger catheters cause more urethral trauma. CAUTI prevention bundle: insert only when necessary, use aseptic technique, maintain closed system, remove ASAP.",
+      "source": "author-original"
+    },
+    {
+      "id": "IMM-011",
+      "category": "Sepsis",
+      "difficulty": "medium",
+      "stem": "A patient with sepsis has received 30 mL/kg of crystalloids but remains hypotensive with MAP 58 mmHg. What is the next priority?",
+      "options": [
+        "Wait for lactate results before further action",
+        "Administer diuretics to reduce fluid overload",
+        "Begin vasopressor therapy to maintain MAP ≥65 mmHg",
+        "Give another 30 mL/kg fluid bolus"
+      ],
+      "correctIndex": 2,
+      "rationale": "==After adequate fluid resuscitation (30 mL/kg), persistent hypotension indicates septic shock requiring vasopressors (norepinephrine first-line) to maintain MAP ≥65.== Further fluids without vasopressors risk fluid overload. Diuretics are contraindicated in septic shock.",
+      "source": "author-original"
+    },
+    {
+      "id": "IMM-012",
+      "category": "Immunology",
+      "difficulty": "medium",
+      "stem": "A newborn receives antibodies from breast milk. What type of immunity is this?",
+      "options": [
+        "Natural active immunity",
+        "Artificial passive immunity",
+        "Artificial active immunity",
+        "Natural passive immunity"
+      ],
+      "correctIndex": 3,
+      "rationale": "Breast milk contains maternal IgA antibodies that protect the infant's mucosal surfaces. ==This is natural (not medical intervention) passive (pre-formed antibodies, not produced by infant) immunity.== It is temporary, lasting weeks to months.",
+      "source": "author-original"
+    },
+    {
+      "id": "IMM-013",
+      "category": "Infection Control",
+      "difficulty": "easy",
+      "stem": "A patient is on droplet precautions for influenza. Which PPE is required for entry into the room?",
+      "options": [
+        "N95 respirator only",
+        "Surgical mask and eye protection within 3 feet",
+        "Gown and gloves only",
+        "Powered air-purifying respirator (PAPR)"
+      ],
+      "correctIndex": 1,
+      "rationale": "==Droplet precautions require a surgical mask within 3 feet of the patient.== Eye protection is needed if splashing is anticipated. N95/PAPR are for airborne precautions. Gloves and gown are standard precautions used based on anticipated contact.",
+      "source": "author-original"
+    },
+    {
+      "id": "IMM-014",
+      "category": "Autoimmune",
+      "difficulty": "hard",
+      "stem": "A patient with rheumatoid arthritis is starting a TNF-alpha inhibitor (etanercept). What is the most important nursing teaching?",
+      "options": [
+        "Report any signs of infection immediately and avoid live vaccines",
+        "Stop the medication if joint pain improves",
+        "Live vaccines can be given concurrently with etanercept",
+        "The medication cures rheumatoid arthritis"
+      ],
+      "correctIndex": 0,
+      "rationale": "TNF-alpha inhibitors are immunosuppressants. ==They increase infection risk (including TB reactivation) and are contraindicated with live vaccines.== Patients must report fever or infection signs promptly. Vaccines should be updated BEFORE starting biologics. These medications manage but do not cure RA.",
+      "source": "author-original"
+    },
+    {
+      "id": "IMM-015",
+      "category": "Infection Control",
+      "difficulty": "medium",
+      "stem": "A nurse is removing a central line. What is the correct sequence to prevent infection?",
+      "options": [
+        "Pull the catheter quickly without removing the dressing first",
+        "Remove the dressing, pull the catheter, then clean the site",
+        "Clean hands, remove dressing, disinfect insertion site, remove catheter using sterile technique, apply pressure with sterile gauze",
+        "Have the patient cough during removal to prevent air embolism"
+      ],
+      "correctIndex": 2,
+      "rationale": "Central line removal requires aseptic technique: ==hand hygiene, remove dressing, disinfect site, remove gently with patient supine and holding breath/Valsalva (prevents air embolism), apply pressure with sterile gauze, monitor for== bleeding and air embolism signs.",
+      "source": "author-original"
+    }
+  ]
+}

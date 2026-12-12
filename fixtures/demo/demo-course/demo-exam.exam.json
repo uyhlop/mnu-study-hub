@@ -1,0 +1,1125 @@
+{
+  "schema": "mnu-hub/exam@1",
+  "id": "demo-course/demo-exam",
+  "class": "Demo Course",
+  "classSlug": "demo-course",
+  "examTitle": "Demo Exam",
+  "examSlug": "demo-exam",
+  "title": "Demo Course Demo Exam",
+  "status": "aligned-pending",
+  "disclaimer": null,
+  "sources": [
+    "Test-only beginner nursing demo. No course materials used.",
+    "https://www.cdc.gov/clean-hands/hcp/clinical-safety/",
+    "https://www.jointcommission.org/en-us/knowledge-library/support-center/standards-interpretation/standards-faqs/000001463",
+    "https://www.ahrq.gov/teamstepps-program/curriculum/communication/overview/index.html",
+    "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/sbar.html"
+  ],
+  "matching": {
+    "pairs": []
+  },
+  "exam": {
+    "mcq": [
+      {
+        "id": "DEMO-MCQ-001",
+        "type": "MCQ",
+        "topic": "Hand hygiene",
+        "stem": "You remove your gloves after patient care. What should you do next?",
+        "options": [
+          {
+            "id": "DEMO-MCQ-001-O1",
+            "letter": "A",
+            "text": "Rinse the gloves",
+            "correct": false
+          },
+          {
+            "id": "DEMO-MCQ-001-O2",
+            "letter": "B",
+            "text": "Reuse the gloves",
+            "correct": false
+          },
+          {
+            "id": "DEMO-MCQ-001-O3",
+            "letter": "C",
+            "text": "Clean both hands",
+            "correct": true
+          },
+          {
+            "id": "DEMO-MCQ-001-O4",
+            "letter": "D",
+            "text": "Wipe your badge",
+            "correct": false
+          }
+        ],
+        "correctOptionId": "DEMO-MCQ-001-O3",
+        "correctIndex": 2,
+        "displayLetter": "C",
+        "rationale": "Clean your hands promptly after removing gloves. Hands can become contaminated during removal.",
+        "sourceRefs": [
+          "https://www.cdc.gov/clean-hands/hcp/clinical-safety/"
+        ]
+      },
+      {
+        "id": "DEMO-MCQ-002",
+        "type": "MCQ",
+        "topic": "Patient identification",
+        "stem": "Which detail identifies a patient rather than a location?",
+        "options": [
+          {
+            "id": "DEMO-MCQ-002-O1",
+            "letter": "A",
+            "text": "Medical record number",
+            "correct": true
+          },
+          {
+            "id": "DEMO-MCQ-002-O2",
+            "letter": "B",
+            "text": "Assigned room number",
+            "correct": false
+          },
+          {
+            "id": "DEMO-MCQ-002-O3",
+            "letter": "C",
+            "text": "Current floor number",
+            "correct": false
+          },
+          {
+            "id": "DEMO-MCQ-002-O4",
+            "letter": "D",
+            "text": "Treatment bay number",
+            "correct": false
+          }
+        ],
+        "correctOptionId": "DEMO-MCQ-002-O1",
+        "correctIndex": 0,
+        "displayLetter": "A",
+        "rationale": "A medical record number is linked to the person. Room, floor, and bay numbers identify locations.",
+        "sourceRefs": [
+          "https://www.jointcommission.org/en-us/knowledge-library/support-center/standards-interpretation/standards-faqs/000001463"
+        ]
+      },
+      {
+        "id": "DEMO-MCQ-003",
+        "type": "MCQ",
+        "topic": "Communication",
+        "stem": "A patient repeats home care instructions in their own words. Which method is the nurse using?",
+        "options": [
+          {
+            "id": "DEMO-MCQ-003-O1",
+            "letter": "A",
+            "text": "A handoff",
+            "correct": false
+          },
+          {
+            "id": "DEMO-MCQ-003-O2",
+            "letter": "B",
+            "text": "A call-out",
+            "correct": false
+          },
+          {
+            "id": "DEMO-MCQ-003-O3",
+            "letter": "C",
+            "text": "A checklist",
+            "correct": false
+          },
+          {
+            "id": "DEMO-MCQ-003-O4",
+            "letter": "D",
+            "text": "Teach-back",
+            "correct": true
+          }
+        ],
+        "correctOptionId": "DEMO-MCQ-003-O4",
+        "correctIndex": 3,
+        "displayLetter": "D",
+        "rationale": "Teach-back uses the patient?s explanation to check whether the teaching was clear.",
+        "sourceRefs": [
+          "https://www.ahrq.gov/teamstepps-program/curriculum/communication/overview/index.html"
+        ]
+      },
+      {
+        "id": "DEMO-MCQ-004",
+        "type": "MCQ",
+        "topic": "Hand hygiene",
+        "stem": "Your hands are visibly dirty. How should you clean them?",
+        "options": [
+          {
+            "id": "DEMO-MCQ-004-O1",
+            "letter": "A",
+            "text": "Use hand rub alone",
+            "correct": false
+          },
+          {
+            "id": "DEMO-MCQ-004-O2",
+            "letter": "B",
+            "text": "Use soap and water",
+            "correct": true
+          },
+          {
+            "id": "DEMO-MCQ-004-O3",
+            "letter": "C",
+            "text": "Use a dry cloth only",
+            "correct": false
+          },
+          {
+            "id": "DEMO-MCQ-004-O4",
+            "letter": "D",
+            "text": "Use only warm water",
+            "correct": false
+          }
+        ],
+        "correctOptionId": "DEMO-MCQ-004-O2",
+        "correctIndex": 1,
+        "displayLetter": "B",
+        "rationale": "Wash visibly dirty hands with soap and water.",
+        "sourceRefs": [
+          "https://www.cdc.gov/clean-hands/hcp/clinical-safety/"
+        ]
+      },
+      {
+        "id": "DEMO-MCQ-005",
+        "type": "MCQ",
+        "topic": "SBAR",
+        "stem": "Which part of SBAR states the immediate reason for calling?",
+        "options": [
+          {
+            "id": "DEMO-MCQ-005-O1",
+            "letter": "A",
+            "text": "Relevant background",
+            "correct": false
+          },
+          {
+            "id": "DEMO-MCQ-005-O2",
+            "letter": "B",
+            "text": "Current situation",
+            "correct": true
+          },
+          {
+            "id": "DEMO-MCQ-005-O3",
+            "letter": "C",
+            "text": "Current assessment",
+            "correct": false
+          },
+          {
+            "id": "DEMO-MCQ-005-O4",
+            "letter": "D",
+            "text": "Recommended action",
+            "correct": false
+          }
+        ],
+        "correctOptionId": "DEMO-MCQ-005-O2",
+        "correctIndex": 1,
+        "displayLetter": "B",
+        "rationale": "Situation states why you are contacting the team member now.",
+        "sourceRefs": [
+          "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/sbar.html"
+        ]
+      },
+      {
+        "id": "DEMO-MCQ-006",
+        "type": "MCQ",
+        "topic": "Patient identification",
+        "stem": "A patient moves to another bed. Which identification detail should still match the record?",
+        "options": [
+          {
+            "id": "DEMO-MCQ-006-O1",
+            "letter": "A",
+            "text": "The patient?s bed number",
+            "correct": false
+          },
+          {
+            "id": "DEMO-MCQ-006-O2",
+            "letter": "B",
+            "text": "The patient?s room number",
+            "correct": false
+          },
+          {
+            "id": "DEMO-MCQ-006-O3",
+            "letter": "C",
+            "text": "The patient?s floor number",
+            "correct": false
+          },
+          {
+            "id": "DEMO-MCQ-006-O4",
+            "letter": "D",
+            "text": "The patient?s birth date",
+            "correct": true
+          }
+        ],
+        "correctOptionId": "DEMO-MCQ-006-O4",
+        "correctIndex": 3,
+        "displayLetter": "D",
+        "rationale": "Date of birth identifies the person and does not change when the patient moves.",
+        "sourceRefs": [
+          "https://www.jointcommission.org/en-us/knowledge-library/support-center/standards-interpretation/standards-faqs/000001463"
+        ]
+      },
+      {
+        "id": "DEMO-MCQ-007",
+        "type": "MCQ",
+        "topic": "Hand hygiene",
+        "stem": "A nurse uses alcohol-based hand rub. When should the nurse stop rubbing?",
+        "options": [
+          {
+            "id": "DEMO-MCQ-007-O1",
+            "letter": "A",
+            "text": "When hands feel dry",
+            "correct": true
+          },
+          {
+            "id": "DEMO-MCQ-007-O2",
+            "letter": "B",
+            "text": "When hands feel cool",
+            "correct": false
+          },
+          {
+            "id": "DEMO-MCQ-007-O3",
+            "letter": "C",
+            "text": "When hands feel damp",
+            "correct": false
+          },
+          {
+            "id": "DEMO-MCQ-007-O4",
+            "letter": "D",
+            "text": "When hands feel warm",
+            "correct": false
+          }
+        ],
+        "correctOptionId": "DEMO-MCQ-007-O1",
+        "correctIndex": 0,
+        "displayLetter": "A",
+        "rationale": "Cover all hand surfaces and keep rubbing until they feel dry.",
+        "sourceRefs": [
+          "https://www.cdc.gov/clean-hands/hcp/clinical-safety/"
+        ]
+      },
+      {
+        "id": "DEMO-MCQ-008",
+        "type": "MCQ",
+        "topic": "SBAR",
+        "stem": "Which part of SBAR contains relevant history about the current concern?",
+        "options": [
+          {
+            "id": "DEMO-MCQ-008-O1",
+            "letter": "A",
+            "text": "Current situation",
+            "correct": false
+          },
+          {
+            "id": "DEMO-MCQ-008-O2",
+            "letter": "B",
+            "text": "Current assessment",
+            "correct": false
+          },
+          {
+            "id": "DEMO-MCQ-008-O3",
+            "letter": "C",
+            "text": "Relevant background",
+            "correct": true
+          },
+          {
+            "id": "DEMO-MCQ-008-O4",
+            "letter": "D",
+            "text": "Recommended action",
+            "correct": false
+          }
+        ],
+        "correctOptionId": "DEMO-MCQ-008-O3",
+        "correctIndex": 2,
+        "displayLetter": "C",
+        "rationale": "Background gives relevant history or context for the current concern.",
+        "sourceRefs": [
+          "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/sbar.html"
+        ]
+      },
+      {
+        "id": "DEMO-MCQ-009",
+        "type": "MCQ",
+        "topic": "Patient identification",
+        "stem": "Where should the nurse label a collected blood specimen?",
+        "options": [
+          {
+            "id": "DEMO-MCQ-009-O1",
+            "letter": "A",
+            "text": "Beside the printer",
+            "correct": false
+          },
+          {
+            "id": "DEMO-MCQ-009-O2",
+            "letter": "B",
+            "text": "At the nurses? desk",
+            "correct": false
+          },
+          {
+            "id": "DEMO-MCQ-009-O3",
+            "letter": "C",
+            "text": "Outside the room",
+            "correct": false
+          },
+          {
+            "id": "DEMO-MCQ-009-O4",
+            "letter": "D",
+            "text": "Beside the patient",
+            "correct": true
+          }
+        ],
+        "correctOptionId": "DEMO-MCQ-009-O4",
+        "correctIndex": 3,
+        "displayLetter": "D",
+        "rationale": "Label the specimen in the patient?s presence after verifying two identifiers.",
+        "sourceRefs": [
+          "https://www.jointcommission.org/en-us/knowledge-library/support-center/standards-interpretation/standards-faqs/000001463"
+        ]
+      },
+      {
+        "id": "DEMO-MCQ-010",
+        "type": "MCQ",
+        "topic": "Communication",
+        "stem": "At shift change, the outgoing nurse transfers care to the incoming nurse. What is this called?",
+        "options": [
+          {
+            "id": "DEMO-MCQ-010-O1",
+            "letter": "A",
+            "text": "A handoff",
+            "correct": true
+          },
+          {
+            "id": "DEMO-MCQ-010-O2",
+            "letter": "B",
+            "text": "A call-out",
+            "correct": false
+          },
+          {
+            "id": "DEMO-MCQ-010-O3",
+            "letter": "C",
+            "text": "Teach-back",
+            "correct": false
+          },
+          {
+            "id": "DEMO-MCQ-010-O4",
+            "letter": "D",
+            "text": "A check-back",
+            "correct": false
+          }
+        ],
+        "correctOptionId": "DEMO-MCQ-010-O1",
+        "correctIndex": 0,
+        "displayLetter": "A",
+        "rationale": "A handoff transfers patient information and responsibility between caregivers.",
+        "sourceRefs": [
+          "https://www.ahrq.gov/teamstepps-program/curriculum/communication/overview/index.html"
+        ]
+      },
+      {
+        "id": "DEMO-MCQ-011",
+        "type": "MCQ",
+        "topic": "SBAR",
+        "stem": "Which part of SBAR communicates the nurse?s interpretation of the findings?",
+        "options": [
+          {
+            "id": "DEMO-MCQ-011-O1",
+            "letter": "A",
+            "text": "Current situation",
+            "correct": false
+          },
+          {
+            "id": "DEMO-MCQ-011-O2",
+            "letter": "B",
+            "text": "Current assessment",
+            "correct": true
+          },
+          {
+            "id": "DEMO-MCQ-011-O3",
+            "letter": "C",
+            "text": "Relevant background",
+            "correct": false
+          },
+          {
+            "id": "DEMO-MCQ-011-O4",
+            "letter": "D",
+            "text": "Recommended action",
+            "correct": false
+          }
+        ],
+        "correctOptionId": "DEMO-MCQ-011-O2",
+        "correctIndex": 1,
+        "displayLetter": "B",
+        "rationale": "Assessment communicates what you think is happening based on your findings.",
+        "sourceRefs": [
+          "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/sbar.html"
+        ]
+      },
+      {
+        "id": "DEMO-MCQ-012",
+        "type": "MCQ",
+        "topic": "Hand hygiene",
+        "stem": "A nurse will touch a patient for a routine check. When should the nurse clean their hands?",
+        "options": [
+          {
+            "id": "DEMO-MCQ-012-O1",
+            "letter": "A",
+            "text": "After the shift ends",
+            "correct": false
+          },
+          {
+            "id": "DEMO-MCQ-012-O2",
+            "letter": "B",
+            "text": "At the next meal break",
+            "correct": false
+          },
+          {
+            "id": "DEMO-MCQ-012-O3",
+            "letter": "C",
+            "text": "Before patient contact",
+            "correct": true
+          },
+          {
+            "id": "DEMO-MCQ-012-O4",
+            "letter": "D",
+            "text": "When the patient asks",
+            "correct": false
+          }
+        ],
+        "correctOptionId": "DEMO-MCQ-012-O3",
+        "correctIndex": 2,
+        "displayLetter": "C",
+        "rationale": "Hand hygiene is indicated immediately before touching the patient.",
+        "sourceRefs": [
+          "https://www.cdc.gov/clean-hands/hcp/clinical-safety/"
+        ]
+      },
+      {
+        "id": "DEMO-MCQ-013",
+        "type": "MCQ",
+        "topic": "Patient identification",
+        "stem": "Two patients share the same name. Which additional detail can help distinguish them?",
+        "options": [
+          {
+            "id": "DEMO-MCQ-013-O1",
+            "letter": "A",
+            "text": "Medical record number",
+            "correct": true
+          },
+          {
+            "id": "DEMO-MCQ-013-O2",
+            "letter": "B",
+            "text": "Assigned room number",
+            "correct": false
+          },
+          {
+            "id": "DEMO-MCQ-013-O3",
+            "letter": "C",
+            "text": "Current floor number",
+            "correct": false
+          },
+          {
+            "id": "DEMO-MCQ-013-O4",
+            "letter": "D",
+            "text": "Treatment bay number",
+            "correct": false
+          }
+        ],
+        "correctOptionId": "DEMO-MCQ-013-O1",
+        "correctIndex": 0,
+        "displayLetter": "A",
+        "rationale": "An assigned medical record number is a second person-specific identifier.",
+        "sourceRefs": [
+          "https://www.jointcommission.org/en-us/knowledge-library/support-center/standards-interpretation/standards-faqs/000001463"
+        ]
+      },
+      {
+        "id": "DEMO-MCQ-014",
+        "type": "MCQ",
+        "topic": "Communication",
+        "stem": "The receiver has repeated the message. Who confirms that the repeat-back is accurate?",
+        "options": [
+          {
+            "id": "DEMO-MCQ-014-O1",
+            "letter": "A",
+            "text": "The unit visitor",
+            "correct": false
+          },
+          {
+            "id": "DEMO-MCQ-014-O2",
+            "letter": "B",
+            "text": "The patient?s guest",
+            "correct": false
+          },
+          {
+            "id": "DEMO-MCQ-014-O3",
+            "letter": "C",
+            "text": "The next shift nurse",
+            "correct": false
+          },
+          {
+            "id": "DEMO-MCQ-014-O4",
+            "letter": "D",
+            "text": "The message sender",
+            "correct": true
+          }
+        ],
+        "correctOptionId": "DEMO-MCQ-014-O4",
+        "correctIndex": 3,
+        "displayLetter": "D",
+        "rationale": "The sender verifies that the receiver repeated the message accurately.",
+        "sourceRefs": [
+          "https://www.ahrq.gov/teamstepps-program/curriculum/communication/overview/index.html"
+        ]
+      },
+      {
+        "id": "DEMO-MCQ-015",
+        "type": "MCQ",
+        "topic": "SBAR",
+        "stem": "Which part of SBAR contains the action the nurse is asking for?",
+        "options": [
+          {
+            "id": "DEMO-MCQ-015-O1",
+            "letter": "A",
+            "text": "Current situation",
+            "correct": false
+          },
+          {
+            "id": "DEMO-MCQ-015-O2",
+            "letter": "B",
+            "text": "Relevant background",
+            "correct": false
+          },
+          {
+            "id": "DEMO-MCQ-015-O3",
+            "letter": "C",
+            "text": "Recommended action",
+            "correct": true
+          },
+          {
+            "id": "DEMO-MCQ-015-O4",
+            "letter": "D",
+            "text": "Current assessment",
+            "correct": false
+          }
+        ],
+        "correctOptionId": "DEMO-MCQ-015-O3",
+        "correctIndex": 2,
+        "displayLetter": "C",
+        "rationale": "Recommendation or request states what action you need from the receiver.",
+        "sourceRefs": [
+          "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/sbar.html"
+        ]
+      },
+      {
+        "id": "DEMO-MCQ-016",
+        "type": "MCQ",
+        "topic": "Hand hygiene",
+        "stem": "A nurse touched the patient?s bed rail but did not touch the patient. What should the nurse do before moving on?",
+        "options": [
+          {
+            "id": "DEMO-MCQ-016-O1",
+            "letter": "A",
+            "text": "Wipe their badge",
+            "correct": false
+          },
+          {
+            "id": "DEMO-MCQ-016-O2",
+            "letter": "B",
+            "text": "Clean both hands",
+            "correct": true
+          },
+          {
+            "id": "DEMO-MCQ-016-O3",
+            "letter": "C",
+            "text": "Check the chart",
+            "correct": false
+          },
+          {
+            "id": "DEMO-MCQ-016-O4",
+            "letter": "D",
+            "text": "Adjust the bed",
+            "correct": false
+          }
+        ],
+        "correctOptionId": "DEMO-MCQ-016-O2",
+        "correctIndex": 1,
+        "displayLetter": "B",
+        "rationale": "Touching the patient?s surroundings is an indication for hand hygiene.",
+        "sourceRefs": [
+          "https://www.cdc.gov/clean-hands/hcp/clinical-safety/"
+        ]
+      },
+      {
+        "id": "DEMO-MCQ-017",
+        "type": "MCQ",
+        "topic": "Communication",
+        "stem": "Which communication tool shares important information with the team at the same time?",
+        "options": [
+          {
+            "id": "DEMO-MCQ-017-O1",
+            "letter": "A",
+            "text": "A call-out",
+            "correct": true
+          },
+          {
+            "id": "DEMO-MCQ-017-O2",
+            "letter": "B",
+            "text": "A handoff",
+            "correct": false
+          },
+          {
+            "id": "DEMO-MCQ-017-O3",
+            "letter": "C",
+            "text": "Teach-back",
+            "correct": false
+          },
+          {
+            "id": "DEMO-MCQ-017-O4",
+            "letter": "D",
+            "text": "A check-back",
+            "correct": false
+          }
+        ],
+        "correctOptionId": "DEMO-MCQ-017-O1",
+        "correctIndex": 0,
+        "displayLetter": "A",
+        "rationale": "A call-out alerts the team to important information together.",
+        "sourceRefs": [
+          "https://www.ahrq.gov/teamstepps-program/curriculum/communication/overview/index.html"
+        ]
+      },
+      {
+        "id": "DEMO-MCQ-018",
+        "type": "MCQ",
+        "topic": "Patient identification",
+        "stem": "What on an ID wristband actually helps identify the patient?",
+        "options": [
+          {
+            "id": "DEMO-MCQ-018-O1",
+            "letter": "A",
+            "text": "The color displayed",
+            "correct": false
+          },
+          {
+            "id": "DEMO-MCQ-018-O2",
+            "letter": "B",
+            "text": "The name displayed",
+            "correct": true
+          },
+          {
+            "id": "DEMO-MCQ-018-O3",
+            "letter": "C",
+            "text": "The size of the band",
+            "correct": false
+          },
+          {
+            "id": "DEMO-MCQ-018-O4",
+            "letter": "D",
+            "text": "The band?s material",
+            "correct": false
+          }
+        ],
+        "correctOptionId": "DEMO-MCQ-018-O2",
+        "correctIndex": 1,
+        "displayLetter": "B",
+        "rationale": "The printed person-specific information identifies the patient. The physical band is only a source of that information.",
+        "sourceRefs": [
+          "https://www.jointcommission.org/en-us/knowledge-library/support-center/standards-interpretation/standards-faqs/000001463"
+        ]
+      }
+    ],
+    "sata": [
+      {
+        "id": "DEMO-SATA-001",
+        "type": "SATA",
+        "topic": "Hand hygiene",
+        "stem": "When should a nurse clean their hands?",
+        "options": [
+          {
+            "id": "DEMO-SATA-001-O1",
+            "letter": "A",
+            "text": "Before touching a patient",
+            "correct": true
+          },
+          {
+            "id": "DEMO-SATA-001-O2",
+            "letter": "B",
+            "text": "After touching a bed rail",
+            "correct": true
+          },
+          {
+            "id": "DEMO-SATA-001-O3",
+            "letter": "C",
+            "text": "Only at the end of a shift",
+            "correct": false
+          },
+          {
+            "id": "DEMO-SATA-001-O4",
+            "letter": "D",
+            "text": "Immediately after removing gloves",
+            "correct": true
+          },
+          {
+            "id": "DEMO-SATA-001-O5",
+            "letter": "E",
+            "text": "Only when a patient requests it",
+            "correct": false
+          }
+        ],
+        "correctOptionIds": [
+          "DEMO-SATA-001-O1",
+          "DEMO-SATA-001-O2",
+          "DEMO-SATA-001-O4"
+        ],
+        "rationale": "Hand hygiene is indicated before touching a patient, after contact with the patient?s surroundings, and after taking off gloves.",
+        "sourceRefs": [
+          "https://www.cdc.gov/clean-hands/hcp/clinical-safety/"
+        ]
+      },
+      {
+        "id": "DEMO-SATA-002",
+        "type": "SATA",
+        "topic": "Patient identification",
+        "stem": "Which items can serve as person-specific patient identifiers if approved by the facility?",
+        "options": [
+          {
+            "id": "DEMO-SATA-002-O1",
+            "letter": "A",
+            "text": "Full name",
+            "correct": true
+          },
+          {
+            "id": "DEMO-SATA-002-O2",
+            "letter": "B",
+            "text": "Room number",
+            "correct": false
+          },
+          {
+            "id": "DEMO-SATA-002-O3",
+            "letter": "C",
+            "text": "Date of birth",
+            "correct": true
+          },
+          {
+            "id": "DEMO-SATA-002-O4",
+            "letter": "D",
+            "text": "Bed location",
+            "correct": false
+          },
+          {
+            "id": "DEMO-SATA-002-O5",
+            "letter": "E",
+            "text": "Medical record number",
+            "correct": true
+          }
+        ],
+        "correctOptionIds": [
+          "DEMO-SATA-002-O1",
+          "DEMO-SATA-002-O3",
+          "DEMO-SATA-002-O5"
+        ],
+        "rationale": "Name, birth date, and medical record number identify a person. Bed and room labels show location.",
+        "sourceRefs": [
+          "https://www.jointcommission.org/en-us/knowledge-library/support-center/standards-interpretation/standards-faqs/000001463"
+        ]
+      },
+      {
+        "id": "DEMO-SATA-003",
+        "type": "SATA",
+        "topic": "Hand hygiene",
+        "stem": "Which actions are part of using alcohol-based hand rub correctly?",
+        "options": [
+          {
+            "id": "DEMO-SATA-003-O1",
+            "letter": "A",
+            "text": "Cover all hand surfaces",
+            "correct": true
+          },
+          {
+            "id": "DEMO-SATA-003-O2",
+            "letter": "B",
+            "text": "Wipe the product off right away",
+            "correct": false
+          },
+          {
+            "id": "DEMO-SATA-003-O3",
+            "letter": "C",
+            "text": "Rub until hands feel dry",
+            "correct": true
+          },
+          {
+            "id": "DEMO-SATA-003-O4",
+            "letter": "D",
+            "text": "Apply the indicated amount",
+            "correct": true
+          },
+          {
+            "id": "DEMO-SATA-003-O5",
+            "letter": "E",
+            "text": "Skip the thumbs",
+            "correct": false
+          }
+        ],
+        "correctOptionIds": [
+          "DEMO-SATA-003-O1",
+          "DEMO-SATA-003-O3",
+          "DEMO-SATA-003-O4"
+        ],
+        "rationale": "Use the indicated amount, cover all surfaces including the thumbs, and rub until dry.",
+        "sourceRefs": [
+          "https://www.cdc.gov/clean-hands/hcp/clinical-safety/"
+        ]
+      },
+      {
+        "id": "DEMO-SATA-004",
+        "type": "SATA",
+        "topic": "Communication",
+        "stem": "Which steps close the communication loop?",
+        "options": [
+          {
+            "id": "DEMO-SATA-004-O1",
+            "letter": "A",
+            "text": "Sender states the message",
+            "correct": true
+          },
+          {
+            "id": "DEMO-SATA-004-O2",
+            "letter": "B",
+            "text": "Receiver repeats key information",
+            "correct": true
+          },
+          {
+            "id": "DEMO-SATA-004-O3",
+            "letter": "C",
+            "text": "Sender confirms the repeat-back",
+            "correct": true
+          },
+          {
+            "id": "DEMO-SATA-004-O4",
+            "letter": "D",
+            "text": "Receiver guesses what was meant",
+            "correct": false
+          },
+          {
+            "id": "DEMO-SATA-004-O5",
+            "letter": "E",
+            "text": "Both people end without a check",
+            "correct": false
+          }
+        ],
+        "correctOptionIds": [
+          "DEMO-SATA-004-O1",
+          "DEMO-SATA-004-O2",
+          "DEMO-SATA-004-O3"
+        ],
+        "rationale": "The sender states the message, the receiver repeats it, and the sender verifies what was heard.",
+        "sourceRefs": [
+          "https://www.ahrq.gov/teamstepps-program/curriculum/communication/overview/index.html"
+        ]
+      },
+      {
+        "id": "DEMO-SATA-005",
+        "type": "SATA",
+        "topic": "SBAR",
+        "stem": "Which concepts belong in an SBAR report?",
+        "options": [
+          {
+            "id": "DEMO-SATA-005-O1",
+            "letter": "A",
+            "text": "Situation",
+            "correct": true
+          },
+          {
+            "id": "DEMO-SATA-005-O2",
+            "letter": "B",
+            "text": "Background",
+            "correct": true
+          },
+          {
+            "id": "DEMO-SATA-005-O3",
+            "letter": "C",
+            "text": "Room assignment as a required step",
+            "correct": false
+          },
+          {
+            "id": "DEMO-SATA-005-O4",
+            "letter": "D",
+            "text": "Assessment",
+            "correct": true
+          },
+          {
+            "id": "DEMO-SATA-005-O5",
+            "letter": "E",
+            "text": "Recommendation",
+            "correct": true
+          }
+        ],
+        "correctOptionIds": [
+          "DEMO-SATA-005-O1",
+          "DEMO-SATA-005-O2",
+          "DEMO-SATA-005-O4",
+          "DEMO-SATA-005-O5"
+        ],
+        "rationale": "SBAR organizes the report into Situation, Background, Assessment, and Recommendation or Request.",
+        "sourceRefs": [
+          "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/sbar.html"
+        ]
+      },
+      {
+        "id": "DEMO-SATA-006",
+        "type": "SATA",
+        "topic": "Hand hygiene",
+        "stem": "When should a nurse change gloves and clean their hands?",
+        "options": [
+          {
+            "id": "DEMO-SATA-006-O1",
+            "letter": "A",
+            "text": "When a glove tears",
+            "correct": true
+          },
+          {
+            "id": "DEMO-SATA-006-O2",
+            "letter": "B",
+            "text": "Only after the shift",
+            "correct": false
+          },
+          {
+            "id": "DEMO-SATA-006-O3",
+            "letter": "C",
+            "text": "Between patients",
+            "correct": true
+          },
+          {
+            "id": "DEMO-SATA-006-O4",
+            "letter": "D",
+            "text": "When gloves have visible blood on them",
+            "correct": true
+          },
+          {
+            "id": "DEMO-SATA-006-O5",
+            "letter": "E",
+            "text": "Only when the gloves feel loose",
+            "correct": false
+          }
+        ],
+        "correctOptionIds": [
+          "DEMO-SATA-006-O1",
+          "DEMO-SATA-006-O3",
+          "DEMO-SATA-006-O4"
+        ],
+        "rationale": "Change gloves and clean hands if gloves are damaged or blood-soiled, and when moving to another patient.",
+        "sourceRefs": [
+          "https://www.cdc.gov/clean-hands/hcp/clinical-safety/"
+        ]
+      }
+    ],
+    "bowtie": [
+      {
+        "id": "DEMO-BOWTIE-001",
+        "type": "BOWTIE",
+        "topic": "Patient identification",
+        "stem": "Before collecting a blood sample, a nurse sees that the name on the specimen order differs from the name printed on the patient?s wristband.",
+        "parts": [
+          {
+            "id": "DEMO-BOWTIE-001-P1",
+            "label": "Condition",
+            "prompt": "What is the main safety concern?",
+            "options": [
+              {
+                "id": "DEMO-BOWTIE-001-P1-O1",
+                "text": "An overdue chart entry",
+                "correct": false
+              },
+              {
+                "id": "DEMO-BOWTIE-001-P1-O2",
+                "text": "A possible patient mismatch",
+                "correct": true
+              },
+              {
+                "id": "DEMO-BOWTIE-001-P1-O3",
+                "text": "A missing handoff summary",
+                "correct": false
+              },
+              {
+                "id": "DEMO-BOWTIE-001-P1-O4",
+                "text": "A delay in delivery",
+                "correct": false
+              }
+            ],
+            "correctOptionIds": [
+              "DEMO-BOWTIE-001-P1-O2"
+            ]
+          },
+          {
+            "id": "DEMO-BOWTIE-001-P2",
+            "label": "Actions",
+            "prompt": "Select the two safest actions.",
+            "options": [
+              {
+                "id": "DEMO-BOWTIE-001-P2-O1",
+                "text": "Use the bed number to confirm",
+                "correct": false
+              },
+              {
+                "id": "DEMO-BOWTIE-001-P2-O2",
+                "text": "Pause the collection",
+                "correct": true
+              },
+              {
+                "id": "DEMO-BOWTIE-001-P2-O3",
+                "text": "Label the tube at the desk",
+                "correct": false
+              },
+              {
+                "id": "DEMO-BOWTIE-001-P2-O4",
+                "text": "Verify two approved identifiers",
+                "correct": true
+              },
+              {
+                "id": "DEMO-BOWTIE-001-P2-O5",
+                "text": "Use the order name alone",
+                "correct": false
+              }
+            ],
+            "correctOptionIds": [
+              "DEMO-BOWTIE-001-P2-O2",
+              "DEMO-BOWTIE-001-P2-O4"
+            ]
+          },
+          {
+            "id": "DEMO-BOWTIE-001-P3",
+            "label": "Monitor",
+            "prompt": "What should the nurse check before proceeding?",
+            "options": [
+              {
+                "id": "DEMO-BOWTIE-001-P3-O1",
+                "text": "The label printer is nearby",
+                "correct": false
+              },
+              {
+                "id": "DEMO-BOWTIE-001-P3-O2",
+                "text": "The bed is in the same location",
+                "correct": false
+              },
+              {
+                "id": "DEMO-BOWTIE-001-P3-O3",
+                "text": "Two identifiers match the order",
+                "correct": true
+              },
+              {
+                "id": "DEMO-BOWTIE-001-P3-O4",
+                "text": "The nurse recognizes the patient",
+                "correct": false
+              }
+            ],
+            "correctOptionIds": [
+              "DEMO-BOWTIE-001-P3-O3"
+            ]
+          }
+        ],
+        "rationale": "A mismatch could lead to collecting a specimen from the wrong person. Pause and resolve the discrepancy using two approved person-specific identifiers. Once the order and patient match, label the specimen in the patient?s presence.",
+        "sourceRefs": [
+          "https://www.jointcommission.org/en-us/knowledge-library/support-center/standards-interpretation/standards-faqs/000001463"
+        ]
+      }
+    ],
+    "match": [],
+    "fill": [],
+    "numeric": []
+  }
+}

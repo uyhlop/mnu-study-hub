@@ -1,0 +1,313 @@
+{
+  "year": 2,
+  "semester": "spring",
+  "course": "community-health",
+  "courseLabel": "Community Health Nursing",
+  "examId": "community-health-exam",
+  "examName": "Epidemiology & Prevention & Public Health",
+  "subject": "Community Health Nursing",
+  "examDate": "",
+  "targetQuestions": 100,
+  "questions": [
+    {
+      "id": "CH-001",
+      "category": "Prevention",
+      "difficulty": "easy",
+      "stem": "Which level of prevention includes vaccination programs?",
+      "options": [
+        "Secondary",
+        "Quaternary",
+        "Tertiary",
+        "Primary"
+      ],
+      "correctIndex": 3,
+      "rationale": "==Primary prevention aims to prevent disease before it occurs.== Vaccinations, health education, and lifestyle modification are primary prevention strategies.",
+      "source": "author-original"
+    },
+    {
+      "id": "CH-002",
+      "category": "Prevention",
+      "difficulty": "medium",
+      "stem": "A community health nurse organizes a mobile mammography unit for underserved women. Which level of prevention is this?",
+      "options": [
+        "Secondary",
+        "Restorative",
+        "Tertiary",
+        "Primary"
+      ],
+      "correctIndex": 0,
+      "rationale": "==Secondary prevention involves early detection of disease through screening.== Mammography screening detects breast cancer early.",
+      "source": "author-original"
+    },
+    {
+      "id": "CH-003",
+      "category": "Epidemiology",
+      "difficulty": "easy",
+      "stem": "Which term describes the number of new cases of a disease in a population over a specific time period?",
+      "options": [
+        "Morbidity",
+        "Mortality",
+        "Incidence",
+        "Prevalence"
+      ],
+      "correctIndex": 2,
+      "rationale": "==Incidence measures the number of new cases over a time period.== Prevalence measures all existing cases at a point in time.",
+      "source": "author-original"
+    },
+    {
+      "id": "CH-004",
+      "category": "Epidemiology",
+      "difficulty": "medium",
+      "stem": "A nurse is investigating an outbreak of foodborne illness at a local restaurant. Which epidemiologic concept is being applied?",
+      "options": [
+        "Outbreak investigation",
+        "Surveillance",
+        "Screening",
+        "Contact tracing"
+      ],
+      "correctIndex": 0,
+      "rationale": "==Outbreak investigation involves identifying the source, mode of transmission, and affected population to control the spread of disease.==",
+      "source": "author-original"
+    },
+    {
+      "id": "CH-005",
+      "category": "Epidemiology",
+      "difficulty": "medium",
+      "stem": "Which factor is part of the epidemiologic triad?",
+      "options": [
+        "Health literacy",
+        "Genetics",
+        "Socioeconomic status",
+        "Agent"
+      ],
+      "correctIndex": 3,
+      "rationale": "==The epidemiologic triad consists of agent, host, and environment.== These three factors interact to cause disease.",
+      "source": "author-original"
+    },
+    {
+      "id": "CH-006",
+      "category": "Social Determinants",
+      "difficulty": "easy",
+      "stem": "Which factor is a social determinant of health?",
+      "options": [
+        "Blood pressure",
+        "Genetic predisposition",
+        "Housing stability",
+        "Viral load"
+      ],
+      "correctIndex": 2,
+      "rationale": "==Housing stability is a social determinant of health.== It affects access to safe environments, nutrition, and health care.",
+      "source": "author-original"
+    },
+    {
+      "id": "CH-007",
+      "category": "Public Health",
+      "difficulty": "medium",
+      "stem": "Which is a core function of public health?",
+      "options": [
+        "Diagnosis",
+        "Assessment",
+        "Surgery",
+        "Treatment"
+      ],
+      "correctIndex": 1,
+      "rationale": "==The three core functions of public health are assessment, policy development, and assurance.== Diagnosis and treatment are clinical functions.",
+      "source": "author-original"
+    },
+    {
+      "id": "CH-008",
+      "category": "Vulnerable Populations",
+      "difficulty": "medium",
+      "stem": "A community health nurse is working with a homeless shelter. Which intervention is most appropriate?",
+      "options": [
+        "Refer all clients to inpatient psychiatric care",
+        "Focus only on disease treatment",
+        "Connect individuals with housing, food, and health resources",
+        "Provide acute care in the emergency department"
+      ],
+      "correctIndex": 2,
+      "rationale": "Community health nursing addresses the social determinants of health. ==Connecting individuals with housing, food, and health resources is a holistic approach.==",
+      "source": "author-original"
+    },
+    {
+      "id": "CH-009",
+      "category": "Home Health",
+      "difficulty": "medium",
+      "stem": "Which criterion must be met for Medicare reimbursement of home health services?",
+      "options": [
+        "Patient has private insurance",
+        "Patient is homebound and needs skilled care",
+        "Patient lives in a nursing home",
+        "Patient requires 24-hour nursing"
+      ],
+      "correctIndex": 1,
+      "rationale": "==Medicare requires the patient to be homebound, need skilled nursing or therapy, have a physician-established plan of care, and receive care from a certified== agency.",
+      "source": "author-original"
+    },
+    {
+      "id": "CH-010",
+      "category": "Disaster",
+      "difficulty": "medium",
+      "stem": "During a community disaster, which is the priority role of the community health nurse?",
+      "options": [
+        "Prescribe medications",
+        "Manage hospital admissions",
+        "Triage and coordinate emergency response",
+        "Perform surgery"
+      ],
+      "correctIndex": 2,
+      "rationale": "==Community health nurses play a critical role in triage, coordination, and public health response during disasters.== They do not perform surgery or prescribe.",
+      "source": "author-original"
+    },
+    {
+      "id": "CH-011",
+      "category": "Infection Control",
+      "difficulty": "easy",
+      "stem": "Which measure is most effective in controlling the spread of measles in a community?",
+      "options": [
+        "Contact precautions",
+        "Antibiotic prophylaxis",
+        "Standard precautions only",
+        "Airborne precautions and vaccination"
+      ],
+      "correctIndex": 3,
+      "rationale": "Measles is highly contagious and transmitted via airborne droplet nuclei. ==Airborne precautions and high vaccination coverage (herd immunity) are essential.==",
+      "source": "author-original"
+    },
+    {
+      "id": "CH-012",
+      "category": "Cultural Competence",
+      "difficulty": "medium",
+      "stem": "A community health nurse is working with a refugee population. Which action demonstrates cultural competence?",
+      "options": [
+        "Insist on Western medical practices",
+        "Use a professional interpreter and respect health beliefs",
+        "Avoid asking about cultural practices",
+        "Assume all refugees have the same beliefs"
+      ],
+      "correctIndex": 1,
+      "rationale": "==Cultural competence involves using interpreters, respecting health beliefs, and tailoring care to cultural needs.== Assuming uniformity or imposing Western practices is not culturally competent.",
+      "source": "author-original"
+    },
+    {
+      "id": "CH-013",
+      "category": "Program Evaluation",
+      "difficulty": "medium",
+      "stem": "A nurse evaluates a smoking cessation program while it is running to make improvements. Which type of evaluation is this?",
+      "options": [
+        "Outcome",
+        "Impact",
+        "Formative",
+        "Summative"
+      ],
+      "correctIndex": 2,
+      "rationale": "==Formative evaluation occurs during program implementation to identify strengths and weaknesses and make improvements.== Summative evaluation occurs at the end.",
+      "source": "author-original"
+    },
+    {
+      "id": "CH-014",
+      "category": "School Health",
+      "difficulty": "medium",
+      "stem": "Which is a primary responsibility of a school nurse?",
+      "options": [
+        "Supervising extracurricular activities",
+        "Counseling students on career choices",
+        "Administering medications and managing chronic conditions",
+        "Teaching all academic subjects"
+      ],
+      "correctIndex": 2,
+      "rationale": "==School nurses administer medications, manage chronic conditions, conduct health screenings, and promote health education.==",
+      "source": "author-original"
+    },
+    {
+      "id": "CH-015",
+      "category": "Epidemiology",
+      "difficulty": "easy",
+      "stem": "Which term describes a disease that is constantly present in a population?",
+      "options": [
+        "Pandemic",
+        "Sporadic",
+        "Epidemic",
+        "Endemic"
+      ],
+      "correctIndex": 3,
+      "rationale": "==Endemic refers to the constant presence of a disease within a population.== Epidemic is an increase above expected. Pandemic is global spread.",
+      "source": "author-original"
+    },
+    {
+      "id": "CH-016",
+      "category": "Prevention",
+      "difficulty": "medium",
+      "stem": "A community health nurse is implementing a diabetes management program for patients with established disease. Which level of prevention is this?",
+      "options": [
+        "Primary",
+        "Primordial",
+        "Tertiary",
+        "Secondary"
+      ],
+      "correctIndex": 2,
+      "rationale": "==Tertiary prevention aims to reduce complications and disability from existing disease.== Diabetes management programs prevent complications like neuropathy and nephropathy.",
+      "source": "author-original"
+    },
+    {
+      "id": "CH-017",
+      "category": "Surveillance",
+      "difficulty": "medium",
+      "stem": "Which system is used to track vaccination records and remind patients of due vaccines?",
+      "options": [
+        "Contact tracing database",
+        "Immunization registry",
+        "Electronic health record",
+        "Disease surveillance system"
+      ],
+      "correctIndex": 1,
+      "rationale": "==Immunization registries track vaccination records, send reminders, prevent duplicate vaccinations, and support public health surveillance.==",
+      "source": "author-original"
+    },
+    {
+      "id": "CH-018",
+      "category": "Public Health",
+      "difficulty": "hard",
+      "stem": "A nurse is analyzing community data to identify health disparities. Which step of the community health needs assessment process is this?",
+      "options": [
+        "Implementation",
+        "Planning",
+        "Assessment",
+        "Evaluation"
+      ],
+      "correctIndex": 2,
+      "rationale": "==Assessment is the first step of the community health needs assessment.== It involves collecting and analyzing data to identify health needs and disparities.",
+      "source": "author-original"
+    },
+    {
+      "id": "CH-019",
+      "category": "Epidemiology",
+      "difficulty": "medium",
+      "stem": "A nurse identifies all contacts of a patient with tuberculosis to screen and offer prophylaxis. Which public health activity is this?",
+      "options": [
+        "Outbreak investigation",
+        "Contact tracing",
+        "Screening",
+        "Surveillance"
+      ],
+      "correctIndex": 1,
+      "rationale": "==Contact tracing identifies and monitors people exposed to an infectious disease to prevent further transmission.==",
+      "source": "author-original"
+    },
+    {
+      "id": "CH-020",
+      "category": "Vulnerable Populations",
+      "difficulty": "medium",
+      "stem": "Which intervention best addresses food insecurity in a low-income community?",
+      "options": [
+        "Increase emergency department hours",
+        "Establish a community garden and mobile food pantry",
+        "Provide free gym memberships",
+        "Open a new hospital"
+      ],
+      "correctIndex": 1,
+      "rationale": "==Community gardens and mobile food pantries directly address food insecurity by increasing access to nutritious food.==",
+      "source": "author-original"
+    }
+  ]
+}

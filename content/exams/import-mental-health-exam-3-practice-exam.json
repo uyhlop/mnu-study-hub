@@ -1,0 +1,2446 @@
+{
+  "examId": "import-mental-health-exam-3-practice-exam",
+  "examName": "Exam 3 — Substance & Schizophrenia & Trauma",
+  "targetQuestions": 135,
+  "year": 1,
+  "semester": "spring",
+  "course": "mental-health-nursing",
+  "courseLabel": "Mental Health Nursing",
+  "subject": "Mental Health Nursing",
+  "sourceUrl": "https://codepen.io/Ray-Kosgei/pen/vEKvqYM",
+  "questions": [
+    {
+      "id": "mental-health-exam-3-practice-exam-q1",
+      "type": "mcq",
+      "category": "Schizo",
+      "difficulty": "medium",
+      "stem": "A client diagnosed with schizophrenia states, \"The FBI has implanted a microchip in my teeth to monitor my thoughts.\" Which nursing intervention should the nurse implement FIRST?",
+      "options": [
+        "Redirect the conversation to a neutral topic like the weather",
+        "Explain that microchips cannot be implanted in teeth",
+        "Document the delusion in the client's medical record",
+        "Ask the client to describe what makes them feel unsafe"
+      ],
+      "rationale": "When a client expresses persecutory delusions, the priority is therapeutic engagement that acknowledges distress without reinforcing the delusion. Asking about feelings of unsafety explores the emotional experience beneath the delusion and builds rapport. Directly challenging delusions (Option A) increases defensiveness; redirection (D) dismisses the client's reality; ==documentation (C) is important but not the first action.Teaching Point\"Validate the feeling, not the fiction.\" Acknowledge the emotion (\"You feel unsafe\") without agreeing with== the delusional content (\"The FBI isn't actually monitoring you\").",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q2",
+      "type": "mcq",
+      "category": "Schizo",
+      "difficulty": "medium",
+      "stem": "The nurse observes a client with schizophrenia repeatedly making the same hand gesture while staring at the wall and muttering. Which term BEST describes this behavior?",
+      "options": [
+        "Stereotypy",
+        "Negativism",
+        "Echopraxia",
+        "Catatonia"
+      ],
+      "rationale": "==Stereotypy is repetitive, purposeless motor behavior (e.g., hand gestures, rocking).== Echopraxia (A) is mimicking others' movements. Catatonia (C) involves extreme motor immobility or agitation. Negativism (D) is opposition to instructions without apparent reason.Teaching Point\"Stereotypy = Same movement, Same time, repeatedly.\" Think of stereotyped behaviors as ritualistic repetitions without external trigger.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q3",
+      "type": "sata",
+      "category": "Schizo",
+      "difficulty": "medium",
+      "stem": "Which assessment findings indicate negative symptoms of schizophrenia? SELECT ALL THAT APPLY.",
+      "options": [
+        "Client reports hearing voices criticizing their actions",
+        "Client sits motionless for 45 minutes during group therapy",
+        "Client has not bathed or changed clothes for 3 days despite reminders",
+        "Client believes the television news anchor is sending them secret messages",
+        "Client shows no emotional reaction when discussing a parent's death",
+        "Client responds to questions with one-word answers"
+      ],
+      "rationale": "==Negative symptoms represent absence of normal functions: alogia (A—one-word answers), affective blunting (D—no emotional reaction to significant events), and avolition/asociality (F—self-neglect).== Options B, C, and E represent positive symptoms (hallucinations, catatonia, delusions).Teaching Point\"Negative = Nothing there\" (absence of normal functions). \"Positive = Added on\" (excess/distortion of normal functions).",
+      "source": "author-original",
+      "correctIndices": [
+        2,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q4",
+      "type": "mcq",
+      "category": "Schizo",
+      "difficulty": "medium",
+      "stem": "A client with schizophrenia says, \"The rain is purple and the sky is singing to me.\" Which speech pattern is the client demonstrating?",
+      "options": [
+        "Symbolic speech",
+        "Clang association",
+        "Neologism",
+        "Word salad"
+      ],
+      "rationale": "Symbolic speech assigns personal, idiosyncratic meaning to concrete objects (\"purple rain\" = sadness; \"singing sky\" = divine communication). Word salad (A) is incoherent jumble of words. Neologisms (B) are made-up words. ==Clang associations (C) link words by sound rather than meaning.Teaching Point\"Symbolic speech = personal metaphors only the client understands.\" Unlike normal metaphors (\"time is== money\"), symbolic speech cannot be decoded by others.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q5",
+      "type": "mcq",
+      "category": "Schizo",
+      "difficulty": "medium",
+      "stem": "During medication rounds, the nurse notices a client with schizophrenia making involuntary, repetitive lip-smacking and tongue-protrusion movements. Which action should the nurse take NEXT?",
+      "options": [
+        "Apply soft wrist restraints to prevent self-injury",
+        "Reassure the client these movements will stop when medication wears off",
+        "Administer the scheduled antipsychotic medication immediately",
+        "Document the observation and notify the prescriber"
+      ],
+      "rationale": "Lip-smacking and tongue protrusion are classic signs of tardive dyskinesia (TD), a potentially irreversible side effect of antipsychotics. ==The nurse must document and notify the prescriber for possible medication adjustment.== TD does not resolve when medication wears off (C); restraints (D) are inappropriate; administering more antipsychotic (A) worsens TD.Teaching Point\"TD = Tongue Dancing\" – involuntary oral-facial movements. Screen regularly using the Abnormal Involuntary Movement Scale (AIMS).",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q6",
+      "type": "sata",
+      "category": "Schizo",
+      "difficulty": "medium",
+      "stem": "Which findings should the nurse recognize as potential early signs of neuroleptic malignant syndrome (NMS) in a client taking haloperidol? SELECT ALL THAT APPLY.",
+      "options": [
+        "Temperature of 103.2°F (39.6°C)",
+        "Muscle rigidity in all extremities",
+        "Blood pressure 188/102 mmHg",
+        "Confusion and decreased responsiveness",
+        "Restless pacing and inability to sit still",
+        "Diaphoresis with cool, clammy skin"
+      ],
+      "rationale": "==NMS is a life-threatening reaction to antipsychotics characterized by: hyperthermia (>100.4°F/38°C), \"lead-pipe\" muscle rigidity, autonomic instability (BP fluctuations), and altered mental status.== Diaphoresis with cool skin (C) suggests anticholinergic toxicity. Akathisia (E) is restlessness, not NMS.Teaching Point\"NMS = Hot, Rigid, Crazy\" – Hyperthermia, Rigidity, Altered mental status. Requires immediate discontinuation of antipsychotic and ICU-level care.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q7",
+      "type": "mcq",
+      "category": "Schizo",
+      "difficulty": "medium",
+      "stem": "A client with schizophrenia states, \"I can't go to group therapy today because my thoughts are being stolen.\" Which response by the nurse demonstrates therapeutic communication?",
+      "options": [
+        "\"Your thoughts belong to you alone; no one can steal them.\"",
+        "\"That's not possible. Let's go to group so you can practice social skills.\"",
+        "\"When did you first notice your thoughts were being stolen?\"",
+        "\"I understand you're feeling vulnerable. Would you like to sit quietly in the dayroom instead?\""
+      ],
+      "rationale": "==This response validates the client's distress (\"feeling vulnerable\") while gently redirecting to a less threatening activity.== Challenging the delusion (A, C) increases defensiveness. Exploring the delusion's origin (D) reinforces preoccupation with psychotic content.Teaching Point\"Don't argue reality; address the emotion underneath.\" The goal is to reduce distress, not convince the client their delusion is false.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q8",
+      "type": "mcq",
+      "category": "Schizo",
+      "difficulty": "medium",
+      "stem": "Which medication requires weekly complete blood counts during initial treatment due to risk of severe neutropenia?",
+      "options": [
+        "Haloperidol",
+        "Olanzapine",
+        "Risperidone",
+        "Clozapine"
+      ],
+      "rationale": "Clozapine carries a 1-2% risk of agranulocytosis (severe neutropenia), requiring weekly CBC for first 6 months, then biweekly. ==Other antipsychotics do not require this intensive monitoring.Teaching Point\"Clozapine = Count blood weekly.\" Remember: Clozapine's benefit (treatment-resistant schizophrenia) comes with this serious risk requiring== vigilant monitoring.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q9",
+      "type": "sata",
+      "category": "Schizo",
+      "difficulty": "medium",
+      "stem": "The nurse is developing a care plan for a client in the prodromal phase of schizophrenia. Which interventions are appropriate? SELECT ALL THAT APPLY.",
+      "options": [
+        "Monitor for social withdrawal and decline in academic performance",
+        "Teach family members to recognize early warning signs of relapse",
+        "Administer high-potency antipsychotics to prevent psychosis",
+        "Assess for emerging suspiciousness and unusual beliefs",
+        "Initiate electroconvulsive therapy to prevent symptom progression",
+        "Implement strict activity restrictions to reduce stimulation"
+      ],
+      "rationale": "==Prodromal phase involves subtle changes: social withdrawal, academic decline, suspiciousness.== Early intervention focuses on monitoring, psychoeducation, and family involvement—not antipsychotics (A) which are reserved for active psychosis. Activity restrictions (D) and ECT (F) are inappropriate.Teaching Point\"Prodrome = Pre-psychosis warning signs.\" Early detection improves long-term outcomes—think of it as the \"yellow light\" before the red light of full psychosis.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q10",
+      "type": "mcq",
+      "category": "Schizo",
+      "difficulty": "medium",
+      "stem": "A client with schizophrenia is prescribed aripiprazole. The nurse should prioritize teaching the client about which potential effect?",
+      "options": [
+        "Need for monthly electrocardiograms to monitor QT interval prolongation",
+        "Requirement for concurrent benztropine to prevent akathisia",
+        "Minimal risk of extrapyramidal symptoms compared to first-generation antipsychotics",
+        "Significant weight gain requiring dietary counseling"
+      ],
+      "rationale": "==Aripiprazole (third-generation/\"dopamine stabilizer\") has minimal EPS risk compared to first-generation antipsychotics.== Significant weight gain (A) is more associated with olanzapine/clozapine. QT prolongation (C) is more common with ziprasidone. Benztropine (D) is for treating EPS, not routinely required with aripiprazole.Teaching Point\"Aripiprazole = Atypical with fewer side effects.\" It partially agonizes D2 receptors (stabilizes dopamine) rather than fully blocking them.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q11",
+      "type": "mcq",
+      "category": "Schizo",
+      "difficulty": "medium",
+      "stem": "During assessment, a client states, \"They're poisoning my food through the television waves.\" Which type of delusion is the client experiencing?",
+      "options": [
+        "Somatic",
+        "Persecutory",
+        "Grandiose",
+        "Referential"
+      ],
+      "rationale": "==Persecutory delusions involve belief that one is being harmed, harassed, or conspired against (\"poisoning through TV waves\").== Somatic (A) involves bodily functions; grandiose (C) involves inflated self-importance; referential (D) involves belief that neutral events have personal meaning.Teaching Point\"Persecutory = 'They're out to get me.'\" Most common delusion type in schizophrenia.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q12",
+      "type": "sata",
+      "category": "Schizo",
+      "difficulty": "medium",
+      "stem": "Which assessment findings indicate command hallucinations requiring immediate safety intervention? SELECT ALL THAT APPLY.",
+      "options": [
+        "Client refuses to eat, stating food contains poison",
+        "Client paces rapidly while looking toward ceiling",
+        "Client reports hearing parents arguing when alone in room",
+        "Client states, \"The voices say I must hurt the nurse to be free\"",
+        "Client covers ears and whispers, \"Stop telling me to jump\"",
+        "Client laughs inappropriately during conversation"
+      ],
+      "rationale": "Command hallucinations become dangerous when they instruct the client to harm self or others (\"jump,\" \"hurt the nurse\"). ==Options B, C, E, F describe hallucinations/delusions but lack explicit commands to act violently.Teaching Point\"Command hallucinations = Safety emergency.\" Always assess: \"Are the voices== telling you to hurt yourself or others?\"",
+      "source": "author-original",
+      "correctIndices": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q13",
+      "type": "mcq",
+      "category": "Schizo",
+      "difficulty": "medium",
+      "stem": "A client with schizophrenia has been taking chlorpromazine for 3 weeks. The nurse observes the client shuffling when walking and having difficulty initiating movement. Which intervention should the nurse implement?",
+      "options": [
+        "Administer benztropine as prescribed",
+        "Hold the next dose of chlorpromazine",
+        "Apply sequential compression devices",
+        "Increase fluid intake to 3000 mL/day"
+      ],
+      "rationale": "Shuffling gait and difficulty initiating movement indicate parkinsonism (EPS) from chlorpromazine (first-generation antipsychotic). ==Benztropine (anticholinergic) treats EPS.== Holding medication (B) may be needed if severe, but anticholinergic is first-line for mild-moderate EPS.Teaching Point\"EPS = Extrapyramidal Symptoms = Parkinsonism.\" Treat with anticholinergics (benztropine) or diphenhydramine. Prevent with second-generation antipsychotics.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q14",
+      "type": "mcq",
+      "category": "Schizo",
+      "difficulty": "medium",
+      "stem": "Which statement by a family member indicates understanding of long-term management of schizophrenia?",
+      "options": [
+        "\"We need to watch for early warning signs that might indicate relapse.\"",
+        "\"We'll stop the medication once he's been symptom-free for 6 months.\"",
+        "\"He should avoid all social situations to prevent stress-induced psychosis.\"",
+        "\"The goal is complete elimination of all symptoms with proper medication.\""
+      ],
+      "rationale": "Schizophrenia is a chronic condition requiring lifelong management. ==Relapse prevention through recognizing early warning signs is essential.== Stopping medication after symptom remission (A) almost guarantees relapse. Complete symptom elimination (B) is unrealistic; social isolation (D) worsens outcomes.Teaching Point\"Schizophrenia = Chronic condition like diabetes.\" Requires ongoing treatment even when stable—medication adherence prevents relapse.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q15",
+      "type": "sata",
+      "category": "Schizo",
+      "difficulty": "medium",
+      "stem": "The nurse is assessing a client with schizophrenia for cognitive symptoms. Which findings should the nurse document? SELECT ALL THAT APPLY.",
+      "options": [
+        "Inability to explain the meaning of \"don't count your chickens before they hatch\"",
+        "Difficulty organizing steps to make a simple meal",
+        "Forgetting appointments and misplacing personal items daily",
+        "Expressing no emotion when receiving news of a death in the family",
+        "Speaking in rhyming patterns regardless of question asked",
+        "Believing the nurse is an imposter despite recognition"
+      ],
+      "rationale": "==Cognitive symptoms include concrete thinking (A—inability to interpret proverbs abstractly), memory/executive dysfunction (B—forgetting appointments), and impaired planning (D—difficulty organizing meal preparation).== Option C suggests Capgras delusion (psychotic symptom); E is negative symptom; F is clang association (positive symptom).Teaching Point\"Cognitive symptoms = 'Can't think straight'\"—often more disabling than positive symptoms and less responsive to medication.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q16",
+      "type": "mcq",
+      "category": "Schizo",
+      "difficulty": "medium",
+      "stem": "A client with schizophrenia is prescribed olanzapine. Which laboratory value should the nurse prioritize monitoring?",
+      "options": [
+        "Serum sodium",
+        "Liver enzymes",
+        "Fasting glucose and lipid panel",
+        "Complete blood count with differential"
+      ],
+      "rationale": "Olanzapine carries high risk for metabolic syndrome (weight gain, dyslipidemia, insulin resistance). ==Fasting glucose and lipids should be monitored baseline and periodically.== Liver enzymes (A) monitored with some antipsychotics but not primary concern with olanzapine.Teaching Point\"Olanzapine = Obesity risk.\" Second-generation antipsychotics vary in metabolic risk: Highest = olanzapine/clozapine; Lowest = aripiprazole/ziprasidone.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q17",
+      "type": "mcq",
+      "category": "Schizo",
+      "difficulty": "medium",
+      "stem": "During interview, a client abruptly stops speaking mid-sentence, stares blankly for 20 seconds, then says, \"I forgot what I was saying.\" Which thought process disturbance is the client demonstrating?",
+      "options": [
+        "Flight of ideas",
+        "Tangentiality",
+        "Circumstantiality",
+        "Thought blocking"
+      ],
+      "rationale": "==Thought blocking is abrupt interruption of speech mid-sentence with inability to recall the thought.== Tangentiality (C) drifts off topic without returning; circumstantiality (A) includes excessive detail before answering; flight of ideas (D) rapid topic shifts with connections.Teaching Point\"Thought blocking = mental 'buffering' moment.\" Client suddenly stops as if the thought was \"deleted.\"",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q18",
+      "type": "sata",
+      "category": "Schizo",
+      "difficulty": "medium",
+      "stem": "Which environmental modifications should the nurse implement for a client experiencing acute psychosis? SELECT ALL THAT APPLY.",
+      "options": [
+        "Keep lights bright to maintain orientation",
+        "Use simple, concrete language when giving directions",
+        "Remove all personal belongings to prevent hiding items",
+        "Play soft background music to reduce anxiety",
+        "Provide a private room with minimal stimulation",
+        "Limit staff interactions to one consistent nurse per shift"
+      ],
+      "rationale": "==Acute psychosis requires low-stimulus environment (A), consistent staff to build trust (C), and simple concrete language (E).== Bright lights (B) increase stimulation; removing belongings (D) increases paranoia; music (F) may distort into threatening sounds during psychosis.Teaching Point\"Psychosis environment = Calm, Consistent, Clear.\" Reduce sensory overload to decrease misinterpretation of stimuli.",
+      "source": "author-original",
+      "correctIndices": [
+        1,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q19",
+      "type": "mcq",
+      "category": "Schizo",
+      "difficulty": "medium",
+      "stem": "A client with schizophrenia has been stable on risperidone for 2 years. During routine assessment, the nurse notes rhythmic, involuntary movements of the client's fingers and toes. Which action is MOST appropriate?",
+      "options": [
+        "Administer diphenhydramine immediately",
+        "Recognize this as possible tardive dyskinesia and notify provider",
+        "Document findings and continue monitoring",
+        "Increase risperidone dose to better control psychosis"
+      ],
+      "rationale": "==Rhythmic finger/toe movements after long-term antipsychotic use suggest tardive dyskinesia (TD).== TD is potentially irreversible—requires prescriber notification for possible medication change. Diphenhydramine (A) treats acute dystonia, not TD. Continuing without intervention (B) risks permanence. Increasing dose (D) worsens TD.Teaching Point\"TD develops after months/years—not days.\" Acute dystonia occurs within hours/days; akathisia within days/weeks; TD after months/years of exposure.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q20",
+      "type": "mcq",
+      "category": "Schizo",
+      "difficulty": "medium",
+      "stem": "Which statement by a client with schizophrenia MOST strongly indicates readiness for discharge planning?",
+      "options": [
+        "\"I want to live alone so no one can control my thoughts.\"",
+        "\"The government stopped watching me after I took my pills.\"",
+        "\"I hear voices sometimes but I know they're not real.\"",
+        "\"I feel great now so I won't need medication anymore.\""
+      ],
+      "rationale": "==Insight that hallucinations aren't real (\"I know they're not real\") indicates improved reality testing and readiness for discharge planning.== Stopping medication when feeling well (B) predicts relapse. Delusions resolving with medication (C) shows medication effect but not necessarily insight. Isolation desires (D) suggest poor social functioning.Teaching Point\"Insight = recognizing symptoms as illness, not reality.\" Critical for medication adherence and relapse prevention.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q21",
+      "type": "sata",
+      "category": "Schizo",
+      "difficulty": "medium",
+      "stem": "The nurse is teaching a client about clozapine therapy. Which statements indicate the client understands required monitoring? SELECT ALL THAT APPLY.",
+      "options": [
+        "\"This medication won't cause weight gain like my last one did.\"",
+        "\"I need to avoid grapefruit juice while taking this medication.\"",
+        "\"I can stop taking it anytime if I don't like the side effects.\"",
+        "\"I should call my doctor if I get a fever or sore throat.\"",
+        "\"I need blood tests weekly at first, then less often if my counts stay good.\"",
+        "\"I might feel drowsy, especially when I first start taking it.\""
+      ],
+      "rationale": "Clozapine requires weekly CBC initially due to agranulocytosis risk (A). ==Fever/sore throat may indicate infection from neutropenia (B).== Drowsiness is common initially (F). Clozapine cannot be stopped abruptly (C); causes significant weight gain (D); grapefruit interaction (E) is minimal compared to other medications.Teaching Point\"Clozapine rules: Count blood, Call for fever, Continue medication.\" Never stop abruptly—rechallenge after discontinuation carries higher agranulocytosis risk.",
+      "source": "author-original",
+      "correctIndices": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q22",
+      "type": "mcq",
+      "category": "Schizo",
+      "difficulty": "medium",
+      "stem": "A client with schizophrenia states, \"My arm doesn't belong to me. It's someone else's arm attached to my body.\" Which perceptual disturbance is the client experiencing?",
+      "options": [
+        "Derealization",
+        "Depersonalization",
+        "Illusion",
+        "Somatic hallucination"
+      ],
+      "rationale": "==Depersonalization is feeling detached from one's own body (\"arm doesn't belong to me\").== Derealization (C) is detachment from surroundings. Illusion (A) is misperception of real stimulus. Somatic hallucination (D) is false sensory perception without stimulus.Teaching Point\"Depersonalization = 'This isn't my body.'\" Derealization = 'This isn't my world.'\" Both are dissociative symptoms common in trauma and psychosis.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q23",
+      "type": "mcq",
+      "category": "Schizo",
+      "difficulty": "medium",
+      "stem": "Which intervention is MOST effective for a client experiencing auditory hallucinations that are increasing in intensity?",
+      "options": [
+        "Encourage the client to argue with the voices to prove they're not real",
+        "Provide headphones with preferred music to compete with the voices",
+        "Administer PRN antipsychotic medication immediately",
+        "Isolate the client in a quiet room until hallucinations subside"
+      ],
+      "rationale": "==Competing auditory stimulation (music through headphones) can reduce intensity of auditory hallucinations by providing alternative sensory input.== Arguing with voices (A) reinforces engagement with psychosis. PRN medication (C) may be needed but isn't first-line for increasing intensity without danger. Isolation (D) may increase focus on hallucinations.Teaching Point\"Distraction > Argument\" for hallucinations. Provide reality-based sensory input to compete with internal stimuli.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q24",
+      "type": "sata",
+      "category": "Schizo",
+      "difficulty": "medium",
+      "stem": "Which factors indicate a poorer prognosis for a client diagnosed with schizophrenia? SELECT ALL THAT APPLY.",
+      "options": [
+        "Prominent negative symptoms persisting during remission",
+        "History of substance use disorder comorbidity",
+        "Early age of onset with severe cognitive impairment",
+        "Good premorbid functioning and social relationships",
+        "Strong family support system and stable housing",
+        "Gradual onset of symptoms beginning in adolescence"
+      ],
+      "rationale": "==Poor prognosis factors: gradual onset (A), prominent negative symptoms (C), substance comorbidity (D), early onset with cognitive impairment (F).== Good prognosis factors: acute onset, good premorbid functioning (E), strong support system (B).Teaching Point\"Poor prognosis = Negative symptoms + Early onset + Substance use.\" These predict greater functional impairment long-term.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        2,
+        5
+      ]
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q25",
+      "type": "mcq",
+      "category": "Schizo",
+      "difficulty": "medium",
+      "stem": "During morning assessment, a client with schizophrenia who has been stable for months states, \"I haven't slept in days because the voices won't stop.\" Which action should the nurse prioritize?",
+      "options": [
+        "Notify security about potential aggressive behavior",
+        "Administer scheduled antipsychotic medication",
+        "Provide sleep hygiene education and warm milk at bedtime",
+        "Assess for other signs of relapse including paranoia and disorganization"
+      ],
+      "rationale": "Sleep disturbance and increased hallucinations are early warning signs of relapse. ==Comprehensive assessment for other prodromal symptoms (paranoia, disorganization) guides intervention before full psychosis develops.== Scheduled medication (A) may be indicated but assessment comes first. Sleep hygiene (C) addresses symptom but not underlying relapse. Security notification (D) is premature without aggression.Teaching Point\"Relapse warning signs = Sleep disruption + Increased symptoms.\" Early intervention during prodrome prevents full decompensation.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q26",
+      "type": "mcq",
+      "category": "Abuse",
+      "difficulty": "medium",
+      "stem": "A client on the psychiatric unit begins pacing rapidly, clenching fists, and speaking in a raised voice to another client. Which intervention should the nurse implement FIRST?",
+      "options": [
+        "Call for security backup immediately",
+        "Place the client in seclusion to prevent harm to others",
+        "Approach the client calmly and offer to walk with them to a quiet area",
+        "Administer PRN antipsychotic medication via intramuscular injection"
+      ],
+      "rationale": "==De-escalation begins with calm, non-threatening approach offering choices (\"walk to quiet area\").== Security (A) or seclusion (D) are last resorts after de-escalation fails. IM medication (C) is invasive and escalates power struggle initially.Teaching Point\"De-escalate before you medicate or isolate.\" Verbal intervention is always first-line unless immediate danger exists.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q27",
+      "type": "sata",
+      "category": "Abuse",
+      "difficulty": "medium",
+      "stem": "Which client behaviors should alert the nurse to escalating aggression requiring immediate intervention? SELECT ALL THAT APPLY.",
+      "options": [
+        "Requesting to speak with the charge nurse about a concern",
+        "Pacing with clenched fists and rapid breathing",
+        "Tearing up personal documents in small pieces",
+        "Speaking in a monotone voice while avoiding eye contact",
+        "Making direct threats toward specific staff members",
+        "Staring intensely at another client without blinking"
+      ],
+      "rationale": "==Escalating aggression signs: pacing with clenched fists (B), direct threats (C), intense staring (E).== Monotone voice/avoiding eye contact (A) suggests depression, not escalation. Requesting to speak with charge nurse (D) shows problem-solving. Tearing documents (F) may indicate distress but not necessarily imminent violence.Teaching Point\"PACE = Pacing, Agitation, Clenched fists, Eyes (staring)\" – early warning signs requiring intervention.",
+      "source": "author-original",
+      "correctIndices": [
+        1,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q28",
+      "type": "mcq",
+      "category": "Abuse",
+      "difficulty": "medium",
+      "stem": "A nurse is caring for a client who has a history of intimate partner violence. Which statement by the client should prompt the nurse to complete a lethality assessment?",
+      "options": [
+        "\"I'm tired of feeling controlled all the time.\"",
+        "\"I think counseling might help our relationship problems.\"",
+        "\"He has a gun in the house and said he'd use it if I leave.\"",
+        "\"He promised he'll never hit me again after our last argument.\""
+      ],
+      "rationale": "==Access to weapons combined with threats indicates high lethality risk requiring immediate safety planning.== Options A, B, and D reflect hope or minimization of danger—not imminent risk.Teaching Point\"Lethality assessment = Weapons + Threats + History.\" Presence of firearms dramatically increases homicide risk in IPV.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q29",
+      "type": "mcq",
+      "category": "Abuse",
+      "difficulty": "medium",
+      "stem": "During assessment of an older adult with bruising on both arms, the client states, \"I'm so clumsy lately—I keep bumping into doorways.\" The nurse notices the bruises are bilateral and in various stages of healing. Which action is MOST appropriate?",
+      "options": [
+        "Immediately contact adult protective services without client consent",
+        "Apply warm compresses to reduce bruising appearance",
+        "Privately ask the client if someone else caused these injuries",
+        "Accept the client's explanation and document the injury as accidental"
+      ],
+      "rationale": "Bilateral bruises in various healing stages are suspicious for abuse (grabbing both arms). Privately asking about injury cause maintains safety and autonomy. Accepting explanation without exploration (A) misses abuse. ==Contacting APS without consent (C) breaches trust unless imminent danger.Teaching Point\"Suspicious injuries = Bilateral, patterned, various healing stages.\" Accidental injuries are typically unilateral and== on bony prominences.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q30",
+      "type": "sata",
+      "category": "Abuse",
+      "difficulty": "medium",
+      "stem": "Which interventions are appropriate when implementing seclusion for a violent client? SELECT ALL THAT APPLY.",
+      "options": [
+        "Allow the client to remain in seclusion until completely calm for 1 hour",
+        "Debrief with the client within 1 hour after seclusion ends",
+        "Document behavior requiring seclusion and alternatives attempted",
+        "Provide fluids and toileting opportunities at regular intervals",
+        "Keep the seclusion room door locked at all times",
+        "Check vital signs and circulation every 15 minutes"
+      ],
+      "rationale": "==Seclusion requires: 15-minute checks (A), documentation of behaviors/alternatives (C), regular toileting/fluids (E), and debriefing within 1 hour (F).== Door must allow observation (B—not locked solid); duration based on behavior, not arbitrary time (D).Teaching Point\"Seclusion = Safety intervention, not punishment.\" Requires continuous monitoring, documentation, and therapeutic debriefing.",
+      "source": "author-original",
+      "correctIndices": [
+        1,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q31",
+      "type": "mcq",
+      "category": "Abuse",
+      "difficulty": "medium",
+      "stem": "A client states, \"If my wife doesn't stop nagging me, I'm going to make her sorry she was born.\" Which nursing action takes PRIORITY?",
+      "options": [
+        "Administer PRN lorazepam to reduce agitation",
+        "Contact the wife to warn her about potential danger",
+        "Explore the client's feelings of frustration with communication patterns",
+        "Assess the client's access to weapons and specific plan for violence"
+      ],
+      "rationale": "==Safety priority is assessing specificity of threat: access to weapons, plan details, intent.== Exploring feelings (A) is important but secondary to safety assessment. Warning the wife without client consent (C) breaches confidentiality unless imminent danger exists. Medication (D) doesn't address safety planning.Teaching Point\"Assess threat specificity before intervention.\" \"Do you have a plan? Access to weapons? Intent to act?\" determines urgency.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q32",
+      "type": "mcq",
+      "category": "Abuse",
+      "difficulty": "medium",
+      "stem": "Which statement by a nurse demonstrates understanding of the cycle of intimate partner violence?",
+      "options": [
+        "\"Victims stay because they enjoy the reconciliation phase.\"",
+        "\"Substance use is always the primary cause of the violent behavior.\"",
+        "\"The honeymoon phase means the abuse has permanently stopped.\"",
+        "\"Violence typically escalates in frequency and severity over time.\""
+      ],
+      "rationale": "==IPV typically escalates in frequency/severity over time despite \"honeymoon\" phases.== Honeymoon phase (A) is temporary reconciliation, not permanent change. Victims stay due to complex factors (fear, finances, children)—not enjoyment (C). Substance use may contribute but isn't always primary cause (D).Teaching Point\"Cycle of violence = Tension → Explosion → Honeymoon → Repeat (worse each time).\" Honeymoon phase creates false hope of change.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q33",
+      "type": "sata",
+      "category": "Abuse",
+      "difficulty": "medium",
+      "stem": "The nurse is assessing a client who reports being stalked by an ex-partner. Which findings indicate high risk requiring immediate safety planning? SELECT ALL THAT APPLY.",
+      "options": [
+        "Client receives 5-10 unwanted text messages weekly",
+        "Client feels anxious when seeing the stalker's vehicle nearby",
+        "Stalker has violated previous restraining orders",
+        "Stalker has made threats to harm the client's children",
+        "Stalker has appeared at client's workplace multiple times uninvited",
+        "Stalker has access to firearms"
+      ],
+      "rationale": "High-risk stalking indicators: weapon access (A), prior order violations (B), threats to children (D), unwanted workplace appearances (F). Five–10 texts weekly (C) is concerning but less urgent; ==anxiety near vehicle (E) is victim response, not stalker behavior.Teaching Point\"Stalking lethality = Weapons + Escalation + Boundary violations.\" Prior violations of protection orders== predict future violence.",
+      "source": "author-original",
+      "correctIndices": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q34",
+      "type": "mcq",
+      "category": "Abuse",
+      "difficulty": "medium",
+      "stem": "A client with a history of aggression becomes increasingly agitated during group therapy. Which de-escalation technique is MOST effective initially?",
+      "options": [
+        "Tell the client they will lose privileges if they don't calm down",
+        "Speak in a calm, low tone and offer choices such as taking a break",
+        "Immediately remove other clients from the room for safety",
+        "Stand directly in front of the client to establish authority"
+      ],
+      "rationale": "==De-escalation begins with calm tone and offering choices (\"take a break\"), which restores sense of control.== Standing directly in front (A) is confrontational. Removing others (C) may be needed but isn't first intervention. Threatening privilege loss (D) escalates power struggle.Teaching Point\"De-escalation = Calm voice + Space + Choices.\" Avoid commands, crowding, or challenges during escalation.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q35",
+      "type": "mcq",
+      "category": "Abuse",
+      "difficulty": "medium",
+      "stem": "Which assessment finding in a child should raise highest suspicion for physical abuse rather than accidental injury?",
+      "options": [
+        "Scraped knees after playing soccer",
+        "Bruise on forehead after reported fall while running",
+        "Swollen ankle after twisting it during dance class",
+        "Circular burn mark on palm consistent with cigarette shape"
+      ],
+      "rationale": "==Circular burn marks consistent with cigarette shape are highly suspicious for intentional injury.== Forehead bruise from running fall (A), scraped knees from soccer (C), and twisted ankle (D) are developmentally appropriate accidental injuries.Teaching Point\"Suspicious burns = Cigarette-shaped, glove/stocking distribution, immersion patterns.\" Accidental burns occur on palms/anterior surfaces from pulling away.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q36",
+      "type": "sata",
+      "category": "Abuse",
+      "difficulty": "medium",
+      "stem": "The nurse is developing a safety plan for a victim of intimate partner violence. Which elements should be included? SELECT ALL THAT APPLY.",
+      "options": [
+        "Hidden bag with important documents and medications",
+        "Code word to alert children it's time to leave quickly",
+        "Plan to confront the abuser about behavior changes needed",
+        "Memorized hotline numbers not saved in phone",
+        "Agreement to try couples counseling before leaving",
+        "List of neighbors who can provide temporary shelter"
+      ],
+      "rationale": "==Safety plan elements: memorized hotline numbers (A—not saved digitally), hidden documents bag (B), code word for children (C), trusted neighbors (E).== Couples counseling (D) is contraindicated in active abuse (increases danger). Confronting abuser (F) escalates risk.Teaching Point\"Safety plan = Go-bag + Code word + Hotline + Trusted contacts.\" Never include \"confront abuser\" or \"couples counseling\" during active violence.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q37",
+      "type": "mcq",
+      "category": "Abuse",
+      "difficulty": "medium",
+      "stem": "A client who was restrained yesterday for aggressive behavior approaches the nurse and states, \"You hurt me on purpose when you held me down.\" Which response demonstrates therapeutic communication?",
+      "options": [
+        "\"You were out of control and left us no other choice.\"",
+        "\"We had to restrain you for your own safety and others' safety.\"",
+        "\"I understand you felt frightened and powerless during restraint.\"",
+        "\"Let's focus on what you can do differently next time to avoid restraint.\""
+      ],
+      "rationale": "==This validates the client's emotional experience (\"frightened and powerless\") without defensiveness—essential for therapeutic repair after restraint.== Justifying restraint (A, C) invalidates feelings. Redirecting (D) avoids processing the traumatic experience.Teaching Point\"After restraint: Validate feelings first, explain necessity second.\" Restraint is traumatizing—therapeutic debriefing prevents relationship rupture.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q38",
+      "type": "mcq",
+      "category": "Abuse",
+      "difficulty": "medium",
+      "stem": "Which factor MOST significantly increases risk for violence in a psychiatric setting?",
+      "options": [
+        "Age over 65 years",
+        "Female gender",
+        "History of previous violent behavior",
+        "Diagnosis of major depressive disorder"
+      ],
+      "rationale": "==History of previous violence is strongest predictor of future violence.== Diagnosis alone (A) doesn't predict violence (most mentally ill aren't violent). Male gender and younger age increase risk—not female (C) or elderly (D).Teaching Point\"Best violence predictor = Past violence.\" Not diagnosis, not appearance—behavioral history matters most.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q39",
+      "type": "sata",
+      "category": "Abuse",
+      "difficulty": "medium",
+      "stem": "Which nursing actions demonstrate cultural humility when caring for victims of violence? SELECT ALL THAT APPLY.",
+      "options": [
+        "Respecting the client's timeline for making safety decisions",
+        "Providing resources only from mainstream organizations",
+        "Validating the client's experience without judgment",
+        "Recognizing how implicit bias may affect assessment and intervention",
+        "Asking \"What has happened to you?\" rather than \"Why are you here?\"",
+        "Assuming all victims want to leave their abusive relationships immediately"
+      ],
+      "rationale": "==Cultural humility: trauma-informed questioning (\"What happened to you?\") (A), recognizing bias (C), nonjudgmental validation (E), respecting client timeline (F).== Assuming all victims want to leave immediately (B) is paternalistic. Providing only mainstream resources (D) ignores cultural preferences.Teaching Point\"Cultural humility = Curiosity over assumption.\" Ask what the client needs rather than prescribing solutions based on your values.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q40",
+      "type": "mcq",
+      "category": "Abuse",
+      "difficulty": "medium",
+      "stem": "A client with schizophrenia begins yelling and throwing objects after receiving a phone call. Which intervention should the nurse implement FIRST?",
+      "options": [
+        "Administer IM haloperidol and lorazepam as ordered PRN",
+        "Approach the client alone to show trust and build rapport",
+        "Remove other clients from immediate area and maintain safe distance",
+        "Call a code gray to activate the facility's emergency response team"
+      ],
+      "rationale": "==Safety priority is removing others from danger while maintaining safe distance from escalating client.== IM medication (A) may be needed but isn't first action. Approaching alone (B) is unsafe. Code gray (D) may be necessary but de-escalation attempts come first unless immediate danger.Teaching Point\"Violence protocol: Ensure others' safety → De-escalate → Medication/Restraint if needed.\" Never put yourself or others at unnecessary risk.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q41",
+      "type": "mcq",
+      "category": "Abuse",
+      "difficulty": "medium",
+      "stem": "Which statement by a nurse requires intervention by the charge nurse?",
+      "options": [
+        "\"I document all concerning behaviors objectively without judgment.\"",
+        "\"I use de-escalation techniques before considering restraint.\"",
+        "\"Victims of domestic violence usually provoke the abuse somehow.\"",
+        "\"I always check my own biases before entering a client's room.\""
+      ],
+      "rationale": "This statement reflects victim-blaming and requires immediate correction. ==Options A, C, and D reflect professional, trauma-informed practice.Teaching Point\"Victims never provoke abuse.\" Abuse is perpetrator's choice—never victim's fault.== This bias compromises care and safety planning.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q42",
+      "type": "sata",
+      "category": "Abuse",
+      "difficulty": "medium",
+      "stem": "Which assessment findings indicate possible sexual abuse in an adolescent client? SELECT ALL THAT APPLY.",
+      "options": [
+        "Sudden decline in school performance and social withdrawal",
+        "Age-appropriate curiosity about sexual development",
+        "Participation in after-school sports activities",
+        "Knowledge of sexual acts beyond developmental expectations",
+        "Genital pain or discomfort without clear medical cause",
+        "Fear of specific individuals without explanation"
+      ],
+      "rationale": "==Sexual abuse indicators: unexplained genital pain (A), behavioral changes (B), sexual knowledge beyond development (D), fear of specific people (E).== Age-appropriate curiosity (C) and sports participation (F) are normal.Teaching Point\"Sexual abuse red flags = Pain + Knowledge beyond age + Behavioral regression + Fear of specific person.\" Not all victims disclose—behavioral changes may be only sign.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q43",
+      "type": "mcq",
+      "category": "Abuse",
+      "difficulty": "medium",
+      "stem": "A client who witnessed domestic violence as a child now exhibits explosive anger and difficulty maintaining relationships. Which concept explains this pattern?",
+      "options": [
+        "Resilience development",
+        "Post-traumatic growth",
+        "Intergenerational transmission of violence",
+        "Vicarious traumatization"
+      ],
+      "rationale": "==Intergenerational transmission describes learning violent behavior patterns from childhood exposure.== Resilience (A) is positive adaptation. Post-traumatic growth (C) is positive change after trauma. Vicarious traumatization (D) affects helpers, not those directly exposed.Teaching Point\"Violence breeds violence—unless interrupted by intervention.\" Breaking the cycle requires teaching healthy conflict resolution skills.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q44",
+      "type": "mcq",
+      "category": "Abuse",
+      "difficulty": "medium",
+      "stem": "Which intervention is MOST appropriate for a client who has been sexually assaulted and arrives at the emergency department?",
+      "options": [
+        "Limit support persons to reduce overwhelming stimuli",
+        "Require the client to speak with law enforcement before receiving care",
+        "Offer prophylactic antibiotics and emergency contraception per protocol",
+        "Encourage the client to shower immediately to reduce distress"
+      ],
+      "rationale": "==Standard care includes prophylactic antibiotics (chlamydia/gonorrhea), emergency contraception if within 120 hours, and STI testing.== Showering (A) destroys forensic evidence. Requiring police report (C) before care violates autonomy. Support persons (D) should be encouraged, not limited.Teaching Point\"Sexual assault care = Medical first, forensic second, legal optional.\" Client autonomy guides all decisions—including whether to report.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q45",
+      "type": "mcq",
+      "category": "Abuse",
+      "difficulty": "medium",
+      "stem": "During restraint of an aggressive client, which action violates client rights?",
+      "options": [
+        "Using restraints because staffing is short and client is difficult to manage",
+        "Monitoring circulation and skin integrity every 15 minutes",
+        "Obtaining a physician order within 1 hour of initiation",
+        "Applying restraints with five staff members present"
+      ],
+      "rationale": "==Using restraints for staff convenience violates client rights and ethical standards.== Restraints require: adequate staff (A), timely orders (B), and monitoring (D).Teaching Point\"Restraints = Last resort for imminent danger—not for convenience.\" Always document alternatives attempted before restraint.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q46",
+      "type": "sata",
+      "category": "Abuse",
+      "difficulty": "medium",
+      "stem": "Which factors increase vulnerability to elder abuse? SELECT ALL THAT APPLY.",
+      "options": [
+        "Physical dependence on caregivers for activities of daily living",
+        "Caregiver stress and lack of respite resources",
+        "Living independently without family involvement",
+        "Cognitive impairment such as dementia",
+        "Financial independence with no shared accounts",
+        "Strong social support network in the community"
+      ],
+      "rationale": "==Elder abuse vulnerability factors: cognitive impairment (A), physical dependence (C), caregiver stress/lack of respite (E).== Living independently (B) and strong social support (D) are protective. Financial independence (F) reduces vulnerability.Teaching Point\"Elder abuse risk = Dependency + Isolation + Caregiver stress.\" Most abusers are family caregivers experiencing burnout.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q47",
+      "type": "mcq",
+      "category": "Abuse",
+      "difficulty": "medium",
+      "stem": "A client states, \"I get so angry I see red and don't remember what happens next.\" Which assessment should the nurse prioritize?",
+      "options": [
+        "Current medication regimen for potential side effects",
+        "History of head injury or neurological conditions",
+        "Pattern of aggressive incidents including triggers and consequences",
+        "Family history of mood disorders"
+      ],
+      "rationale": "==Pattern assessment (triggers, behaviors, consequences) guides effective intervention planning.== Neurological assessment (A) and medication review (B) are important but secondary to behavioral pattern analysis. Family history (D) provides context but doesn't guide immediate intervention.Teaching Point\"ABC assessment = Antecedent → Behavior → Consequence.\" Understanding patterns enables prevention—not just reaction.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q48",
+      "type": "mcq",
+      "category": "Trauma",
+      "difficulty": "medium",
+      "stem": "A client who survived a house fire 3 weeks ago reports recurrent nightmares, hypervigilance, and avoidance of cooking. Which disorder should the nurse suspect?",
+      "options": [
+        "Adjustment disorder",
+        "Posttraumatic stress disorder",
+        "Acute stress disorder",
+        "Generalized anxiety disorder"
+      ],
+      "rationale": "==Acute stress disorder occurs 3 days to 1 month after trauma with intrusion, avoidance, negative mood, and arousal symptoms.== PTSD (C) requires symptoms >1 month. Adjustment disorder (A) is milder reaction without full ASD/PTSD criteria.Teaching Point\"ASD = 3 days to 1 month; PTSD = >1 month.\" Same symptoms, different duration determines diagnosis.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q49",
+      "type": "sata",
+      "category": "Trauma",
+      "difficulty": "medium",
+      "stem": "Which manifestations indicate toxic stress in a school-aged child? SELECT ALL THAT APPLY.",
+      "options": [
+        "Excessive clinginess to caregivers",
+        "Developmental regression in toileting skills",
+        "Consistent attendance and participation in school",
+        "Frequent stomachaches without medical cause",
+        "Risk-taking behaviors such as running into streets",
+        "Advanced reading skills for age level"
+      ],
+      "rationale": "==Toxic stress manifestations: developmental regression (A), attachment disruption (B), somatic complaints (D), risk-taking (E).== Advanced reading (C) and consistent attendance (F) are positive adaptations, not toxic stress indicators.Teaching Point\"Toxic stress = Body keeps score.\" Shows up as developmental, behavioral, physical, and mental health problems across domains.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q50",
+      "type": "mcq",
+      "category": "Trauma",
+      "difficulty": "medium",
+      "stem": "During disaster response, which population is at HIGHEST risk for developing posttraumatic stress disorder?",
+      "options": [
+        "Adults with strong social support networks",
+        "Children with secure attachment to caregivers",
+        "First responders with previous disaster experience",
+        "Individuals with preexisting mental health conditions"
+      ],
+      "rationale": "==Preexisting mental health conditions increase PTSD vulnerability due to reduced resilience and coping resources.== Previous disaster experience with training (A) may be protective. Secure attachment (B) and strong support (D) are protective factors.Teaching Point\"PTSD risk = Trauma load + Vulnerability – Protective factors.\" Preexisting conditions increase vulnerability; social support increases resilience.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q51",
+      "type": "mcq",
+      "category": "Trauma",
+      "difficulty": "medium",
+      "stem": "A nurse working in a community clinic after a hurricane notices many clients reporting headaches, fatigue, and gastrointestinal complaints without medical explanation. Which concept explains these presentations?",
+      "options": [
+        "Malingering to obtain resources",
+        "Secondary gain from disaster assistance programs",
+        "Somatic manifestations of trauma response",
+        "Mass psychogenic illness"
+      ],
+      "rationale": "==Somatic manifestations (headaches, GI complaints) are common trauma responses when emotional expression is difficult or unsafe.== Malingering (A) assumes intentional deception without evidence. Mass psychogenic illness (C) involves rapid spread of symptoms among groups.Teaching Point\"Trauma lives in the body.\" Unexplained physical symptoms often reflect unprocessed psychological trauma—especially in cultures where emotional expression is stigmatized.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q52",
+      "type": "sata",
+      "category": "Trauma",
+      "difficulty": "medium",
+      "stem": "Which interventions align with trauma-informed care principles? SELECT ALL THAT APPLY.",
+      "options": [
+        "Ensuring exits remain unobstructed in treatment rooms",
+        "Providing clear explanations before any physical contact",
+        "Maintaining consistent staff assignments when feasible",
+        "Requiring clients to recount traumatic details repeatedly for documentation",
+        "Offering choices whenever possible to restore sense of control",
+        "Asking \"What's wrong with you?\" during initial assessment"
+      ],
+      "rationale": "==Trauma-informed principles: explain before touch (B), unobstructed exits (C), offering choices (E), consistent staff (F).== \"What's wrong with you?\" (A) is blaming; requiring repeated trauma narratives (D) causes retraumatization.Teaching Point\"Trauma-informed care = Safety, Trust, Choice, Collaboration, Empowerment.\" Never force disclosure—create conditions where client feels safe to share.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q53",
+      "type": "mcq",
+      "category": "Trauma",
+      "difficulty": "medium",
+      "stem": "A client with reactive attachment disorder approaches strangers in the clinic waiting room seeking comfort and climbs onto laps of unfamiliar adults. Which disorder does this behavior represent?",
+      "options": [
+        "Disinhibited social engagement disorder",
+        "Oppositional defiant disorder",
+        "Posttraumatic stress disorder",
+        "Autism spectrum disorder"
+      ],
+      "rationale": "==Disinhibited social engagement disorder involves culturally inappropriate approach to strangers without checking back with caregiver—result of pathogenic care/neglect.== RAD (A) involves inhibited, withdrawn behavior. ODD (C) is defiant behavior toward authority. ASD (D) involves social communication deficits but not indiscriminate friendliness.Teaching Point\"Disinhibited = Too friendly with strangers; Inhibited (RAD) = Too withdrawn even with caregivers.\" Both stem from disrupted early attachment.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q54",
+      "type": "mcq",
+      "category": "Trauma",
+      "difficulty": "medium",
+      "stem": "Which physiological response occurs during the \"fight or flight\" stage of trauma response according to polyvagal theory?",
+      "options": [
+        "Dorsal vagal activation causing fainting",
+        "Sympathetic nervous system activation",
+        "Ventral vagal activation promoting social engagement",
+        "Parasympathetic dominance causing digestive shutdown"
+      ],
+      "rationale": "==Fight-or-flight is sympathetic nervous system activation (increased HR, BP, respiration).== Dorsal vagal (A) causes freeze/shutdown. Ventral vagal (C) enables social engagement. Parasympathetic dominance (D) describes rest-digest state, not acute trauma response.Teaching Point\"Polyvagal hierarchy: Social engagement → Fight/flight → Freeze/shutdown.\" Trauma moves nervous system down the ladder from connection to survival.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q55",
+      "type": "sata",
+      "category": "Trauma",
+      "difficulty": "medium",
+      "stem": "Which factors serve as protective factors against developing trauma-related disorders after exposure? SELECT ALL THAT APPLY.",
+      "options": [
+        "Access to mental health resources within 1 week",
+        "Social isolation to avoid triggering reminders",
+        "Previous exposure to multiple traumatic events",
+        "Secure attachment relationships in childhood",
+        "Chronic poverty and housing instability",
+        "Learned positive coping skills such as mindfulness"
+      ],
+      "rationale": "==Protective factors: secure attachment (A), early mental health access (C), positive coping skills (E).== Previous trauma exposure (B) and chronic poverty (D) increase vulnerability. Social isolation (F) reduces support.Teaching Point\"Resilience isn't innate—it's built through relationships.\" One caring adult can buffer toxic stress effects in children.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        3,
+        5
+      ]
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q56",
+      "type": "mcq",
+      "category": "Trauma",
+      "difficulty": "medium",
+      "stem": "A client who experienced childhood sexual abuse now avoids all intimate relationships and startles easily at unexpected touch. Which type of trauma does this represent?",
+      "options": [
+        "Acute trauma",
+        "Complex trauma",
+        "Chronic trauma",
+        "Vicarious trauma"
+      ],
+      "rationale": "==Complex trauma results from prolonged, repeated interpersonal trauma (childhood sexual abuse) causing pervasive effects on attachment, self-concept, and regulation.== Acute (A) is single incident; chronic (B) is repeated but not necessarily interpersonal; vicarious (D) is from helping trauma survivors.Teaching Point\"Complex PTSD = Repeated interpersonal trauma during development.\" Affects identity, relationships, and emotional regulation more pervasively than single-incident PTSD.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q57",
+      "type": "mcq",
+      "category": "Trauma",
+      "difficulty": "medium",
+      "stem": "During the stabilization phase after a natural disaster, which nursing action takes priority?",
+      "options": [
+        "Facilitating community memorial services",
+        "Ensuring access to basic needs: food, water, shelter, safety",
+        "Implementing long-term psychotherapy interventions",
+        "Collecting detailed trauma narratives from all survivors"
+      ],
+      "rationale": "==Maslow's hierarchy: physiological safety (food, water, shelter) precedes psychological interventions.== Memorial services (A) and psychotherapy (C) come later. Trauma narratives (D) are contraindicated in immediate aftermath.Teaching Point\"Disaster response = Safety first, stories later.\" Psychological first aid focuses on practical needs and connection—not debriefing.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q58",
+      "type": "sata",
+      "category": "Trauma",
+      "difficulty": "medium",
+      "stem": "Which assessment findings in an adult suggest possible historical/generational trauma? SELECT ALL THAT APPLY.",
+      "options": [
+        "Unexplained anxiety when interacting with authority figures",
+        "Family history of residential school attendance",
+        "Preference for traditional healing practices alongside Western medicine",
+        "Strong cultural identity and community connection",
+        "Symptoms emerging after learning family history of trauma",
+        "Persistent mistrust of healthcare systems without personal negative experiences"
+      ],
+      "rationale": "==Historical trauma indicators: family residential school history (B), unexplained mistrust of systems (D), symptoms emerging after learning family history (F).== Secure attachment (C) and strong cultural identity (E) are protective/resilience factors. Anxiety with authority (A) may have multiple causes.Teaching Point\"Historical trauma = Unhealed wounds passed through generations.\" Shows up as collective grief, mistrust, and health disparities in marginalized communities.",
+      "source": "author-original",
+      "correctIndices": [
+        1,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q59",
+      "type": "mcq",
+      "category": "Trauma",
+      "difficulty": "medium",
+      "stem": "A client states, \"I can't stop thinking about the car accident even though it happened 6 months ago. I avoid driving and have panic attacks when I see a similar vehicle.\" Which diagnosis is MOST appropriate?",
+      "options": [
+        "Acute stress disorder",
+        "Posttraumatic stress disorder",
+        "Adjustment disorder with anxiety",
+        "Panic disorder without agoraphobia"
+      ],
+      "rationale": "PTSD requires symptoms >1 month after trauma with intrusion, avoidance, negative alterations in cognition/mood, and arousal. ==Acute stress disorder (A) is Teaching Point\"PTSD diagnosis requires: 1+ month duration + Functional impairment + Symptom clusters.\" Not just having symptoms—must disrupt daily== life.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q60",
+      "type": "mcq",
+      "category": "Trauma",
+      "difficulty": "medium",
+      "stem": "Which intervention is MOST appropriate during the immediate aftermath of a mass casualty event?",
+      "options": [
+        "Implementing psychological first aid focusing on safety and comfort",
+        "Conducting detailed psychological assessments of all survivors",
+        "Requiring all survivors to participate in group debriefing sessions",
+        "Initiating exposure therapy to prevent PTSD development"
+      ],
+      "rationale": "==Psychological first aid (PFA) is evidence-based immediate respons==e: ensure safety, provide comfort, connect to resources. Detailed assessments (A) and exposure therapy (C) are contraindicated acutely. Mandatory debriefing (D) increases PTSD risk.Teaching Point\"PFA = Look, Listen, Link.\" Look for safety needs; Listen without pressure; Link to resources—not forced processing.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q61",
+      "type": "sata",
+      "category": "Trauma",
+      "difficulty": "medium",
+      "stem": "Which manifestations differentiate acute stress disorder from PTSD? SELECT ALL THAT APPLY.",
+      "options": [
+        "Symptom duration between 3 days and 1 month after trauma",
+        "Development of symptoms only after interpersonal violence",
+        "Symptoms persisting longer than 1 month after trauma exposure",
+        "Presence of dissociative symptoms such as depersonalization",
+        "Requirement of functional impairment in social or occupational areas",
+        "Intrusion symptoms including distressing memories and nightmares"
+      ],
+      "rationale": "==ASD distinguishing features: duration 3 days–1 month (A) and requirement of dissociative symptoms (B).== Options C, D, E are shared with PTSD. Trauma type (F) isn't distinguishing—both can follow any trauma.Teaching Point\"ASD requires dissociation +",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        3
+      ]
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q62",
+      "type": "mcq",
+      "category": "Trauma",
+      "difficulty": "medium",
+      "stem": "A nurse working with refugees recognizes that which factor contributes to historical trauma in indigenous populations?",
+      "options": [
+        "Current socioeconomic status alone",
+        "Access to modern healthcare systems",
+        "Individual resilience factors",
+        "Intergenerational transmission of unresolved trauma"
+      ],
+      "rationale": "Historical trauma refers to cumulative emotional/psychological wounding across generations from massive group trauma (colonization, slavery, genocide) transmitted through parenting, culture, and biology. Individual resilience (A) and current SES (C) are factors but not the mechanism. ==Healthcare access (D) may mitigate but doesn't explain transmission.Teaching Point\"Historical trauma = Unresolved collective trauma affecting descendants.\" Explains health disparities beyond current socioeconomic factors.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q63",
+      "type": "mcq",
+      "category": "Trauma",
+      "difficulty": "medium",
+      "stem": "Which statement by a nurse demonstrates understanding of universal trauma precautions?",
+      "options": [
+        "\"I avoid discussing trauma to prevent retraumatization.\"",
+        "\"I assume every client may have trauma history and adjust my approach accordingly.\"",
+        "\"I only screen for trauma history if the client mentions it first.\"",
+        "\"Trauma-informed care is only necessary in psychiatric settings.\""
+      ],
+      "rationale": "Universal trauma precautions assume potential trauma history in all clients and adjust care accordingly (e.g., explaining before touch, offering choices). Waiting for disclosure (A) misses opportunities for trauma-informed care. Trauma awareness (C) applies to all settings. ==Avoiding discussion (D) isn't trauma-informed—safe discussion when client ready is essential.Teaching Point\"Assume trauma history in every client—adjust your approach accordingly.\" Prevents retraumatization through small== actions (knocking before entering, explaining procedures).",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q64",
+      "type": "sata",
+      "category": "Trauma",
+      "difficulty": "medium",
+      "stem": "Which nursing actions support the \"4 Cs\" of trauma-informed care for a client experiencing flashbacks? SELECT ALL THAT APPLY.",
+      "options": [
+        "Physically restraining the client to prevent injury",
+        "Providing consistent, predictable interactions",
+        "Offering choices about interventions such as medication or quiet space",
+        "Leaving the client alone to process the experience independently",
+        "Helping the client identify they are in the present moment",
+        "Speaking in a calm, reassuring tone"
+      ],
+      "rationale": "==4 Cs application: Calm tone (A), helping client return to present (Contain) (C), offering choices (Cope) (D), consistent interactions (Care) (F).== Restraint (B) retraumatizes; leaving alone (E) abandons during dysregulation.Teaching Point\"4 Cs = Calm, Contain (grounding), Care (connection), Cope (choices).\" Framework for responding to trauma reactions without escalation.",
+      "source": "author-original",
+      "correctIndices": [
+        1,
+        2,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q65",
+      "type": "mcq",
+      "category": "Trauma",
+      "difficulty": "medium",
+      "stem": "A client with PTSD reports using alcohol nightly to \"stop the memories.\" Which nursing diagnosis takes priority?",
+      "options": [
+        "Chronic low self-esteem related to trauma history",
+        "Risk for injury related to substance use",
+        "Social isolation related to avoidance behaviors",
+        "Ineffective coping related to trauma symptoms"
+      ],
+      "rationale": "==Immediate safety risk is injury from substance use (overdose, accidents while intoxicated).== Ineffective coping (A) is important but secondary to physical safety. Self-esteem (C) and isolation (D) are longer-term concerns.Teaching Point\"Maslow first: Safety before coping skills.\" Address life-threatening behaviors before exploring underlying trauma.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q66",
+      "type": "mcq",
+      "category": "Trauma",
+      "difficulty": "medium",
+      "stem": "Which disaster type is classified as human-caused?",
+      "options": [
+        "Industrial chemical spill",
+        "Wildfire from lightning strike",
+        "Earthquake",
+        "Hurricane"
+      ],
+      "rationale": "==Human-caused disasters result from human action/error: industrial spills, terrorism, war.== Natural disasters (A, B, D) result from natural forces (earthquakes, hurricanes, lightning-caused wildfires).Teaching Point\"Human-caused = Intent or negligence; Natural = Environmental forces.\" Some disasters blur lines (climate change intensifying hurricanes).",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q67",
+      "type": "mcq",
+      "category": "Trauma",
+      "difficulty": "medium",
+      "stem": "During the disaster management cycle, which phase includes activities such as building flood barriers and creating emergency response plans?",
+      "options": [
+        "Preparedness",
+        "Mitigation",
+        "Recovery",
+        "Response"
+      ],
+      "rationale": "Mitigation phase reduces disaster impact through structural changes (flood barriers) and planning before disaster occurs. Preparedness (D) involves drills/supplies. Response (A) is immediate action during disaster. Recovery (B) is rebuilding after.Teaching Point\"Disaster cycle: ==Mitigation → Preparedness → Response → Recovery → (back to Mitigation).\" Prevention is most cost-effective phase.==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q68",
+      "type": "sata",
+      "category": "Trauma",
+      "difficulty": "medium",
+      "stem": "Which populations experience higher prevalence of PTSD according to epidemiological data? SELECT ALL THAT APPLY.",
+      "options": [
+        "Adults with no history of adverse childhood experiences",
+        "First responders",
+        "Black Americans",
+        "Military veterans",
+        "Individuals with secure childhood attachments",
+        "LGBTQ+ individuals"
+      ],
+      "rationale": "Higher PTSD prevalence: ==military veterans (A), first responders (B), Black Americans (C—due to racism/violence exposure), LGBTQ+ individuals (E—due to discrimination/violence).== Secure attachment (D) and no ACEs (F) are protective factors reducing risk.Teaching Point\"PTSD disparities reflect exposure disparities + systemic oppression.\" Marginalized groups face more trauma exposure AND fewer resources for recovery.",
+      "source": "author-original",
+      "correctIndices": [
+        1,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q69",
+      "type": "mcq",
+      "category": "Trauma",
+      "difficulty": "medium",
+      "stem": "A child who witnessed community violence now engages in repetitive play where toys \"die\" repeatedly. Which trauma manifestation is the child demonstrating?",
+      "options": [
+        "Time skew",
+        "Self-blame",
+        "Omen formation",
+        "Posttraumatic play"
+      ],
+      "rationale": "==Posttraumatic play is repetitive, rigid reenactment of trauma themes without pleasure—different from normal imaginative play.== Omen formation (D) is belief one could have prevented trauma. Time skew (not listed) is confusion about trauma timing. Self-blame is cognitive distortion.Teaching Point\"Traumatic play = Repetitive, joyless reenactment.\" Child's attempt to master overwhelming experience—requires therapeutic intervention.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q70",
+      "type": "mcq",
+      "category": "Trauma",
+      "difficulty": "medium",
+      "stem": "Which intervention is MOST appropriate for a client experiencing dissociation during trauma-focused therapy?",
+      "options": [
+        "Administer PRN benzodiazepine to reduce anxiety",
+        "Continue exposure exercises to build tolerance",
+        "Guide the client to use grounding techniques to return to present moment",
+        "Terminate the therapy session immediately and reschedule"
+      ],
+      "rationale": "==Grounding techniques (5-4-3-2-1 senses exercise, temperature change) help client return to present moment during dissociation.== Continuing exposure (A) retraumatizes. Benzodiazepines (C) may worsen dissociation. Terminating session (D) abandons client during distress.Teaching Point\"Dissociation treatment = Grounding to present moment.\" \"What do you see/hear/feel right now?\" anchors client in safety of present.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q71",
+      "type": "mcq",
+      "category": "Trauma",
+      "difficulty": "medium",
+      "stem": "A nurse recognizes that which factor increases risk for developing adjustment disorder after a stressful life event?",
+      "options": [
+        "Older adult age with established coping patterns",
+        "Concurrent major life stressors",
+        "Strong social support network",
+        "Previous successful adaptation to stressors"
+      ],
+      "rationale": "==Multiple concurrent stressors overwhelm coping resources, increasing adjustment disorder risk.== Strong support (A) and previous successful adaptation (B) are protective. Older adults (D) may have established coping but also reduced flexibility—less clear risk factor than concurrent stressors.Teaching Point\"Adjustment disorder = Stressor exceeds coping capacity.\" Not about the stressor itself—but the match between stressor and resources.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q72",
+      "type": "mcq",
+      "category": "Trauma",
+      "difficulty": "medium",
+      "stem": "Which statement by a client with PTSD indicates effective coping?",
+      "options": [
+        "\"I drink wine each night to help me sleep without nightmares.\"",
+        "\"I avoid all places that remind me of the trauma.\"",
+        "\"I don't talk about the trauma because it's in the past.\"",
+        "\"I use deep breathing when I feel a flashback starting.\""
+      ],
+      "rationale": "==Using grounding techniques (deep breathing) during flashback shows adaptive coping skill application.== Avoidance (A) maintains PTSD. Substance use (C) is maladaptive coping. Silence (D) prevents processing.Teaching Point\"Effective PTSD coping = Approach with safety tools—not avoidance.\" Face triggers gradually WITH coping skills, not by numbing or escaping.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q73",
+      "type": "mcq",
+      "category": "Trauma",
+      "difficulty": "medium",
+      "stem": "During disaster triage, which client should receive immediate intervention?",
+      "options": [
+        "Client with closed head injury who is alert and oriented",
+        "Client with anxiety but no physical injuries",
+        "Client with open femur fracture and weak radial pulse",
+        "Client with minor laceration and controlled bleeding"
+      ],
+      "rationale": "Triage prioritizes life-threatening conditions. ==Open femur fracture with weak radial pulse suggests hemorrhagic shock requiring immediate intervention.== Minor laceration (A) and anxiety without injury (C) are lower priority. Alert head injury patient (D) needs monitoring but isn't immediately life-threatening.Teaching Point\"Disaster triage = ABCs first.\" Airway, Breathing, Circulation determine priority—not distress level alone.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q74",
+      "type": "mcq",
+      "category": "Personality",
+      "difficulty": "medium",
+      "stem": "A client consistently arrives late to appointments, states, \"You're the only nurse who understands me,\" then becomes furious when the nurse has scheduled breaks. Which personality disorder does this behavior pattern suggest?",
+      "options": [
+        "Dependent personality disorder",
+        "Avoidant personality disorder",
+        "Narcissistic personality disorder",
+        "Borderline personality disorder"
+      ],
+      "rationale": "==Borderline personality disorder features: idealization/devaluation (\"only nurse who understands me\" → fury at break), frantic efforts to avoid abandonment, unstable relationships.== Avoidant (A) avoids relationships due to fear; narcissistic (C) seeks admiration not connection; dependent (D) clings but doesn't rage when disappointed.Teaching Point\"BPD = Black-and-white relationships + Abandonment terror + Emotional tsunami.\" Splitting (idealization/devaluation) is hallmark.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q75",
+      "type": "sata",
+      "category": "Personality",
+      "difficulty": "medium",
+      "stem": "Which behaviors are characteristic of antisocial personality disorder? SELECT ALL THAT APPLY.",
+      "options": [
+        "Deceitfulness and repeated lying",
+        "Impulsive behaviors without consideration of consequences",
+        "Adhering strictly to societal rules and norms",
+        "Stable, long-term employment history",
+        "Expressing genuine remorse after harming others",
+        "Manipulating others for personal gain without guilt"
+      ],
+      "rationale": "==Antisocial PD features: manipulation without remorse (B), impulsivity (D), deceitfulness (F).== Genuine remorse (A) and rule adherence (C) contradict diagnosis. Unstable employment (E—not stable history) is typical.Teaching Point\"Antisocial PD = Disregard for others + Deceit + Impulsivity since age 15.\" Must have conduct disorder history before age 15.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        5
+      ]
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q76",
+      "type": "mcq",
+      "category": "Personality",
+      "difficulty": "medium",
+      "stem": "A client with schizotypal personality disorder tells the nurse, \"I can sense when people are thinking about me even from far away.\" Which response is MOST therapeutic?",
+      "options": [
+        "\"That's not possible; thoughts can't be sensed across distances.\"",
+        "\"Let's focus on reality-based topics instead of unusual beliefs.\"",
+        "\"You should report these experiences to your psychiatrist immediately.\"",
+        "\"I don't share that belief, but I understand it feels real to you.\""
+      ],
+      "rationale": "Therapeutic response acknowledges reality difference without reinforcing delusion or arguing. Direct contradiction (A) increases defensiveness. Urging psychiatrist notification (C) pathologizes schizotypal traits. ==Avoidance (D) misses teaching opportunity.Teaching Point\"With odd beliefs: 'I don't share that belief, but I respect you.'\" Validate person, not pathology—maintain relationship without reinforcing== distortions.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q77",
+      "type": "mcq",
+      "category": "Personality",
+      "difficulty": "medium",
+      "stem": "Which nursing intervention is MOST appropriate when a client with borderline personality disorder engages in superficial self-cutting after a perceived rejection?",
+      "options": [
+        "Require the client to write a 500-word reflection on their behavior",
+        "Implement immediate 1:1 observation for 24 hours",
+        "Respond matter-of-factly without reinforcing the behavior with excessive attention",
+        "Cancel the client's privileges for the remainder of the day"
+      ],
+      "rationale": "Superficial self-injury in BPD often functions as emotional regulation or communication—not suicide attempt. ==Matter-of-fact response prevents reinforcement through excessive attention while ensuring safety.== 1:1 observation (A) may be needed for serious attempts but reinforces attention-seeking for superficial cuts. Punishment (C) increases shame/self-hatred. Writing assignments (D) are punitive.Teaching Point\"BPD self-harm response = Calm, brief attention to injury + redirect to coping skill.\" Don't ignore safety needs, but don't provide emotional payoff that reinforces behavior.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q78",
+      "type": "sata",
+      "category": "Personality",
+      "difficulty": "medium",
+      "stem": "Which characteristics are associated with narcissistic personality disorder? SELECT ALL THAT APPLY.",
+      "options": [
+        "Genuine empathy for others' suffering",
+        "Belief that others are envious of them",
+        "Grandiose sense of self-importance",
+        "Preoccupation with fantasies of unlimited success",
+        "Willingness to accept ordinary achievements",
+        "Need for excessive admiration"
+      ],
+      "rationale": "==Narcissistic PD features: grandiosity (A), fantasies of success/power (B), belief others envy them (D), need for admiration (F).== Lack of empathy—not genuine empathy (C). Expectation of special treatment—not ordinary achievements (E).Teaching Point\"Narcissism = Grandiosity masking fragile self-esteem.\" Criticism triggers rage because it threatens fragile self-worth.",
+      "source": "author-original",
+      "correctIndices": [
+        1,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q79",
+      "type": "mcq",
+      "category": "Personality",
+      "difficulty": "medium",
+      "stem": "A client with avoidant personality disorder refuses to attend group therapy stating, \"Everyone will think I'm stupid.\" Which intervention is MOST appropriate?",
+      "options": [
+        "Point out the irrationality of the client's fear",
+        "Cancel future group therapy referrals",
+        "Mandate attendance as part of treatment plan",
+        "Respect the refusal but offer to sit with client outside the group initially"
+      ],
+      "rationale": "==Gradual exposure with support builds confidence without overwhelming anxiety.== Mandating attendance (A) increases avoidance. Pointing out irrationality (C) shames and increases fear. Canceling referrals (D) reinforces avoidance pattern.Teaching Point\"Avoidant PD treatment = Gentle exposure + Supportive presence.\" Never force—build trust first, then encourage small steps.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q80",
+      "type": "mcq",
+      "category": "Personality",
+      "difficulty": "medium",
+      "stem": "Which statement by a client with histrionic personality disorder is MOST characteristic?",
+      "options": [
+        "\"I worry constantly that my partner will abandon me.\"",
+        "\"Look at my new outfit! Don't I look absolutely stunning today?\"",
+        "\"I follow all rules precisely to avoid making mistakes.\"",
+        "\"I prefer to be alone; people drain my energy.\""
+      ],
+      "rationale": "==Histrionic PD features: attention-seeking, dramatic emotionality, seductiveness (\"Look at my outfit!\").== Schizoid (A) prefers solitude. Obsessive-compulsive PD (C) focuses on rules/perfection. Borderline (D) fears abandonment—not core to histrionic.Teaching Point\"Histrionic = Drama queen seeking spotlight.\" Emotions shift rapidly to maintain attention—relationships lack depth.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q81",
+      "type": "sata",
+      "category": "Personality",
+      "difficulty": "medium",
+      "stem": "When establishing boundaries with a client who has borderline personality disorder, which actions should the nurse take? SELECT ALL THAT APPLY.",
+      "options": [
+        "Make exceptions to rules when the client becomes emotionally dysregulated",
+        "Maintain professional demeanor despite client's idealization or devaluation",
+        "Set clear, consistent expectations about relationship parameters",
+        "Share personal contact information to build trust",
+        "Explain consequences of boundary violations in advance",
+        "Change limits frequently to maintain flexibility"
+      ],
+      "rationale": "Effective boundaries with BPD: ==clear/consistent expectations (B), explained consequences (C), professional demeanor despite idealization/devaluation (E).== Changing limits frequently (A) increases anxiety. Making exceptions during dysregulation (D) reinforces manipulation. Sharing personal contact (F) violates boundaries.Teaching Point\"BPD boundaries = Firm + Kind + Consistent.\" Inconsistency fuels abandonment fear; firmness provides safety.",
+      "source": "author-original",
+      "correctIndices": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q82",
+      "type": "mcq",
+      "category": "Personality",
+      "difficulty": "medium",
+      "stem": "A client diagnosed with obsessive-compulsive personality disorder spends 2 hours arranging personal items in the hospital room before eating breakfast, causing them to miss medication administration time. Which intervention is MOST appropriate?",
+      "options": [
+        "Complete the arranging task for the client to save time",
+        "Remove all personal items from the room",
+        "Punish the client by withholding dessert privileges",
+        "Provide additional time while maintaining medication schedule priority"
+      ],
+      "rationale": "==Balance respect for ritualistic needs with priority of health requirements.== Removing items (A) increases anxiety. Punishment (C) is nontherapeutic. Completing task for client (D) enables dysfunction.Teaching Point\"OCPD intervention = Structure WITH flexibility.\" Honor need for order while preventing rituals from interfering with health/safety.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q83",
+      "type": "mcq",
+      "category": "Personality",
+      "difficulty": "medium",
+      "stem": "Which personality disorder cluster is characterized by odd or eccentric behaviors?",
+      "options": [
+        "Cluster D",
+        "Cluster B",
+        "Cluster C",
+        "Cluster A"
+      ],
+      "rationale": "==Cluster A (\"odd/eccentric\"): paranoid, schizoid, schizotypal.== Cluster B (B) = dramatic/emotional (borderline, narcissistic, histrionic, antisocial). Cluster C (C) = anxious/fearful (avoidant, dependent, obsessive-compulsive). No Cluster D (D).Teaching Point\"Personality disorder clusters: A = Aloof; B = Bad/Borderline; C = Cautious.\" Mnemonic for quick recall.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q84",
+      "type": "sata",
+      "category": "Personality",
+      "difficulty": "medium",
+      "stem": "Which assessment findings suggest schizoid personality disorder? SELECT ALL THAT APPLY.",
+      "options": [
+        "Intense fear of abandonment",
+        "Dramatic emotional expression to gain attention",
+        "Preference for solitary activities over social interaction",
+        "Indifference to praise or criticism from others",
+        "Limited desire for sexual experiences with others",
+        "Emotional coldness and detachment in relationships"
+      ],
+      "rationale": "==Schizoid features: preference for solitude (A), emotional coldness (B), indifference to feedback (D), limited sexual desire (F).== Fear of abandonment (C) is borderline; dramatic expression (E) is histrionic.Teaching Point\"Schizoid = Solitary by choice—not fear.\" Unlike avoidant PD, schizoid individuals genuinely prefer aloneness and don't desire relationships.",
+      "source": "author-original",
+      "correctIndices": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q85",
+      "type": "mcq",
+      "category": "Personality",
+      "difficulty": "medium",
+      "stem": "A client with dependent personality disorder states, \"I can't make any decisions without my partner's approval.\" Which nursing intervention supports development of autonomy?",
+      "options": [
+        "Encourage small, low-risk decisions with supportive feedback",
+        "Make decisions for the client to reduce anxiety",
+        "Confront the client about their weakness and dependency",
+        "Require the client to make all decisions independently immediately"
+      ],
+      "rationale": "==Gradual autonomy building through small decisions with support fosters confidence.== Making decisions for client (A) reinforces dependency. Confrontation (C) increases anxiety. Immediate independence (D) overwhelms coping capacity.Teaching Point\"Dependent PD treatment = Scaffold independence.\" Start with low-stakes choices (\"Which shirt?\"), gradually increase complexity with support.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q86",
+      "type": "mcq",
+      "category": "Personality",
+      "difficulty": "medium",
+      "stem": "Which therapy modality has strongest evidence for treating borderline personality disorder?",
+      "options": [
+        "Exposure and response prevention",
+        "Psychoanalysis",
+        "Interpersonal therapy",
+        "Dialectical behavior therapy"
+      ],
+      "rationale": "==Dialectical behavior therapy (DBT) has strongest evidence for BP==D: combines acceptance/validation with skills training (distress tolerance, emotion regulation, interpersonal effectiveness, mindfulness). Psychoanalysis (A) lacks evidence; exposure therapy (C) is for anxiety/PTSD; interpersonal therapy (D) has less evidence than DBT for BPD.Teaching Point\"DBT = Dialectics (acceptance + change) + Behavioral skills.\" Gold standard for BPD—reduces self-harm, hospitalizations, and improves functioning.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q87",
+      "type": "sata",
+      "category": "Personality",
+      "difficulty": "medium",
+      "stem": "Which behaviors indicate \"splitting\" in a client with borderline personality disorder? SELECT ALL THAT APPLY.",
+      "options": [
+        "Idealizing the nurse at admission then devaluing them after a boundary is set",
+        "Suddenly refusing care from a previously favored staff member after a minor disagreement",
+        "Maintaining stable, balanced views of staff members over time",
+        "Recognizing both positive and negative qualities in the same person simultaneously",
+        "Consistently rating all staff members as \"adequate\" without strong opinions",
+        "Telling one nurse they are the \"best nurse ever\" while calling another \"completely incompetent\""
+      ],
+      "rationale": "==Splitting examples: extreme idealization/devaluation of different staff (A), sudden refusal of previously favored staff after minor slight (C), idealization at admission then devaluation after== boundary (E). Stable views (B, F) and recognizing mixed qualities (D) indicate integrated object relations—absent in splitting.Teaching Point\"Splitting = All-good or all-bad perceptions—no gray area.\" Defense mechanism to manage overwhelming emotions by simplifying complex relationships.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        5
+      ]
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q88",
+      "type": "mcq",
+      "category": "Personality",
+      "difficulty": "medium",
+      "stem": "A client with paranoid personality disorder refuses prescribed medication stating, \"You're trying to poison me like everyone else.\" Which response is MOST therapeutic?",
+      "options": [
+        "\"You have no choice; you must take this medication as ordered.\"",
+        "\"I understand you're concerned about safety. I'll open the medication in front of you.\"",
+        "\"That's ridiculous; we're healthcare professionals trying to help you.\"",
+        "\"Your paranoia is making it impossible to provide care.\""
+      ],
+      "rationale": "==Offering transparency (opening medication in front of client) addresses mistrust without reinforcing delusion or becoming defensive.== Dismissing concern (A) increases suspicion. Coercion (C) validates paranoia. Labeling (D) damages rapport.Teaching Point\"With paranoid PD: Be transparent, not defensive.\" Actions speak louder than words—demonstrate trustworthiness through consistency and honesty.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q89",
+      "type": "mcq",
+      "category": "Personality",
+      "difficulty": "medium",
+      "stem": "Which personality disorder is characterized by a pervasive pattern of social inhibition, feelings of inadequacy, and hypersensitivity to negative evaluation?",
+      "options": [
+        "Schizotypal personality disorder",
+        "Dependent personality disorder",
+        "Obsessive-compulsive personality disorder",
+        "Avoidant personality disorder"
+      ],
+      "rationale": "Avoidant PD features: social inhibition, feelings of inadequacy, hypersensitivity to criticism. Schizotypal (A) has odd beliefs/perceptions. Dependent (C) has clinging/submissiveness. ==OCPD (D) has perfectionism/rigidity.Teaching Point\"Avoidant = Wants relationships but fears rejection.\" Unlike schizoid (doesn't want relationships), avoidant individuals desire connection but avoid due to== shame/fear.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q90",
+      "type": "sata",
+      "category": "Personality",
+      "difficulty": "medium",
+      "stem": "Which interventions are appropriate for a client with antisocial personality disorder in an inpatient setting? SELECT ALL THAT APPLY.",
+      "options": [
+        "Establish clear, consistent consequences for rule violations",
+        "Allow the client to negotiate unit rules based on their preferences",
+        "Provide frequent positive reinforcement for prosocial behaviors",
+        "Maintain staff consistency to prevent manipulation",
+        "Document manipulative behaviors objectively without judgment",
+        "Share personal information to build rapport and trust"
+      ],
+      "rationale": "==Antisocial PD interventions: clear consequences (A), reinforce prosocial behavior (B), staff consistency to prevent manipulation (D), objective documentation (F).== Negotiating rules (C) enables manipulation. Sharing personal information (E) creates vulnerability to exploitation.Teaching Point\"Antisocial PD management = Structure + Consistency + No special treatment.\" Manipulation thrives on inconsistency and emotional reactivity—remain neutral.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q91",
+      "type": "mcq",
+      "category": "Personality",
+      "difficulty": "medium",
+      "stem": "A client with narcissistic personality disorder states, \"I deserve special treatment because I'm more important than other patients here.\" Which response maintains therapeutic boundaries?",
+      "options": [
+        "\"All patients receive equal care based on their needs, not importance.\"",
+        "\"Let me speak with the charge nurse about your special requests.\"",
+        "\"Your sense of entitlement is a symptom of your disorder.\"",
+        "\"You're right; I'll get you a private room immediately.\""
+      ],
+      "rationale": "Maintains boundary by stating equitable care principle without shaming or power struggle. Granting special treatment (A) reinforces entitlement. Labeling behavior as symptom (C) is confrontational. ==Escalating to charge nurse (D) avoids setting boundary directly.Teaching Point\"Narcissistic PD boundary setting = Neutral + Principle-based.\" \"All patients receive care based on needs\"== avoids personal power struggle while maintaining limit.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q92",
+      "type": "mcq",
+      "category": "Personality",
+      "difficulty": "medium",
+      "stem": "Which statement by a nurse requires intervention when caring for clients with personality disorders?",
+      "options": [
+        "\"Countertransference reactions are normal and require self-reflection.\"",
+        "\"These clients manipulate intentionally to cause staff distress.\"",
+        "\"Treatment focuses on improving functioning rather than 'curing' personality.\"",
+        "\"I need to maintain consistent boundaries even when the client tests them.\""
+      ],
+      "rationale": "==This statement reflects judgmental attitude that impedes therapeutic care.== Options A, C, and D reflect professional understanding of personality disorders as ego-syntonic patterns requiring long-term management—not intentional manipulation.Teaching Point\"Personality disorders = Enduring patterns—not intentional manipulation.\" Frustration is normal, but viewing behaviors as intentional harm compromises care.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q93",
+      "type": "mcq",
+      "category": "Personality",
+      "difficulty": "medium",
+      "stem": "A client with borderline personality disorder threatens suicide after the nurse announces the end of their shift. Which action is MOST appropriate?",
+      "options": [
+        "Tell the client their threats won't change the shift schedule",
+        "Acknowledge the distress while maintaining scheduled departure time",
+        "Call security to place the client on suicide precautions immediately",
+        "Extend shift to prevent abandonment feelings"
+      ],
+      "rationale": "==Acknowledge distress while maintaining professional boundaries and scheduled departure.== Extending shift (A) reinforces abandonment fear long-term. Immediate suicide precautions (C) may be needed if genuine intent, but threats after boundary setting often reflect manipulation—assessment required first. Dismissive response (D) increases abandonment fear.Teaching Point\"BPD abandonment fear = Validate feeling + Maintain boundary.\" \"I understand this is hard. I'll be back tomorrow at 8 AM\" provides predictability that reduces anxiety.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q94",
+      "type": "mcq",
+      "category": "Personality",
+      "difficulty": "medium",
+      "stem": "Which medication class may be used adjunctively for symptom management in borderline personality disorder?",
+      "options": [
+        "Mood stabilizers for emotional dysregulation",
+        "Stimulants for attention difficulties",
+        "Long-term benzodiazepines for anxiety",
+        "High-dose antipsychotics as primary treatment"
+      ],
+      "rationale": "==Mood stabilizers (e.g., lamotrigine) may help emotional dysregulation in BPD.== Long-term benzodiazepines (A) increase dependence/impulsivity risk. High-dose antipsychotics (C) aren't primary treatment—low-dose may address transient psychosis. Stimulants (D) aren't indicated.Teaching Point\"BPD medication = Symptom-targeted, not curative.\" No medication treats BPD core—only adjunctive for specific symptoms (mood stabilizers for dysregulation, low-dose antipsychotics for transient psychosis).",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q95",
+      "type": "mcq",
+      "category": "Substance",
+      "difficulty": "medium",
+      "stem": "A client arrives at the emergency department with slurred speech, ataxia, and nystagmus. Blood alcohol level is 0.06 g/dL. Which stage of alcohol intoxication is the client experiencing?",
+      "options": [
+        "Confusion",
+        "Stupor",
+        "Excitement",
+        "Euphoria"
+      ],
+      "rationale": "==BAC 0.06 g/dL falls in \"excitement\" stage (0.03–0.12): slurred speech, ataxia, nystagmus, emotional lability.== Euphoria (A) is 0.01–0.05. Confusion (C) is 0.13–0.25. Stupor (D) is 0.26–0.35.Teaching Point\"Alcohol stages mnemonic: Every Excited Cat Sleeps Peacefully Dead\" = Euphoria → Excitement → Confusion → Stupor → Coma → Death.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q96",
+      "type": "sata",
+      "category": "Substance",
+      "difficulty": "medium",
+      "stem": "Which assessment findings indicate alcohol withdrawal requiring immediate intervention? SELECT ALL THAT APPLY.",
+      "options": [
+        "Vivid visual hallucinations of insects on the wall",
+        "Tremors and diaphoresis 8 hours after last drink",
+        "Mild headache and fatigue 24 hours after cessation",
+        "Blood pressure 168/98 mmHg and heart rate 118 bpm",
+        "Insomnia with difficulty falling asleep",
+        "Seizure activity 24 hours after last drink"
+      ],
+      "rationale": "==Alcohol withdrawal requiring intervention: autonomic hyperactivity (tremors, diaphoresis, tachycardia, hypertension) (A, B), hallucinations (C), seizures (E).== Mild headache/fatigue (D) and insomnia (F) are uncomfortable but not immediately dangerous.Teaching Point\"CIWA-Ar scale guides benzodiazepine dosing for withdrawal.\" Score ≥8–10 typically requires medication—prevents progression to DTs.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q97",
+      "type": "mcq",
+      "category": "Substance",
+      "difficulty": "medium",
+      "stem": "A client with opioid use disorder is prescribed buprenorphine. Which statement indicates the client understands the medication's purpose?",
+      "options": [
+        "\"This medication cures my addiction so I won't want opioids anymore.\"",
+        "\"I need to take this daily to prevent seizures during withdrawal.\"",
+        "\"This reduces my cravings and blocks the effects of other opioids.\"",
+        "\"This will make me violently ill if I use opioids again.\""
+      ],
+      "rationale": "==Buprenorphine is partial mu-opioid agonist that reduces cravings and blocks full agonist effects (ceiling effect prevents overdose).== Disulfiram (A) causes aversive reaction to alcohol. Anticonvulsants (C) prevent seizures in alcohol withdrawal. No medication \"cures\" addiction (D).Teaching Point\"Buprenorphine = Partial agonist with ceiling effect.\" Reduces cravings while lowering overdose risk compared to full agonists (methadone, heroin).",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q98",
+      "type": "mcq",
+      "category": "Substance",
+      "difficulty": "medium",
+      "stem": "Which medication requires administration with thiamine to prevent Wernicke-Korsakoff syndrome in clients with chronic alcohol use?",
+      "options": [
+        "Acamprosate",
+        "Benzodiazepines during withdrawal",
+        "Naltrexone",
+        "Disulfiram"
+      ],
+      "rationale": "Thiamine (vitamin B1) MUST precede glucose-containing fluids/medications in chronic alcohol use to prevent precipitating Wernicke's encephalopathy (confusion, ataxia, ophthalmoplegia) which can progress to irreversible Korsakoff's syndrome. ==Naltrexone (A), disulfiram (B), and acamprosate (D) don't require thiamine co-administration.Teaching Point\"Thiamine before glucose in alcohol withdrawal!\" Mnemonic: \"Wet brain before sweet brain\"—thiamine prevents== Wernicke's when giving dextrose.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q99",
+      "type": "sata",
+      "category": "Substance",
+      "difficulty": "medium",
+      "stem": "Which findings are characteristic of stimulant intoxication? SELECT ALL THAT APPLY.",
+      "options": [
+        "Pupillary constriction",
+        "Paranoia and tactile hallucinations",
+        "Grandiosity and pressured speech",
+        "Hyperthermia and diaphoresis",
+        "Bradycardia and hypotension",
+        "Hypersomnia and lethargy"
+      ],
+      "rationale": "==Stimulant intoxication: sympathomimetic effects—grandiosity/pressured speech (B), paranoia/tactile hallucinations (\"cocaine bugs\") (D), hyperthermia/diaphoresis (F).== Hypersomnia (A) and bradycardia (C) occur in withdrawal. Pupillary dilation (E) occurs but constriction is opioid effect.Teaching Point\"Stimulant intoxication = Sympathetic overdrive.\" Think \"fight-or-flight on overdrive\": tachycardia, hypertension, hyperthermia, paranoia.",
+      "source": "author-original",
+      "correctIndices": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q100",
+      "type": "mcq",
+      "category": "Substance",
+      "difficulty": "medium",
+      "stem": "A client who uses intravenous heroin reports using 6 hours ago and now experiences muscle aches, lacrimation, and yawning. Which intervention takes priority?",
+      "options": [
+        "Administer naloxone immediately",
+        "Obtain urine drug screen before intervention",
+        "Place client in seclusion for observation",
+        "Initiate opioid withdrawal protocol with symptom management"
+      ],
+      "rationale": "Symptoms 6 hours post-last-use indicate early opioid withdrawal (onset 6–12 hrs for short-acting opioids). Naloxone (A) reverses overdose—not withdrawal. Seclusion (C) isn't indicated without aggression. ==Urine screen (D) doesn't take priority over symptom management.Teaching Point\"Opioid withdrawal = Flu-like misery but NOT life-threatening\" (unlike alcohol/benzodiazepine withdrawal).== Treat with comfort measures and medications (clonidine, buprenorphine).",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q101",
+      "type": "mcq",
+      "category": "Substance",
+      "difficulty": "medium",
+      "stem": "Which statement by a client indicates understanding of disulfiram therapy?",
+      "options": [
+        "\"This medication will eliminate my cravings for alcohol completely.\"",
+        "\"I must avoid all alcohol-containing products including mouthwash.\"",
+        "\"I should take extra doses if I plan to be around people drinking.\"",
+        "\"I can drink beer occasionally as long as I take my medication first.\""
+      ],
+      "rationale": "==Disulfiram causes acetaldehyde syndrome (flushing, nausea, hypotension) if ANY alcohol is consumed—including mouthwash, sauces, hand sanitizer.== Occasional drinking (A) causes dangerous reaction. Disulfiram doesn't eliminate cravings (C). Extra doses won't prevent reaction (D).Teaching Point\"Disulfiram = Total alcohol avoidance—including hidden sources.\" Reaction can be fatal—requires strict abstinence and environmental safety checks.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q102",
+      "type": "sata",
+      "category": "Substance",
+      "difficulty": "medium",
+      "stem": "Which complications are associated with chronic alcohol use? SELECT ALL THAT APPLY.",
+      "options": [
+        "Hyperglycemia and improved insulin sensitivity",
+        "Esophagitis and gastritis",
+        "Cirrhosis of the liver",
+        "Alcoholic cardiomyopathy",
+        "Thrombocytosis with increased clotting risk",
+        "Peripheral neuropathy"
+      ],
+      "rationale": "==Chronic alcohol complications: peripheral neuropathy (A), GI inflammation (B), cardiomyopathy (D), cirrhosis (F).== Hypoglycemia—not hyperglycemia (C)—occurs acutely; chronic use increases diabetes risk but not via improved insulin sensitivity. Thrombocytopenia—not thrombocytosis (E)—occurs due to bone marrow suppression/liver disease.Teaching Point\"Alcohol damages every organ system.\" Mnemonic: \"A LIVER\" = Anemia, Liver disease, Infection risk, Varices, Encephalopathy, Renal failure + Cardiomyopathy, Pancreatitis, Neuropathy.",
+      "source": "author-original",
+      "correctIndices": [
+        1,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q103",
+      "type": "mcq",
+      "category": "Substance",
+      "difficulty": "medium",
+      "stem": "A client presents with hypertension, tachycardia, agitation, and reports using \"angel dust\" last night. Which substance did the client most likely use?",
+      "options": [
+        "PCP",
+        "Heroin",
+        "Methamphetamine",
+        "Cocaine"
+      ],
+      "rationale": "==PCP (\"angel dust\") causes hypertension, tachycardia, agitation, nystagmus, and can produce catatonia or violent behavior.== Heroin (A) causes CNS depression. Cocaine (C) and methamphetamine (D) cause sympathomimetic effects but not typically vertical nystagmus (PCP hallmark).Teaching Point\"PCP intoxication = Nystagmus + Agitation + Hypertension + Possible violence.\" Vertical nystagmus is classic sign distinguishing PCP from other stimulants.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q104",
+      "type": "mcq",
+      "category": "Substance",
+      "difficulty": "medium",
+      "stem": "Which assessment finding is MOST characteristic of PCP intoxication rather than other hallucinogens?",
+      "options": [
+        "Vertical nystagmus",
+        "Pupillary dilation",
+        "Elevated temperature",
+        "Anxiety and paranoia"
+      ],
+      "rationale": "==Vertical nystagmus is characteristic of PCP—not other hallucinogens (LSD, psilocybin) which cause horizontal nystagmus or none.== Pupillary dilation (A), elevated temperature (C), and anxiety (D) occur with multiple substances.Teaching Point\"Vertical nystagmus = PCP pathognomonic sign.\" Key differentiator from other hallucinogens/stimulants.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q105",
+      "type": "sata",
+      "category": "Substance",
+      "difficulty": "medium",
+      "stem": "Which interventions are appropriate during acute alcohol withdrawal? SELECT ALL THAT APPLY.",
+      "options": [
+        "Administer scheduled benzodiazepines using CIWA protocol",
+        "Restrict fluids to prevent electrolyte imbalance",
+        "Encourage ambulation every hour to prevent complications",
+        "Implement seizure precautions including padded side rails",
+        "Maintain low-stimulus environment with minimal interaction",
+        "Provide thiamine, folate, and multivitamins"
+      ],
+      "rationale": "==Alcohol withdrawal management: CIWA-protocol benzodiazepines (A), thiamine/folate/multivitamins (C), seizure precautions (E).== Fluid restriction (B) is incorrect—hydration is essential. Low-stimulus environment (D) is helpful but minimal interaction isn't therapeutic. Ambulation every hour (F) isn't indicated—rest is important.Teaching Point\"Alcohol withdrawal protocol = Benzodiazepines + Thiamine + Hydration + Seizure precautions.\" Prevents progression to delirium tremens (mortality 5–25% if untreated).",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        3,
+        5
+      ]
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q106",
+      "type": "mcq",
+      "category": "Substance",
+      "difficulty": "medium",
+      "stem": "A client with tobacco use disorder reports irritability, difficulty concentrating, and restlessness 24 hours after quitting. Which intervention is MOST appropriate?",
+      "options": [
+        "Administer PRN alprazolam for anxiety",
+        "Restrict caffeine intake completely",
+        "Provide nicotine replacement therapy per protocol",
+        "Initiate bupropion immediately for cravings"
+      ],
+      "rationale": "==Nicotine replacement therapy (patch, gum, lozenge) reduces withdrawal symptoms (irritability, concentration difficulty, restlessness) and increases quit success.== Alprazolam (A) isn't indicated and risks dependence. Caffeine restriction (C) may help anxiety but isn't primary intervention. Bupropion (D) is for maintenance—not acute withdrawal.Teaching Point\"Nicotine withdrawal peaks at 24–72 hours.\" NRT started BEFORE quit date increases success—don't wait for symptoms to begin.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q107",
+      "type": "mcq",
+      "category": "Substance",
+      "difficulty": "medium",
+      "stem": "Which statement demonstrates understanding of the CAGE screening tool?",
+      "options": [
+        "\"It's a four-question screen for possible alcohol use disorder.\"",
+        "\"It assesses current level of intoxication in emergency settings.\"",
+        "\"It diagnoses specific substance use disorders.\"",
+        "\"It measures severity of withdrawal symptoms.\""
+      ],
+      "rationale": "CAGE is 4-question screen: Cut down, Annoyed by criticism, Guilty about drinking, Eye-opener in morning. ==Positive screen = 2+ \"yes\" answers suggesting alcohol use disorder.== Not for intoxication assessment (A), withdrawal measurement (C), or definitive diagnosis (D).Teaching Point\"CAGE mnemonic = Cut down, Annoyed, Guilty, Eye-opener.\" Quick screen—but insensitive for early/problem drinking (AUDIT better for that).",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q108",
+      "type": "sata",
+      "category": "Substance",
+      "difficulty": "medium",
+      "stem": "Which factors increase vulnerability to developing substance use disorders? SELECT ALL THAT APPLY.",
+      "options": [
+        "Comorbid mental health disorders",
+        "Family history of addiction",
+        "Strong community support systems",
+        "Secure attachment in early childhood",
+        "Early initiation of substance use during adolescence",
+        "History of adverse childhood experiences"
+      ],
+      "rationale": "==Vulnerability factors: family history/genetics (A), ACEs (B), comorbid mental illness (D), early initiation (F).== Secure attachment (C) and strong community support (E) are protective factors.Teaching Point\"Addiction vulnerability = Biology + Trauma + Early exposure.\" Not moral failure—neurobiological disease influenced by developmental factors.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q109",
+      "type": "mcq",
+      "category": "Substance",
+      "difficulty": "medium",
+      "stem": "A client who uses cocaine intranasally reports severe headache, hypertension, and chest pain. Which complication should the nurse assess for immediately?",
+      "options": [
+        "Myocardial infarction",
+        "Seizure activity",
+        "Hypoglycemia",
+        "Respiratory depression"
+      ],
+      "rationale": "==Cocaine causes coronary vasospasm, platelet aggregation, and increased myocardial oxygen demand—high MI risk even in young users.== Hypoglycemia (A) isn't typical. Seizures (C) can occur but chest pain requires cardiac assessment first. Respiratory depression (D) is opioid effect.Teaching Point\"Cocaine = Cardiac killer.\" Always assess for MI in cocaine users with chest pain—don't dismiss as \"anxiety.\"",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q110",
+      "type": "mcq",
+      "category": "Substance",
+      "difficulty": "medium",
+      "stem": "Which medication is used to reduce cravings for both alcohol and opioids?",
+      "options": [
+        "Disulfiram",
+        "Methadone",
+        "Acamprosate",
+        "Naltrexone"
+      ],
+      "rationale": "==Naltrexone (opioid antagonist) reduces cravings for both alcohol and opioids by blocking reward pathway activation.== Disulfiram (A) is alcohol-only aversive agent. Acamprosate (B) stabilizes glutamate for alcohol maintenance. Methadone (D) is opioid agonist replacement only.Teaching Point\"Naltrexone = Blocks reward for alcohol AND opioids.\" Oral or monthly injectable (Vivitrol)—requires full detox before initiation to avoid precipitated withdrawal.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q111",
+      "type": "sata",
+      "category": "Substance",
+      "difficulty": "medium",
+      "stem": "Which findings indicate opioid overdose requiring naloxone administration? SELECT ALL THAT APPLY.",
+      "options": [
+        "Hypertension and tachycardia",
+        "Pinpoint pupils",
+        "Unresponsiveness",
+        "Hyperthermia",
+        "Seizure activity",
+        "Respiratory depression"
+      ],
+      "rationale": "Opioid overdose triad: ==pinpoint pupils (A), respiratory depression (C), unresponsiveness (E).== Hypotension/bradycardia—not hypertension/tachycardia (B). Hypothermia—not hyperthermia (D). Seizures (F) aren't typical opioid overdose manifestation.Teaching Point\"Opioid overdose triad = Pinpoint pupils + Respiratory depression + Unresponsiveness.\" Naloxone reverses all three—but may need repeat doses (shorter half-life than many opioids).",
+      "source": "author-original",
+      "correctIndices": [
+        1,
+        2,
+        5
+      ]
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q112",
+      "type": "mcq",
+      "category": "Substance",
+      "difficulty": "medium",
+      "stem": "A nurse recognizes that which concept defines addiction according to current understanding?",
+      "options": [
+        "Choice-based behavior without biological components",
+        "Primary chronic disease of brain reward and motivation circuits",
+        "Moral failing requiring punishment",
+        "Temporary condition resolved with short-term treatment"
+      ],
+      "rationale": "==Current understanding defines addiction as primary chronic brain disease affecting reward, motivation, memory circuits—not moral failing (A), temporary condition (C), or purely choice-based (D).Teaching== Point\"Addiction = Chronic relapsing brain disease—not character flaw.\" Reduces stigma and guides evidence-based treatment (medication + behavioral therapy).",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q113",
+      "type": "mcq",
+      "category": "Substance",
+      "difficulty": "medium",
+      "stem": "Which intervention is MOST appropriate when a client with substance use disorder minimizes their use stating, \"I can quit anytime\"?",
+      "options": [
+        "Use motivational interviewing to explore ambivalence",
+        "Confront the client about their denial aggressively",
+        "Terminate the conversation until the client acknowledges problem",
+        "Provide ultimatum requiring immediate abstinence"
+      ],
+      "rationale": "==Motivational interviewing explores ambivalence (\"What are pros/cons of cutting down?\") without confrontation—more effective than direct challenge for change readiness.== Aggressive confrontation (A) increases defensiveness. Terminating conversation (C) abandons therapeutic opportunity. Ultimatums (D) increase resistance.Teaching Point\"Motivational interviewing = Roll with resistance, don't oppose it.\" Express empathy, develop discrepancy, avoid argumentation, support self-efficacy.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q114",
+      "type": "sata",
+      "category": "Substance",
+      "difficulty": "medium",
+      "stem": "Which complications are associated with inhalant use? SELECT ALL THAT APPLY.",
+      "options": [
+        "Tolerance requiring increasingly larger doses",
+        "Cognitive impairment and memory deficits",
+        "\"Sudden sniffing death\" from cardiac arrhythmia",
+        "Liver failure within weeks of initiation",
+        "Permanent neurological damage with chronic use",
+        "Severe withdrawal syndrome requiring medical detoxification"
+      ],
+      "rationale": "==Inhalant complications: sudden sniffing death syndrome (cardiac arrhythmia) (A), permanent neurological damage (B), cognitive/memory deficits (E), tolerance (F).== No significant withdrawal syndrome (C)—effects are acute toxicity, not dependence. Liver failure (D) isn't typical—more associated with chronic alcohol/toxins.Teaching Point\"Inhalants = Sudden death risk + Brain damage.\" \"Sudden sniffing death\" can occur first time use—cardiac sensitization to catecholamines causes fatal arrhythmia.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q115",
+      "type": "mcq",
+      "category": "Substance",
+      "difficulty": "medium",
+      "stem": "A client in early recovery from alcohol use disorder states, \"I've been sober 30 days so I can have one beer at my wedding.\" Which response is MOST therapeutic?",
+      "options": [
+        "\"Your wedding is a special occasion that justifies an exception.\"",
+        "\"Alcohol use disorder typically involves loss of control after first drink.\"",
+        "\"One drink won't hurt after a month of sobriety.\"",
+        "\"You should discuss this with your sponsor before making a decision.\""
+      ],
+      "rationale": "==Alcohol use disorder involves loss of control—most cannot limit to \"one drink.\" This psychoeducation supports abstinence goal.== Endorsing one drink (A, D) enables relapse. Deferring to sponsor (C) avoids nurse's teaching responsibility.Teaching Point\"Alcohol use disorder = Allergy of the body + Obsession of the mind.\" Most cannot drink moderately—abstinence is safest goal (per AA model and evidence).",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q116",
+      "type": "mcq",
+      "category": "Substance",
+      "difficulty": "medium",
+      "stem": "Which assessment finding differentiates opioid withdrawal from alcohol withdrawal?",
+      "options": [
+        "Elevated blood pressure",
+        "Anxiety and insomnia",
+        "Tremors and diaphoresis",
+        "Rhinorrhea and lacrimation"
+      ],
+      "rationale": "==Rhinorrhea (runny nose) and lacrimation (tearing) are characteristic of opioid withdrawal—not prominent in alcohol withdrawal.== Tremors/diaphoresis (A), anxiety/insomnia (B), and elevated BP (D) occur in both.Teaching Point\"Opioid withdrawal = Flu-like + Runny nose/tearing.\" Uncomfortable but not life-threatening—unlike alcohol/benzodiazepine withdrawal which can kill.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q117",
+      "type": "mcq",
+      "category": "Substance",
+      "difficulty": "medium",
+      "stem": "A nurse working with a client who has gambling disorder recognizes this as what type of addiction?",
+      "options": [
+        "Process addiction",
+        "Not recognized in current diagnostic criteria",
+        "Substance-related disorder",
+        "Impulse control disorder only"
+      ],
+      "rationale": "==Gambling disorder is classified as behavioral/process addiction in DSM-5—shares neurobiological mechanisms with substance addiction (dopamine dysregulation, craving, loss of control).== Not substance-related (A). Now recognized as addiction—not just impulse control disorder (C). Included in DSM-5 under \"Substance-Related and Addictive Disorders\" (D is false).Teaching Point\"Process addictions = Behaviors activating reward pathway like substances.\" Gambling, sex, internet—can produce similar brain changes as drugs.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q118",
+      "type": "mcq",
+      "category": "Substance",
+      "difficulty": "medium",
+      "stem": "Which statement by a family member indicates codependent behavior?",
+      "options": [
+        "\"I call his boss to say he's sick when he's actually hungover.\"",
+        "\"I recognize I cannot control his drinking choices.\"",
+        "\"I set boundaries about not providing money for substances.\"",
+        "\"I attend Al-Anon meetings weekly for my own support.\""
+      ],
+      "rationale": "==Calling boss to lie about hangover enables substance use and shields from consequences—classic codependency.== Attending Al-Anon (A), setting boundaries (C), and recognizing lack of control (D) are healthy behaviors.Teaching Point\"Codependency = Loving someone so much you participate in their self-destruction.\" Rescuing, enabling, controlling—not supporting recovery.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q119",
+      "type": "sata",
+      "category": "Substance",
+      "difficulty": "medium",
+      "stem": "Which interventions support harm reduction for clients who continue substance use? SELECT ALL THAT APPLY.",
+      "options": [
+        "Refusing care until client demonstrates motivation for sobriety",
+        "Providing clean needle exchange programs",
+        "Judging clients who are not ready for abstinence-based treatment",
+        "Requiring complete abstinence before offering any services",
+        "Offering fentanyl test strips to detect contaminated drugs",
+        "Educating about naloxone use for opioid overdose prevention"
+      ],
+      "rationale": "==Harm reduction interventions: needle exchange (A), naloxone education (C), fentanyl test strips (E)—reduce death/infection risk without requiring abstinence.== Requiring abstinence first (B, F) and judgment (D) are barriers to engagement.Teaching Point\"Harm reduction = Meet people where they are.\" Any step reducing harm is valuable—even if not abstinence. Saves lives while building trust for future treatment.",
+      "source": "author-original",
+      "correctIndices": [
+        1,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q120",
+      "type": "mcq",
+      "category": "Substance",
+      "difficulty": "medium",
+      "stem": "A client with stimulant use disorder experiences severe depression and hypersomnia during withdrawal. Which nursing diagnosis takes priority?",
+      "options": [
+        "Social isolation related to substance use consequences",
+        "Sleep pattern disturbance related to hypersomnia",
+        "Risk for suicide related to dysphoria during withdrawal",
+        "Imbalanced nutrition related to decreased appetite"
+      ],
+      "rationale": "Severe depression with hypersomnia during stimulant withdrawal increases suicide risk—takes priority over nutrition (B), sleep pattern (C), or isolation (D). ==Stimulant withdrawal produces dysphoria that can trigger suicidal ideation even in those without prior depression history.Teaching Point\"Stimulant withdrawal = Crash after the high.\" Dysphoria== peaks 1–2 weeks post-cessation—monitor closely for suicide risk even if client seemed \"fine\" during use.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q121",
+      "type": "mcq",
+      "category": "Schizo",
+      "difficulty": "medium",
+      "stem": "A client with schizophrenia is being discharged after stabilization. The nurse refers the family to NAMI (National Alliance on Mental Illness). Which service does NAMI primarily provide?",
+      "options": [
+        "Conducting court-ordered psychiatric evaluations",
+        "Providing psychoeducation and peer support groups for families",
+        "Managing inpatient psychiatric admissions",
+        "Prescribing antipsychotic medications"
+      ],
+      "rationale": "==NAMI offers family psychoeducation (Family-to-Family program), support groups, and advocacy—not clinical treatment.== Other resources: ACT teams (Assertive Community Treatment) for intensive case management; Clubhouse model for vocational/social rehabilitation.Teaching PointNAMI offers family psychoeducation (Family-to-Family program), support groups, and advocacy—not clinical treatment.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q122",
+      "type": "mcq",
+      "category": "Schizo",
+      "difficulty": "medium",
+      "stem": "Which statement by a client indicates a tactile hallucination?",
+      "options": [
+        "\"The voices are telling me to run away.\"",
+        "\"Everything smells like burning rubber.\"",
+        "\"I feel bugs crawling under my skin.\"",
+        "\"I see shadows moving in the corner when no one is there.\""
+      ],
+      "rationale": "==Tactile hallucinations = false touch sensations (\"formication\").== Visual = seeing things; olfactory = smelling things; gustatory = tasting things; somatic = internal body sensations.Teaching PointTactile hallucinations = false touch sensations (\"formication\").",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q123",
+      "type": "sata",
+      "category": "Schizo",
+      "difficulty": "medium",
+      "stem": "Which hallucination types are commonly experienced by clients with schizophrenia? SELECT ALL THAT APPLY.",
+      "options": [
+        "Auditory hallucinations (hearing voices)",
+        "Visual hallucinations (seeing people/objects)",
+        "Tactile hallucinations (feeling insects crawling)",
+        "Gustatory hallucinations (tasting poison in food)",
+        "Olfactory hallucinations (smelling foul odors)"
+      ],
+      "rationale": "==Schizophrenia can involve ANY sensory modality—though auditory is most common (70%).== Visual/tactile more common in substance-induced psychosis or delirium.Teaching PointSchizophrenia can involve ANY sensory modality—though auditory is most common (70%).",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q124",
+      "type": "mcq",
+      "category": "Abuse",
+      "difficulty": "medium",
+      "stem": "A client attacks another person without provocation to steal their wallet. Which type of aggression does this represent?",
+      "options": [
+        "Impulsive aggression",
+        "Predatory/instrumental aggression",
+        "Displaced aggression",
+        "Reactive aggression"
+      ],
+      "rationale": "==Predatory/instrumental aggression = goal-directed, planned, low autonomic arousal.== Impulsive/reactive = emotional response to perceived threat with high arousal (increased HR/BP).Teaching PointPredatory/instrumental aggression = goal-directed, planned, low autonomic arousal.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q125",
+      "type": "sata",
+      "category": "Abuse",
+      "difficulty": "medium",
+      "stem": "Which assessment findings differentiate impulsive aggression from predatory aggression? SELECT ALL THAT APPLY.",
+      "options": [
+        "Goal-directed behavior to obtain something",
+        "Sudden onset without planning",
+        "Elevated heart rate and blood pressure during incident",
+        "Remorse after the incident",
+        "Calm, controlled demeanor during the act"
+      ],
+      "rationale": "==Impulsive = emotional, unplanned, physiologically aroused, often followed by remorse.== Predatory = calculated, calm, goal-oriented, minimal remorse.Teaching PointImpulsive = emotional, unplanned, physiologically aroused, often followed by remorse.",
+      "source": "author-original",
+      "correctIndices": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q126",
+      "type": "mcq",
+      "category": "Personality",
+      "difficulty": "medium",
+      "stem": "Which therapy modality is specifically designed for clients with borderline personality disorder and emphasizes mindfulness, distress tolerance, and emotional regulation?",
+      "options": [
+        "Motivational interviewing (MI)",
+        "Cognitive behavioral therapy (CBT)",
+        "Dialectical behavior therapy (DBT)",
+        "Exposure and response prevention (ERP)"
+      ],
+      "rationale": "DBT = gold standard for BPD. Other evidence-based PD treatments: Mentalization-Based Treatment (MBT) for BPD; Schema Therapy for multiple PDs; Transference-Focused Psychotherapy (TFP) for BPD; ==no specific evidence-based therapy for Cluster A PDs beyond supportive therapy.Teaching PointDBT = gold standard for BPD.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q127",
+      "type": "sata",
+      "category": "Personality",
+      "difficulty": "medium",
+      "stem": "Which pharmacological approaches may be used adjunctively for personality disorders? SELECT ALL THAT APPLY.",
+      "options": [
+        "Beta-blockers for aggression in antisocial PD",
+        "Low-dose antipsychotics for transient psychosis in BPD",
+        "Mood stabilizers (e.g., lamotrigine) for emotional lability in BPD",
+        "Antipsychotics as first-line monotherapy for schizotypal PD",
+        "SSRIs for affective dysregulation in borderline PD"
+      ],
+      "rationale": "NO medication \"cures\" personality disorders. Medications target specific symptoms: SSRIs/mood stabilizers for BPD emotional dysregulation; low-dose antipsychotics for transient psychotic symptoms; ==beta-blockers/SSRIs may reduce aggression/impulsivity.== Antipsychotics not first-line monotherapy for schizotypal PD.Teaching PointNO medication \"cures\" personality disorders. Medications target specific symptoms.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q128",
+      "type": "sata",
+      "category": "Personality",
+      "difficulty": "medium",
+      "stem": "Which assessment findings are consistent with schizotypal personality disorder? SELECT ALL THAT APPLY.",
+      "options": [
+        "Intense fear of abandonment",
+        "Eccentric appearance or behavior",
+        "Odd beliefs or magical thinking (e.g., superstitions, clairvoyance)",
+        "Constricted or inappropriate affect",
+        "Preoccupation with orderliness and perfectionism",
+        "Ideas of reference"
+      ],
+      "rationale": "==Schizotypal PD = \"milder schizophrenia\": odd beliefs, magical thinking, ideas of reference, eccentricity, social anxiety.== NOT perfectionism (OCPD) or abandonment fear (BPD).Teaching PointSchizotypal PD = \"milder schizophrenia\": odd beliefs, magical thinking, ideas of reference, eccentricity, social anxiety.",
+      "source": "author-original",
+      "correctIndices": [
+        1,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q129",
+      "type": "mcq",
+      "category": "Personality",
+      "difficulty": "medium",
+      "stem": "A client states, \"I need my partner to make all decisions for me because I can't trust my own judgment.\" Which personality disorder does this suggest?",
+      "options": [
+        "Obsessive-compulsive personality disorder",
+        "Avoidant personality disorder",
+        "Histrionic personality disorder",
+        "Dependent personality disorder"
+      ],
+      "rationale": "==Dependent PD = excessive need to be cared for, submissive/clinging behavior, difficulty making decisions without reassurance.== Avoidant = wants relationships but fears criticism; OCPD = preoccupied with control/perfection.Teaching PointDependent PD = excessive need to be cared for, submissive/clinging behavior, difficulty making decisions without reassurance.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q130",
+      "type": "mcq",
+      "category": "Substance",
+      "difficulty": "medium",
+      "stem": "Which term describes the need for markedly increased amounts of a substance to achieve intoxication or desired effect?",
+      "options": [
+        "Intoxication",
+        "Addiction",
+        "Withdrawal",
+        "Tolerance"
+      ],
+      "rationale": "==Tolerance = needing more for same effect OR diminished effect with same amount.== Withdrawal = syndrome after cessation. Intoxication = reversible substance-specific syndrome. Addiction = chronic brain disease involving compulsive use despite harm.Teaching PointTolerance = needing more for same effect OR diminished effect with same amount.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q131",
+      "type": "sata",
+      "category": "Substance",
+      "difficulty": "medium",
+      "stem": "Which statements accurately define substance use disorder concepts? SELECT ALL THAT APPLY.",
+      "options": [
+        "Withdrawal is a substance-specific syndrome after reduced use of heavy/prolonged use",
+        "Addiction is solely a moral failing requiring willpower to overcome",
+        "Tolerance means needing increased amounts to achieve desired effect",
+        "Intoxication is a reversible substance-specific syndrome due to recent ingestion",
+        "Physical dependence always equals addiction"
+      ],
+      "rationale": "==Physical dependence (tolerance/withdrawal) ≠ addiction.== Many prescribed medications cause dependence without addiction (e.g., beta-blockers). Addiction involves compulsive use despite harm + neurobiological changes.Teaching PointPhysical dependence (tolerance/withdrawal) ≠ addiction. Addiction involves compulsive use despite harm + neurobiological changes.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q132",
+      "type": "sata",
+      "category": "Substance",
+      "difficulty": "medium",
+      "stem": "Which symptoms are characteristic of nicotine withdrawal? SELECT ALL THAT APPLY.",
+      "options": [
+        "Difficulty concentrating",
+        "Irritability and frustration",
+        "Increased appetite",
+        "Bradycardia",
+        "Insomnia"
+      ],
+      "rationale": "==Nicotine withdrawal peaks at 24-72 hours: irritability, anxiety, difficulty concentrating, increased appetite, insomnia.== Tachycardia—not bradycardia—occurs during use; HR decreases during withdrawal.Teaching PointNicotine withdrawal peaks at 24-72 hours: irritability, anxiety, difficulty concentrating, increased appetite, insomnia.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q133",
+      "type": "mcq",
+      "category": "Personality",
+      "difficulty": "medium",
+      "stem": "A client with borderline personality disorder asks the nurse for their personal phone number \"just in case I need to talk between sessions.\" Which response maintains therapeutic boundaries?",
+      "options": [
+        "\"I understand you want support. Here are crisis hotline numbers you can call 24/7.\"",
+        "\"You're being manipulative and I won't engage with that behavior.\"",
+        "\"I'll give you my number since you seem really distressed right now.\"",
+        "\"Let me think about it and get back to you tomorrow.\""
+      ],
+      "rationale": "==Maintain boundaries while providing alternatives.== Never share personal contact info. Avoid shaming language (\"manipulative\"). Never leave boundaries ambiguous (\"I'll think about it\")—consistency prevents splitting.Teaching PointMaintain boundaries while providing alternatives. Never share personal contact info. Avoid shaming language.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q134",
+      "type": "sata",
+      "category": "Personality",
+      "difficulty": "medium",
+      "stem": "Which interventions effectively address manipulative behaviors in personality disorders? SELECT ALL THAT APPLY.",
+      "options": [
+        "Providing excessive attention when manipulative behaviors occur",
+        "Ensuring all staff members respond consistently to the same behaviors",
+        "Setting clear, consistent limits with predictable consequences",
+        "Using matter-of-fact responses without emotional reactivity",
+        "Making exceptions to rules when the client becomes emotionally dysregulated"
+      ],
+      "rationale": "Manipulation thrives on inconsistency and emotional reactivity. Effective response: ==calm limit-setting + staff consistency + no special treatment.== Never reinforce with attention or make exceptions during dysregulation.Teaching PointManipulation thrives on inconsistency and emotional reactivity. Effective response: calm limit-setting + staff consistency + no special treatment.",
+      "source": "author-original",
+      "correctIndices": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "mental-health-exam-3-practice-exam-q135",
+      "type": "mcq",
+      "category": "Trauma",
+      "difficulty": "medium",
+      "stem": "Which event is classified as a human-made disaster with significant public health impact?",
+      "options": [
+        "Wildfire ignited by lightning strike",
+        "Terrorist attack using chemical weapons",
+        "Earthquake causing building collapse",
+        "Hurricane flooding coastal communities"
+      ],
+      "rationale": "==Human-made disasters = intentional acts (terrorism, war) or negligence (industrial spills, infrastructure failure).== Natural disasters = environmental forces (earthquakes, hurricanes). Some disasters blur lines (climate change intensifying natural events).Teaching PointHuman-made disasters = intentional acts (terrorism, war) or negligence (industrial spills, infrastructure failure).",
+      "source": "author-original",
+      "correctIndex": 1
+    }
+  ]
+}

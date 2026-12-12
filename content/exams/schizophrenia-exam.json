@@ -1,0 +1,238 @@
+{
+  "year": 1,
+  "semester": "spring",
+  "course": "mental-health-nursing",
+  "courseLabel": "Mental Health Nursing",
+  "examId": "schizophrenia-exam",
+  "examName": "Pharmacology & Symptoms & Treatment",
+  "subject": "Mental Health Nursing",
+  "examDate": "",
+  "targetQuestions": 100,
+  "questions": [
+    {
+      "id": "SCHZ-001",
+      "category": "Symptoms",
+      "difficulty": "easy",
+      "stem": "A patient with schizophrenia reports hearing voices that comment on his actions and argue with each other. What type of symptom is this?",
+      "options": [
+        "Negative symptom",
+        "Mood symptom",
+        "Positive symptom",
+        "Cognitive symptom"
+      ],
+      "correctIndex": 2,
+      "rationale": "==Auditory hallucinations are positive symptoms — they represent an addition to normal experience.== Positive symptoms include hallucinations, delusions, disorganized speech, and disorganized behavior. Negative symptoms involve loss of normal function.",
+      "source": "author-original"
+    },
+    {
+      "id": "SCHZ-002",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient started on haloperidol develops acute torticollis and oculogyric crisis within 24 hours. What is the priority nursing intervention?",
+      "options": [
+        "Discontinue haloperidol permanently",
+        "Reassure the patient this is a normal response",
+        "Switch to an atypical antipsychotic",
+        "Administer IM diphenhydramine or benztropine immediately"
+      ],
+      "correctIndex": 3,
+      "rationale": "Acute dystonia (torticollis, oculogyric crisis) is an extrapyramidal side effect of high-potency typical antipsychotics. ==It is treated immediately with anticholinergics (benztropine, diphenhydramine IM).== The antipsychotic can usually be continued with prophylactic anticholinergics.",
+      "source": "author-original"
+    },
+    {
+      "id": "SCHZ-003",
+      "category": "Pharmacology",
+      "difficulty": "hard",
+      "stem": "A patient on long-term antipsychotic therapy develops involuntary lip smacking, tongue protrusion, and facial grimacing. Which condition is most likely?",
+      "options": [
+        "Acute dystonia",
+        "Tardive dyskinesia",
+        "Neuroleptic malignant syndrome",
+        "Akathisia"
+      ],
+      "correctIndex": 1,
+      "rationale": "==Tardive dyskinesia presents with orofacial choreiform movements (lip smacking, tongue protrusion, grimacing) after chronic antipsychotic use.== It is often irreversible. Dystonia is acute and painful. Akathisia is restlessness. NMS involves fever and rigidity.",
+      "source": "author-original"
+    },
+    {
+      "id": "SCHZ-004",
+      "category": "Emergencies",
+      "difficulty": "hard",
+      "stem": "A patient on risperidone develops fever of 40°C, severe muscle rigidity, confusion, and blood pressure fluctuating between 180/110 and 80/50. What is the priority nursing action?",
+      "options": [
+        "Increase the risperidone dose to control psychosis",
+        "Transfer to ICU, discontinue antipsychotic, and prepare for supportive care with dantrolene/bromocriptine",
+        "Administer acetaminophen and cooling blankets for the fever (a lower-priority consideration that does not address the client's immediate needs)",
+        "Give IM haloperidol for the agitation"
+      ],
+      "correctIndex": 1,
+      "rationale": "Fever + rigidity + autonomic instability + antipsychotic = neuroleptic malignant syndrome (NMS). ==This is a medical emergency requiring ICU care, immediate discontinuation of all antipsychotics, hydration, cooling, and specific treatment (dantrolene for rigidity, bromocriptine for dopamine== agonism). Mortality is 10% without treatment.",
+      "source": "author-original"
+    },
+    {
+      "id": "SCHZ-005",
+      "category": "Communication",
+      "difficulty": "medium",
+      "stem": "A patient tells the nurse, 'The CIA is monitoring my thoughts through the television.' What is the nurse's best response?",
+      "options": [
+        "'That is not true. The CIA is not monitoring you.'",
+        "'I understand that feels very real and frightening to you. Let's focus on what we can do right now to help you feel safer.'",
+        "'Why do you think the CIA would be interested in you?' (a lower-priority consideration that does not address the client's immediate needs)",
+        "'Have you told your doctor about this?' (a lower-priority consideration that does not address the client's immediate needs)"
+      ],
+      "correctIndex": 1,
+      "rationale": "==Never argue with delusions — it damages trust.== The best approach validates the patient's emotional experience while gently redirecting to reality-based coping. Challenging delusions directly increases agitation and paranoia.",
+      "source": "author-original"
+    },
+    {
+      "id": "SCHZ-006",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient with treatment-resistant schizophrenia is started on clozapine. Which laboratory monitoring is required?",
+      "options": [
+        "Liver function tests monthly",
+        "Thyroid function tests quarterly",
+        "Complete blood count weekly for 6 months, then biweekly",
+        "Renal function tests monthly"
+      ],
+      "correctIndex": 2,
+      "rationale": "Clozapine carries a 1-2% risk of agranulocytosis (fatal if undetected). ==REMS program requires weekly CBC for 6 months, then biweekly if stable, then monthly.== Absolute neutrophil count (ANC) must be monitored continuously.",
+      "source": "author-original"
+    },
+    {
+      "id": "SCHZ-007",
+      "category": "Diagnosis",
+      "difficulty": "hard",
+      "stem": "A patient has episodes of psychosis that only occur during major depressive episodes. Between mood episodes, there are no psychotic symptoms. What is the most likely diagnosis?",
+      "options": [
+        "Schizoaffective disorder",
+        "Bipolar disorder with psychotic features",
+        "Schizophrenia",
+        "Major depressive disorder with psychotic features"
+      ],
+      "correctIndex": 3,
+      "rationale": "==If psychosis occurs ONLY during mood episodes and there is a period of normal mood without psychosis, the diagnosis is a mood disorder with== psychotic features. Schizoaffective requires psychosis independent of mood episodes. Schizophrenia requires 6 months of symptoms including functional decline.",
+      "source": "author-original"
+    },
+    {
+      "id": "SCHZ-008",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient on olanzapine has gained 15 kg in 3 months and now has fasting glucose of 148 mg/dL. What is the nurse's priority action?",
+      "options": [
+        "Reassure the patient that weight gain is expected with antipsychotics",
+        "Place the patient on a strict 800-calorie diet",
+        "Discontinue olanzapine without consulting the provider",
+        "Notify the provider immediately and recommend metabolic monitoring and possible medication change"
+      ],
+      "correctIndex": 3,
+      "rationale": "Atypical antipsychotics (especially olanzapine and clozapine) cause significant metabolic side effects. ==New-onset hyperglycemia requires provider notification, endocrinology referral, lifestyle intervention, and possible switch to a lower-risk antipsychotic (aripiprazole, ziprasidone).== All antipsychotics require baseline and periodic metabolic monitoring.",
+      "source": "author-original"
+    },
+    {
+      "id": "SCHZ-009",
+      "category": "Symptoms",
+      "difficulty": "medium",
+      "stem": "A patient with schizophrenia shows minimal facial expressions, speaks only in one-word answers, and sits motionless for hours. These symptoms represent:",
+      "options": [
+        "Negative symptoms that may improve with different interventions",
+        "Medication side effects requiring dose reduction",
+        "Positive symptoms responding to increased antipsychotic dose",
+        "Malingering behavior"
+      ],
+      "correctIndex": 0,
+      "rationale": "==Flat affect, alogia (poverty of speech), and avolition are negative symptoms of schizophrenia.== They do not respond well to typical antipsychotics and may require atypical antipsychotics, psychosocial interventions, CBTp, and addressing comorbid depression or substance use.",
+      "source": "author-original"
+    },
+    {
+      "id": "SCHZ-010",
+      "category": "Safety",
+      "difficulty": "hard",
+      "stem": "During assessment, a patient with schizophrenia states, 'The voices are telling me to stab the nurse because she's poisoning my food.' What is the nurse's immediate priority?",
+      "options": [
+        "Ignore the comment to avoid reinforcing the delusion",
+        "Argue that the food is not poisoned",
+        "Assess the immediacy of risk, ensure safety for all, and notify the treatment team",
+        "Offer the patient food from a sealed package"
+      ],
+      "correctIndex": 2,
+      "rationale": "Command hallucinations directing violence require immediate risk assessment: Are the voices persistent? Does the patient intend to obey? Is there means/access? Safety of patient and staff is paramount. ==Notify team, consider 1:1 observation, medication review, and possible seclusion/restraint if imminent danger.==",
+      "source": "author-original"
+    },
+    {
+      "id": "SCHZ-011",
+      "category": "Treatment",
+      "difficulty": "medium",
+      "stem": "A patient with schizophrenia repeatedly stops taking medication and relapses. Which intervention is most likely to improve long-term adherence?",
+      "options": [
+        "Switch to a long-acting injectable (LAI) antipsychotic",
+        "Prescribe multiple oral medications to ensure coverage",
+        "Increase the frequency of outpatient appointments",
+        "Threaten involuntary hospitalization if non-adherent"
+      ],
+      "correctIndex": 0,
+      "rationale": "==LAIs eliminate daily pill burden and provide visible evidence of medication administration.== Studies show LAIs reduce relapse and hospitalization significantly compared to oral antipsychotics in patients with adherence problems. Involuntary threats damage therapeutic alliance.",
+      "source": "author-original"
+    },
+    {
+      "id": "SCHZ-012",
+      "category": "Insight",
+      "difficulty": "medium",
+      "stem": "A patient with schizophrenia states, 'I don't need medication. There's nothing wrong with me. The doctors are trying to control my mind.' This best describes:",
+      "options": [
+        "Paranoid delusions only",
+        "Medication non-adherence due to side effects",
+        "Anosognosia (impaired insight into illness)",
+        "Normal patient autonomy"
+      ],
+      "correctIndex": 2,
+      "rationale": "==Anosognosia is a neurologically-based lack of insight seen in 50-80% of schizophrenia patients.== The brain cannot recognize its own illness. It is not denial (a psychological defense) but rather a frontal lobe dysfunction. This is the single greatest barrier to medication adherence.",
+      "source": "author-original"
+    },
+    {
+      "id": "SCHZ-013",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient reports feeling restless, unable to sit still, and 'like my skin is crawling' two days after starting risperidone. Which side effect is most likely?",
+      "options": [
+        "Akathisia",
+        "Parkinsonism",
+        "Acute dystonia",
+        "Tardive dyskinesia"
+      ],
+      "correctIndex": 0,
+      "rationale": "==Akathisia presents as subjective inner restlessness with objective motor restlessness (pacing, shifting).== It is caused by D2 blockade in the mesocortical pathway. Often misdiagnosed as anxiety or worsening psychosis. Treated with dose reduction, propranolol, or switching antipsychotics.",
+      "source": "author-original"
+    },
+    {
+      "id": "SCHZ-014",
+      "category": "Treatment",
+      "difficulty": "medium",
+      "stem": "Which intervention has the strongest evidence for reducing relapse rates in schizophrenia?",
+      "options": [
+        "Family psychoeducation and therapy",
+        "Daily exercise program",
+        "Individual supportive therapy alone",
+        "Group art therapy"
+      ],
+      "correctIndex": 0,
+      "rationale": "==Family psychoeducation reduces relapse by approximately 50% — as effective as medication alone.== It reduces expressed emotion (criticism, hostility, overinvolvement), improves medication adherence, and helps families recognize early warning signs. Combined with medication, it is the gold standard for relapse prevention.",
+      "source": "author-original"
+    },
+    {
+      "id": "SCHZ-015",
+      "category": "Pharmacology",
+      "difficulty": "medium",
+      "stem": "A patient on clozapine reports sore throat and fever. The nurse checks the CBC and finds ANC 1200/mm³. What is the appropriate action?",
+      "options": [
+        "Switch to haloperidol and discharge home",
+        "Continue clozapine and recheck CBC in one month",
+        "Interrupt clozapine immediately, repeat CBC, and notify provider",
+        "Start prophylactic antibiotics and continue clozapine"
+      ],
+      "correctIndex": 2,
+      "rationale": "==ANC <1500 on clozapine requires immediate discontinuation.== ANC 1000-1499 = interrupt therapy, daily CBC until >1500. ANC <500 = do not rechallenge. This is a REMS requirement. Agranulocytosis can be fatal if the drug is continued.",
+      "source": "author-original"
+    }
+  ]
+}

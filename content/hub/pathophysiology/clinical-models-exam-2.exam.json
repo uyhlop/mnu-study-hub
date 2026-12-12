@@ -1,0 +1,1666 @@
+{
+ "schema": "mnu-hub/exam@1",
+ "id": "pathophysiology/clinical-models-exam-2",
+ "class": "Pathophysiology",
+ "classSlug": "pathophysiology",
+ "examTitle": "Clinical models exam 2",
+ "examSlug": "clinical-models-exam-2",
+ "title": "Pathophysiology Clinical models exam 2",
+ "status": "not-updated",
+ "disclaimer": "Built from this course's class materials. These questions have not been updated against current course objectives.",
+ "sources": [
+  "pens/Uncategorized/clinical model exam 2"
+ ],
+ "exam": {
+  "mcq": [
+   {
+    "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-001",
+    "type": "MCQ",
+    "topic": "Chapter 4: Immunity",
+    "stem": "A patient's lab results show a CD4+ T-cell count of 350 cells/mm³. According to CDC staging, which stage of HIV infection is this?",
+    "options": [
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-001-O1",
+      "letter": "A",
+      "text": "Stage 1",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-001-O2",
+      "letter": "B",
+      "text": "Stage 2",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-001-O3",
+      "letter": "C",
+      "text": "Stage 3 (AIDS)",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-001-O4",
+      "letter": "D",
+      "text": "Acute Retroviral Syndrome",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-001-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "studyTip": "Memorize the key numbers for HIV staging: >500 (Stage 1), 200-499 (Stage 2), <200 (Stage 3/AIDS). Think of it like levels in a game, with <200 being the most critical stage.",
+    "rationale": "Correct. A CD4+ count between 200-499 cells/mm³ falls into Stage 2. Stage 1 is >500, and Stage 3 (AIDS) is <200.",
+    "origin": {
+     "source": "pens/Uncategorized/clinical model exam 2",
+     "sourceId": "1"
+    }
+   },
+   {
+    "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-002",
+    "type": "MCQ",
+    "topic": "Chapter 4: Immunity",
+    "stem": "What is the primary goal of Antiretroviral Therapy (ART) in treating AIDS?",
+    "options": [
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-002-O1",
+      "letter": "A",
+      "text": "To cure the HIV infection completely",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-002-O2",
+      "letter": "B",
+      "text": "To suppress viral load and preserve immune function",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-002-O3",
+      "letter": "C",
+      "text": "To treat only opportunistic infections",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-002-O4",
+      "letter": "D",
+      "text": "To decrease the P24 antigen levels",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-002-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "studyTip": "Think of ART as 'ARTillery' against the virus. Its job is not to eliminate the enemy entirely (a cure), but to suppress it so your body's own army (immune system) can stay strong.",
+    "rationale": "Excellent! The main purpose of ART is to suppress the HIV viral load to undetectable levels, which allows the immune system (specifically CD4+ cells) to recover and function properly.",
+    "origin": {
+     "source": "pens/Uncategorized/clinical model exam 2",
+     "sourceId": "2"
+    }
+   },
+   {
+    "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-003",
+    "type": "MCQ",
+    "topic": "Chapter 4: Immunity",
+    "stem": "A patient experiences angioedema and skin flushing minutes after a bee sting. This is characteristic of which phase of an anaphylactic reaction?",
+    "options": [
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-003-O1",
+      "letter": "A",
+      "text": "Sensitization Phase",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-003-O2",
+      "letter": "B",
+      "text": "Phase 1",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-003-O3",
+      "letter": "C",
+      "text": "Phase 2",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-003-O4",
+      "letter": "D",
+      "text": "Remission Phase",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-003-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "studyTip": "Remember, Phase **1** happens in the **first** few moments. Phase 2 is the 'second wave' that can occur hours later and is often more severe with hypotension and edema.",
+    "rationale": "Correct. Phase 1 of an anaphylactic reaction occurs within minutes to an hour and includes symptoms like difficulty breathing, itching, and angioedema due to the immediate release of histamine from mast cells.",
+    "origin": {
+     "source": "pens/Uncategorized/clinical model exam 2",
+     "sourceId": "3"
+    }
+   },
+   {
+    "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-004",
+    "type": "MCQ",
+    "topic": "Chapter 4: Immunity",
+    "stem": "Systemic Lupus Erythematosus (SLE) is a Type III hypersensitivity reaction. What is the main pathophysiological mechanism in this type of reaction?",
+    "options": [
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-004-O1",
+      "letter": "A",
+      "text": "IgE-mediated mast cell degranulation",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-004-O2",
+      "letter": "B",
+      "text": "HIV infecting CD4+ cells",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-004-O3",
+      "letter": "C",
+      "text": "Deposition of antigen-antibody complexes in tissues",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-004-O4",
+      "letter": "D",
+      "text": "Direct cell-mediated cytotoxicity",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-004-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "studyTip": "Think of Type **III** as a problem of **three** things: **antigen + antibody + tissue**. The combination of these three elements is what causes the damage in SLE.",
+    "rationale": "That's right. In Type III hypersensitivity, autoantibodies bind to antigens, forming complexes that get deposited in various tissues (like the skin, kidneys, and joints), triggering inflammation and damage.",
+    "origin": {
+     "source": "pens/Uncategorized/clinical model exam 2",
+     "sourceId": "4"
+    }
+   },
+   {
+    "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-005",
+    "type": "MCQ",
+    "topic": "Chapter 4: Immunity",
+    "stem": "Besides the hallmark butterfly rash, what is the most common symptom reported by patients with SLE?",
+    "options": [
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-005-O1",
+      "letter": "A",
+      "text": "Seizures",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-005-O2",
+      "letter": "B",
+      "text": "Fatigue",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-005-O3",
+      "letter": "C",
+      "text": "Hemolytic anemia",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-005-O4",
+      "letter": "D",
+      "text": "Glomerulonephritis",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-005-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "studyTip": "While dramatic signs like the butterfly rash are easy to remember, don't overlook the most common patient complaint. Associate SLE with Systemic **Languor** (a term for fatigue).",
+    "rationale": "Correct. While SLE can cause many serious issues, your notes specify that overwhelming fatigue is the most common and often debilitating symptom that patients experience.",
+    "origin": {
+     "source": "pens/Uncategorized/clinical model exam 2",
+     "sourceId": "5"
+    }
+   },
+   {
+    "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-006",
+    "type": "MCQ",
+    "topic": "Chapter 5: Infection",
+    "stem": "A patient presents with jaundice, dark urine, and hepatomegaly. These symptoms are characteristic of which phase of viral hepatitis?",
+    "options": [
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-006-O1",
+      "letter": "A",
+      "text": "Prodrome phase",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-006-O2",
+      "letter": "B",
+      "text": "Icterus phase",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-006-O3",
+      "letter": "C",
+      "text": "Recovery phase",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-006-O4",
+      "letter": "D",
+      "text": "Chronic phase",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-006-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "studyTip": "**Icterus** is the medical term for jaundice. If you see icterus, think jaundice, and connect it to the most symptomatic phase of hepatitis.",
+    "rationale": "Correct! The Icterus phase (lasting 2-6 weeks) is named for jaundice (icterus) and is characterized by the classic signs of liver inflammation, including an enlarged liver (hepatomegaly) and changes in urine/stool color.",
+    "origin": {
+     "source": "pens/Uncategorized/clinical model exam 2",
+     "sourceId": "6"
+    }
+   },
+   {
+    "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-007",
+    "type": "MCQ",
+    "topic": "Chapter 5: Infection",
+    "stem": "What is the cornerstone of treatment to ensure adherence for patients with tuberculosis?",
+    "options": [
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-007-O1",
+      "letter": "A",
+      "text": "Negative air pressure isolation",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-007-O2",
+      "letter": "B",
+      "text": "A low-fat diet",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-007-O3",
+      "letter": "C",
+      "text": "Directly Observed Therapy (DOT)",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-007-O4",
+      "letter": "D",
+      "text": "BCG Vaccination",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-007-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "studyTip": "Think of the 'DOT' as a person (the healthcare worker) who is a 'dot' on the map, always there to ensure the patient takes their medication. This visual link helps reinforce the concept of observed therapy.",
+    "rationale": "That's right. DOT, where a healthcare worker observes the patient taking their medication, is considered the cornerstone of TB treatment to prevent the development of multi-drug resistance (MDR-TB).",
+    "origin": {
+     "source": "pens/Uncategorized/clinical model exam 2",
+     "sourceId": "7"
+    }
+   },
+   {
+    "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-008",
+    "type": "MCQ",
+    "topic": "Chapter 5: Infection",
+    "stem": "Which pathogen is the most common cause of ascending Urinary Tract Infections (UTIs)?",
+    "options": [
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-008-O1",
+      "letter": "A",
+      "text": "*Staphylococcus aureus*",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-008-O2",
+      "letter": "B",
+      "text": "*N. meningitidis*",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-008-O3",
+      "letter": "C",
+      "text": "*Mycobacterium tuberculosis*",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-008-O4",
+      "letter": "D",
+      "text": "*E. coli*",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-008-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "studyTip": "Associate *E. coli* with 'entry.' It easily 'enters' the urinary tract from the gastrointestinal tract, causing infection.",
+    "rationale": "Correct. *Escherichia coli*, a bacterium commonly found in the gut, is the most frequent cause of UTIs, particularly cystitis, due to its proximity to the urethra.",
+    "origin": {
+     "source": "pens/Uncategorized/clinical model exam 2",
+     "sourceId": "8"
+    }
+   },
+   {
+    "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-009",
+    "type": "MCQ",
+    "topic": "Chapter 5: Infection",
+    "stem": "A child diagnosed with vesicoureteral reflux is at an increased risk for which renal condition?",
+    "options": [
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-009-O1",
+      "letter": "A",
+      "text": "Glomerulonephritis",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-009-O2",
+      "letter": "B",
+      "text": "Acute Pyelonephritis",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-009-O3",
+      "letter": "C",
+      "text": "Renal Calculi",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-009-O4",
+      "letter": "D",
+      "text": "Polycystic Kidney Disease",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-009-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "studyTip": "Break down the term: **Vesico** (bladder) **ureteral** (ureter) **reflux** (flows back). Visualize this backward flow carrying bacteria directly up to the kidney, causing pyelonephritis.",
+    "rationale": "Excellent. Vesicoureteral reflux, where urine flows backward from the bladder to the kidneys, is a significant risk factor for acute pyelonephritis because it allows bacteria to easily ascend into the kidneys.",
+    "origin": {
+     "source": "pens/Uncategorized/clinical model exam 2",
+     "sourceId": "9"
+    }
+   },
+   {
+    "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-010",
+    "type": "MCQ",
+    "topic": "Chapter 5: Infection",
+    "stem": "What is the definitive diagnostic procedure to confirm the specific bacterial cause of meningitis?",
+    "options": [
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-010-O1",
+      "letter": "A",
+      "text": "Blood cultures",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-010-O2",
+      "letter": "B",
+      "text": "Chest radiograph",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-010-O3",
+      "letter": "C",
+      "text": "Kernig and Brudzinski signs",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-010-O4",
+      "letter": "D",
+      "text": "CSF analysis and cultures via lumbar puncture",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-010-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "studyTip": "Remember, meningitis is an infection of the meninges surrounding the **spinal cord**. Therefore, you must get fluid from the spine (**lumbar** puncture) to make a definitive diagnosis.",
+    "rationale": "Perfect. While physical signs and blood cultures are important, a lumbar puncture to obtain cerebrospinal fluid (CSF) for analysis (cell counts, glucose, protein) and culture is essential to confirm the diagnosis and identify the exact bacterium.",
+    "origin": {
+     "source": "pens/Uncategorized/clinical model exam 2",
+     "sourceId": "10"
+    }
+   },
+   {
+    "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-011",
+    "type": "MCQ",
+    "topic": "Chapter 6: Genetics",
+    "stem": "Huntington disease is an autosomal dominant disorder caused by a defect on which chromosome?",
+    "options": [
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-011-O1",
+      "letter": "A",
+      "text": "Chromosome 21",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-011-O2",
+      "letter": "B",
+      "text": "The X Chromosome",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-011-O3",
+      "letter": "C",
+      "text": "Chromosome 4",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-011-O4",
+      "letter": "D",
+      "text": "Mitochondrial DNA",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-011-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "studyTip": "Think of a car with **4** wheels going out of control and **hunting** (Huntington) for a parking spot, moving erratically (like chorea). This connects the number 4 to the disease.",
+    "rationale": "That's correct. Your notes specify that the defect in the Huntington gene is located on chromosome 4.",
+    "origin": {
+     "source": "pens/Uncategorized/clinical model exam 2",
+     "sourceId": "11"
+    }
+   },
+   {
+    "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-012",
+    "type": "MCQ",
+    "topic": "Chapter 6: Genetics",
+    "stem": "A person who is heterozygous (AS) for the sickle cell gene is known as a:",
+    "options": [
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-012-O1",
+      "letter": "A",
+      "text": "Person with sickle cell disease",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-012-O2",
+      "letter": "B",
+      "text": "Carrier of the sickle cell trait",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-012-O3",
+      "letter": "C",
+      "text": "Person with no sickle cell gene",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-012-O4",
+      "letter": "D",
+      "text": "Person with Hemoglobin F",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-012-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "studyTip": "**Homo**zygous means '**homo**genous' or the **same** (SS), leading to disease. **Hetero**zygous means '**hetero**geneous' or **different** (AS), making them a carrier.",
+    "rationale": "Correct. A person with one normal gene (A) and one sickle cell gene (S) is a heterozygous carrier. They have the trait but typically do not have the full-blown disease, which requires a homozygous (SS) genotype.",
+    "origin": {
+     "source": "pens/Uncategorized/clinical model exam 2",
+     "sourceId": "12"
+    }
+   },
+   {
+    "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-013",
+    "type": "MCQ",
+    "topic": "Chapter 6: Genetics",
+    "stem": "The finding of 'ragged red fibers' on a muscle biopsy is a key diagnostic feature of which disorder?",
+    "options": [
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-013-O1",
+      "letter": "A",
+      "text": "Huntington Disease",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-013-O2",
+      "letter": "B",
+      "text": "Down Syndrome",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-013-O3",
+      "letter": "C",
+      "text": "Sickle Cell Disease",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-013-O4",
+      "letter": "D",
+      "text": "MELAS",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-013-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "studyTip": "The 'R's in **R**agged **R**ed Fibers can stand for **R**eally bad ene**R**gy, linking the finding to a **M**itochondrial (energy) disease like **M**ELAS.",
+    "rationale": "That's right. MELAS is a mitochondrial disorder, and the 'ragged red fibers' seen on muscle biopsy represent abnormal accumulations of diseased mitochondria.",
+    "origin": {
+     "source": "pens/Uncategorized/clinical model exam 2",
+     "sourceId": "13"
+    }
+   },
+   {
+    "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-014",
+    "type": "MCQ",
+    "topic": "Chapter 6: Genetics",
+    "stem": "A prenatal screening that measures fluid at the back of the fetal neck in the first trimester is called:",
+    "options": [
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-014-O1",
+      "letter": "A",
+      "text": "Quadruple test",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-014-O2",
+      "letter": "B",
+      "text": "Amniocentesis",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-014-O3",
+      "letter": "C",
+      "text": "Nuchal translucency",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-014-O4",
+      "letter": "D",
+      "text": "Fetal karyotype",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-014-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "studyTip": "**Nuchal** refers to the nape of the neck. Connect this anatomical term with the specific screening test for Trisomy 21.",
+    "rationale": "Excellent! Nuchal translucency is the specific first-trimester screening test used to assess the risk for Down Syndrome by measuring the thickness of the nuchal fold.",
+    "origin": {
+     "source": "pens/Uncategorized/clinical model exam 2",
+     "sourceId": "14"
+    }
+   },
+   {
+    "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-015",
+    "type": "MCQ",
+    "topic": "Chapter 6: Genetics",
+    "stem": "Macroorchidism (enlarged testicles) and distinctive facial features are clinical manifestations of which genetic disorder?",
+    "options": [
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-015-O1",
+      "letter": "A",
+      "text": "Turner Syndrome",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-015-O2",
+      "letter": "B",
+      "text": "Fragile X Syndrome",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-015-O3",
+      "letter": "C",
+      "text": "Down Syndrome",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-015-O4",
+      "letter": "D",
+      "text": "Beckwith-Wiedemann Syndrome",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-015-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "studyTip": "The 'X' in Fragile **X** can remind you that it's a se**x**-linked disorder primarily affecting males, and the enlarged testicles (macroorchidism) are a key sign related to the se**x** chromosome.",
+    "rationale": "Correct. Fragile X Syndrome, the leading cause of inheritable mental retardation, presents with characteristic physical features, including macroorchidism in males.",
+    "origin": {
+     "source": "pens/Uncategorized/clinical model exam 2",
+     "sourceId": "15"
+    }
+   },
+   {
+    "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-016",
+    "type": "MCQ",
+    "topic": "Chapter 6: Genetics",
+    "stem": "Macrosomia (increased birth weight) and macroglossia (large tongue) are hallmark signs of which pediatric overgrowth syndrome?",
+    "options": [
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-016-O1",
+      "letter": "A",
+      "text": "Down Syndrome",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-016-O2",
+      "letter": "B",
+      "text": "Fragile X Syndrome",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-016-O3",
+      "letter": "C",
+      "text": "Beckwith-Wiedemann Syndrome",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-016-O4",
+      "letter": "D",
+      "text": "Turner Syndrome",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-016-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "studyTip": "Think of the 'W' in **W**iedemann as standing for '**W**ide.' This helps associate the syndrome with the overgrowth (wide/large) of body parts.",
+    "rationale": "That's right. Beckwith-Wiedemann is characterized by overgrowth, and the prefix 'macro-' (meaning large) is key. Macrosomia and macroglossia are classic findings.",
+    "origin": {
+     "source": "pens/Uncategorized/clinical model exam 2",
+     "sourceId": "16"
+    }
+   },
+   {
+    "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-017",
+    "type": "MCQ",
+    "topic": "Chapter 6: Genetics",
+    "stem": "Elevated serum alpha-fetoprotein (AFP) levels during prenatal screening are indicative of what potential issue?",
+    "options": [
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-017-O1",
+      "letter": "A",
+      "text": "Trisomy 21",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-017-O2",
+      "letter": "B",
+      "text": "An incomplete closure of the neural tube",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-017-O3",
+      "letter": "C",
+      "text": "Monosomy X",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-017-O4",
+      "letter": "D",
+      "text": "A mitochondrial disorder",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-017-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "studyTip": "Think of **AFP** as '**A** **F**etus is **P**ouring out.' This leakage is what raises the levels and indicates a problem like spina bifida.",
+    "rationale": "Correct. AFP is a protein that leaks from the fetus at an abnormally high rate when there is an open neural tube defect, making it a key screening marker.",
+    "origin": {
+     "source": "pens/Uncategorized/clinical model exam 2",
+     "sourceId": "17"
+    }
+   },
+   {
+    "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-018",
+    "type": "MCQ",
+    "topic": "Chapter 4: Immunity",
+    "stem": "A patient with SLE is having an exacerbation. What would you expect to happen to their complement (C3 and C4) levels?",
+    "options": [
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-018-O1",
+      "letter": "A",
+      "text": "They would increase",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-018-O2",
+      "letter": "B",
+      "text": "They would decrease",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-018-O3",
+      "letter": "C",
+      "text": "They would remain unchanged",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-018-O4",
+      "letter": "D",
+      "text": "They would fluctuate unpredictably",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-018-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "studyTip": "Think of complement proteins as fuel for the inflammatory fire of SLE. When the fire is raging (exacerbation), the fuel gets used up, so the levels drop.",
+    "rationale": "Correct! During an SLE flare-up (exacerbation), the antigen-antibody complexes consume complement proteins, leading to decreased levels of C3 and C4 in the blood.",
+    "origin": {
+     "source": "pens/Uncategorized/clinical model exam 2",
+     "sourceId": "18"
+    }
+   },
+   {
+    "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-019",
+    "type": "MCQ",
+    "topic": "Chapter 5: Infection",
+    "stem": "Which of the following is NOT part of the standard 4-drug antimicrobial treatment for active tuberculosis?",
+    "options": [
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-019-O1",
+      "letter": "A",
+      "text": "Isoniazid",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-019-O2",
+      "letter": "B",
+      "text": "Rifampin",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-019-O3",
+      "letter": "C",
+      "text": "Penicillin",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-019-O4",
+      "letter": "D",
+      "text": "Pyrazinamide",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-019-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "studyTip": "Use the mnemonic **RIPE** to remember the four primary drugs for TB. This makes it easy to spot which drug doesn't belong.",
+    "rationale": "Excellent. The standard TB regimen is a combination known as 'RIPE': **R**ifampin, **I**soniazid, **P**yrazinamide, and **E**thambutol. Penicillin is not effective against *Mycobacterium tuberculosis*.",
+    "origin": {
+     "source": "pens/Uncategorized/clinical model exam 2",
+     "sourceId": "19"
+    }
+   },
+   {
+    "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-020",
+    "type": "MCQ",
+    "topic": "Chapter 6: Genetics",
+    "stem": "The inheritance pattern for MELAS is matrilineal. What does this mean?",
+    "options": [
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-020-O1",
+      "letter": "A",
+      "text": "It is inherited from the father",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-020-O2",
+      "letter": "B",
+      "text": "It is inherited from the mother",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-020-O3",
+      "letter": "C",
+      "text": "It is an autosomal dominant trait",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-020-O4",
+      "letter": "D",
+      "text": "It is a sex-linked trait on the Y chromosome",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-020-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "studyTip": "Connect **M**atrilineal to **M**itochondria and **M**other. All three 'M's go together.",
+    "rationale": "That's right. Matrilineal inheritance means the genetic defect is in the mitochondrial DNA (mtDNA), which is passed down exclusively from the mother to all her children.",
+    "origin": {
+     "source": "pens/Uncategorized/clinical model exam 2",
+     "sourceId": "20"
+    }
+   },
+   {
+    "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-021",
+    "type": "MCQ",
+    "topic": "Chapter 4: Immunity",
+    "stem": "Antihistamines are used in the treatment of anaphylaxis to counteract which specific action?",
+    "options": [
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-021-O1",
+      "letter": "A",
+      "text": "Bronchial smooth muscle constriction",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-021-O2",
+      "letter": "B",
+      "text": "Vascular smooth muscle dilation",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-021-O3",
+      "letter": "C",
+      "text": "Increased vascular permeability",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-021-O4",
+      "letter": "D",
+      "text": "All of the above",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-021-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "studyTip": "Remember that histamine is the main 'culprit' in Phase 1 of anaphylaxis. Antihistamines are the 'police' that try to stop all of its negative actions.",
+    "rationale": "Correct! Histamine is a major mediator that causes all these effects. Antihistamines work to block these actions, helping to alleviate the symptoms of an allergic reaction.",
+    "origin": {
+     "source": "pens/Uncategorized/clinical model exam 2",
+     "sourceId": "21"
+    }
+   },
+   {
+    "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-022",
+    "type": "MCQ",
+    "topic": "Chapter 5: Infection",
+    "stem": "A patient with Viral Hepatitis has clay-colored stools. This is caused by a lack of which substance in the stool?",
+    "options": [
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-022-O1",
+      "letter": "A",
+      "text": "Bilirubin",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-022-O2",
+      "letter": "B",
+      "text": "Red blood cells",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-022-O3",
+      "letter": "C",
+      "text": "Leukocytes",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-022-O4",
+      "letter": "D",
+      "text": "Glucose",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-022-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "studyTip": "Connect the key terms: **Hepatitis** (liver inflammation) → Impaired **Bile** flow → No **Bilirubin** in stool → **Clay-colored** stool. Follow the chain of events.",
+    "rationale": "Correct. The liver processes bilirubin and excretes it in bile, which gives stool its brown color. When the liver is inflamed (hepatitis), this process is impaired, leading to a lack of bilirubin in the stool, making it pale or clay-colored.",
+    "origin": {
+     "source": "pens/Uncategorized/clinical model exam 2",
+     "sourceId": "22"
+    }
+   },
+   {
+    "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-023",
+    "type": "MCQ",
+    "topic": "Chapter 6: Genetics",
+    "stem": "An individual who is homozygous (SS) for the sickle cell gene will have which phenotype?",
+    "options": [
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-023-O1",
+      "letter": "A",
+      "text": "Sickle cell carrier trait",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-023-O2",
+      "letter": "B",
+      "text": "Sickle cell disease",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-023-O3",
+      "letter": "C",
+      "text": "Normal hemoglobin",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-023-O4",
+      "letter": "D",
+      "text": "Resistance to malaria",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-023-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "studyTip": "**Two S's** (**S**ickle **S**hape) leads to **S**evere **S**ymptoms of the di**S**ea**s**e. The repetition of the 'S' sound helps link the genotype to the phenotype.",
+    "rationale": "Perfect. To have the full disease phenotype of sickle cell disease, an individual must inherit two copies of the recessive gene, making them homozygous (SS).",
+    "origin": {
+     "source": "pens/Uncategorized/clinical model exam 2",
+     "sourceId": "23"
+    }
+   },
+   {
+    "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-024",
+    "type": "MCQ",
+    "topic": "Chapter 4: Immunity",
+    "stem": "Kaposi sarcoma is an opportunistic malignancy often associated with which condition?",
+    "options": [
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-024-O1",
+      "letter": "A",
+      "text": "Anaphylaxis",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-024-O2",
+      "letter": "B",
+      "text": "Systemic Lupus Erythematosus",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-024-O3",
+      "letter": "C",
+      "text": "AIDS (Stage 3 HIV)",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-024-O4",
+      "letter": "D",
+      "text": "Tuberculosis",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-024-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "studyTip": "Associate **Kaposi** with **Compromised**. This malignancy typically only appears in a severely **compromised** immune system, like in AIDS.",
+    "rationale": "Correct. Kaposi sarcoma is a type of cancer that causes lesions on the skin and other organs. It is considered an AIDS-defining illness, appearing when the immune system is severely compromised.",
+    "origin": {
+     "source": "pens/Uncategorized/clinical model exam 2",
+     "sourceId": "24"
+    }
+   },
+   {
+    "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-025",
+    "type": "MCQ",
+    "topic": "Chapter 5: Infection",
+    "stem": "What is the primary reason for requiring negative air pressure rooms for patients with active TB?",
+    "options": [
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-025-O1",
+      "letter": "A",
+      "text": "To prevent the patient from acquiring other infections",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-025-O2",
+      "letter": "B",
+      "text": "To keep airborne droplets from escaping the room",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-025-O3",
+      "letter": "C",
+      "text": "To increase the oxygen concentration for the patient",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-025-O4",
+      "letter": "D",
+      "text": "To make the room more comfortable for visitors",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-025-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "studyTip": "Think of negative pressure like a gentle vacuum. It's constantly pulling air **in** so that the tiny, infectious TB droplets can't float **out** into the hallway.",
+    "rationale": "That's right. Tuberculosis is transmitted by airborne droplets that can remain suspended in the air. Negative pressure ensures that air flows into the room but not out, containing the infectious particles.",
+    "origin": {
+     "source": "pens/Uncategorized/clinical model exam 2",
+     "sourceId": "25"
+    }
+   },
+   {
+    "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-026",
+    "type": "MCQ",
+    "topic": "Chapter 6: Genetics",
+    "stem": "During which period of embryonic development do neural tube defects typically occur?",
+    "options": [
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-026-O1",
+      "letter": "A",
+      "text": "Weeks 3-4",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-026-O2",
+      "letter": "B",
+      "text": "Weeks 10-12",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-026-O3",
+      "letter": "C",
+      "text": "The second trimester",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-026-O4",
+      "letter": "D",
+      "text": "The third trimester",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-026-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "studyTip": "This is one of the earliest major developmental events. Remember it happens **first** (in the **first** month, weeks 3-4), which is often before a woman even knows she is pregnant.",
+    "rationale": "Excellent! The neural tube forms and closes very early in development, between the 3rd and 4th weeks of gestation. This is why pre-conception folic acid is so important.",
+    "origin": {
+     "source": "pens/Uncategorized/clinical model exam 2",
+     "sourceId": "26"
+    }
+   },
+   {
+    "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-027",
+    "type": "MCQ",
+    "topic": "Chapter 5: Infection",
+    "stem": "Which of the three courses of Hepatitis B involves the patient recovering but still being able to transmit the virus?",
+    "options": [
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-027-O1",
+      "letter": "A",
+      "text": "Complete recovery",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-027-O2",
+      "letter": "B",
+      "text": "Asymptomatic carrier state",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-027-O3",
+      "letter": "C",
+      "text": "Chronic hepatitis",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-027-O4",
+      "letter": "D",
+      "text": "Fulminant hepatitis",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-027-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "studyTip": "Break down the term: **Asymptomatic** (no symptoms) + **Carrier** (carries the virus). It literally describes the condition.",
+    "rationale": "Correct. In the asymptomatic carrier state, the person feels well and has no symptoms of liver disease, but they still harbor the virus and can transmit it to others.",
+    "origin": {
+     "source": "pens/Uncategorized/clinical model exam 2",
+     "sourceId": "27"
+    }
+   },
+   {
+    "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-028",
+    "type": "MCQ",
+    "topic": "Chapter 4: Immunity",
+    "stem": "Desensitization therapy for allergies aims to shift the immune response by increasing which antibody and decreasing IgE?",
+    "options": [
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-028-O1",
+      "letter": "A",
+      "text": "IgA",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-028-O2",
+      "letter": "B",
+      "text": "IgM",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-028-O3",
+      "letter": "C",
+      "text": "IgD",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-028-O4",
+      "letter": "D",
+      "text": "IgG",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-028-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "studyTip": "Think of **IgG** as the '**G**ood **G**uard.' It stands in the way and protects you, while IgE is the 'Enemy' that triggers the reaction.",
+    "rationale": "That's right. The goal of allergy shots (desensitization) is to train the immune system to produce more IgG antibodies. IgG acts as a 'blocking' antibody, intercepting the allergen before it can bind to IgE on mast cells.",
+    "origin": {
+     "source": "pens/Uncategorized/clinical model exam 2",
+     "sourceId": "28"
+    }
+   },
+   {
+    "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-029",
+    "type": "MCQ",
+    "topic": "Chapter 6: Genetics",
+    "stem": "A patient with Huntington's disease presents with restless, involuntary, and abnormal movements. What are these movements called?",
+    "options": [
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-029-O1",
+      "letter": "A",
+      "text": "Dyskinesia and Chorea",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-029-O2",
+      "letter": "B",
+      "text": "Seizures and Tremors",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-029-O3",
+      "letter": "C",
+      "text": "Ataxia and Spasticity",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-029-O4",
+      "letter": "D",
+      "text": "Bradykinesia and Rigidity",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-029-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "studyTip": "Think of a **Chore**ographer for a dance. **Chorea** describes the dance-like movements seen in Huntington's disease.",
+    "rationale": "Correct. Dyskinesia is the general term for abnormal involuntary movements, and chorea specifically refers to the dance-like, restless movements characteristic of Huntington's.",
+    "origin": {
+     "source": "pens/Uncategorized/clinical model exam 2",
+     "sourceId": "29"
+    }
+   },
+   {
+    "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-030",
+    "type": "MCQ",
+    "topic": "Chapter 5: Infection",
+    "stem": "A patient's urinalysis is positive for leukocyte esterase. What does this finding indicate?",
+    "options": [
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-030-O1",
+      "letter": "A",
+      "text": "The presence of red blood cells",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-030-O2",
+      "letter": "B",
+      "text": "The presence of glucose",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-030-O3",
+      "letter": "C",
+      "text": "The presence of white blood cells (pyuria)",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-030-O4",
+      "letter": "D",
+      "text": "The presence of ketones",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-030-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "studyTip": "Break down the word: **Leukocyte** (white blood cell). The name of the test tells you exactly what it's looking for. A positive result means WBCs are present.",
+    "rationale": "Correct. Leukocyte esterase is an enzyme released by white blood cells (leukocytes). A positive test indicates pyuria, or the presence of WBCs in the urine, which is a sign of infection (like a UTI).",
+    "origin": {
+     "source": "pens/Uncategorized/clinical model exam 2",
+     "sourceId": "30"
+    }
+   },
+   {
+    "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-031",
+    "type": "MCQ",
+    "topic": "Chapter 6: Genetics",
+    "stem": "Huntington's is an autosomal dominant disorder. This means an individual will develop the disease if they inherit:",
+    "options": [
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-031-O1",
+      "letter": "A",
+      "text": "Two copies of the defective gene",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-031-O2",
+      "letter": "B",
+      "text": "One copy of the defective gene",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-031-O3",
+      "letter": "C",
+      "text": "A defective gene only from their mother",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-031-O4",
+      "letter": "D",
+      "text": "A defective gene only from their father",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-031-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "studyTip": "Remember, 'dominant' means overpowering. One dominant gene is strong enough to cause the disease all by itself.",
+    "rationale": "Correct. In dominant disorders, only one copy of the mutated allele is needed to express the disease phenotype. The dominant allele overpowers the normal allele.",
+    "origin": {
+     "source": "pens/Uncategorized/clinical model exam 2",
+     "sourceId": "31"
+    }
+   },
+   {
+    "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-032",
+    "type": "MCQ",
+    "topic": "Chapter 6: Genetics",
+    "stem": "Sickle cell disease is an autosomal recessive disorder. For a child to be born with the disease, what must be true of the parents?",
+    "options": [
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-032-O1",
+      "letter": "A",
+      "text": "One parent must have the disease",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-032-O2",
+      "letter": "B",
+      "text": "Both parents must have the disease",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-032-O3",
+      "letter": "C",
+      "text": "Both parents must be at least carriers of the gene",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-032-O4",
+      "letter": "D",
+      "text": "Only the mother needs to be a carrier",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-032-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "studyTip": "'Recessive' is like a quiet voice. You need two quiet voices (two recessive alleles) to be heard. One is not enough.",
+    "rationale": "That's right. For a recessive trait to be expressed, the individual must inherit two copies of the recessive allele, one from each parent. This means both parents had to have at least one copy to pass on.",
+    "origin": {
+     "source": "pens/Uncategorized/clinical model exam 2",
+     "sourceId": "32"
+    }
+   },
+   {
+    "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-033",
+    "type": "MCQ",
+    "topic": "Chapter 6: Genetics",
+    "stem": "If a man with Huntington's disease (heterozygous, Hh) has a child with an unaffected woman (hh), what is the probability their child will inherit the disease?",
+    "options": [
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-033-O1",
+      "letter": "A",
+      "text": "0%",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-033-O2",
+      "letter": "B",
+      "text": "25%",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-033-O3",
+      "letter": "C",
+      "text": "50%",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-033-O4",
+      "letter": "D",
+      "text": "100%",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-033-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "studyTip": "Visualize a simple Punnett square. The affected parent gives either 'H' or 'h'. The unaffected parent only gives 'h'. This results in two possibilities: 'Hh' (affected) and 'hh' (unaffected) - a 50/50 chance.",
+    "rationale": "Excellent. Each child has a 50% chance of inheriting the dominant 'H' allele from the affected parent and a 50% chance of inheriting the normal 'h' allele. Therefore, the risk is 50% for each pregnancy.",
+    "origin": {
+     "source": "pens/Uncategorized/clinical model exam 2",
+     "sourceId": "33"
+    }
+   },
+   {
+    "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-034",
+    "type": "MCQ",
+    "topic": "Chapter 6: Genetics",
+    "stem": "Two parents are carriers for sickle cell disease (heterozygous, AS). What is the probability they will have a child who is also a carrier?",
+    "options": [
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-034-O1",
+      "letter": "A",
+      "text": "25%",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-034-O2",
+      "letter": "B",
+      "text": "50%",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-034-O3",
+      "letter": "C",
+      "text": "75%",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-034-O4",
+      "letter": "D",
+      "text": "100%",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-034-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "studyTip": "Always draw a Punnett square for recessive traits. The AS x AS cross consistently yields a 1:2:1 ratio for genotypes (AA:AS:SS).",
+    "rationale": "Correct! A Punnett square for two heterozygous (AS x AS) parents shows the following genotype probabilities: 25% AA (unaffected), 50% AS (carrier), and 25% SS (disease).",
+    "origin": {
+     "source": "pens/Uncategorized/clinical model exam 2",
+     "sourceId": "34"
+    }
+   },
+   {
+    "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-035",
+    "type": "MCQ",
+    "topic": "Chapter 6: Genetics",
+    "stem": "The term 'homozygous recessive' describes the genotype for which condition?",
+    "options": [
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-035-O1",
+      "letter": "A",
+      "text": "Huntington Disease carrier",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-035-O2",
+      "letter": "B",
+      "text": "Sickle Cell Disease",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-035-O3",
+      "letter": "C",
+      "text": "Down Syndrome",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-035-O4",
+      "letter": "D",
+      "text": "Fragile X Syndrome in males",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-035-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "studyTip": "**Homo** = Same. **Recessive** = needs two copies. So, homozygous recessive means two identical recessive alleles (e.g., ss).",
+    "rationale": "Perfect. Sickle cell disease requires two copies of the recessive allele (SS) to manifest. This is the definition of a homozygous recessive condition.",
+    "origin": {
+     "source": "pens/Uncategorized/clinical model exam 2",
+     "sourceId": "35"
+    }
+   },
+   {
+    "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-036",
+    "type": "MCQ",
+    "topic": "Chapter 6: Genetics",
+    "stem": "The term 'heterozygous' describes an individual who has:",
+    "options": [
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-036-O1",
+      "letter": "A",
+      "text": "Two identical dominant alleles (e.g., HH)",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-036-O2",
+      "letter": "B",
+      "text": "Two identical recessive alleles (e.g., hh)",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-036-O3",
+      "letter": "C",
+      "text": "Two different alleles for the same gene (e.g., Hh)",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-036-O4",
+      "letter": "D",
+      "text": "An extra chromosome",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-036-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "studyTip": "**Hetero** = Different. A heterozygous genotype always consists of two different letters (one uppercase, one lowercase).",
+    "rationale": "That's right. 'Hetero' means different. A heterozygous individual, like a sickle cell carrier (AS) or a person with Huntington's (Hh), has one dominant and one recessive allele.",
+    "origin": {
+     "source": "pens/Uncategorized/clinical model exam 2",
+     "sourceId": "36"
+    }
+   },
+   {
+    "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-037",
+    "type": "MCQ",
+    "topic": "Chapter 6: Genetics",
+    "stem": "Fragile X syndrome primarily affects males more severely than females because it is a(n) __________ disorder.",
+    "options": [
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-037-O1",
+      "letter": "A",
+      "text": "Autosomal dominant",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-037-O2",
+      "letter": "B",
+      "text": "Autosomal recessive",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-037-O3",
+      "letter": "C",
+      "text": "X-linked",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-037-O4",
+      "letter": "D",
+      "text": "Mitochondrial",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-037-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "studyTip": "Think: **X-linked** = **Extra** problems for males. They don't have a backup X chromosome like females do.",
+    "rationale": "Correct. The gene is on the X chromosome. Since males (XY) have only one X chromosome, a defect on that one X will be expressed. Females (XX) have a second X chromosome that can often compensate for the defective one.",
+    "origin": {
+     "source": "pens/Uncategorized/clinical model exam 2",
+     "sourceId": "37"
+    }
+   },
+   {
+    "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-038",
+    "type": "MCQ",
+    "topic": "Chapter 6: Genetics",
+    "stem": "A person has the genotype 'hh' for the Huntington gene. What is their phenotype?",
+    "options": [
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-038-O1",
+      "letter": "A",
+      "text": "Has Huntington's disease",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-038-O2",
+      "letter": "B",
+      "text": "Is a carrier for Huntington's",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-038-O3",
+      "letter": "C",
+      "text": "Is unaffected by Huntington's",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-038-O4",
+      "letter": "D",
+      "text": "Has a 50% chance of developing Huntington's",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-038-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "studyTip": "For dominant diseases, only the uppercase letter causes the condition. If you don't have the uppercase letter, you don't have the disease.",
+    "rationale": "Correct. 'h' represents the normal, recessive allele. Since Huntington's is a dominant disorder, an individual must have at least one 'H' allele to have the disease. The 'hh' genotype means they are unaffected.",
+    "origin": {
+     "source": "pens/Uncategorized/clinical model exam 2",
+     "sourceId": "38"
+    }
+   },
+   {
+    "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-039",
+    "type": "MCQ",
+    "topic": "Chapter 6: Genetics",
+    "stem": "If two parents are carriers for sickle cell disease (AS), what is the chance they will have a child with the full disease (SS)?",
+    "options": [
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-039-O1",
+      "letter": "A",
+      "text": "0%",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-039-O2",
+      "letter": "B",
+      "text": "25%",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-039-O3",
+      "letter": "C",
+      "text": "50%",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-039-O4",
+      "letter": "D",
+      "text": "75%",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-039-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "studyTip": "Remember the 25-50-25 rule for two heterozygous parents: 25% chance of being homozygous dominant (AA), 50% chance of being heterozygous (AS, carrier), and 25% chance of being homozygous recessive (SS, disease).",
+    "rationale": "Excellent. The Punnett square (AS x AS) shows a 1 in 4 chance of producing a child with the homozygous recessive genotype (SS), who will have sickle cell disease.",
+    "origin": {
+     "source": "pens/Uncategorized/clinical model exam 2",
+     "sourceId": "39"
+    }
+   },
+   {
+    "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-040",
+    "type": "MCQ",
+    "topic": "Chapter 6: Genetics",
+    "stem": "An autosomal disorder means the defective gene is located on:",
+    "options": [
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-040-O1",
+      "letter": "A",
+      "text": "The X chromosome",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-040-O2",
+      "letter": "B",
+      "text": "The Y chromosome",
+      "correct": false
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-040-O3",
+      "letter": "C",
+      "text": "One of the non-sex chromosomes (1-22)",
+      "correct": true
+     },
+     {
+      "id": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-040-O4",
+      "letter": "D",
+      "text": "Mitochondrial DNA",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "PATHO-CLINICAL-MODELS-EXAM-2-MCQ-040-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "studyTip": "Think **Auto**somal = **Auto**matic for both sexes. It's not linked to just X or Y, so it can 'automatically' affect anyone.",
+    "rationale": "That's right. 'Autosomal' refers to any of the 22 pairs of chromosomes that are not the sex chromosomes (X and Y). These disorders affect males and females with roughly equal frequency.",
+    "origin": {
+     "source": "pens/Uncategorized/clinical model exam 2",
+     "sourceId": "40"
+    }
+   }
+  ],
+  "sata": [],
+  "bowtie": [],
+  "match": [],
+  "fill": [],
+  "numeric": []
+ },
+ "matching": {
+  "pairs": []
+ }
+}

@@ -1,0 +1,388 @@
+{
+  "year": 2,
+  "semester": "spring",
+  "course": "critical-care",
+  "courseLabel": "Critical Care Nursing",
+  "examId": "critical-care-exam",
+  "examName": "Hemodynamics & Mechanical Ventilation & Cardiac",
+  "subject": "Critical Care Nursing",
+  "examDate": "",
+  "targetQuestions": 100,
+  "questions": [
+    {
+      "id": "CC-001",
+      "category": "Hemodynamics",
+      "difficulty": "easy",
+      "stem": "Which pressure reflects left ventricular preload?",
+      "options": [
+        "SVR",
+        "PAWP",
+        "PAP",
+        "CVP"
+      ],
+      "correctIndex": 1,
+      "rationale": "==Pulmonary artery wedge pressure (PAWP) reflects left ventricular preload.== CVP reflects right ventricular preload. SVR reflects afterload.",
+      "source": "author-original"
+    },
+    {
+      "id": "CC-002",
+      "category": "Hemodynamics",
+      "difficulty": "medium",
+      "stem": "A patient has a CVP of 2 mmHg and a blood pressure of 82/50. Which condition is most likely?",
+      "options": [
+        "Hypovolemia",
+        "Cardiogenic shock",
+        "Septic shock",
+        "Fluid overload"
+      ],
+      "correctIndex": 0,
+      "rationale": "==CVP less than 2 mmHg indicates low preload, consistent with hypovolemia.== Septic shock may have low or normal CVP but is characterized by low SVR and warm skin.",
+      "source": "author-original"
+    },
+    {
+      "id": "CC-003",
+      "category": "Sepsis",
+      "difficulty": "medium",
+      "stem": "A patient with septic shock has a MAP of 58 mmHg after 30 mL/kg of crystalloid. Which is the first-line vasopressor?",
+      "options": [
+        "Phenylephrine",
+        "Dopamine",
+        "Norepinephrine",
+        "Epinephrine"
+      ],
+      "correctIndex": 2,
+      "rationale": "==Norepinephrine is the first-line vasopressor for septic shock.== It causes potent vasoconstriction with less arrhythmogenic effect than dopamine.",
+      "source": "author-original"
+    },
+    {
+      "id": "CC-004",
+      "category": "Mechanical Ventilation",
+      "difficulty": "medium",
+      "stem": "A patient with ARDS is on a ventilator with a tidal volume of 650 mL. The patient weighs 70 kg. Which adjustment is needed?",
+      "options": [
+        "Switch to pressure control",
+        "Decrease tidal volume to 420 mL",
+        "Increase PEEP",
+        "Increase tidal volume to 800 mL"
+      ],
+      "correctIndex": 1,
+      "rationale": "Lung-protective ventilation uses 6 mL/kg predicted body weight. ==For a 70 kg patient, tidal volume should be approximately 420 mL.==",
+      "source": "author-original"
+    },
+    {
+      "id": "CC-005",
+      "category": "Mechanical Ventilation",
+      "difficulty": "medium",
+      "stem": "Which ventilator parameter is most important to limit in ARDS to prevent ventilator-induced lung injury?",
+      "options": [
+        "Plateau pressure",
+        "PEEP",
+        "Respiratory rate",
+        "FiO2"
+      ],
+      "correctIndex": 0,
+      "rationale": "==Plateau pressure should be limited to less than 30 cm H2O to prevent barotrauma and ventilator-induced lung injury.==",
+      "source": "author-original"
+    },
+    {
+      "id": "CC-006",
+      "category": "Mechanical Ventilation",
+      "difficulty": "easy",
+      "stem": "What is the primary purpose of PEEP?",
+      "options": [
+        "Increase tidal volume",
+        "Recruit alveoli and improve oxygenation",
+        "Decrease FiO2",
+        "Reduce respiratory rate"
+      ],
+      "correctIndex": 1,
+      "rationale": "==PEEP maintains positive pressure at end-expiration, preventing alveolar collapse and improving oxygenation.==",
+      "source": "author-original"
+    },
+    {
+      "id": "CC-007",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A patient in ventricular fibrillation is unresponsive and pulseless. Which is the priority intervention?",
+      "options": [
+        "Give amiodarone first",
+        "Administer epinephrine first",
+        "Establish an airway first",
+        "Start CPR and defibrillate"
+      ],
+      "correctIndex": 3,
+      "rationale": "==For pulseless VT/VF, immediate CPR and defibrillation are the priorities.== Defibrillation should occur as soon as the defibrillator is available.",
+      "source": "author-original"
+    },
+    {
+      "id": "CC-008",
+      "category": "Cardiac",
+      "difficulty": "hard",
+      "stem": "A patient is in pulseless electrical activity (PEA). Which intervention is most important after starting CPR?",
+      "options": [
+        "Give atropine",
+        "Defibrillate immediately",
+        "Synchronized cardioversion",
+        "Identify and treat reversible causes"
+      ],
+      "correctIndex": 3,
+      "rationale": "==PEA requires high-quality CPR and identification of reversible causes (the H's and T's).== Defibrillation is not indicated for PEA.",
+      "source": "author-original"
+    },
+    {
+      "id": "CC-009",
+      "category": "Neurologic",
+      "difficulty": "medium",
+      "stem": "A patient with a head injury has hypertension, bradycardia, and irregular respirations. Which condition is most likely?",
+      "options": [
+        "Diabetic ketoacidosis",
+        "Sepsis",
+        "Cushing's triad",
+        "Neurogenic shock"
+      ],
+      "correctIndex": 2,
+      "rationale": "==Cushing's triad (hypertension, bradycardia, irregular respirations) is a late sign of increased intracranial pressure and impending herniation.==",
+      "source": "author-original"
+    },
+    {
+      "id": "CC-010",
+      "category": "Neurologic",
+      "difficulty": "medium",
+      "stem": "Which position is recommended for a patient with increased intracranial pressure?",
+      "options": [
+        "Head of bed 30 degrees with head midline",
+        "Trendelenburg",
+        "Prone",
+        "Supine flat"
+      ],
+      "correctIndex": 0,
+      "rationale": "==Head of bed 30 degrees with head in midline promotes venous drainage and reduces ICP.== Trendelenburg increases ICP.",
+      "source": "author-original"
+    },
+    {
+      "id": "CC-011",
+      "category": "Neurologic",
+      "difficulty": "medium",
+      "stem": "A patient after cardiac arrest is cooled to 34C for 24 hours. Which complication is most concerning?",
+      "options": [
+        "All of the above",
+        "Shivering",
+        "Bradycardia",
+        "Hyperglycemia"
+      ],
+      "correctIndex": 0,
+      "rationale": "==Therapeutic hypothermia causes shivering (increases metabolic demand), bradycardia, and hyperglycemia.== All require monitoring and management.",
+      "source": "author-original"
+    },
+    {
+      "id": "CC-012",
+      "category": "Respiratory",
+      "difficulty": "hard",
+      "stem": "A trauma patient develops sudden hypotension, absent breath sounds on the right, tracheal deviation to the left, and JVD. Which intervention is the priority?",
+      "options": [
+        "Needle decompression",
+        "IV fluid bolus",
+        "Endotracheal intubation",
+        "Chest tube insertion"
+      ],
+      "correctIndex": 0,
+      "rationale": "This is a tension pneumothorax. ==Needle decompression at the second intercostal space, midclavicular line is the immediate life-saving intervention.==",
+      "source": "author-original"
+    },
+    {
+      "id": "CC-013",
+      "category": "Trauma",
+      "difficulty": "medium",
+      "stem": "A patient with a long bone fracture develops dyspnea, petechiae, and confusion. Which condition is most likely?",
+      "options": [
+        "Fat embolism syndrome",
+        "Pulmonary embolism",
+        "Septic shock",
+        "Compartment syndrome"
+      ],
+      "correctIndex": 0,
+      "rationale": "==Fat embolism syndrome presents 24-72 hours after long bone fracture with respiratory distress, neurologic changes, and petechial rash.==",
+      "source": "author-original"
+    },
+    {
+      "id": "CC-014",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "Which intervention is indicated for a patient with symptomatic bradycardia and a heart rate of 38 bpm?",
+      "options": [
+        "Adenosine",
+        "Defibrillation",
+        "Atropine 0.5 mg IV",
+        "Synchronized cardioversion"
+      ],
+      "correctIndex": 2,
+      "rationale": "==Atropine 0.5 mg IV is first-line for symptomatic bradycardia.== Defibrillation is for pulseless VT/VF. Adenosine is for SVT.",
+      "source": "author-original"
+    },
+    {
+      "id": "CC-015",
+      "category": "ICU Care",
+      "difficulty": "medium",
+      "stem": "Which component of the ABCDE bundle focuses on daily assessment of sedation and breathing?",
+      "options": [
+        "Choice of sedation",
+        "Awakening and Breathing coordination",
+        "Delirium monitoring",
+        "Early mobility"
+      ],
+      "correctIndex": 1,
+      "rationale": "==The A in ABCDE stands for Awakening and Breathing coordination (spontaneous awakening trial + spontaneous breathing trial).==",
+      "source": "author-original"
+    },
+    {
+      "id": "CC-016",
+      "category": "ICU Care",
+      "difficulty": "easy",
+      "stem": "Which tool is used to assess delirium in ICU patients?",
+      "options": [
+        "Apgar Score",
+        "CAM-ICU",
+        "NIH Stroke Scale",
+        "Glasgow Coma Scale"
+      ],
+      "correctIndex": 1,
+      "rationale": "==CAM-ICU is a validated tool for assessing delirium in critically ill patients.== It assesses acute change, inattention, altered consciousness, and disorganized thinking.",
+      "source": "author-original"
+    },
+    {
+      "id": "CC-017",
+      "category": "Hemodynamics",
+      "difficulty": "hard",
+      "stem": "A patient on an IABP has balloon inflation timed to the ECG. When should the balloon inflate?",
+      "options": [
+        "During the ST segment",
+        "At the P wave",
+        "At the T wave (end of systole)",
+        "At the beginning of the QRS complex"
+      ],
+      "correctIndex": 2,
+      "rationale": "==The IABP inflates at the dicrotic notch (end of systole, at the T wave) to improve diastolic coronary perfusion.== It deflates just before systole.",
+      "source": "author-original"
+    },
+    {
+      "id": "CC-018",
+      "category": "Renal",
+      "difficulty": "medium",
+      "stem": "Which is the primary indication for CRRT over hemodialysis?",
+      "options": [
+        "Chronic kidney disease",
+        "Hyperkalemia",
+        "Drug overdose",
+        "Hemodynamic instability"
+      ],
+      "correctIndex": 3,
+      "rationale": "==CRRT provides slow, continuous solute and fluid removal over 24 hours.== It is preferred for hemodynamically unstable ICU patients who cannot tolerate rapid fluid shifts of hemodialysis.",
+      "source": "author-original"
+    },
+    {
+      "id": "CC-019",
+      "category": "Airway",
+      "difficulty": "medium",
+      "stem": "What is the target cuff pressure for an endotracheal tube?",
+      "options": [
+        "10-15 cm H2O",
+        "20-30 cm H2O",
+        "35-45 cm H2O",
+        "50-60 cm H2O"
+      ],
+      "correctIndex": 1,
+      "rationale": "==ETT cuff pressure should be maintained at 20-30 cm H2O.== Less than 20 increases aspiration risk. Greater than 30 causes tracheal damage.",
+      "source": "author-original"
+    },
+    {
+      "id": "CC-020",
+      "category": "Neurologic",
+      "difficulty": "medium",
+      "stem": "A patient with a spinal cord injury at T6 has hypotension, bradycardia, and warm dry skin. Which condition is most likely?",
+      "options": [
+        "Neurogenic shock",
+        "Cardiogenic shock",
+        "Hypovolemic shock",
+        "Septic shock"
+      ],
+      "correctIndex": 0,
+      "rationale": "==Neurogenic shock results from loss of sympathetic tone below the level of spinal cord injury.== Findings include hypotension, bradycardia, and warm dry skin.",
+      "source": "author-original"
+    },
+    {
+      "id": "CC-021",
+      "category": "Hemodynamics",
+      "difficulty": "medium",
+      "stem": "Which hemodynamic parameter reflects afterload on the left ventricle?",
+      "options": [
+        "PAWP",
+        "CVP",
+        "Cardiac output",
+        "SVR"
+      ],
+      "correctIndex": 3,
+      "rationale": "==Systemic vascular resistance (SVR) reflects afterload on the left ventricle.== CVP and PAWP reflect preload.",
+      "source": "author-original"
+    },
+    {
+      "id": "CC-022",
+      "category": "Mechanical Ventilation",
+      "difficulty": "medium",
+      "stem": "A patient fails a spontaneous breathing trial. Which factor is most likely responsible?",
+      "options": [
+        "Excessive sedation",
+        "High PEEP",
+        "Inadequate oxygenation",
+        "Respiratory muscle fatigue or increased work of breathing"
+      ],
+      "correctIndex": 3,
+      "rationale": "==Failure to wean is most commonly due to respiratory muscle fatigue, increased work of breathing, or inadequate gas exchange.==",
+      "source": "author-original"
+    },
+    {
+      "id": "CC-023",
+      "category": "Cardiac",
+      "difficulty": "hard",
+      "stem": "Which reversible cause of cardiac arrest is treated with pericardiocentesis?",
+      "options": [
+        "Cardiac tamponade",
+        "Tension pneumothorax",
+        "Hypovolemia",
+        "Hypoxia"
+      ],
+      "correctIndex": 0,
+      "rationale": "==Cardiac tamponade is treated with pericardiocentesis.== Tension pneumothorax is treated with needle decompression. Hypovolemia requires fluids. Hypoxia requires oxygenation.",
+      "source": "author-original"
+    },
+    {
+      "id": "CC-024",
+      "category": "Trauma",
+      "difficulty": "medium",
+      "stem": "A patient has severe leg pain, pain with passive stretch, and a tense compartment after tibial fracture. Which intervention is emergent?",
+      "options": [
+        "Ice and elevation",
+        "Fasciotomy",
+        "Compartment pressure monitoring",
+        "Casting"
+      ],
+      "correctIndex": 1,
+      "rationale": "==Compartment syndrome requires emergent fasciotomy.== Delays beyond 6-8 hours cause irreversible muscle and nerve damage.",
+      "source": "author-original"
+    },
+    {
+      "id": "CC-025",
+      "category": "ICU Care",
+      "difficulty": "medium",
+      "stem": "Which intervention is most effective in preventing ventilator-associated pneumonia?",
+      "options": [
+        "Head of bed elevation 30-45 degrees",
+        "Routine ventilator circuit changes",
+        "Chlorhexidine oral care and sedation vacations",
+        "Prophylactic antibiotics"
+      ],
+      "correctIndex": 2,
+      "rationale": "The ventilator bundle includes head of bed elevation, daily sedation vacations, spontaneous breathing trials, peptic ulcer prophylaxis, and DVT prophylaxis. ==Chlorhexidine oral care reduces VAP.==",
+      "source": "author-original"
+    }
+  ]
+}

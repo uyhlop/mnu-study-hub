@@ -1,0 +1,388 @@
+{
+  "year": 2,
+  "semester": "fall",
+  "course": "pediatrics",
+  "courseLabel": "Pediatric Nursing",
+  "examId": "pediatrics-exam",
+  "examName": "Respiratory & Growth & Development",
+  "subject": "Pediatric Nursing",
+  "examDate": "",
+  "targetQuestions": 100,
+  "questions": [
+    {
+      "id": "PEDS-001",
+      "category": "Growth & Development",
+      "difficulty": "easy",
+      "stem": "Which respiratory rate is normal for a 6-month-old infant?",
+      "options": [
+        "30-60 breaths/min",
+        "60-80 breaths/min",
+        "20-30 breaths/min",
+        "12-20 breaths/min"
+      ],
+      "correctIndex": 0,
+      "rationale": "==Normal respiratory rate for infants is 30-60 breaths/min.== It decreases with age: toddlers 24-40, school-age 20-30, adolescents 12-20.",
+      "source": "author-original"
+    },
+    {
+      "id": "PEDS-002",
+      "category": "Growth & Development",
+      "difficulty": "medium",
+      "stem": "According to Erikson, which developmental task is most important for a toddler?",
+      "options": [
+        "Initiative vs Guilt",
+        "Trust vs Mistrust",
+        "Industry vs Inferiority",
+        "Autonomy vs Shame and Doubt"
+      ],
+      "correctIndex": 3,
+      "rationale": "==Toddlers (1-3 years) are in the Autonomy vs Shame and Doubt stage.== They seek independence and control over their environment.",
+      "source": "author-original"
+    },
+    {
+      "id": "PEDS-003",
+      "category": "Fluid & Electrolytes",
+      "difficulty": "medium",
+      "stem": "An infant has not had a wet diaper in 10 hours and has a sunken fontanelle. Which condition is most likely?",
+      "options": [
+        "Normal finding",
+        "Mild dehydration",
+        "Overhydration",
+        "Moderate to severe dehydration"
+      ],
+      "correctIndex": 3,
+      "rationale": "==Sunken fontanelle and decreased urine output (less than 6 wet diapers/day) indicate moderate to severe dehydration in infants.==",
+      "source": "author-original"
+    },
+    {
+      "id": "PEDS-004",
+      "category": "Fluid & Electrolytes",
+      "difficulty": "hard",
+      "stem": "A 15 kg child needs maintenance IV fluids. What is the correct hourly rate using the Holliday-Segar method?",
+      "options": [
+        "50 mL/hr",
+        "30 mL/hr",
+        "60 mL/hr",
+        "45 mL/hr"
+      ],
+      "correctIndex": 0,
+      "rationale": "==Holliday-Segar: 100 mL/kg for first 10 kg (1000 mL) + 50 mL/kg for next 5 kg (250 mL) = 1250 mL/day.== 1250 / 24 = 52 mL/hr, approximately 50 mL/hr.",
+      "source": "author-original"
+    },
+    {
+      "id": "PEDS-005",
+      "category": "Respiratory",
+      "difficulty": "medium",
+      "stem": "A child with asthma has wheezing, retractions, and an SpO2 of 89%. Which is the priority intervention?",
+      "options": [
+        "Antibiotics",
+        "Oral corticosteroids",
+        "Albuterol nebulizer",
+        "Chest physiotherapy"
+      ],
+      "correctIndex": 2,
+      "rationale": "==Albuterol is a short-acting beta-2 agonist and is first-line for acute asthma exacerbation.== Oxygen should be given if SpO2 is less than 92%.",
+      "source": "author-original"
+    },
+    {
+      "id": "PEDS-006",
+      "category": "Respiratory",
+      "difficulty": "medium",
+      "stem": "A 2-year-old has a barking cough and inspiratory stridor that worsens at night. Which condition is most likely?",
+      "options": [
+        "Bronchiolitis",
+        "Croup",
+        "Pneumonia",
+        "Epiglottitis"
+      ],
+      "correctIndex": 1,
+      "rationale": "==Croup (laryngotracheobronchitis) presents with barking cough, inspiratory stridor, and low-grade fever.== Symptoms worsen at night.",
+      "source": "author-original"
+    },
+    {
+      "id": "PEDS-007",
+      "category": "Respiratory",
+      "difficulty": "hard",
+      "stem": "A 4-year-old presents with sudden high fever, drooling, tripod sitting, and refusal to speak. Which action is contraindicated?",
+      "options": [
+        "Call for airway support",
+        "Prepare for intubation",
+        "Visualize the throat with a tongue blade",
+        "Administer IV antibiotics"
+      ],
+      "correctIndex": 2,
+      "rationale": "This is classic epiglottitis. ==Examining the throat with a tongue blade can trigger laryngospasm and complete airway obstruction.== Keep the child calm and call for emergent airway management.",
+      "source": "author-original"
+    },
+    {
+      "id": "PEDS-008",
+      "category": "Neurologic",
+      "difficulty": "medium",
+      "stem": "A 1-year-old has a fever of 102F and has a 3-minute generalized tonic-clonic seizure. Which is the priority nursing action during the seizure?",
+      "options": [
+        "Place a tongue blade in the mouth",
+        "Place the child on the side and protect from injury",
+        "Administer rectal diazepam immediately",
+        "Restrain the child to prevent injury"
+      ],
+      "correctIndex": 1,
+      "rationale": "==During a seizure, protect the child from injury, place on the side, and do not place objects in the mouth or restrain.== Most febrile seizures resolve spontaneously within 5 minutes.",
+      "source": "author-original"
+    },
+    {
+      "id": "PEDS-009",
+      "category": "Infection",
+      "difficulty": "medium",
+      "stem": "An infant has fever, poor feeding, irritability, and a bulging fontanelle. Which condition is suspected?",
+      "options": [
+        "Meningitis",
+        "Otitis media",
+        "Croup",
+        "Viral gastroenteritis"
+      ],
+      "correctIndex": 0,
+      "rationale": "==Bulging fontanelle, fever, irritability, and poor feeding are classic signs of meningitis in infants.== A lumbar puncture is needed for diagnosis.",
+      "source": "author-original"
+    },
+    {
+      "id": "PEDS-010",
+      "category": "Gastrointestinal",
+      "difficulty": "medium",
+      "stem": "A 9-month-old has watery diarrhea and mild dehydration. Which is the first-line treatment?",
+      "options": [
+        "IV fluids",
+        "Antibiotics",
+        "Antidiarrheal medication",
+        "Oral rehydration solution"
+      ],
+      "correctIndex": 3,
+      "rationale": "==Oral rehydration solution is first-line for mild to moderate dehydration from gastroenteritis.== IV fluids are for severe dehydration.",
+      "source": "author-original"
+    },
+    {
+      "id": "PEDS-011",
+      "category": "Gastrointestinal",
+      "difficulty": "hard",
+      "stem": "A 6-month-old has episodes of severe colicky abdominal pain, vomiting, and currant jelly stools. Which condition is most likely?",
+      "options": [
+        "Hirschsprung disease",
+        "Intussusception",
+        "Appendicitis",
+        "Pyloric stenosis"
+      ],
+      "correctIndex": 1,
+      "rationale": "==Intussusception presents with sudden colicky pain, vomiting, and currant jelly stools.== The classic triad is pathognomonic.",
+      "source": "author-original"
+    },
+    {
+      "id": "PEDS-012",
+      "category": "Cardiovascular",
+      "difficulty": "medium",
+      "stem": "A 3-year-old has had fever for 7 days, bilateral conjunctivitis, strawberry tongue, red cracked lips, and a rash on the trunk. Which condition is most likely?",
+      "options": [
+        "Fifth disease",
+        "Scarlet fever",
+        "Kawasaki disease",
+        "Measles"
+      ],
+      "correctIndex": 2,
+      "rationale": "==Kawasaki disease presents with fever for 5+ days, bilateral conjunctivitis, mucous membrane changes, extremity changes, rash, and lymphadenopathy.== IVIG and aspirin prevent coronary aneurysms.",
+      "source": "author-original"
+    },
+    {
+      "id": "PEDS-013",
+      "category": "Hematology",
+      "difficulty": "medium",
+      "stem": "A 10-year-old with sickle cell disease presents with severe leg and back pain. Which is the priority nursing intervention?",
+      "options": [
+        "Administer IV fluids and analgesia",
+        "Apply ice packs",
+        "Apply warm compresses and massage",
+        "Start antibiotics"
+      ],
+      "correctIndex": 0,
+      "rationale": "==Vaso-occlusive crisis requires hydration and pain management.== Opioids may be needed. Ice can cause vasoconstriction and worsen sickling.",
+      "source": "author-original"
+    },
+    {
+      "id": "PEDS-014",
+      "category": "Oncology",
+      "difficulty": "easy",
+      "stem": "Which is the most common type of cancer in children?",
+      "options": [
+        "Wilms tumor",
+        "Neuroblastoma",
+        "Brain tumor",
+        "Acute lymphoblastic leukemia"
+      ],
+      "correctIndex": 3,
+      "rationale": "==Acute lymphoblastic leukemia (ALL) is the most common childhood cancer, accounting for about 75% of childhood leukemias.==",
+      "source": "author-original"
+    },
+    {
+      "id": "PEDS-015",
+      "category": "Neurologic",
+      "difficulty": "medium",
+      "stem": "A 5-year-old complains of morning headaches and vomiting for 2 weeks. Which condition should be suspected?",
+      "options": [
+        "Migraine",
+        "Sinusitis",
+        "Gastroenteritis",
+        "Brain tumor"
+      ],
+      "correctIndex": 3,
+      "rationale": "==Morning headache and vomiting in a child is a red flag for increased intracranial pressure, often from a brain tumor.==",
+      "source": "author-original"
+    },
+    {
+      "id": "PEDS-016",
+      "category": "Medication Safety",
+      "difficulty": "medium",
+      "stem": "A 20 kg child is prescribed acetaminophen 15 mg/kg every 4 hours. What is the correct single dose?",
+      "options": [
+        "200 mg",
+        "150 mg",
+        "250 mg",
+        "300 mg"
+      ],
+      "correctIndex": 3,
+      "rationale": "==15 mg/kg x 20 kg = 300 mg.== Always verify pediatric calculations and never exceed the maximum daily dose.",
+      "source": "author-original"
+    },
+    {
+      "id": "PEDS-017",
+      "category": "Genitourinary",
+      "difficulty": "medium",
+      "stem": "A 4-month-old has fever and irritability. Urinalysis shows pyuria and bacteriuria. Which is the next step?",
+      "options": [
+        "Repeat urinalysis in 1 week",
+        "Send home with oral antibiotics",
+        "Start prophylactic antibiotics",
+        "Obtain a catheterized urine culture"
+      ],
+      "correctIndex": 3,
+      "rationale": "==Any UTI in an infant, especially a male, requires a catheterized or suprapubic urine culture to confirm and identify the organism.== A bag specimen is unreliable for culture.",
+      "source": "author-original"
+    },
+    {
+      "id": "PEDS-018",
+      "category": "Trauma",
+      "difficulty": "hard",
+      "stem": "A 3-year-old has a 15% TBSA partial-thickness scald burn. Using the Parkland formula, how much fluid is needed in the first 8 hours?",
+      "options": [
+        "600 mL",
+        "300 mL",
+        "450 mL",
+        "900 mL"
+      ],
+      "correctIndex": 0,
+      "rationale": "==Parkland formula: 4 mL x weight (kg) x %TBSA.== Assuming 15 kg child: 4 x 15 x 15 = 900 mL total. Half is given in first 8 hours = 450 mL.",
+      "source": "author-original"
+    },
+    {
+      "id": "PEDS-019",
+      "category": "Safety",
+      "difficulty": "easy",
+      "stem": "Which car seat position is recommended for a child under 2 years?",
+      "options": [
+        "Forward-facing in the back seat",
+        "Rear-facing in the back seat",
+        "Booster seat in the back seat",
+        "Forward-facing in the front seat"
+      ],
+      "correctIndex": 1,
+      "rationale": "==Children under 2 years should be rear-facing in the back seat.== Rear-facing provides the best protection for the head, neck, and spine.",
+      "source": "author-original"
+    },
+    {
+      "id": "PEDS-020",
+      "category": "Respiratory",
+      "difficulty": "medium",
+      "stem": "A child with cystic fibrosis has thick, tenacious secretions. Which intervention is most effective?",
+      "options": [
+        "Antitussives",
+        "Bronchodilators alone",
+        "Sedation",
+        "Postural drainage and percussion"
+      ],
+      "correctIndex": 3,
+      "rationale": "==Chest physiotherapy (postural drainage and percussion) is essential for mobilizing secretions in cystic fibrosis.== Dornase alfa and hypertonic saline are also used.",
+      "source": "author-original"
+    },
+    {
+      "id": "PEDS-021",
+      "category": "Growth & Development",
+      "difficulty": "medium",
+      "stem": "A 2-year-old child is hospitalized. Which nursing intervention best supports the child's developmental needs?",
+      "options": [
+        "Restricting play to minimize stimulation",
+        "Keeping parents away to encourage independence",
+        "Strict adherence to hospital routines",
+        "Allowing choices and maintaining routines"
+      ],
+      "correctIndex": 3,
+      "rationale": "Toddlers need autonomy and routine. ==Allowing choices (e.g., which toy, which arm for BP) supports their developmental need for control.==",
+      "source": "author-original"
+    },
+    {
+      "id": "PEDS-022",
+      "category": "Infection",
+      "difficulty": "medium",
+      "stem": "A child with measles is admitted to the hospital. Which isolation precaution is required?",
+      "options": [
+        "Contact precautions",
+        "Droplet precautions",
+        "Airborne precautions",
+        "Standard precautions only"
+      ],
+      "correctIndex": 2,
+      "rationale": "Measles is highly contagious and transmitted via airborne droplet nuclei. ==Airborne precautions with an N95 respirator and negative pressure room are required.==",
+      "source": "author-original"
+    },
+    {
+      "id": "PEDS-023",
+      "category": "Cardiovascular",
+      "difficulty": "hard",
+      "stem": "A child with congenital heart defect is at risk for bacterial endocarditis. Which procedure requires antibiotic prophylaxis?",
+      "options": [
+        "IV insertion",
+        "Urinary catheterization",
+        "Venipuncture",
+        "Dental cleaning with bleeding"
+      ],
+      "correctIndex": 3,
+      "rationale": "==Dental procedures with manipulation of gingival tissue or perforation of oral mucosa require antibiotic prophylaxis in high-risk cardiac conditions.==",
+      "source": "author-original"
+    },
+    {
+      "id": "PEDS-024",
+      "category": "Fluid & Electrolytes",
+      "difficulty": "medium",
+      "stem": "A child with diabetic ketoacidosis has a glucose of 450 mg/dL and K+ of 3.0 mEq/L. Which is the priority?",
+      "options": [
+        "Give subcutaneous insulin",
+        "Administer sodium bicarbonate",
+        "Give IV fluids and potassium replacement",
+        "Start insulin drip immediately"
+      ],
+      "correctIndex": 2,
+      "rationale": "Fluid resuscitation is the priority in DKA. ==If potassium is less than 3.3, insulin is held and potassium is replaced first to prevent life-threatening hypokalemia.==",
+      "source": "author-original"
+    },
+    {
+      "id": "PEDS-025",
+      "category": "Neurologic",
+      "difficulty": "medium",
+      "stem": "A child with a ventriculoperitoneal shunt has headache, vomiting, and lethargy. Which condition is suspected?",
+      "options": [
+        "Shunt malfunction",
+        "Migraine",
+        "Meningitis",
+        "Seizure disorder"
+      ],
+      "correctIndex": 0,
+      "rationale": "==Headache, vomiting, and lethargy in a child with a VP shunt suggest shunt malfunction or obstruction, causing increased intracranial pressure.==",
+      "source": "author-original"
+    }
+  ]
+}

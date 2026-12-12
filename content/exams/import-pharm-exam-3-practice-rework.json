@@ -1,0 +1,2224 @@
+{
+  "examId": "import-pharm-exam-3-practice-rework",
+  "examName": "Exam 3 — Cardiac (Revised)",
+  "targetQuestions": 125,
+  "year": 1,
+  "semester": "fall",
+  "course": "pharmacology",
+  "courseLabel": "Pharmacology",
+  "subject": "Pharmacology",
+  "sourceUrl": "https://codepen.io/Ray-Kosgei/pen/GgqaXYJ",
+  "questions": [
+    {
+      "id": "pharm-exam-3-practice-rework-q1",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A nurse is caring for a patient with hypertension. Which formula correctly represents blood pressure?",
+      "options": [
+        "Blood pressure = Heart rate × Stroke volume",
+        "Blood pressure = Preload × Afterload",
+        "Blood pressure = Cardiac output × Systemic vascular resistance",
+        "Blood pressure = Stroke volume × Systemic vascular resistance"
+      ],
+      "rationale": "BP = CO × SVR. ==Cardiac output (CO) = HR × SV, and blood pressure is determined by CO multiplied by systemic vascular resistance (SVR).==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q2",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A nurse understands that preload is BEST defined as which of the following?",
+      "options": [
+        "The volume of blood in the ventricles at end of diastole",
+        "The resistance the left ventricle must overcome to eject blood",
+        "The force of myocardial contraction",
+        "The systemic vascular resistance during systole"
+      ],
+      "rationale": "==Preload is the end-diastolic pressure/volume — the amount of stretch on ventricular walls before contraction.== Afterload is the resistance the left ventricle must overcome.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q3",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A patient has a blood pressure of 142/91 mmHg. According to the American College of Cardiology (2017) classification, how should the nurse document this finding?",
+      "options": [
+        "Hypertension Stage 2",
+        "Elevated blood pressure",
+        "Hypertension Stage 1",
+        "Normal blood pressure"
+      ],
+      "rationale": "==Stage 2 hypertension is ≥140 mmHg systolic OR ≥90 mmHg diastolic.== This patient meets both criteria.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q4",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A nurse is administering metoprolol (Lopressor) to a patient. Which mechanism of action BEST explains why this drug lowers blood pressure?",
+      "options": [
+        "Inhibits angiotensin-converting enzyme",
+        "Blocks calcium channels in vascular smooth muscle",
+        "Blocks alpha1 receptors, causing vasodilation",
+        "Blocks beta1 receptors, decreasing heart rate and force of contraction"
+      ],
+      "rationale": "Metoprolol (Lopressor) is a selective beta1 blocker. ==Blocking beta1 receptors in the heart decreases HR, force of contraction, and AV conduction, ultimately reducing CO and BP.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q5",
+      "type": "sata",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A nurse is reviewing the indications for beta adrenergic blockers. Which conditions are appropriate indications for this class of medication? Select all that apply.",
+      "options": [
+        "Hypertension",
+        "Coronary artery disease / angina",
+        "Acute asthma attack",
+        "Complete heart block",
+        "Heart failure",
+        "Pulmonary edema as the only treatment",
+        "Benign prostatic hypertrophy (BPH)",
+        "Ventricular dysrhythmias (Class II antidysrhythmic)"
+      ],
+      "rationale": "==Beta blockers are indicated for HTN, angina/CAD, heart failure (with careful titration), and as Class II antidysrhythmics.== They are contraindicated in severe bradycardia/heart block and asthma (especially propranolol, which is nonselective). BPH is treated with alpha1 blockers.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        4,
+        7
+      ]
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q6",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "Before administering metoprolol (Lopressor), the nurse assesses the patient's heart rate and finds it is 48 beats per minute. What is the nurse's PRIORITY action?",
+      "options": [
+        "Hold the medication and notify the provider",
+        "Administer half the dose",
+        "Administer the medication as scheduled",
+        "Document the finding and continue with care"
+      ],
+      "rationale": "Bradycardia is a key side effect of beta blockers. ==A heart rate below 60 bpm typically warrants holding the medication and notifying the provider.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q7",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A nurse is teaching a patient who is being discharged on metoprolol (Lopressor). Which statement made by the patient indicates a need for further teaching?",
+      "options": [
+        "I should report dizziness or unusual fatigue.",
+        "I will monitor my heart rate daily.",
+        "I will rise slowly from sitting to standing.",
+        "I can stop this medication if I feel better."
+      ],
+      "rationale": "==Beta blockers must NEVER be abruptly discontinued as this can precipitate rebound hypertension, angina, or even MI.== Gradual tapering is required.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q8",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "The nurse notes that propranolol is classified as a nonselective beta blocker. What clinical implication does this have that differs from metoprolol (Lopressor)?",
+      "options": [
+        "Propranolol can cause bronchoconstriction and is contraindicated in asthma",
+        "Propranolol has a greater risk of causing hyperkalemia",
+        "Propranolol has no effect on heart rate",
+        "Propranolol is more likely to cause ankle edema"
+      ],
+      "rationale": "Propranolol blocks both beta1 (heart) and beta2 (lungs) receptors. ==Blocking beta2 causes bronchoconstriction, making it dangerous in patients with asthma or COPD.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q9",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A nurse is reviewing the medication list of a patient with benign prostatic hypertrophy (BPH) and hypertension. Which medication would be MOST appropriate to address both conditions?",
+      "options": [
+        "Lisinopril (Prinivil)",
+        "Diltiazem (Cardizem)",
+        "Doxazosin (Cardura)",
+        "Metoprolol (Lopressor)"
+      ],
+      "rationale": "==Doxazosin is an alpha1 blocker that causes vasodilation (treating HTN) and relaxes the bladder neck/smooth muscle in the prostate (treating BPH).== It addresses both conditions.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q10",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A patient newly started on doxazosin (Cardura) reports feeling dizzy when standing up quickly. The nurse should instruct the patient that this is MOST likely due to:",
+      "options": [
+        "An allergic reaction requiring immediate discontinuation",
+        "Reflex tachycardia from beta blockade",
+        "Hyperkalemia from the medication",
+        "Orthostatic hypotension, a common side effect"
+      ],
+      "rationale": "==Alpha1 blockers like doxazosin can cause orthostatic hypotension, especially with the first dose (\"first-dose effect\").== Patients should be taught to change positions slowly, take the initial dose at bedtime.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q11",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "Carvedilol (Coreg) is classified as which type of adrenergic blocker?",
+      "options": [
+        "Alpha2 agonist",
+        "Nonselective beta blocker",
+        "Dual-action alpha1 and beta receptor blocker",
+        "Selective beta1 blocker"
+      ],
+      "rationale": "==Carvedilol (Coreg) blocks both alpha1 and beta receptors, providing vasodilation (alpha1) and decreased HR/contractility (beta).== It is used in HTN and mild-to-moderate heart failure.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q12",
+      "type": "sata",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A nurse is preparing to administer carvedilol (Coreg). Which of the following are contraindications or important precautions for this medication? Select all that apply.",
+      "options": [
+        "Bronchospastic conditions such as asthma",
+        "Mild to moderate heart failure",
+        "Hypertension",
+        "Elevated serum potassium",
+        "Known drug allergy to carvedilol",
+        "Severe bradycardia",
+        "Cardiogenic shock",
+        "Second or third degree heart block"
+      ],
+      "rationale": "==Carvedilol is contraindicated in known allergy, cardiogenic shock, severe bradycardia/HF, bronchospastic conditions, and cardiac conduction problems (heart block).== It is USED (not contraindicated) in HTN and mild-to-moderate HF.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q13",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A nurse is explaining the RAAS system to a nursing student. Which statement BEST describes how lisinopril (Prinivil) lowers blood pressure?",
+      "options": [
+        "It blocks angiotensin II receptors, preventing vasoconstriction",
+        "It directly dilates peripheral blood vessels",
+        "It blocks the conversion of angiotensin I to angiotensin II, reducing vasoconstriction and aldosterone secretion",
+        "It blocks calcium channels in the myocardium (a lower-priority consideration that does not address the client's immediate needs)"
+      ],
+      "rationale": "==ACE inhibitors like lisinopril block angiotensin-converting enzyme, preventing formation of angiotensin II (a potent vasoconstrictor) and reducing aldosterone secretion, thereby decreasing Na/water retention.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q14",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A patient taking lisinopril (Prinivil) calls the clinic reporting a persistent dry cough. The nurse should recognize this as:",
+      "options": [
+        "A normal finding that does not require any intervention",
+        "A known adverse effect of ACE inhibitors related to bradykinin accumulation",
+        "A sign of angioedema requiring immediate discontinuation",
+        "A sign of fluid overload requiring diuretic therapy"
+      ],
+      "rationale": "==ACE inhibitors prevent breakdown of bradykinin, which accumulates and causes a dry, persistent cough.== This is a well-known side effect. The patient may need to switch to an ARB (e.g., losartan), which does NOT cause cough because it doesn't affect bradykinin.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q15",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "Which key difference distinguishes an ARB such as losartan (Cozaar) from an ACE inhibitor such as lisinopril (Prinivil)?",
+      "options": [
+        "ARBs increase aldosterone secretion",
+        "ARBs are less effective at lowering blood pressure",
+        "ARBs are only used for heart failure, not hypertension",
+        "ARBs block angiotensin II receptors and do NOT affect bradykinin, so they do not cause a cough"
+      ],
+      "rationale": "ARBs (\"sartans\") block the angiotensin II receptor directly. ==They have the same mechanism for lowering BP but do not affect bradykinin, so they do not cause the characteristic dry cough seen with== ACE inhibitors.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q16",
+      "type": "sata",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A nurse is monitoring a patient receiving lisinopril (Prinivil). Which adverse effects or nursing considerations are important to monitor? Select all that apply.",
+      "options": [
+        "Rebound hypertension on discontinuation",
+        "Bronchoconstriction",
+        "Hypokalemia",
+        "Angioedema (swelling of face, lips, throat)",
+        "Hyperkalemia",
+        "Dry persistent cough",
+        "Avoid in pregnancy",
+        "Hypotension"
+      ],
+      "rationale": "==ACE inhibitors can cause hyperkalemia (blocks aldosterone), angioedema (rare but dangerous), hypotension, and dry cough.== They are teratogenic and contraindicated in pregnancy. They do NOT cause hypokalemia (that's diuretics) or bronchoconstriction.",
+      "source": "author-original",
+      "correctIndices": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q17",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A nurse is caring for a patient with heart failure. The provider has ordered lisinopril (Prinivil). The nurse understands this medication helps heart failure by:",
+      "options": [
+        "Reducing preload and afterload by decreasing vasoconstriction and fluid retention",
+        "Increasing heart rate to improve cardiac output",
+        "Blocking calcium channels to slow the heart rate",
+        "Directly increasing the force of myocardial contraction"
+      ],
+      "rationale": "==In HF, ACE inhibitors reduce afterload (less angiotensin II = less vasoconstriction) and preload (less aldosterone = less Na/water retention), decreasing the heart's workload.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q18",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A nurse notes that ACE inhibitors are less effective in African American patients. Which alternative antihypertensive class is generally MORE effective as a first-line agent for this population?",
+      "options": [
+        "Calcium channel blockers or thiazide diuretics",
+        "Beta blockers",
+        "ACE inhibitors at higher doses",
+        "ARBs at maximum dose"
+      ],
+      "rationale": "Research indicates that ACE inhibitors and ARBs are less effective in the African American population due to lower renin activity. ==Calcium channel blockers and thiazide diuretics tend to be more effective first-line options.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q19",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "Amlodipine (Norvasc) belongs to which subclass of calcium channel blockers?",
+      "options": [
+        "Benzothiazepine",
+        "Non-dihydropyridine",
+        "Dihydropyridine",
+        "Phenylalkylamine"
+      ],
+      "rationale": "==Dihydropyridine CCBs (like amlodipine, nifedipine) end in \"-pine\" and act primarily as peripheral vasodilators.== Non-dihydropyridines (diltiazem, verapamil) have more cardiac effects.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q20",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A nurse is explaining the difference between dihydropyridine and non-dihydropyridine calcium channel blockers to a student. Which statement is CORRECT?",
+      "options": [
+        "Dihydropyridines such as diltiazem act primarily on the heart to slow conduction",
+        "Amlodipine (Norvasc) slows AV conduction and is used for atrial fibrillation",
+        "Both subclasses are equally effective for treating dysrhythmias",
+        "Non-dihydropyridines such as diltiazem (Cardizem) have more cardiac depression effects and decrease heart rate and contractility"
+      ],
+      "rationale": "==Non-dihydropyridines (diltiazem, verapamil) act more on myocardial cells — slowing conduction and decreasing HR and contractility.== Dihydropyridines (amlodipine) act primarily as peripheral vasodilators.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q21",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A patient with hypertension is prescribed amlodipine (Norvasc). The nurse should teach the patient to report which common adverse effect?",
+      "options": [
+        "Bradycardia and heart block",
+        "Hyperkalemia and muscle weakness",
+        "Dry cough and angioedema",
+        "Peripheral edema, headache, and dizziness"
+      ],
+      "rationale": "==Amlodipine (Norvasc), a dihydropyridine CCB, commonly causes peripheral edema (from vasodilation), headache, and dizziness/postural hypotension.== The cough is associated with ACE inhibitors; bradycardia with non-dihydropyridines.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q22",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "Diltiazem (Cardizem) IV is ordered for a patient in supraventricular tachycardia. The nurse understands the MOST important vital sign to monitor during this infusion is:",
+      "options": [
+        "Respiratory rate and oxygen saturation",
+        "Blood glucose",
+        "Temperature",
+        "Heart rate and blood pressure"
+      ],
+      "rationale": "==Diltiazem (Cardizem) slows cardiac conduction and can cause bradycardia and heart block, as well as hypotension.== Continuous monitoring of HR and BP is critical during IV administration.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q23",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A nurse is caring for a patient with heart failure and notes that diltiazem (Cardizem) has been ordered. What concern should the nurse address?",
+      "options": [
+        "Diltiazem increases heart rate and may worsen tachyarrhythmias in HF",
+        "Diltiazem causes severe hypokalemia that is dangerous in HF patients",
+        "Diltiazem is first-line treatment for all types of heart failure",
+        "Diltiazem reduces cardiac contractility and should be used with caution in heart failure"
+      ],
+      "rationale": "==Non-dihydropyridine CCBs like diltiazem decrease myocardial contractility (negative inotropic effect), which can worsen heart failure with reduced ejection fraction.== They should be used with caution or avoided in HF.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q24",
+      "type": "sata",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A patient is prescribed nitroglycerin (NTG) sublingual for angina. Which instructions should the nurse include in discharge teaching? Select all that apply.",
+      "options": [
+        "You can take nitroglycerin and your beta blocker together without concern",
+        "If chest pain is not relieved after one dose, wait 5 minutes and take another; call 911 if pain persists after 3 doses",
+        "Store nitroglycerin in a cool, dark place in the original dark glass container",
+        "Take the medication only when the pain is severe; mild chest pain does not require treatment",
+        "You may take this medication with alcohol to enhance the vasodilation effect",
+        "Avoid taking nitroglycerin if using medications for erectile dysfunction (e.g., sildenafil)",
+        "Sit or lie down after taking to prevent dizziness from hypotension",
+        "Place the tablet under the tongue and allow it to dissolve"
+      ],
+      "rationale": "==NTG sublingual protocol: dissolve under tongue, repeat q5 min x 3, then call 911.== Store in dark glass. CRITICAL: never combine with PDE-5 inhibitors (e.g., sildenafil/Viagra) due to severe hypotension risk. Sit/lie down to prevent falls from hypotension.",
+      "source": "author-original",
+      "correctIndices": [
+        1,
+        2,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q25",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A patient using a nitroglycerin transdermal patch asks why the nurse removes the patch at night. The nurse's BEST response is:",
+      "options": [
+        "Blood pressure is naturally lower at night, so the patch is not needed.",
+        "The patch irritates the skin if left on too long.",
+        "The patch releases too much medication overnight.",
+        "A nitrate-free period of 8 hours prevents tolerance from developing."
+      ],
+      "rationale": "Continuous use of nitrates leads to tolerance (reduced effectiveness). ==An 8-hour nitrate-free period each day (usually overnight) is required to maintain therapeutic efficacy.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q26",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A nurse is applying nitroglycerin topical ointment to a patient. Which action is MOST important?",
+      "options": [
+        "Apply the ointment directly over the area of chest pain",
+        "Rub the ointment vigorously into the skin to enhance absorption",
+        "Apply the ointment to the chest with a gloved hand, avoiding skin contact",
+        "Apply with bare hands to assess for allergic reaction"
+      ],
+      "rationale": "==Nitroglycerin is absorbed through skin.== The nurse must wear gloves to prevent absorbing the medication themselves. The ointment should be spread in a thin, even layer, not rubbed in.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q27",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "Which of the following is a PRIORITY assessment before administering nitroglycerin (NTG) to a patient complaining of chest pain?",
+      "options": [
+        "Serum potassium",
+        "Blood pressure",
+        "Temperature",
+        "Blood glucose level"
+      ],
+      "rationale": "==Nitroglycerin causes vasodilation and can significantly lower blood pressure.== It should not be given if the patient is already hypotensive, as this could cause dangerous drops in BP.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q28",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A patient with heart failure is ordered furosemide (Lasix) 40 mg IV push. The nurse understands this drug's primary mechanism of action is:",
+      "options": [
+        "Blocking sodium and chloride reabsorption in the ascending loop of Henle",
+        "Blocking sodium reabsorption in the distal convoluted tubule",
+        "Inhibiting carbonic anhydrase in the proximal tubule",
+        "Blocking aldosterone receptors in the distal tubule"
+      ],
+      "rationale": "==Furosemide (Lasix) is a loop diuretic that acts on the ascending limb of the Loop of Henle, blocking Na/Cl reabsorption, causing potent diuresis and== excretion of water, sodium, potassium, magnesium, and calcium.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q29",
+      "type": "sata",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A nurse is monitoring a patient receiving furosemide (Lasix). Which electrolyte imbalances should the nurse monitor for? Select all that apply.",
+      "options": [
+        "Hyperkalemia",
+        "Ototoxicity with high doses",
+        "Hypocalcemia",
+        "Hyponatremia",
+        "Hypokalemia",
+        "Hyperphosphatemia",
+        "Hypomagnesemia",
+        "Hypernatremia"
+      ],
+      "rationale": "Loop diuretics cause loss of Na, K, Mg, and Ca. Hypokalemia is the most dangerous (increases digoxin toxicity risk). ==Ototoxicity is a significant adverse effect, especially with high IV doses.== Hyperkalemia is associated with potassium-sparing diuretics.",
+      "source": "author-original",
+      "correctIndices": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ]
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q30",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A nurse is caring for a patient who is taking furosemide (Lasix) and digoxin. Which electrolyte imbalance places this patient at GREATEST risk?",
+      "options": [
+        "Hypokalemia",
+        "Hypercalcemia",
+        "Hypermagnesemia",
+        "Hypernatremia"
+      ],
+      "rationale": "==Hypokalemia caused by furosemide increases the risk of digoxin toxicity because low potassium enhances digoxin binding to Na/K ATPase, leading to toxic effects including== life-threatening dysrhythmias.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q31",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A patient is prescribed hydrochlorothiazide (HCTZ) for hypertension. The nurse should monitor for which unique adverse effect of thiazide diuretics?",
+      "options": [
+        "Ototoxicity",
+        "Hyperkalemia",
+        "Metabolic acidosis",
+        "Hyperglycemia"
+      ],
+      "rationale": "==Thiazide diuretics like HCTZ can cause hyperglycemia, making them less ideal for patients with diabetes.== They also cause hypokalemia, hyponatremia, and hypomagnesemia. Ototoxicity is associated with loop diuretics.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q32",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "Spironolactone (Aldactone) is classified as a potassium-sparing diuretic. Which statement BEST describes its mechanism of action?",
+      "options": [
+        "Stimulates ADH production, increasing water reabsorption",
+        "Inhibits carbonic anhydrase in the proximal tubule",
+        "Blocks aldosterone receptors in the late distal tubule and collecting duct, promoting sodium and water excretion while retaining potassium",
+        "Blocks sodium reabsorption in the loop of Henle"
+      ],
+      "rationale": "Spironolactone (Aldactone) is an aldosterone antagonist. ==By blocking aldosterone, it prevents Na reabsorption and K excretion — so it increases Na/water loss while RETAINING potassium (hence \"potassium-sparing\").==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q33",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A patient on spironolactone (Aldactone) calls reporting muscle weakness and an irregular heartbeat. The nurse is MOST concerned about which electrolyte imbalance?",
+      "options": [
+        "Hyponatremia",
+        "Hypomagnesemia",
+        "Hyperkalemia",
+        "Hypokalemia"
+      ],
+      "rationale": "==Spironolactone (Aldactone) RETAINS potassium, so the major risk is HYPERKALEMIA.== Symptoms include muscle weakness, cardiac arrhythmias, and potentially fatal cardiac arrest.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q34",
+      "type": "sata",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A nurse is providing discharge teaching to a patient prescribed furosemide (Lasix) for heart failure. Which instructions should be included? Select all that apply.",
+      "options": [
+        "Avoid taking spironolactone concurrently",
+        "Increase your sodium intake to replace what is lost",
+        "Take the medication in the morning to avoid nighttime urination",
+        "Eat foods high in potassium such as bananas, oranges, and potatoes",
+        "Rise slowly from sitting or lying positions",
+        "Weigh yourself daily and report a gain of more than 2–3 lbs in a day",
+        "Report dizziness or lightheadedness when standing up",
+        "Take the medication with potassium supplements only if potassium level is >5.0"
+      ],
+      "rationale": "Key teaching: ==take in morning, eat K+ rich foods (with furosemide, NOT with spironolactone), monitor weight daily for fluid changes, report orthostatic symptoms.== Spironolactone is often combined with furosemide in HF management.",
+      "source": "author-original",
+      "correctIndices": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q35",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A patient with a long-standing history of heart failure is being started on spironolactone (Aldactone). The nurse understands this medication is added to the regimen primarily to:",
+      "options": [
+        "Replace furosemide as the primary diuretic for fluid management",
+        "Treat hyperkalemia associated with ACE inhibitor use",
+        "Block the effects of aldosterone as heart failure progresses, reducing fluid retention and improving outcomes",
+        "Increase urine output to rapidly relieve pulmonary edema"
+      ],
+      "rationale": "As HF progresses, aldosterone levels rise. ==Spironolactone (Aldactone) blocks aldosterone, improving fluid management and reducing mortality in advanced HF.== It is added, not substituted, for furosemide.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q36",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A nurse is reviewing digoxin (Lanoxin) with a nursing student. Which statement about digoxin's mechanism of action is CORRECT?",
+      "options": [
+        "Digoxin blocks beta1 receptors, reducing heart rate",
+        "Digoxin is a vasodilator that reduces afterload in heart failure",
+        "Digoxin decreases intracellular calcium, reducing the force of contraction",
+        "Digoxin inhibits the Na/K ATPase pump, increasing intracellular calcium and enhancing myocardial contraction"
+      ],
+      "rationale": "==Digoxin inhibits Na/K-ATPase → Na accumulates intracellularly → Ca/Na exchanger brings Ca in → increased intracellular Ca → stronger contraction (positive inotropy).== It also slows conduction through the AV node.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q37",
+      "type": "sata",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A nurse is assessing a patient for digoxin toxicity. Which signs and symptoms indicate the patient may be experiencing toxicity? Select all that apply.",
+      "options": [
+        "Bradycardia or heart block",
+        "Confusion and headache",
+        "Tachycardia and palpitations",
+        "Hyperkalemia",
+        "Visual disturbances (yellow-green halos, blurred vision)",
+        "Ventricular dysrhythmias",
+        "Nausea, vomiting, and anorexia",
+        "Hypertension"
+      ],
+      "rationale": "==Digoxin toxicity: bradycardia, ventricular dysrhythmias (heart block), GI symptoms (nausea, vomiting, anorexia), neurological (confusion, headache), and classic visual disturbances (yellow-green halos).== Digoxin can also cause hyperkalemia.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q38",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A patient's digoxin level is reported as 2.8 ng/mL. The nurse's PRIORITY action is:",
+      "options": [
+        "Decrease the dose by half and monitor closely (a lower-priority consideration that does not address the client's immediate needs)",
+        "Administer the next scheduled dose as normal",
+        "Give the patient extra potassium to reduce toxicity risk",
+        "Hold the medication, notify the provider, and prepare to administer digoxin immune Fab (Digibind) if ordered"
+      ],
+      "rationale": "Normal therapeutic range for digoxin is 0.5–2.0 ng/mL. A level of 2.8 ng/mL is toxic. ==The nurse should hold the drug, notify the provider, monitor ECG, and prepare for possible administration of digoxin immune Fab (Digibind), which is the== antidote for digoxin toxicity.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q39",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A nurse is teaching about digoxin (Lanoxin). Which statement indicates the patient CORRECTLY understands the teaching?",
+      "options": [
+        "I should count my pulse before each dose and hold it if it's below 60.",
+        "I can take this medication with antacids for stomach comfort.",
+        "I do not need to monitor my potassium levels while on this drug.",
+        "I should take extra doses if I miss a dose to maintain my level."
+      ],
+      "rationale": "==Patients taking digoxin should check their pulse before each dose and hold the medication if HR < 60 bpm (or per provider parameters), since== bradycardia is a sign of toxicity. Antacids may decrease absorption; potassium must be monitored as hypokalemia increases toxicity risk.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q40",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A patient with atrial fibrillation is being treated with digoxin. The nurse understands that digoxin controls ventricular rate in atrial fibrillation by:",
+      "options": [
+        "Blocking sodium channels in atrial tissue",
+        "Increasing the refractory period of ventricular muscle cells",
+        "Converting atrial fibrillation to normal sinus rhythm",
+        "Slowing conduction through the AV node"
+      ],
+      "rationale": "==Digoxin increases vagal tone and slows AV node conduction, thereby reducing the ventricular rate in atrial fibrillation.== It does not convert AF to normal sinus rhythm.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q41",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A nurse is caring for a patient with Coronary Artery Disease (CAD). The nurse understands that CAD leads to angina primarily because of:",
+      "options": [
+        "Decreased systemic vascular resistance",
+        "Reduced blood flow and oxygen delivery to the myocardium due to narrowed coronary arteries",
+        "Increased heart rate caused by sympathetic stimulation",
+        "Increased preload due to fluid retention"
+      ],
+      "rationale": "==CAD involves plaque buildup in coronary arteries, reducing lumen diameter and blood flow.== When oxygen demand exceeds supply, myocardial ischemia occurs, manifesting as angina (chest pain).",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q42",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "Which class of medications treats both the vasodilation of coronary arteries AND decreases myocardial oxygen demand, making it useful in both CAD and heart failure?",
+      "options": [
+        "Nitrates",
+        "Beta blockers",
+        "Alpha blockers",
+        "Dihydropyridine calcium channel blockers"
+      ],
+      "rationale": "==Beta blockers decrease HR, force of contraction, and myocardial oxygen demand, making them useful in CAD (reducing workload on ischemic heart) and HF.== Nitrates dilate vessels but are not specifically indicated for HF; CCBs dilate vessels.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q43",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A nurse is reviewing the ECG tracing of a patient. The P-R interval is prolonged. The nurse understands this suggests:",
+      "options": [
+        "Ventricular dysrhythmia",
+        "Atrial fibrillation",
+        "Early repolarization syndrome",
+        "Heart block or delayed AV conduction"
+      ],
+      "rationale": "The P-R interval represents time from atrial depolarization to ventricular depolarization (AV conduction). ==A prolonged P-R interval suggests delayed conduction through the AV node, as seen in heart block.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q44",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A patient has been started on lidocaine (Xylocaine) IV. Which type of dysrhythmia is lidocaine used to treat?",
+      "options": [
+        "Supraventricular tachycardia",
+        "Atrial fibrillation",
+        "Sinus bradycardia",
+        "Ventricular dysrhythmias only"
+      ],
+      "rationale": "==Lidocaine IV is a Class I (membrane stabilizer / sodium channel blocker) antidysrhythmic used specifically for VENTRICULAR dysrhythmias (ventricular tachycardia, ventricular fibrillation).== It is NOT used for atrial or supraventricular dysrhythmias.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q45",
+      "type": "sata",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A nurse is monitoring a patient receiving an IV lidocaine (Xylocaine) infusion. Which adverse effects should the nurse monitor for? Select all that apply.",
+      "options": [
+        "Confusion and dizziness",
+        "Bronchospasm",
+        "Hyperkalemia",
+        "New dysrhythmias",
+        "Twitching and seizures (CNS toxicity)",
+        "Respiratory depression or arrest",
+        "Bradycardia",
+        "Hypotension"
+      ],
+      "rationale": "==Lidocaine toxicity affects the CNS (twitching, seizures, confusion, dizziness), respiratory system (respiratory depression/arrest), and cardiovascular system (hypotension, bradycardia, and paradoxically NEW dysrhythmias).== ECG and neuro monitoring are essential.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q46",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A nurse prepares to administer lidocaine to a patient with a ventricular arrhythmia. The nurse should be aware that there are TWO formulations of lidocaine available. Which formulation is appropriate for IV use?",
+      "options": [
+        "Lidocaine HCl injection labeled \"Intravenous for Cardiac Arrhythmias\" without epinephrine",
+        "Lidocaine hydrochloride 4% topical solution (a lower-priority consideration that does not address the client's immediate needs)",
+        "Any available lidocaine preparation — they are interchangeable",
+        "Lidocaine with epinephrine used for local anesthesia"
+      ],
+      "rationale": "==CRITICAL safety point: Only lidocaine specifically labeled for IV cardiac use should be administered IV.== Lidocaine with epinephrine (for local anesthesia) is NEVER given IV and can cause fatal hypertension/dysrhythmias.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q47",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "Amiodarone (Cordarone) is classified as a Class III antidysrhythmic. What is its primary mechanism of action?",
+      "options": [
+        "Blocks sodium channels, stabilizing the membrane",
+        "Blocks calcium channels, decreasing myocardial contractility",
+        "Blocks beta receptors, slowing AV conduction",
+        "Prolongs repolarization by blocking potassium channels, extending the refractory period"
+      ],
+      "rationale": "==Class III antidysrhythmics like amiodarone (Cordarone) prolong the action potential duration by blocking potassium channels, extending the refractory period in all cardiac tissues.== This helps terminate and prevent dysrhythmias.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q48",
+      "type": "sata",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A nurse is teaching a patient about amiodarone (Cordarone). Which potential adverse effects and considerations should be included? Select all that apply.",
+      "options": [
+        "Thyroid dysfunction — thyroid function should be monitored",
+        "The medication interacts with warfarin (Coumadin), increasing bleeding risk",
+        "Hypokalemia — supplement potassium daily",
+        "Dry eyes — artificial tears may be needed",
+        "Bronchoconstriction — contraindicated in all pulmonary conditions",
+        "Pulmonary toxicity — report new or worsening shortness of breath",
+        "Liver toxicity — liver function tests should be monitored",
+        "Photosensitivity — avoid sun exposure"
+      ],
+      "rationale": "==Amiodarone has extensive toxicity: pulmonary toxicity (most serious), hepatotoxicity (black box warning), thyroid dysfunction (both hypo and hyperthyroidism), photosensitivity, and ocular toxicity (dry eyes).== It also significantly interacts with warfarin.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        3,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q49",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "The nurse recognizes that heart failure results in compensatory mechanisms that ultimately worsen the condition. Which compensatory mechanism MOST directly leads to increased preload?",
+      "options": [
+        "Myocardial hypertrophy",
+        "Activation of the RAAS leading to sodium and water retention",
+        "Increased sympathetic activity increasing heart rate",
+        "Vasoconstriction increasing systemic vascular resistance"
+      ],
+      "rationale": "==In HF, decreased CO activates RAAS → aldosterone release → Na and water retention → increased plasma volume → increased venous return (preload).== This further burdens the already failing heart.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q50",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A patient with heart failure and atrial fibrillation is taking both digoxin and furosemide (Lasix). The nurse notes the patient's potassium level is 3.0 mEq/L. What is the nurse's PRIORITY action?",
+      "options": [
+        "Hold both medications, notify the provider, and anticipate a potassium replacement order",
+        "Increase oral fluid intake to correct the electrolyte imbalance",
+        "Hold only the furosemide and continue digoxin",
+        "Administer both medications as scheduled"
+      ],
+      "rationale": "Hypokalemia (K+ < 3.5) significantly increases the risk of digoxin toxicity. ==The nurse should hold medications, notify the provider immediately, and anticipate potassium replacement before resuming digoxin.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q51",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A nurse is caring for a patient with Stage 2 hypertension who has no other comorbidities. Which class of medication is considered first-line treatment according to guidelines?",
+      "options": [
+        "Nitrates",
+        "Inotropes such as digoxin",
+        "Class III antidysrhythmics",
+        "Thiazide diuretics, ACE inhibitors/ARBs, or calcium channel blockers"
+      ],
+      "rationale": "==First-line antihypertensives include thiazide diuretics (HCTZ), ACE inhibitors, ARBs, and calcium channel blockers (amlodipine).== Beta blockers are also used but often in specific populations (CAD, HF). Nitrates/digoxin are not used for hypertension alone.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q52",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A patient receiving an IV nitroglycerin infusion complains of a severe headache. The nurse's BEST response is:",
+      "options": [
+        "Increase the infusion rate to improve coronary perfusion",
+        "Administer acetaminophen and document without notifying the provider",
+        "Stop the infusion immediately and call a rapid response (a lower-priority consideration that does not address the client's immediate needs)",
+        "Explain that headache is a common adverse effect due to vasodilation, and notify the provider if it is severe"
+      ],
+      "rationale": "==Headache is a very common and expected adverse effect of nitroglycerin due to vasodilation of cerebral vessels.== While it should be documented and reported if severe, it is typically managed with analgesics and does not require stopping the infusion unless accompanied by hypotension.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q53",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "Which statement correctly describes the QT interval on an ECG and its clinical significance?",
+      "options": [
+        "A short QT interval suggests heart block (a lower-priority consideration that does not address the client's immediate needs)",
+        "It represents atrial depolarization and contraction",
+        "It represents the time for impulse conduction through the AV node",
+        "It is the time for ventricular depolarization and repolarization; a prolonged QT increases the risk of ventricular dysrhythmias"
+      ],
+      "rationale": "The QT interval represents ventricular depolarization and repolarization. ==A prolonged QT increases risk of torsades de pointes (a type of ventricular dysrhythmia).== Many antidysrhythmic drugs (including amiodarone) can prolong the QT interval.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q54",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "Which of the following diuretics would a nurse expect to be ordered for a patient with BOTH hypertension and a new diagnosis of heart failure?",
+      "options": [
+        "Spironolactone (Aldactone) alone as the first-line treatment for both conditions",
+        "Furosemide (Lasix) for fluid management and hydrochlorothiazide for hypertension",
+        "Furosemide (Lasix) for heart failure; hydrochlorothiazide (HCTZ) is used primarily for hypertension",
+        "Hydrochlorothiazide (HCTZ) as the only diuretic needed"
+      ],
+      "rationale": "Furosemide (Lasix) is the loop diuretic of choice for HF (rapid, potent diuresis). ==HCTZ is a thiazide diuretic used primarily for hypertension.== Spironolactone is added as HF progresses.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q55",
+      "type": "sata",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A nurse is reviewing the treatment approach for heart failure. Which medications are appropriate for managing heart failure? Select all that apply.",
+      "options": [
+        "Alpha1 blocker (e.g., doxazosin) as the primary treatment",
+        "Loop diuretic (e.g., furosemide)",
+        "Inotrope (e.g., digoxin)",
+        "ACE inhibitor or ARB (e.g., lisinopril)",
+        "Lidocaine IV as routine daily treatment",
+        "Beta blocker (e.g., carvedilol, metoprolol)",
+        "Nitroglycerin as a first-line daily maintenance medication",
+        "Potassium-sparing diuretic (e.g., spironolactone)"
+      ],
+      "rationale": "==HF treatment involves: ACE-I/ARB (reduce afterload/preload), beta blockers (reduce workload), diuretics (reduce volume/preload), and digoxin (improve contractility, control rate in AF).== Spironolactone is added in advanced HF. Nitrates are not routine maintenance; doxazosin and lidocaine are not HF treatments.",
+      "source": "author-original",
+      "correctIndices": [
+        1,
+        2,
+        3,
+        5,
+        7
+      ]
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q56",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A patient is prescribed metoprolol (Lopressor) for heart failure. The nursing student asks why a beta blocker — which decreases cardiac contractility — is given to someone with heart failure. The nurse's BEST response is:",
+      "options": [
+        "\"Beta blockers are only given to prevent dysrhythmias in heart failure patients.\"",
+        "\"Beta blockers are given to increase cardiac output directly.\"",
+        "\"You're right — beta blockers worsen heart failure and should be avoided.\"",
+        "\"Beta blockers reduce the heart's workload by slowing heart rate, decreasing oxygen demand, and blocking the harmful effects of chronic sympathetic stimulation on the heart.\""
+      ],
+      "rationale": "In chronic HF, sustained sympathetic activation is harmful and leads to cardiac remodeling. ==Beta blockers reduce HR, workload, and the damaging effects of chronic catecholamine stimulation, improving long-term outcomes despite initial negative inotropic effects.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q57",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A nurse is reviewing a patient's medication list and notes the patient is taking sildenafil (Viagra) for erectile dysfunction. Which cardiac medication is ABSOLUTELY contraindicated with this drug?",
+      "options": [
+        "Lisinopril (Prinivil)",
+        "Metoprolol (Lopressor)",
+        "Nitroglycerin (NTG)",
+        "Amlodipine (Norvasc)"
+      ],
+      "rationale": "==Nitroglycerin and PDE-5 inhibitors (sildenafil/Viagra, tadalafil/Cialis) are absolutely contraindicated together.== Both lower blood pressure, and the combination can cause severe, potentially fatal hypotension.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q58",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A nurse is reviewing antidysrhythmic drug classification. Which class does propranolol belong to, and what is its mechanism as an antidysrhythmic?",
+      "options": [
+        "Class IV — blocks calcium channels",
+        "Class I — blocks sodium channels",
+        "Class II — blocks beta receptors, slowing AV conduction and reducing automaticity",
+        "Class III — prolongs repolarization"
+      ],
+      "rationale": "==Propranolol is a Class II antidysrhythmic (nonselective beta blocker).== It decreases automaticity and slows AV conduction, treating supraventricular tachycardias. Class I = lidocaine; Class III = amiodarone; Class IV = diltiazem/verapamil.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q59",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A patient with COPD is admitted with an acute exacerbation. The provider orders propranolol for hypertension. The nurse should:",
+      "options": [
+        "Substitute it for amlodipine without contacting the provider",
+        "Administer it with a bronchodilator to prevent side effects",
+        "Hold the medication and contact the provider — propranolol is a nonselective beta blocker that can cause bronchoconstriction",
+        "Administer it as ordered; COPD is not a contraindication"
+      ],
+      "rationale": "==Propranolol is NONSELECTIVE — it blocks beta2 receptors in the lungs in addition to beta1 in the heart, causing bronchoconstriction.== This is dangerous in COPD or asthma patients.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q60",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A nurse administers IV amiodarone (Cordarone) to a patient in ventricular tachycardia. Which adverse effect should the nurse monitor for MOST immediately during the infusion?",
+      "options": [
+        "Thyroid dysfunction",
+        "Hepatotoxicity",
+        "Hypotension and bradycardia",
+        "Pulmonary fibrosis"
+      ],
+      "rationale": "==During acute IV administration of amiodarone, the most immediate concern is hypotension and bradycardia.== Long-term toxicities (pulmonary, hepatic, thyroid) develop with chronic oral use.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q61",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A nurse is reviewing an order for amlodipine (Norvasc) 10 mg PO daily for hypertension. Which assessment finding would lead the nurse to hold the medication and contact the provider?",
+      "options": [
+        "Bilateral ankle edema that is new and worsening",
+        "Heart rate of 38 bpm and blood pressure of 82/50 mmHg",
+        "Blood pressure of 158/92 mmHg",
+        "Serum potassium of 4.0 mEq/L"
+      ],
+      "rationale": "==Severe bradycardia (HR 38) and hypotension (BP 82/50) are dangerous and warrant holding the medication.== Peripheral edema is a common side effect of amlodipine but alone does not require holding; a low-normal potassium is not concerning with CCBs.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q62",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A patient asks why they need to take losartan (Cozaar) instead of lisinopril (Prinivil) now. The nurse explains the change is MOST likely because:",
+      "options": [
+        "The patient developed a dry, persistent cough on lisinopril, which does not occur with ARBs",
+        "Losartan (Cozaar) is cheaper and equally effective for all conditions",
+        "Losartan (Cozaar) protects the kidneys better than lisinopril",
+        "The patient's blood pressure was uncontrolled on lisinopril"
+      ],
+      "rationale": "==The most common reason to switch from an ACE inhibitor to an ARB is intolerable dry cough, which occurs with ACE inhibitors (due to== bradykinin accumulation) but not with ARBs.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q63",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A patient's blood pressure is 185/115 mmHg and they are symptomatic with severe headache. The nurse anticipates the provider will order:",
+      "options": [
+        "IV nitroglycerin or another IV antihypertensive for hypertensive emergency",
+        "Dietary sodium restriction and reassessment in 24 hours",
+        "Oral hydrochlorothiazide (HCTZ) and encourage fluid restriction",
+        "Oral metoprolol (Lopressor) immediately"
+      ],
+      "rationale": "==A BP of 185/115 with symptoms (headache) constitutes a hypertensive emergency requiring IV antihypertensives for rapid (but controlled) reduction.== IV nitroglycerin and other IV agents are used in this setting.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q64",
+      "type": "sata",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "Which of the following are TRUE regarding nitrate therapy for coronary artery disease? Select all that apply.",
+      "options": [
+        "Nitrates dilate coronary arteries, improving blood flow to the myocardium",
+        "Reflex tachycardia can occur with nitroglycerin due to the drop in blood pressure",
+        "Nitrates should be combined with PDE-5 inhibitors for enhanced effect",
+        "Nitroglycerin is available as IV drip, transdermal patch, and sublingual tablet or spray",
+        "Nitrates are the primary treatment for systolic heart failure",
+        "Nitrates reduce preload by dilating veins and decreasing venous return",
+        "A nitrate-free period of approximately 8 hours per day is needed to prevent tolerance",
+        "Headache is a common side effect due to vasodilation of cerebral vessels"
+      ],
+      "rationale": "==Nitrates dilate coronary arteries and veins (reducing preload), available in multiple forms, require drug-free intervals, are contraindicated with PDE-5 inhibitors, commonly cause headache and== reflex tachycardia. They are NOT primary HF therapy.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        3,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q65",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A nurse is caring for a patient with diabetes who is on metoprolol (Lopressor). The nurse should teach the patient that this medication may:",
+      "options": [
+        "Cause hyperglycemia and increase insulin requirements",
+        "Prevent all symptoms of hypoglycemia including diaphoresis",
+        "Have no effect on blood glucose or hypoglycemia symptoms",
+        "Mask the signs of hypoglycemia such as tachycardia and palpitations"
+      ],
+      "rationale": "==Beta blockers mask adrenergic signs of hypoglycemia (tachycardia, palpitations, tremor) because these are beta1/beta2 mediated.== However, diaphoresis (sweating) — a cholinergic response — is NOT masked and remains a warning sign.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q66",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A nurse understands that stroke volume is a function of which three determinants?",
+      "options": [
+        "Preload, afterload, and contractility",
+        "Afterload, heart rate, and contractility",
+        "Preload, heart rate, and systemic vascular resistance",
+        "Heart rate, contractility, and systemic vascular resistance"
+      ],
+      "rationale": "==Stroke volume (SV) is determined by preload (volume available), afterload (resistance to ejection), and contractility (force of contraction).== CO = HR × SV.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q67",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A nurse administers spironolactone (Aldactone) to a patient. Which food should the nurse instruct the patient to LIMIT?",
+      "options": [
+        "Dairy products (high in calcium)",
+        "Bananas and oranges (high in potassium)",
+        "Red meat (high in phosphorus)",
+        "Whole grains (high in magnesium)"
+      ],
+      "rationale": "Spironolactone (Aldactone) is potassium-SPARING — it retains potassium. ==Patients should AVOID high-potassium foods (bananas, oranges, potatoes) and potassium supplements to prevent dangerous hyperkalemia.== This is the OPPOSITE of furosemide.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q68",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A patient is to receive digoxin immune Fab (Digibind). The nurse understands this medication is given for which purpose?",
+      "options": [
+        "To increase the effects of digoxin in a patient with heart failure",
+        "To treat hyperkalemia associated with heart failure",
+        "To reverse life-threatening digoxin toxicity by binding and inactivating digoxin",
+        "To slow AV conduction in atrial fibrillation"
+      ],
+      "rationale": "==Digoxin immune Fab (Digibind/DigiFab) is the antidote for severe digoxin toxicity.== The antibody fragments bind digoxin molecules, inactivating them and allowing elimination.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q69",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A patient taking hydrochlorothiazide (HCTZ) for hypertension is also being treated for type 2 diabetes. Which laboratory value requires PRIORITY monitoring?",
+      "options": [
+        "Serum calcium",
+        "Serum creatinine",
+        "White blood cell count",
+        "Blood glucose"
+      ],
+      "rationale": "HCTZ can cause hyperglycemia, making it problematic in diabetic patients. ==Blood glucose should be monitored closely, and the diabetic medication regimen may need adjustment.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q70",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A patient has a new diagnosis of hypertension and renal disease (proteinuria). Which class of medication would the provider MOST likely prescribe to address both conditions?",
+      "options": [
+        "ACE inhibitor (lisinopril) or ARB (losartan)",
+        "Calcium channel blocker (amlodipine)",
+        "Alpha1 blocker (doxazosin)",
+        "Loop diuretic (furosemide)"
+      ],
+      "rationale": "==ACE inhibitors and ARBs have renal protective effects beyond BP lowering — they reduce glomerular pressure and proteinuria, slowing progression of diabetic and non-diabetic== renal disease.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q71",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "The nurse understands that milrinone belongs to which category of inotropic medications?",
+      "options": [
+        "Beta agonist",
+        "Calcium channel blocker",
+        "Phosphodiesterase inhibitor",
+        "Cardiac glycoside"
+      ],
+      "rationale": "==Milrinone is a phosphodiesterase (PDE) inhibitor that increases intracellular cAMP, leading to increased cardiac contractility (positive inotropic effect) and vasodilation, used in acute decompensated== heart failure.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q72",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A nurse is preparing to administer carvedilol (Coreg) to a patient with heart failure. The patient's heart rate is 55 bpm and blood pressure is 98/62 mmHg. The nurse should:",
+      "options": [
+        "Administer a fluid bolus first, then give the medication",
+        "Hold the medication and notify the provider because of bradycardia and borderline hypotension",
+        "Administer the medication as ordered — these values are expected with carvedilol",
+        "Give half the dose since the HR and BP are low"
+      ],
+      "rationale": "Carvedilol blocks alpha1, beta1, and beta2 receptors. HR of 55 bpm and BP of 98/62 mmHg in combination are concerning for hemodynamic compromise. ==The nurse should hold and contact the provider.==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q73",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A nurse reviews a patient's medication list. Which suffix helps identify drugs as ACE inhibitors?",
+      "options": [
+        "\"-pril\"",
+        "\"-sartan\"",
+        "\"-dipine\"",
+        "\"-olol\""
+      ],
+      "rationale": "==ACE inhibitors end in \"-pril\" (lisinopril, captopril, enalapril).== Beta blockers end in \"-olol\"; ARBs end in \"-sartan\"; dihydropyridine CCBs end in \"-dipine\".",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q74",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "Which suffix helps identify angiotensin receptor blockers (ARBs)?",
+      "options": [
+        "\"-olol\"",
+        "\"-azide\"",
+        "\"-sartan\"",
+        "\"-pril\""
+      ],
+      "rationale": "==ARBs end in \"-sartan\" (losartan/Cozaar, valsartan, candesartan).== This helps nurses quickly identify the drug class from a medication list.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q75",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A nurse is assessing a patient prescribed lisinopril (Prinivil) who reports facial swelling and difficulty swallowing. What is the nurse's PRIORITY action?",
+      "options": [
+        "Hold the medication, notify the provider immediately — this may be angioedema, a medical emergency",
+        "Administer epinephrine without waiting for provider order",
+        "Document the finding and monitor",
+        "Reassure the patient this is a common side effect and give diphenhydramine (Benadryl)"
+      ],
+      "rationale": "Angioedema (swelling of face, lips, tongue, throat) is a rare but life-threatening adverse effect of ACE inhibitors. It can cause airway obstruction. Immediate action is required: ==hold the drug, notify the provider, and prepare for airway management.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q76",
+      "type": "sata",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A nurse is teaching a patient newly prescribed amlodipine (Norvasc). Which teaching points should be included? Select all that apply.",
+      "options": [
+        "This medication may lower your blood pressure — report lightheadedness",
+        "Rise slowly from sitting or lying positions to prevent dizziness",
+        "Headache and flushing may occur, especially when first starting",
+        "Report swelling of the ankles or legs to the provider",
+        "Do not take this medication if pregnant (Category C)",
+        "Monitor heart rate daily and report rates below 60",
+        "Avoid stopping this medication abruptly",
+        "Avoid grapefruit juice as it can increase drug levels"
+      ],
+      "rationale": "Amlodipine teaching: ==report ankle edema (common SE), postural hypotension (rise slowly), headache/flushing, avoid grapefruit juice (CYP3A4 inhibitor), do not stop abruptly.== Monitoring HR <60 is for beta blockers; pregnancy concerns (Category C) are for diltiazem.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q77",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A nurse is reviewing antidysrhythmic drug classes. Diltiazem (Cardizem) used as an antidysrhythmic belongs to which class?",
+      "options": [
+        "Class II — Beta blockers",
+        "Class IV — Calcium channel blockers",
+        "Class I — Sodium channel blockers",
+        "Class III — Potassium channel blockers"
+      ],
+      "rationale": "==Calcium channel blockers (verapamil, diltiazem) are Class IV antidysrhythmics.== They slow conduction through the AV node, useful in supraventricular tachyarrhythmias and rate control in atrial fibrillation/flutter.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q78",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "Which statement BEST explains why heart failure is described as a \"syndrome\" rather than a \"disease\"?",
+      "options": [
+        "Heart failure is always reversible with medication",
+        "Heart failure is always caused by hypertension",
+        "Heart failure is a complex clinical syndrome that can result from many different cardiac conditions, characterized by inadequate cardiac output",
+        "Heart failure only affects elderly patients"
+      ],
+      "rationale": "==Heart failure is a syndrome because it represents the end result of many different etiologies (CAD, hypertension, cardiomyopathy) and is characterized by the inability== of the heart to pump sufficient blood for metabolic needs.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q79",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A patient on long-term amiodarone (Cordarone) therapy reports that the skin on their face and arms turns red quickly when outdoors. The nurse should advise the patient to:",
+      "options": [
+        "Apply hydrocortisone cream to affected areas and continue the medication",
+        "Increase fluid intake as this indicates dehydration",
+        "Stop taking amiodarone immediately",
+        "Use sunscreen, wear protective clothing, and limit sun exposure due to photosensitivity"
+      ],
+      "rationale": "Amiodarone (Cordarone) causes photosensitivity — the skin is highly sensitive to UV radiation. ==Patients should use high-SPF sunscreen, wear protective clothing, and limit sun exposure.== This is NOT a reason to stop amiodarone without consulting a provider.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q80",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "The nurse is caring for a patient in a hypertensive emergency. IV nitroglycerin is infusing. The patient's blood pressure drops to 72/40 mmHg and the patient becomes diaphoretic and confused. The nurse's FIRST action is:",
+      "options": [
+        "Increase the nitroglycerin rate to stabilize the patient",
+        "Document the findings and continue monitoring closely",
+        "Stop the nitroglycerin infusion, lower the head of the bed, and call for immediate help",
+        "Give a fluid bolus of 500 mL and reassess (a lower-priority consideration that does not address the client's immediate needs)"
+      ],
+      "rationale": "==Severe hypotension with signs of shock (diaphoresis, confusion) requires IMMEDIATE stopping of the nitroglycerin infusion, positioning changes, and emergency notification.== IV nitroglycerin can cause life-threatening hypotension.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q81",
+      "type": "sata",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A nurse is teaching a student nurse about the differences between furosemide (Lasix) and spironolactone (Aldactone). Which statements are TRUE? Select all that apply.",
+      "options": [
+        "Spironolactone (Aldactone) blocks aldosterone receptors",
+        "Furosemide (Lasix) causes potassium loss; spironolactone (Aldactone) retains potassium",
+        "Spironolactone (Aldactone) is used as heart failure progresses to block aldosterone effects",
+        "Patients on furosemide (Lasix) should limit potassium-rich foods",
+        "Furosemide (Lasix) acts on the ascending loop of Henle",
+        "Both medications can be prescribed together in heart failure management",
+        "Both medications are classified as loop diuretics",
+        "Spironolactone (Aldactone) can cause gynecomastia in male patients"
+      ],
+      "rationale": "Key differences: furosemide is a loop diuretic causing K+ loss; ==spironolactone is a K+-sparing aldosterone antagonist.== They are often combined in HF. Spironolactone can cause hormonal side effects (gynecomastia, menstrual irregularities). Patients on furosemide should EAT potassium-rich foods.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        7
+      ]
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q82",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A nurse is completing a health history for a female patient of childbearing age who is prescribed lisinopril (Prinivil). What is the nurse's PRIORITY concern?",
+      "options": [
+        "Lisinopril is contraindicated in pregnancy and can cause fetal harm — the nurse should verify contraception status",
+        "Female patients are more prone to ACE inhibitor-induced cough",
+        "Lisinopril can reduce milk production in breastfeeding mothers",
+        "The patient may need dose adjustments due to gender differences in metabolism"
+      ],
+      "rationale": "==ACE inhibitors and ARBs are Category D in pregnancy and absolutely contraindicated.== They can cause fetal renal agenesis, oligohydramnios, and death. All female patients of childbearing age should be counseled about contraception.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q83",
+      "type": "mcq",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A nurse administers IV lidocaine (Xylocaine) to a patient with ventricular tachycardia. After 20 minutes, the patient begins having muscle twitching and becomes confused. The nurse recognizes this as:",
+      "options": [
+        "Signs of lidocaine CNS toxicity requiring immediate notification of the provider",
+        "Signs of underlying hypokalemia that needs correction",
+        "Normal findings that are expected with IV antidysrhythmic therapy",
+        "Signs of therapeutic response to the medication"
+      ],
+      "rationale": "Lidocaine CNS toxicity presents as twitching, confusion, dizziness, and can progress to seizures and respiratory arrest. ==These are significant adverse effects requiring immediate intervention — stop or reduce the infusion and notify the provider.==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q84",
+      "type": "mcq",
+      "category": "Respiratory",
+      "difficulty": "medium",
+      "stem": "A nurse is educating a patient with asthma about the difference between COPD and asthma. Which statement BEST describes the key difference between these two obstructive airway diseases?",
+      "options": [
+        "Both conditions are treated with identical medications and have similar prognosis",
+        "COPD only affects children; asthma affects adults",
+        "Asthma involves reversible airway inflammation triggered by allergens; COPD involves irreversible airway destruction from long-term exposure to irritants",
+        "Asthma is always caused by smoking; COPD is caused by allergies"
+      ],
+      "rationale": "Asthma: ==episodic, reversible bronchoconstriction triggered by allergens/irritants, inflamed airways.== COPD: chronic, irreversible damage from long-term irritant exposure (smoking), involving collapsed airways and damaged alveoli.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q85",
+      "type": "mcq",
+      "category": "Respiratory",
+      "difficulty": "medium",
+      "stem": "A patient with asthma is prescribed albuterol (Ventolin). The nurse explains this medication is classified as a:",
+      "options": [
+        "Short-acting beta2 agonist (SABA) — rescue inhaler",
+        "Long-acting beta2 agonist (LABA)",
+        "Anticholinergic bronchodilator",
+        "Inhaled corticosteroid (ICS)"
+      ],
+      "rationale": "==Albuterol (Ventolin, ProAir) is a short-acting beta2 agonist (SABA) used as a rescue inhaler for acute bronchospasm.== It works within minutes and lasts 4–6 hours.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q86",
+      "type": "mcq",
+      "category": "Respiratory",
+      "difficulty": "medium",
+      "stem": "A nurse explains that albuterol (Ventolin) causes bronchodilation by which mechanism?",
+      "options": [
+        "Stimulating beta2-adrenergic receptors in the lungs, causing smooth muscle relaxation and airway dilation",
+        "Blocking histamine receptors in the airways",
+        "Blocking acetylcholine receptors in the parasympathetic nervous system",
+        "Inhibiting leukotriene production in mast cells"
+      ],
+      "rationale": "==Albuterol stimulates beta2-adrenergic receptors in bronchial smooth muscle → smooth muscle relaxation → bronchodilation.== This is why it's called a \"sympathomimetic\" — it mimics the sympathetic nervous system's effect on the airways.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q87",
+      "type": "sata",
+      "category": "Respiratory",
+      "difficulty": "medium",
+      "stem": "A patient reports using their albuterol (Ventolin) inhaler 4–5 times daily. Which nursing concerns and teaching points should be addressed? Select all that apply.",
+      "options": [
+        "Albuterol is intended for PRN (as needed) use, not scheduled daily use",
+        "Excessive use can cause tachycardia, palpitations, and tremors",
+        "Overuse of a rescue inhaler may indicate poorly controlled asthma requiring re-evaluation",
+        "The patient may need to add or adjust a maintenance medication",
+        "Albuterol should be used as a daily maintenance medication to prevent all symptoms",
+        "The patient should discontinue all other asthma medications and rely only on albuterol",
+        "Using albuterol 4–5 times daily is normal and expected behavior",
+        "Patients should limit caffeine intake as it can enhance stimulant side effects"
+      ],
+      "rationale": "==Albuterol is PRN/rescue only.== Daily use (>2x/week) indicates uncontrolled asthma needing a maintenance plan (ICS, LABA). SE include tachycardia, tremors, anxiety. Caffeine exacerbates stimulant effects. Never use as daily maintenance.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        2,
+        3,
+        7
+      ]
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q88",
+      "type": "mcq",
+      "category": "Respiratory",
+      "difficulty": "medium",
+      "stem": "Salmeterol (Serevent) is classified as a long-acting beta2 agonist (LABA). How does it differ from albuterol (Ventolin) in clinical use?",
+      "options": [
+        "Salmeterol (Serevent) is used for maintenance treatment and should NOT be used for acute relief",
+        "Salmeterol (Serevent) blocks muscarinic receptors rather than stimulating beta2 receptors",
+        "Salmeterol (Serevent) is used as a rescue inhaler in acute bronchospasm",
+        "Salmeterol (Serevent) has fewer adverse effects and can replace inhaled corticosteroids"
+      ],
+      "rationale": "==LABAs like salmeterol (Serevent) are for maintenance — they have a slow onset and long duration (12+ hours).== They must NEVER be used as rescue inhalers. They are typically combined with inhaled corticosteroids.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q89",
+      "type": "mcq",
+      "category": "Respiratory",
+      "difficulty": "medium",
+      "stem": "A nurse is explaining combination inhalers to a patient. Which combination product contains BOTH a corticosteroid and a long-acting beta agonist?",
+      "options": [
+        "Flovent (fluticasone alone)",
+        "Atrovent (ipratropium alone)",
+        "Advair (fluticasone and salmeterol)",
+        "Ventolin (albuterol alone)"
+      ],
+      "rationale": "==Advair contains fluticasone (inhaled corticosteroid) + salmeterol (LABA).== Other combination products include Symbicort (budesonide + formoterol) and Dulera (mometasone + formoterol).",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q90",
+      "type": "mcq",
+      "category": "Respiratory",
+      "difficulty": "medium",
+      "stem": "A patient is prescribed fluticasone (Flovent) inhaled corticosteroid for asthma maintenance. Which instruction is MOST important?",
+      "options": [
+        "Use this inhaler first during an acute asthma attack",
+        "Rinse your mouth with water after each use to prevent oral fungal infection (thrush)",
+        "Take this medication only when you have symptoms",
+        "This medication will provide immediate relief during an asthma attack"
+      ],
+      "rationale": "==Inhaled corticosteroids can deposit in the oral cavity and cause oral candidiasis (thrush).== Rinsing the mouth and gargling with water after EVERY use prevents this. The bronchodilator (albuterol) should be used BEFORE the corticosteroid inhaler to open airways for better delivery.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q91",
+      "type": "mcq",
+      "category": "Respiratory",
+      "difficulty": "medium",
+      "stem": "A child with asthma has been on inhaled fluticasone (Flovent) for 2 years. Which long-term adverse effect should the nurse monitor?",
+      "options": [
+        "Hyperkalemia",
+        "Growth inhibition",
+        "Pulmonary fibrosis",
+        "Renal insufficiency"
+      ],
+      "rationale": "==Long-term use of inhaled corticosteroids in children may cause growth inhibition.== Children on ICS therapy should have their height measured regularly. Other long-term concerns include adrenal suppression with high doses.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q92",
+      "type": "mcq",
+      "category": "Respiratory",
+      "difficulty": "medium",
+      "stem": "Ipratropium (Atrovent) is the FIRST-LINE inhaled treatment for which respiratory condition?",
+      "options": [
+        "COPD (chronic obstructive pulmonary disease)",
+        "Allergic rhinitis",
+        "Acute asthma attack in children",
+        "Acute respiratory distress syndrome (ARDS)"
+      ],
+      "rationale": "==Ipratropium (Atrovent) — an anticholinergic — is first-line treatment for COPD.== It blocks muscarinic receptors, preventing parasympathetic-mediated bronchoconstriction. Tiotropium (Spiriva) is the long-acting version.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q93",
+      "type": "mcq",
+      "category": "Respiratory",
+      "difficulty": "medium",
+      "stem": "A nurse explains to a patient that ipratropium (Atrovent) causes bronchodilation by a different mechanism than albuterol (Ventolin). Which statement correctly describes ipratropium's mechanism?",
+      "options": [
+        "It blocks acetylcholine (muscarinic) receptors in the parasympathetic nervous system, preventing bronchoconstriction and reducing secretions",
+        "It blocks histamine receptors, reducing allergic bronchoconstriction",
+        "It stimulates beta2 adrenergic receptors to relax smooth muscle",
+        "It inhibits phosphodiesterase, increasing cAMP and causing smooth muscle relaxation"
+      ],
+      "rationale": "==Ipratropium (Atrovent) is an anticholinergic that blocks muscarinic receptors in the airways.== The parasympathetic system causes bronchoconstriction when stimulated; blocking these receptors prevents bronchoconstriction and reduces secretions.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q94",
+      "type": "mcq",
+      "category": "Respiratory",
+      "difficulty": "medium",
+      "stem": "When using both a bronchodilator inhaler and an inhaled corticosteroid, the nurse should teach the patient to use them in which order?",
+      "options": [
+        "Bronchodilator (e.g., albuterol) first, then corticosteroid (e.g., fluticasone) several minutes later",
+        "Both should be used simultaneously for best effect",
+        "Corticosteroid first, then bronchodilator 30 minutes later",
+        "It makes no difference which is used first (a lower-priority consideration that does not address the client's immediate needs)"
+      ],
+      "rationale": "==The bronchodilator is used FIRST to open the airways, then the corticosteroid is inhaled so it can penetrate deeper into the lungs and be== more effective. This sequence optimizes delivery of both medications.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q95",
+      "type": "mcq",
+      "category": "Respiratory",
+      "difficulty": "medium",
+      "stem": "A patient with asthma is prescribed montelukast (Singulair). The nurse explains this medication works by:",
+      "options": [
+        "Blocking histamine receptors to reduce allergic symptoms",
+        "Suppressing the immune system to prevent allergic reactions",
+        "Stimulating beta2 receptors to cause bronchodilation",
+        "Blocking leukotriene receptors, reducing inflammation, bronchospasm, and mucus production"
+      ],
+      "rationale": "Montelukast (Singulair) is a leukotriene receptor antagonist. Leukotrienes are inflammatory mediators that cause bronchoconstriction and increased secretions. ==Blocking their receptors reduces inflammation and prevents bronchospasm.==",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q96",
+      "type": "mcq",
+      "category": "Respiratory",
+      "difficulty": "medium",
+      "stem": "A nurse is reviewing the black box warning for montelukast (Singulair). What serious adverse effect does this warning address?",
+      "options": [
+        "Severe hepatotoxicity and liver failure (a lower-priority consideration that does not address the client's immediate needs)",
+        "Severe bronchoconstriction and anaphylaxis",
+        "Increased risk of cardiovascular events and stroke",
+        "Serious neuropsychiatric events including mood changes, suicidal ideation, and behavioral changes"
+      ],
+      "rationale": "==The FDA added a black box warning to montelukast (Singulair) regarding serious neuropsychiatric adverse effects including depression, suicidal ideation, hallucinations, and aggressive behavior.== Patients and families should be counseled to monitor for these changes.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q97",
+      "type": "mcq",
+      "category": "Respiratory",
+      "difficulty": "medium",
+      "stem": "A patient is prescribed oral prednisone for an acute COPD exacerbation. The nurse understands that this medication must be tapered rather than stopped abruptly to prevent:",
+      "options": [
+        "Adrenal insufficiency due to suppression of the HPA axis",
+        "Acute bronchospasm from withdrawal",
+        "Hyperglycemia from sudden cessation",
+        "Rebound hypertension"
+      ],
+      "rationale": "Long-term corticosteroid use suppresses the hypothalamic-pituitary-adrenal (HPA) axis. ==If stopped abruptly, the adrenal glands cannot produce enough cortisol, leading to adrenal insufficiency (fatigue, hypotension, electrolyte imbalances).==",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q98",
+      "type": "sata",
+      "category": "Respiratory",
+      "difficulty": "medium",
+      "stem": "A nurse is monitoring a patient on oral prednisone for asthma. Which adverse effects should the nurse assess for? Select all that apply.",
+      "options": [
+        "Mood changes and irritability",
+        "Increased risk of infection (immunosuppression)",
+        "Peripheral neuropathy",
+        "Hypokalemia",
+        "Hypertension",
+        "Hypoglycemia",
+        "Hyperglycemia",
+        "Poor wound healing"
+      ],
+      "rationale": "==Corticosteroid adverse effects: Hypertension, Immunosuppression, mood changes, Glaucoma, Growth inhibition, Hyperglycemia, Osteoporosis, Muscle weakness, Increased appetite, Edema.== Hypokalemia is also associated with corticosteroids.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q99",
+      "type": "mcq",
+      "category": "Respiratory",
+      "difficulty": "medium",
+      "stem": "A patient taking diphenhydramine (Benadryl) for allergies reports significant drowsiness. The nurse explains this occurs because diphenhydramine:",
+      "options": [
+        "Crosses the blood-brain barrier and blocks central H1 receptors, causing sedation",
+        "Blocks beta1 receptors in the heart, reducing cardiac output",
+        "Causes peripheral vasodilation, reducing blood pressure",
+        "Stimulates histamine receptors in the CNS"
+      ],
+      "rationale": "==Diphenhydramine (Benadryl) is a first-generation antihistamine that readily crosses the blood-brain barrier.== Its central H1 receptor blockade causes significant sedation, making it useful as a sleep aid but problematic for daytime use.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q100",
+      "type": "mcq",
+      "category": "Respiratory",
+      "difficulty": "medium",
+      "stem": "Which antihistamine is PREFERRED for an elderly patient with nasal allergies to minimize the risk of falls and confusion?",
+      "options": [
+        "Any first-generation antihistamine",
+        "Loratadine (Claritin) or cetirizine (Zyrtec)",
+        "Chlorpheniramine (Chlor-Trimeton)",
+        "Diphenhydramine (Benadryl)"
+      ],
+      "rationale": "==Second-generation antihistamines (loratadine/Claritin, cetirizine/Zyrtec, fexofenadine/Allegra) have limited CNS penetration and are non-sedating (or minimally sedating), making them safer for the elderly.== First-generation agents cause sedation, confusion, and falls in older adults.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q101",
+      "type": "mcq",
+      "category": "Respiratory",
+      "difficulty": "medium",
+      "stem": "A patient with benign prostatic hypertrophy (BPH) and allergic rhinitis asks which antihistamine is safest for them. The nurse's BEST response is:",
+      "options": [
+        "A non-sedating antihistamine like loratadine (Claritin), as diphenhydramine (Benadryl) can worsen urinary retention",
+        "No antihistamines are safe with BPH — avoid all of them",
+        "Any antihistamine is safe — BPH is not a concern",
+        "Diphenhydramine (Benadryl) — it's the most effective antihistamine"
+      ],
+      "rationale": "==First-generation antihistamines like diphenhydramine (Benadryl) have anticholinergic properties that increase bladder sphincter tone, worsening urinary retention in patients with BPH.== Non-sedating antihistamines (loratadine) are preferred.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q102",
+      "type": "sata",
+      "category": "Respiratory",
+      "difficulty": "medium",
+      "stem": "A nurse is teaching about diphenhydramine (Benadryl). Which adverse effects and contraindications should be discussed? Select all that apply.",
+      "options": [
+        "Vision changes (blurred vision)",
+        "Causes bronchoconstriction and is contraindicated in asthma",
+        "Drowsiness and sedation",
+        "Use cautiously in the elderly due to risk of falls and confusion",
+        "Dry mouth and difficulty urinating (anticholinergic effects)",
+        "Avoid in patients with benign prostatic hypertrophy or glaucoma",
+        "Hypertension and tachycardia",
+        "Constipation"
+      ],
+      "rationale": "==Diphenhydramine (Benadryl) anticholinergic effects: dry mouth, urinary retention, constipation, blurred vision.== Sedation is prominent. Avoid in BPH, glaucoma, and elderly patients (Beers Criteria). It does NOT cause hypertension/tachycardia or bronchoconstriction.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        7
+      ]
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q103",
+      "type": "mcq",
+      "category": "Respiratory",
+      "difficulty": "medium",
+      "stem": "A patient asks about using oxymetazoline (Afrin) nasal spray for nasal congestion. The nurse should advise the patient to limit use to no more than:",
+      "options": [
+        "3 days",
+        "As needed indefinitely — it's safe for long-term use",
+        "1 week",
+        "2 weeks"
+      ],
+      "rationale": "==Oxymetazoline (Afrin) should not be used for more than 3 consecutive days.== Prolonged use causes rebound congestion (rhinitis medicamentosa) — the nasal passages become MORE congested when the drug wears off, creating a cycle of dependence.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q104",
+      "type": "mcq",
+      "category": "Respiratory",
+      "difficulty": "medium",
+      "stem": "A patient with hypertension asks if they can use oxymetazoline (Afrin) for nasal congestion from a cold. The nurse should respond:",
+      "options": [
+        "\"It will actually help lower your blood pressure.\"",
+        "\"Yes, it's safe — it only acts locally in the nose.\"",
+        "\"Use it with caution and limit use to 3 days; consult your provider as sympathomimetics can raise blood pressure.\"",
+        "\"Absolutely not — it is completely contraindicated with hypertension.\""
+      ],
+      "rationale": "Oxymetazoline (Afrin) is a nasal sympathomimetic (alpha1 agonist). ==While topical use has less systemic absorption than oral decongestants, it can still raise blood pressure in hypertensive patients and should be used cautiously== and briefly.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q105",
+      "type": "mcq",
+      "category": "Respiratory",
+      "difficulty": "medium",
+      "stem": "A patient has a productive cough. The provider orders guaifenesin (Mucinex). The nurse understands this medication works by:",
+      "options": [
+        "Suppressing the cough reflex in the CNS",
+        "Blocking histamine receptors to reduce mucus production",
+        "Constricting blood vessels to reduce nasal congestion",
+        "Increasing hydration of respiratory secretions, making them thinner and easier to expectorate"
+      ],
+      "rationale": "==Guaifenesin (Mucinex) is an expectorant — it increases the water content of mucus, making it less viscous and easier to cough up.== It is used for productive coughs, NOT to suppress them.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q106",
+      "type": "mcq",
+      "category": "Respiratory",
+      "difficulty": "medium",
+      "stem": "The nurse is advising a patient taking guaifenesin (Mucinex). Which instruction is MOST important?",
+      "options": [
+        "Take this medication before bedtime for best effect",
+        "Drink plenty of water throughout the day to enhance the medication's mucolytic effect",
+        "This medication will stop your cough within 30 minutes",
+        "Avoid all dairy products while taking this medication"
+      ],
+      "rationale": "Adequate hydration is essential when taking guaifenesin (Mucinex) to thin secretions. ==The medication works by increasing water content of mucus, which is enhanced by drinking plenty of fluids.==",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q107",
+      "type": "mcq",
+      "category": "Respiratory",
+      "difficulty": "medium",
+      "stem": "A nurse is reviewing an order for codeine cough syrup. This medication suppresses cough by which mechanism?",
+      "options": [
+        "Dilating bronchioles to reduce the stimulus for coughing",
+        "Blocking H1 receptors in the nasal mucosa",
+        "Acting directly on the cough center in the CNS to suppress the cough reflex",
+        "Thinning mucus secretions to facilitate expectoration"
+      ],
+      "rationale": "==Codeine (an opioid antitussive) suppresses the cough reflex by acting directly on the cough center in the medulla oblongata of the CNS.== It is used for nonproductive, irritating coughs.",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q108",
+      "type": "mcq",
+      "category": "Respiratory",
+      "difficulty": "medium",
+      "stem": "A nurse is reviewing an order for codeine cough syrup for a patient who is also taking lorazepam (Ativan) for anxiety. What is the nurse's PRIORITY concern?",
+      "options": [
+        "Additive CNS and respiratory depression from the combination of an opioid and benzodiazepine",
+        "Drug interaction causing hypertension",
+        "Increased risk of urinary retention",
+        "Reduced effectiveness of the cough syrup"
+      ],
+      "rationale": "==Codeine (opioid) + lorazepam (benzodiazepine) = dangerous combination.== Both cause CNS and respiratory depression. The combination significantly increases the risk of respiratory arrest. This must be verified with the provider.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q109",
+      "type": "sata",
+      "category": "Respiratory",
+      "difficulty": "medium",
+      "stem": "A nurse is reviewing fluticasone nasal spray (Flonase) with a patient for allergic rhinitis. Which statements about this medication are CORRECT? Select all that apply.",
+      "options": [
+        "Flonase is an anti-inflammatory corticosteroid that reduces allergic response in nasal mucosa",
+        "Flonase is a nasal decongestant that works by constricting blood vessels",
+        "Flonase should not be used if the patient has active nasal infections",
+        "Flonase provides immediate relief within minutes of the first dose"
+      ],
+      "rationale": "==Fluticasone nasal spray (Flonase) is a nasal corticosteroid that reduces allergic inflammation in nasal mucosa.== It takes several days of regular use for full effect and should not be used with active nasal infections. It is NOT a decongestant.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q110",
+      "type": "mcq",
+      "category": "Respiratory",
+      "difficulty": "medium",
+      "stem": "A nurse notes theophylline has been ordered for a patient with COPD. Which statement is CORRECT about theophylline management?",
+      "options": [
+        "Theophylline has minimal drug interactions",
+        "Patients should avoid caffeine as theophylline is metabolized to caffeine and both have stimulant effects",
+        "Theophylline is the first-line treatment preferred over inhaled bronchodilators",
+        "Theophylline levels do not need to be monitored as it has a wide therapeutic index"
+      ],
+      "rationale": "Theophylline is metabolized to caffeine. ==Caffeine intake must be limited to avoid additive stimulant effects (tachycardia, CNS stimulation).== Theophylline has a NARROW therapeutic index and many drug interactions; levels must be monitored.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q111",
+      "type": "sata",
+      "category": "Respiratory",
+      "difficulty": "medium",
+      "stem": "A nurse is teaching a patient with COPD about their respiratory medications. Which statements accurately describe the medications used for COPD? Select all that apply.",
+      "options": [
+        "Ipratropium (Atrovent) is a first-line treatment for COPD that blocks muscarinic receptors",
+        "LABAs like salmeterol should replace rescue inhalers in COPD",
+        "Smoking cessation is the most important intervention in COPD management",
+        "Albuterol (Ventolin) can be used as a rescue inhaler in COPD as well as asthma",
+        "Combination products are available that include both a bronchodilator and corticosteroid",
+        "Oral corticosteroids like prednisone may be used for short-term COPD exacerbations",
+        "Tiotropium (Spiriva) is a long-acting anticholinergic used for COPD maintenance",
+        "Inhaled corticosteroids (e.g., fluticasone/Flovent) are the first-line standalone treatment for COPD"
+      ],
+      "rationale": "==COPD treatment: anticholinergics (ipratropium/Atrovent, tiotropium/Spiriva) are first-line==; SABAs (albuterol) for rescue; oral steroids for exacerbations; LABAs for maintenance (not rescue); combination inhalers available. ICS alone is not first-line in COPD. Smoking cessation is paramount.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q112",
+      "type": "mcq",
+      "category": "Respiratory",
+      "difficulty": "medium",
+      "stem": "A patient with asthma is taking a combination inhaler Advair (fluticasone/salmeterol). The nurse recognizes that the salmeterol component serves which purpose?",
+      "options": [
+        "Long-term maintenance bronchodilation, working synergistically with the corticosteroid",
+        "Reducing airway inflammation and preventing remodeling",
+        "Blocking acetylcholine receptors to prevent parasympathetic bronchoconstriction",
+        "Acute rescue bronchodilation during an asthma attack"
+      ],
+      "rationale": "==In Advair, fluticasone provides anti-inflammatory effects (ICS) while salmeterol (LABA) provides sustained bronchodilation.== The combination provides better asthma control than either alone. Salmeterol should NEVER be used alone for acute attacks.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q113",
+      "type": "mcq",
+      "category": "Respiratory",
+      "difficulty": "medium",
+      "stem": "A patient asks: \"My doctor said not to use Benadryl during an acute asthma attack. Why?\" The nurse's BEST response is:",
+      "options": [
+        "\"Benadryl is contraindicated because it raises blood pressure during attacks.\"",
+        "\"Benadryl is fine to use — your doctor was mistaken.\"",
+        "\"Benadryl can cause bronchospasm and worsen the attack.\"",
+        "\"Antihistamines thicken mucus secretions and do not address the bronchoconstriction causing the acute attack — a bronchodilator is needed instead.\""
+      ],
+      "rationale": "Antihistamines are NOT appropriate for acute asthma attacks. ==They can thicken secretions and do not relieve bronchoconstriction.== Acute asthma requires a bronchodilator (SABA like albuterol) immediately.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q114",
+      "type": "mcq",
+      "category": "Respiratory",
+      "difficulty": "medium",
+      "stem": "A patient on long-term oral prednisone for severe asthma reports gaining 15 pounds over 3 months. The nurse should explain this is MOST likely due to:",
+      "options": [
+        "Increased metabolism causing the body to store more fat",
+        "Normal weight gain that is unrelated to the medication",
+        "Hypothyroidism caused by the medication",
+        "Corticosteroid-induced fluid retention, increased appetite, and fat redistribution"
+      ],
+      "rationale": "==Oral corticosteroids cause fluid retention (sodium/water retention), increased appetite (leading to increased caloric intake), and fat redistribution (Cushingoid features).== These are well-recognized side effects of systemic steroid use.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q115",
+      "type": "mcq",
+      "category": "Respiratory",
+      "difficulty": "medium",
+      "stem": "A patient is prescribed beclomethasone (QVAR) inhaled corticosteroid. The nurse should include which instruction regarding when to use this medication?",
+      "options": [
+        "Use as a rescue inhaler during acute asthma attacks",
+        "Use daily as scheduled, even when feeling well — this is a controller/maintenance medication",
+        "Use only when experiencing wheezing or shortness of breath (a lower-priority consideration that does not address the client's immediate needs)",
+        "Stop using if symptoms improve to avoid long-term side effects"
+      ],
+      "rationale": "==Inhaled corticosteroids (beclomethasone/QVAR, fluticasone/Flovent) are CONTROLLER medications — they must be taken every day to prevent inflammation, even when the patient feels well.== They do NOT provide acute relief.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q116",
+      "type": "sata",
+      "category": "Respiratory",
+      "difficulty": "medium",
+      "stem": "A nurse is teaching proper inhaler technique to a patient. Which instructions are CORRECT? Select all that apply.",
+      "options": [
+        "Use the inhaler while lying flat for maximum absorption",
+        "Breathe out completely before activating the inhaler",
+        "Activate the inhaler and breathe in slowly and deeply at the same time",
+        "Hold the breath for about 10 seconds after inhaling",
+        "Shake the inhaler before each use",
+        "Take two puffs simultaneously for better effect",
+        "Clean the inhaler mouthpiece weekly to prevent buildup",
+        "Wait 1–2 minutes between puffs if more than one puff is prescribed"
+      ],
+      "rationale": "Proper MDI technique: ==shake, breathe out fully, coordinate actuation with slow deep inhalation, hold breath 10 seconds, wait 1–2 min between puffs, clean regularly.== Two puffs simultaneously reduces effectiveness. The patient should be upright, not lying flat.",
+      "source": "author-original",
+      "correctIndices": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q117",
+      "type": "mcq",
+      "category": "Respiratory",
+      "difficulty": "medium",
+      "stem": "A nurse is assessing adverse effects of albuterol (Ventolin) in a patient who just used their rescue inhaler. Which finding is an EXPECTED and common side effect?",
+      "options": [
+        "Bradycardia and hypotension",
+        "Drowsiness and constipation",
+        "Hypokalemia and metabolic alkalosis",
+        "Tremors and tachycardia"
+      ],
+      "rationale": "==Albuterol (Ventolin) stimulates beta2 receptors but also has some beta1 activity, causing tachycardia and palpitations.== Tremors are also common due to beta2 stimulation in skeletal muscle. These are expected adverse effects.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q118",
+      "type": "mcq",
+      "category": "Respiratory",
+      "difficulty": "medium",
+      "stem": "A patient newly prescribed cetirizine (Zyrtec) for seasonal allergies asks if they can take it in the morning or evening. The nurse's BEST advice is:",
+      "options": [
+        "Cetirizine may cause some drowsiness in some patients; evening may be preferred, but morning is acceptable if daytime drowsiness is not a problem",
+        "Take it in the morning only to prevent drowsiness during the day",
+        "Take at night only — it is only effective overnight",
+        "Timing does not matter for antihistamines"
+      ],
+      "rationale": "==Cetirizine (Zyrtec) is a second-generation antihistamine with minimal sedation compared to diphenhydramine, but it can still cause some drowsiness in some patients.== Evening dosing may be preferred. Patient preference and response should guide timing.",
+      "source": "author-original",
+      "correctIndex": 0
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q119",
+      "type": "mcq",
+      "category": "Respiratory",
+      "difficulty": "medium",
+      "stem": "A patient asks why fluticasone nasal spray (Flonase) is different from oxymetazoline (Afrin) for nasal congestion. The nurse's BEST response is:",
+      "options": [
+        "\"Afrin is safer because it does not suppress the immune system.\"",
+        "\"Flonase is an anti-inflammatory corticosteroid that addresses the allergic cause of congestion; Afrin is a decongestant that constricts vessels for temporary relief but causes rebound if used more than 3 days.\"",
+        "\"Both work the same way — they both constrict blood vessels in your nasal passages.\"",
+        "\"Flonase works faster, so it's better for immediate relief.\""
+      ],
+      "rationale": "Flonase (fluticasone) is a corticosteroid anti-inflammatory for long-term allergy management. ==Afrin (oxymetazoline) is a nasal decongestant for short-term use only (max 3 days) due to rebound congestion.== They have completely different mechanisms.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q120",
+      "type": "mcq",
+      "category": "Respiratory",
+      "difficulty": "medium",
+      "stem": "Which respiratory medication has the MOST serious adverse effect profile requiring monitoring of pulmonary, hepatic, and thyroid function tests?",
+      "options": [
+        "Theophylline",
+        "Amiodarone (Cordarone) — used in cardiac dysrhythmias including those seen with respiratory failure",
+        "Albuterol (Ventolin)",
+        "Ipratropium (Atrovent)"
+      ],
+      "rationale": "==Among all listed agents, amiodarone (Cordarone) has the most serious toxicity profile, requiring monitoring of pulmonary function (pulmonary toxicity — black box warning), liver== function, and thyroid function. Though primarily a cardiac drug, it is tested in the context of comprehensive pharmacology.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q121",
+      "type": "mcq",
+      "category": "Respiratory",
+      "difficulty": "medium",
+      "stem": "A nurse is reviewing the differences between antitussives and expectorants. Which patient scenario BEST indicates use of an expectorant like guaifenesin (Mucinex)?",
+      "options": [
+        "A patient with severe post-operative pain who is coughing",
+        "A patient with a wet, productive cough with thick secretions that are difficult to clear",
+        "A patient with a dry, non-productive cough interfering with sleep",
+        "A patient with bronchospasm needing airway relaxation"
+      ],
+      "rationale": "==Expectorants like guaifenesin (Mucinex) are for PRODUCTIVE coughs — they thin thick secretions making them easier to expectorate.== Antitussives (like codeine) are for non-productive, dry, irritating coughs. The distinction is crucial for appropriate medication selection.",
+      "source": "author-original",
+      "correctIndex": 1
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q122",
+      "type": "mcq",
+      "category": "Respiratory",
+      "difficulty": "medium",
+      "stem": "A nurse is caring for a patient who just started long-term oral prednisone therapy. Which laboratory value should the nurse prioritize monitoring?",
+      "options": [
+        "Hemoglobin",
+        "Serum potassium",
+        "Blood glucose",
+        "Serum creatinine"
+      ],
+      "rationale": "Systemic corticosteroids like prednisone cause hyperglycemia by increasing gluconeogenesis and decreasing insulin sensitivity. ==Blood glucose monitoring is a priority, especially in patients with diabetes or prediabetes.==",
+      "source": "author-original",
+      "correctIndex": 2
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q123",
+      "type": "sata",
+      "category": "Respiratory",
+      "difficulty": "medium",
+      "stem": "A nurse is teaching about inhaled corticosteroids such as fluticasone (Flovent) and beclomethasone (QVAR). Which statements are TRUE about these medications? Select all that apply.",
+      "options": [
+        "Patients should rinse their mouth after each use to prevent oral candidiasis",
+        "They do NOT provide immediate relief during an acute asthma attack",
+        "They can be stopped abruptly once symptoms improve",
+        "Long-term use in children may affect growth",
+        "They are safe to use during active oral fungal infections",
+        "The bronchodilator should be used before the inhaled corticosteroid",
+        "They are first-line maintenance medications for persistent asthma",
+        "They should be used only during asthma attacks"
+      ],
+      "rationale": "ICS (fluticasone/Flovent, beclomethasone/QVAR): first-line maintenance for persistent asthma; no acute relief; ==rinse mouth after use==; use bronchodilator first; taken daily/consistently; not for acute attacks only; monitor growth in children; avoid with active oral infections.",
+      "source": "author-original",
+      "correctIndices": [
+        0,
+        1,
+        3,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q124",
+      "type": "mcq",
+      "category": "Respiratory",
+      "difficulty": "medium",
+      "stem": "A parent is concerned about giving their child montelukast (Singulair) after reading about a new warning. The nurse should explain that the FDA added a black box warning because:",
+      "options": [
+        "The medication can trigger severe asthma attacks in children under 5",
+        "The medication interacts with most common childhood vaccines",
+        "The medication causes growth suppression in children similar to steroids",
+        "The medication has been associated with serious neuropsychiatric adverse effects including mood changes, suicidal ideation, and behavioral problems"
+      ],
+      "rationale": "==Montelukast (Singulair) has a black box warning for serious neuropsychiatric events including agitation, depression, suicidal ideation, and hallucinations.== Parents and patients should be counseled to monitor for mood and behavior changes and report them immediately.",
+      "source": "author-original",
+      "correctIndex": 3
+    },
+    {
+      "id": "pharm-exam-3-practice-rework-q125",
+      "type": "sata",
+      "category": "Respiratory",
+      "difficulty": "medium",
+      "stem": "A nurse is reviewing the medications for a patient with both allergic rhinitis and mild persistent asthma. Which medications from the care plan are appropriate for this patient's conditions? Select all that apply.",
+      "options": [
+        "Codeine cough syrup daily as maintenance for asthma",
+        "Loratadine (Claritin) for allergic rhinitis",
+        "Diphenhydramine (Benadryl) as the first-choice antihistamine for this patient",
+        "Montelukast (Singulair) for combined asthma and allergic rhinitis prophylaxis",
+        "Fluticasone inhaler (Flovent) daily for asthma maintenance",
+        "Oxymetazoline (Afrin) nasal spray for daily maintenance of nasal congestion",
+        "Albuterol (Ventolin) PRN as rescue inhaler for asthma",
+        "Fluticasone nasal spray (Flonase) for allergic rhinitis"
+      ],
+      "rationale": "Appropriate: ==albuterol (rescue), fluticasone inhaler (ICS maintenance), loratadine (non-sedating antihistamine for rhinitis), Flonase (nasal corticosteroid), montelukast (covers both asthma and rhinitis).== NOT appropriate: codeine daily (opioid, not asthma maintenance), Afrin daily (causes rebound), Benadryl (sedating, not ideal; second-generation preferred).",
+      "source": "author-original",
+      "correctIndices": [
+        1,
+        3,
+        4,
+        6,
+        7
+      ]
+    }
+  ]
+}

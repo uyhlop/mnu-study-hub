@@ -1,0 +1,4249 @@
+{
+ "schema": "mnu-hub-objective-map/1",
+ "classSlug": "pharmacology",
+ "examSlug": "exam-4",
+ "course": "Pharmacology",
+ "exam": "Exam 4",
+ "status": "aligned-pending",
+ "method": "automated-lexical",
+ "methodNote": "Automated lexical match (TF-IDF cosine with nursing abbreviation expansion) against the course objective text. Primary objective is the best match scoring 0.18 or higher; up to 2 more are listed when within 75% of the best. Confidence: high 0.45 or more, medium 0.30 to 0.44, low under 0.30. Not human verified. legacyTags shows older provisional tags already in the bank.",
+ "generated": "2026-11-23",
+ "objectives": [
+  {
+   "code": "PH-E4-O01",
+   "text": "Drugs Affecting the Autonomic Nervous System:   Chapters 12 & 13",
+   "source": "objective docx: Neurology Learning Objectives  Study Guide.2025.docx",
+   "heading": "DRUGS AFFECTING THE NERVOUS SYSTEM",
+   "itemCount": 3
+  },
+  {
+   "code": "PH-E4-O02",
+   "text": "Be familiar with the actions of the Sympathetic Nervous System (SNS) versus the Parasympathetic Nervous system.",
+   "source": "objective docx: Neurology Learning Objectives  Study Guide.2025.docx",
+   "heading": "DRUGS AFFECTING THE NERVOUS SYSTEM",
+   "itemCount": 0
+  },
+  {
+   "code": "PH-E4-O03",
+   "text": "Understand the following definitions:  adrenergic receptor, cholinergic receptor, dopaminergic receptor, neurotransmitter, agonist, antagonist.",
+   "source": "objective docx: Neurology Learning Objectives  Study Guide.2025.docx",
+   "heading": "DRUGS AFFECTING THE NERVOUS SYSTEM",
+   "itemCount": 24
+  },
+  {
+   "code": "PH-E4-O04",
+   "text": "Identify the mechanism of action (MOA), indications and adverse effects and important nursing indications of the following ADRENERGIC AGONIST/SYMPATHMIMETICS. See Chapter 29 for these particular exemplars.",
+   "source": "objective docx: Neurology Learning Objectives  Study Guide.2025.docx",
+   "heading": "DRUGS AFFECTING THE NERVOUS SYSTEM",
+   "itemCount": 6
+  },
+  {
+   "code": "PH-E4-O05",
+   "text": "Review the mechanism of action (MOA), indications and adverse effects of the following ADRENERGIC BLOCKERS.",
+   "source": "objective docx: Neurology Learning Objectives  Study Guide.2025.docx",
+   "heading": "DRUGS AFFECTING THE NERVOUS SYSTEM",
+   "itemCount": 26
+  },
+  {
+   "code": "PH-E4-O06",
+   "text": "Recognize the effects and uses for drugs which are CHOLINERGIC AGONISTS.",
+   "source": "objective docx: Neurology Learning Objectives  Study Guide.2025.docx",
+   "heading": "DRUGS AFFECTING THE NERVOUS SYSTEM",
+   "itemCount": 12
+  },
+  {
+   "code": "PH-E4-O07",
+   "text": "Recognize the symptoms of a cholinergic crisis.",
+   "source": "objective docx: Neurology Learning Objectives  Study Guide.2025.docx",
+   "heading": "DRUGS AFFECTING THE NERVOUS SYSTEM",
+   "itemCount": 11
+  },
+  {
+   "code": "PH-E4-O08",
+   "text": "Identify the mechanism of action (MOA), indications and adverse effects and important nursing indications of the following cholinergic drug:  Bethanechol",
+   "source": "objective docx: Neurology Learning Objectives  Study Guide.2025.docx",
+   "heading": "DRUGS AFFECTING THE NERVOUS SYSTEM",
+   "itemCount": 9
+  },
+  {
+   "code": "PH-E4-O09",
+   "text": "Recognize the effects and uses for drugs which are ANTI-CHOLINERGIC DRUGS",
+   "source": "objective docx: Neurology Learning Objectives  Study Guide.2025.docx",
+   "heading": "DRUGS AFFECTING THE NERVOUS SYSTEM",
+   "itemCount": 0
+  },
+  {
+   "code": "PH-E4-O10",
+   "text": "Identify the potential side effects of drugs which are in the class of anticholinergics.",
+   "source": "objective docx: Neurology Learning Objectives  Study Guide.2025.docx",
+   "heading": "DRUGS AFFECTING THE NERVOUS SYSTEM",
+   "itemCount": 2
+  },
+  {
+   "code": "PH-E4-O11",
+   "text": "Identify the mechanism of action (MOA), indications and adverse effects and important nursing indications of the following anticholinergic drug: Atropine",
+   "source": "objective docx: Neurology Learning Objectives  Study Guide.2025.docx",
+   "heading": "DRUGS AFFECTING THE NERVOUS SYSTEM",
+   "itemCount": 25
+  },
+  {
+   "code": "PH-E4-O12",
+   "text": "Drugs Affecting the Central Nervous System:  Chapters 14-17, 20",
+   "source": "objective docx: Neurology Learning Objectives  Study Guide.2025.docx",
+   "heading": "DRUGS AFFECTING THE NERVOUS SYSTEM",
+   "itemCount": 5
+  },
+  {
+   "code": "PH-E4-O13",
+   "text": "Identify the mechanism of action (MOA), indications, adverse effects, and important nursing considerations for the following benzodiazepine used for anxiety.",
+   "source": "objective docx: Neurology Learning Objectives  Study Guide.2025.docx",
+   "heading": "DRUGS AFFECTING THE NERVOUS SYSTEM",
+   "itemCount": 15
+  },
+  {
+   "code": "PH-E4-O14",
+   "text": "Describe mechanism of action of SSRI’s, SNRI’s, MOI inhibitors and TCAs in the treatment of depression.",
+   "source": "objective docx: Neurology Learning Objectives  Study Guide.2025.docx",
+   "heading": "DRUGS AFFECTING THE NERVOUS SYSTEM",
+   "itemCount": 15
+  },
+  {
+   "code": "PH-E4-O15",
+   "text": "Recognize symptoms of serotonin syndrome.",
+   "source": "objective docx: Neurology Learning Objectives  Study Guide.2025.docx",
+   "heading": "DRUGS AFFECTING THE NERVOUS SYSTEM",
+   "itemCount": 24
+  },
+  {
+   "code": "PH-E4-O16",
+   "text": "Identify the mechanism of action (MOA), indications, adverse effects, and important nursing considerations for the following antidepressants:",
+   "source": "objective docx: Neurology Learning Objectives  Study Guide.2025.docx",
+   "heading": "DRUGS AFFECTING THE NERVOUS SYSTEM",
+   "itemCount": 8
+  },
+  {
+   "code": "PH-E4-O17",
+   "text": "Discuss the use of Lithium in bipolar disorder and identify significant nursing indications.",
+   "source": "objective docx: Neurology Learning Objectives  Study Guide.2025.docx",
+   "heading": "DRUGS AFFECTING THE NERVOUS SYSTEM",
+   "itemCount": 19
+  },
+  {
+   "code": "PH-E4-O18",
+   "text": "Identify the mechanism of action (MOA), indications, adverse effects and important nursing considerations for amphetamine stimulants used in the treatment of ADHD.",
+   "source": "objective docx: Neurology Learning Objectives  Study Guide.2025.docx",
+   "heading": "DRUGS AFFECTING THE NERVOUS SYSTEM",
+   "itemCount": 12
+  },
+  {
+   "code": "PH-E4-O19",
+   "text": "Identify the MOA, adverse effects and important nursing considerations for the use of the following anti-psychotic medication.",
+   "source": "objective docx: Neurology Learning Objectives  Study Guide.2025.docx",
+   "heading": "DRUGS AFFECTING THE NERVOUS SYSTEM",
+   "itemCount": 16
+  },
+  {
+   "code": "PH-E4-O20",
+   "text": "Identify the mechanism of action, indications, and adverse effects and important nursing considerations for the following antiseizure medications:",
+   "source": "objective docx: Neurology Learning Objectives  Study Guide.2025.docx",
+   "heading": "DRUGS AFFECTING THE NERVOUS SYSTEM",
+   "itemCount": 33
+  },
+  {
+   "code": "PH-E4-O21",
+   "text": "Identify mechanism of action, indications adverse effects, and important nursing considerations for the following medication used in treatment of Parkinson’s Disease",
+   "source": "objective docx: Neurology Learning Objectives  Study Guide.2025.docx",
+   "heading": "DRUGS AFFECTING THE NERVOUS SYSTEM",
+   "itemCount": 32
+  },
+  {
+   "code": "PH-E4-O22",
+   "text": "Identify mechanism of action, indications adverse effects, and important nursing considerations for the following medication used in treatment of Alzheimer’s Disease",
+   "source": "objective docx: Neurology Learning Objectives  Study Guide.2025.docx",
+   "heading": "DRUGS AFFECTING THE NERVOUS SYSTEM",
+   "itemCount": 24
+  }
+ ],
+ "uncoveredObjectives": [
+  "PH-E4-O02",
+  "PH-E4-O09"
+ ],
+ "files": {
+  "exam": {
+   "items": 156,
+   "mapped": 131,
+   "unmapped": 25,
+   "unmappedIds": [
+    "PHARM-EXAM-4-MCQ-001",
+    "PHARM-EXAM-4-MCQ-047",
+    "PHARM-EXAM-4-MCQ-067",
+    "PHARM-EXAM-4-MCQ-068",
+    "PHARM-EXAM-4-MCQ-070",
+    "PHARM-EXAM-4-MCQ-072",
+    "PHARM-EXAM-4-MCQ-073",
+    "PHARM-EXAM-4-MCQ-076",
+    "PHARM-EXAM-4-MCQ-077",
+    "PHARM-EXAM-4-MCQ-078",
+    "PHARM-EXAM-4-MCQ-083",
+    "PHARM-EXAM-4-MCQ-086",
+    "PHARM-EXAM-4-MCQ-087",
+    "PHARM-EXAM-4-MCQ-088",
+    "PHARM-EXAM-4-MCQ-092",
+    "PHARM-EXAM-4-MCQ-093",
+    "PHARM-EXAM-4-SATA-005",
+    "PHARM-EXAM-4-SATA-017",
+    "PHARM-EXAM-4-SATA-019",
+    "PHARM-EXAM-4-SATA-021",
+    "PHARM-EXAM-4-BOWTIE-028",
+    "PHARM-EXAM-4-BOWTIE-036",
+    "PHARM-EXAM-4-BOWTIE-037",
+    "PHARM-EXAM-4-BOWTIE-038",
+    "PHARM-EXAM-4-BOWTIE-039"
+   ],
+   "map": [
+    {
+     "id": "PHARM-EXAM-4-MCQ-001",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-002",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O03"
+     ],
+     "method": "automated-lexical",
+     "score": 0.683,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-003",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O20",
+      "PH-E4-O21",
+      "PH-E4-O22"
+     ],
+     "method": "automated-lexical",
+     "score": 0.469,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-004",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O12"
+     ],
+     "method": "automated-lexical",
+     "score": 0.823,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-005",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O05"
+     ],
+     "method": "human-reviewed",
+     "score": 0.439,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "PH-E4-O20",
+       "PH-E4-O19",
+       "PH-E4-O21"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-006",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O05"
+     ],
+     "method": "human-reviewed",
+     "score": 0.423,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "PH-E4-O21",
+       "PH-E4-O22",
+       "PH-E4-O05"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-007",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O07",
+      "PH-E4-O15"
+     ],
+     "method": "automated-lexical",
+     "score": 0.584,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-008",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O03"
+     ],
+     "method": "automated-lexical",
+     "score": 0.65,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-009",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O08"
+     ],
+     "method": "automated-lexical",
+     "score": 0.734,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-010",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O15",
+      "PH-E4-O11"
+     ],
+     "method": "automated-lexical",
+     "score": 0.631,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-011",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O07"
+     ],
+     "method": "automated-lexical",
+     "score": 0.565,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-012",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O08",
+      "PH-E4-O06"
+     ],
+     "method": "human-reviewed",
+     "score": 0.42,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "medium-random-100",
+      "result": "corrected",
+      "previous": [
+       "PH-E4-O08",
+       "PH-E4-O21",
+       "PH-E4-O22"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-013",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O11",
+      "PH-E4-O07"
+     ],
+     "method": "human-reviewed",
+     "score": 0.343,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "PH-E4-O11",
+       "PH-E4-O21",
+       "PH-E4-O22"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-014",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O11"
+     ],
+     "method": "automated-lexical",
+     "score": 0.449,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-015",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O03"
+     ],
+     "method": "automated-lexical",
+     "score": 0.634,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-016",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O11"
+     ],
+     "method": "automated-lexical",
+     "score": 0.461,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-017",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O03"
+     ],
+     "method": "automated-lexical",
+     "score": 0.719,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-018",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O07",
+      "PH-E4-O05"
+     ],
+     "method": "automated-lexical",
+     "score": 0.462,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-019",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O03"
+     ],
+     "method": "automated-lexical",
+     "score": 0.618,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-020",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O08"
+     ],
+     "method": "automated-lexical",
+     "score": 0.422,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-021",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O13"
+     ],
+     "method": "automated-lexical",
+     "score": 0.624,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-022",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O07",
+      "PH-E4-O15"
+     ],
+     "method": "automated-lexical",
+     "score": 0.584,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-023",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O13"
+     ],
+     "method": "human-reviewed",
+     "score": 0.386,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "PH-E4-O11"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-024",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O14"
+     ],
+     "method": "automated-lexical",
+     "score": 0.848,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-025",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O16",
+      "PH-E4-O14"
+     ],
+     "method": "human-reviewed",
+     "score": 0.242,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "PH-E4-O16",
+       "PH-E4-O20",
+       "PH-E4-O14"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-026",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O11",
+      "PH-E4-O14"
+     ],
+     "method": "automated-lexical",
+     "score": 0.469,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-027",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O15"
+     ],
+     "method": "automated-lexical",
+     "score": 0.668,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-028",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O14"
+     ],
+     "method": "automated-lexical",
+     "score": 0.748,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-029",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O15"
+     ],
+     "method": "automated-lexical",
+     "score": 0.802,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-030",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O16"
+     ],
+     "method": "human-reviewed",
+     "score": 0.254,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "PH-E4-O07",
+       "PH-E4-O16",
+       "PH-E4-O14"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-031",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O17"
+     ],
+     "method": "automated-lexical",
+     "score": 0.923,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-032",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O17"
+     ],
+     "method": "automated-lexical",
+     "score": 0.858,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-033",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O17"
+     ],
+     "method": "automated-lexical",
+     "score": 0.758,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-034",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O18"
+     ],
+     "method": "automated-lexical",
+     "score": 0.501,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-035",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O05"
+     ],
+     "method": "automated-lexical",
+     "score": 0.508,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-036",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O19"
+     ],
+     "method": "human-reviewed",
+     "score": 0.369,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "PH-E4-O03",
+       "PH-E4-O15"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-037",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O15"
+     ],
+     "method": "automated-lexical",
+     "score": 0.641,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-038",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O19"
+     ],
+     "method": "human-reviewed",
+     "score": 0.425,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "PH-E4-O17"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-039",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O15",
+      "PH-E4-O03"
+     ],
+     "method": "automated-lexical",
+     "score": 0.47,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-040",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O20"
+     ],
+     "method": "human-reviewed",
+     "score": 0.242,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "PH-E4-O16",
+       "PH-E4-O20",
+       "PH-E4-O08"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-041",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O20",
+      "PH-E4-O19",
+      "PH-E4-O21"
+     ],
+     "method": "automated-lexical",
+     "score": 0.477,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-042",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O20"
+     ],
+     "method": "human-reviewed",
+     "score": 0.26,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "PH-E4-O20",
+       "PH-E4-O17",
+       "PH-E4-O21"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-043",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O20",
+      "PH-E4-O19",
+      "PH-E4-O21"
+     ],
+     "method": "automated-lexical",
+     "score": 0.48,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-044",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O20"
+     ],
+     "method": "automated-lexical",
+     "score": 0.715,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-045",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O20"
+     ],
+     "method": "human-reviewed",
+     "score": 0.439,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "PH-E4-O20",
+       "PH-E4-O19",
+       "PH-E4-O21"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-046",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O20"
+     ],
+     "method": "human-reviewed",
+     "score": 0.352,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "PH-E4-O20",
+       "PH-E4-O19",
+       "PH-E4-O21"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-047",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-048",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O20",
+      "PH-E4-O03"
+     ],
+     "method": "automated-lexical",
+     "score": 0.621,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-049",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O17"
+     ],
+     "method": "automated-lexical",
+     "score": 0.534,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-050",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O20"
+     ],
+     "method": "human-reviewed",
+     "score": 0.242,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "PH-E4-O16",
+       "PH-E4-O20",
+       "PH-E4-O08"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-051",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O03",
+      "PH-E4-O21"
+     ],
+     "method": "automated-lexical",
+     "score": 0.46,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-052",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O21"
+     ],
+     "method": "human-reviewed",
+     "score": 0.273,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "PH-E4-O07",
+       "PH-E4-O15",
+       "PH-E4-O04"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-053",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O20",
+      "PH-E4-O19",
+      "PH-E4-O21"
+     ],
+     "method": "automated-lexical",
+     "score": 0.475,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-054",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O21"
+     ],
+     "method": "human-reviewed",
+     "score": 0.367,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "PH-E4-O10",
+       "PH-E4-O20"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-055",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O21"
+     ],
+     "method": "human-reviewed",
+     "score": 0.9,
+     "confidence": "high",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "high-sha256-50",
+      "result": "corrected",
+      "previous": [
+       "PH-E4-O13"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-056",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O05"
+     ],
+     "method": "automated-lexical",
+     "score": 0.508,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-057",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O22"
+     ],
+     "method": "automated-lexical",
+     "score": 0.671,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-058",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O22"
+     ],
+     "method": "human-reviewed",
+     "score": 0.439,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "PH-E4-O20",
+       "PH-E4-O19",
+       "PH-E4-O21"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-059",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O15"
+     ],
+     "method": "automated-lexical",
+     "score": 0.664,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-060",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O14"
+     ],
+     "method": "automated-lexical",
+     "score": 0.48,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-061",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O21",
+      "PH-E4-O22"
+     ],
+     "method": "automated-lexical",
+     "score": 0.48,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-062",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O05"
+     ],
+     "method": "automated-lexical",
+     "score": 0.508,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-063",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O03"
+     ],
+     "method": "automated-lexical",
+     "score": 0.508,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-064",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O05"
+     ],
+     "method": "automated-lexical",
+     "score": 0.48,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-065",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O03"
+     ],
+     "method": "automated-lexical",
+     "score": 0.66,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-066",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O20",
+      "PH-E4-O19",
+      "PH-E4-O21"
+     ],
+     "method": "automated-lexical",
+     "score": 0.461,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-067",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-068",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.41,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "PH-E4-O05"
+      ],
+      "sourceGap": "No GI learning objective in the available Exam 4 instructor objective text or map."
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-069",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O03"
+     ],
+     "method": "automated-lexical",
+     "score": 0.581,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-070",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.431,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "PH-E4-O14"
+      ],
+      "sourceGap": "No GI learning objective in the available Exam 4 instructor objective text or map."
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-071",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O05"
+     ],
+     "method": "automated-lexical",
+     "score": 0.592,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-072",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.386,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "PH-E4-O11"
+      ],
+      "sourceGap": "No GI learning objective in the available Exam 4 instructor objective text or map."
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-073",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.343,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "PH-E4-O20",
+       "PH-E4-O19",
+       "PH-E4-O11"
+      ],
+      "sourceGap": "No GI learning objective in the available Exam 4 instructor objective text or map."
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-074",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O11"
+     ],
+     "method": "automated-lexical",
+     "score": 0.791,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-075",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O15",
+      "PH-E4-O05"
+     ],
+     "method": "automated-lexical",
+     "score": 0.457,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-076",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-077",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-078",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.439,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "PH-E4-O20",
+       "PH-E4-O19",
+       "PH-E4-O21"
+      ],
+      "sourceGap": "No GI learning objective in the available Exam 4 instructor objective text or map."
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-079",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O17"
+     ],
+     "method": "automated-lexical",
+     "score": 0.878,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-080",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O17"
+     ],
+     "method": "automated-lexical",
+     "score": 0.878,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-081",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O17"
+     ],
+     "method": "automated-lexical",
+     "score": 0.82,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-082",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O20"
+     ],
+     "method": "human-reviewed",
+     "score": 0.293,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "PH-E4-O10"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-083",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-084",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O20"
+     ],
+     "method": "human-reviewed",
+     "score": 0.439,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "PH-E4-O20",
+       "PH-E4-O19",
+       "PH-E4-O21"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-085",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O07"
+     ],
+     "method": "automated-lexical",
+     "score": 0.585,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-086",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-087",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-088",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.017
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-089",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O21"
+     ],
+     "method": "human-reviewed",
+     "score": 0.242,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "PH-E4-O16",
+       "PH-E4-O20",
+       "PH-E4-O08"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-090",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O07",
+      "PH-E4-O15"
+     ],
+     "method": "automated-lexical",
+     "score": 0.563,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-091",
+     "kind": "exam-mcq",
+     "objectives": [
+      "PH-E4-O03"
+     ],
+     "method": "automated-lexical",
+     "score": 0.571,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-092",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0
+    },
+    {
+     "id": "PHARM-EXAM-4-MCQ-093",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.242,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "unmapped",
+      "previous": [
+       "PH-E4-O16",
+       "PH-E4-O20",
+       "PH-E4-O08"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-SATA-001",
+     "kind": "exam-sata",
+     "objectives": [
+      "PH-E4-O04"
+     ],
+     "method": "human-reviewed",
+     "score": 0.439,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "PH-E4-O20",
+       "PH-E4-O19",
+       "PH-E4-O21"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-SATA-002",
+     "kind": "exam-sata",
+     "objectives": [
+      "PH-E4-O08",
+      "PH-E4-O21",
+      "PH-E4-O22"
+     ],
+     "method": "automated-lexical",
+     "score": 0.517,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-SATA-003",
+     "kind": "exam-sata",
+     "objectives": [
+      "PH-E4-O11",
+      "PH-E4-O10"
+     ],
+     "method": "human-reviewed",
+     "score": 0.449,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "PH-E4-O11"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-SATA-004",
+     "kind": "exam-sata",
+     "objectives": [
+      "PH-E4-O11"
+     ],
+     "method": "automated-lexical",
+     "score": 0.657,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-SATA-005",
+     "kind": "exam-sata",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0
+    },
+    {
+     "id": "PHARM-EXAM-4-SATA-006",
+     "kind": "exam-sata",
+     "objectives": [
+      "PH-E4-O13"
+     ],
+     "method": "automated-lexical",
+     "score": 0.496,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-SATA-007",
+     "kind": "exam-sata",
+     "objectives": [
+      "PH-E4-O15"
+     ],
+     "method": "automated-lexical",
+     "score": 0.846,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-SATA-008",
+     "kind": "exam-sata",
+     "objectives": [
+      "PH-E4-O16",
+      "PH-E4-O10"
+     ],
+     "method": "human-reviewed",
+     "score": 0.242,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "PH-E4-O16",
+       "PH-E4-O20",
+       "PH-E4-O08"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-SATA-009",
+     "kind": "exam-sata",
+     "objectives": [
+      "PH-E4-O17"
+     ],
+     "method": "automated-lexical",
+     "score": 0.843,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-SATA-010",
+     "kind": "exam-sata",
+     "objectives": [
+      "PH-E4-O18"
+     ],
+     "method": "human-reviewed",
+     "score": 0.439,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "PH-E4-O20",
+       "PH-E4-O19",
+       "PH-E4-O21"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-SATA-011",
+     "kind": "exam-sata",
+     "objectives": [
+      "PH-E4-O19"
+     ],
+     "method": "human-reviewed",
+     "score": 0.369,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "PH-E4-O07",
+       "PH-E4-O11",
+       "PH-E4-O15"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-SATA-012",
+     "kind": "exam-sata",
+     "objectives": [
+      "PH-E4-O05"
+     ],
+     "method": "automated-lexical",
+     "score": 0.611,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-SATA-013",
+     "kind": "exam-sata",
+     "objectives": [
+      "PH-E4-O05"
+     ],
+     "method": "automated-lexical",
+     "score": 0.529,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-SATA-014",
+     "kind": "exam-sata",
+     "objectives": [
+      "PH-E4-O20"
+     ],
+     "method": "human-reviewed",
+     "score": 0.439,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "PH-E4-O20",
+       "PH-E4-O19",
+       "PH-E4-O21"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-SATA-015",
+     "kind": "exam-sata",
+     "objectives": [
+      "PH-E4-O20"
+     ],
+     "method": "automated-lexical",
+     "score": 0.855,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-SATA-016",
+     "kind": "exam-sata",
+     "objectives": [
+      "PH-E4-O22"
+     ],
+     "method": "automated-lexical",
+     "score": 0.731,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-SATA-017",
+     "kind": "exam-sata",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.439,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "PH-E4-O20",
+       "PH-E4-O19",
+       "PH-E4-O21"
+      ],
+      "sourceGap": "No GI learning objective in the available Exam 4 instructor objective text or map."
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-SATA-018",
+     "kind": "exam-sata",
+     "objectives": [
+      "PH-E4-O05"
+     ],
+     "method": "automated-lexical",
+     "score": 0.592,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-SATA-019",
+     "kind": "exam-sata",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.439,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "PH-E4-O20",
+       "PH-E4-O19",
+       "PH-E4-O21"
+      ],
+      "sourceGap": "No GI learning objective in the available Exam 4 instructor objective text or map."
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-SATA-020",
+     "kind": "exam-sata",
+     "objectives": [
+      "PH-E4-O20",
+      "PH-E4-O21",
+      "PH-E4-O22"
+     ],
+     "method": "automated-lexical",
+     "score": 0.464,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-SATA-021",
+     "kind": "exam-sata",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0
+    },
+    {
+     "id": "PHARM-EXAM-4-SATA-022",
+     "kind": "exam-sata",
+     "objectives": [
+      "PH-E4-O21",
+      "PH-E4-O22",
+      "PH-E4-O20"
+     ],
+     "method": "automated-lexical",
+     "score": 0.47,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-BOWTIE-001",
+     "kind": "exam-bowtie",
+     "objectives": [
+      "PH-E4-O04"
+     ],
+     "method": "human-reviewed",
+     "score": 0.213,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "PH-E4-O16"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-BOWTIE-002",
+     "kind": "exam-bowtie",
+     "objectives": [
+      "PH-E4-O14",
+      "PH-E4-O15",
+      "PH-E4-O11"
+     ],
+     "method": "automated-lexical",
+     "score": 0.564,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-BOWTIE-003",
+     "kind": "exam-bowtie",
+     "objectives": [
+      "PH-E4-O19"
+     ],
+     "method": "human-reviewed",
+     "score": 0.406,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "PH-E4-O11"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-BOWTIE-004",
+     "kind": "exam-bowtie",
+     "objectives": [
+      "PH-E4-O17"
+     ],
+     "method": "automated-lexical",
+     "score": 0.879,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-BOWTIE-005",
+     "kind": "exam-bowtie",
+     "objectives": [
+      "PH-E4-O20"
+     ],
+     "method": "human-reviewed",
+     "score": 0.374,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "PH-E4-O20",
+       "PH-E4-O21",
+       "PH-E4-O22"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-BOWTIE-006",
+     "kind": "exam-bowtie",
+     "objectives": [
+      "PH-E4-O05"
+     ],
+     "method": "automated-lexical",
+     "score": 0.504,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-BOWTIE-007",
+     "kind": "exam-bowtie",
+     "objectives": [
+      "PH-E4-O08"
+     ],
+     "method": "automated-lexical",
+     "score": 0.697,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-BOWTIE-008",
+     "kind": "exam-bowtie",
+     "objectives": [
+      "PH-E4-O22"
+     ],
+     "method": "automated-lexical",
+     "score": 0.791,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-BOWTIE-009",
+     "kind": "exam-bowtie",
+     "objectives": [
+      "PH-E4-O18"
+     ],
+     "method": "human-reviewed",
+     "score": 0.315,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "PH-E4-O17",
+       "PH-E4-O18"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-BOWTIE-010",
+     "kind": "exam-bowtie",
+     "objectives": [
+      "PH-E4-O12"
+     ],
+     "method": "automated-lexical",
+     "score": 0.758,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-BOWTIE-011",
+     "kind": "exam-bowtie",
+     "objectives": [
+      "PH-E4-O04"
+     ],
+     "method": "human-reviewed",
+     "score": 0.213,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "PH-E4-O16"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-BOWTIE-012",
+     "kind": "exam-bowtie",
+     "objectives": [
+      "PH-E4-O04"
+     ],
+     "method": "human-reviewed",
+     "score": 0.39,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "PH-E4-O03",
+       "PH-E4-O10"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-BOWTIE-013",
+     "kind": "exam-bowtie",
+     "objectives": [
+      "PH-E4-O05"
+     ],
+     "method": "automated-lexical",
+     "score": 0.486,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-BOWTIE-014",
+     "kind": "exam-bowtie",
+     "objectives": [
+      "PH-E4-O05"
+     ],
+     "method": "automated-lexical",
+     "score": 0.592,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-BOWTIE-015",
+     "kind": "exam-bowtie",
+     "objectives": [
+      "PH-E4-O05"
+     ],
+     "method": "human-reviewed",
+     "score": 0.392,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "PH-E4-O07",
+       "PH-E4-O03"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-BOWTIE-016",
+     "kind": "exam-bowtie",
+     "objectives": [
+      "PH-E4-O11"
+     ],
+     "method": "automated-lexical",
+     "score": 0.631,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-BOWTIE-017",
+     "kind": "exam-bowtie",
+     "objectives": [
+      "PH-E4-O11"
+     ],
+     "method": "human-reviewed",
+     "score": 0.336,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "PH-E4-O02",
+       "PH-E4-O11"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-BOWTIE-018",
+     "kind": "exam-bowtie",
+     "objectives": [
+      "PH-E4-O13"
+     ],
+     "method": "automated-lexical",
+     "score": 0.645,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-BOWTIE-019",
+     "kind": "exam-bowtie",
+     "objectives": [
+      "PH-E4-O14",
+      "PH-E4-O15"
+     ],
+     "method": "automated-lexical",
+     "score": 0.642,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-BOWTIE-020",
+     "kind": "exam-bowtie",
+     "objectives": [
+      "PH-E4-O11"
+     ],
+     "method": "automated-lexical",
+     "score": 0.501,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-BOWTIE-021",
+     "kind": "exam-bowtie",
+     "objectives": [
+      "PH-E4-O15"
+     ],
+     "method": "automated-lexical",
+     "score": 0.736,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-BOWTIE-022",
+     "kind": "exam-bowtie",
+     "objectives": [
+      "PH-E4-O17"
+     ],
+     "method": "automated-lexical",
+     "score": 0.869,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-BOWTIE-023",
+     "kind": "exam-bowtie",
+     "objectives": [
+      "PH-E4-O17"
+     ],
+     "method": "automated-lexical",
+     "score": 0.878,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-BOWTIE-024",
+     "kind": "exam-bowtie",
+     "objectives": [
+      "PH-E4-O18"
+     ],
+     "method": "human-reviewed",
+     "score": 0.347,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "PH-E4-O15",
+       "PH-E4-O20",
+       "PH-E4-O18"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-BOWTIE-025",
+     "kind": "exam-bowtie",
+     "objectives": [
+      "PH-E4-O15"
+     ],
+     "method": "automated-lexical",
+     "score": 0.549,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-BOWTIE-026",
+     "kind": "exam-bowtie",
+     "objectives": [
+      "PH-E4-O13"
+     ],
+     "method": "automated-lexical",
+     "score": 0.933,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-BOWTIE-027",
+     "kind": "exam-bowtie",
+     "objectives": [
+      "PH-E4-O07",
+      "PH-E4-O15"
+     ],
+     "method": "automated-lexical",
+     "score": 0.473,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-BOWTIE-028",
+     "kind": "exam-bowtie",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0
+    },
+    {
+     "id": "PHARM-EXAM-4-BOWTIE-029",
+     "kind": "exam-bowtie",
+     "objectives": [
+      "PH-E4-O20"
+     ],
+     "method": "human-reviewed",
+     "score": 0.449,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "PH-E4-O10"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-BOWTIE-030",
+     "kind": "exam-bowtie",
+     "objectives": [
+      "PH-E4-O20"
+     ],
+     "method": "human-reviewed",
+     "score": 0.439,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "PH-E4-O20",
+       "PH-E4-O19",
+       "PH-E4-O21"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-BOWTIE-031",
+     "kind": "exam-bowtie",
+     "objectives": [
+      "PH-E4-O21"
+     ],
+     "method": "human-reviewed",
+     "score": 0.388,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "PH-E4-O03",
+       "PH-E4-O20",
+       "PH-E4-O19"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-BOWTIE-032",
+     "kind": "exam-bowtie",
+     "objectives": [
+      "PH-E4-O21",
+      "PH-E4-O11"
+     ],
+     "method": "automated-lexical",
+     "score": 0.605,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-BOWTIE-033",
+     "kind": "exam-bowtie",
+     "objectives": [
+      "PH-E4-O22"
+     ],
+     "method": "human-reviewed",
+     "score": 0.346,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "PH-E4-O22",
+       "PH-E4-O03"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-BOWTIE-034",
+     "kind": "exam-bowtie",
+     "objectives": [
+      "PH-E4-O05"
+     ],
+     "method": "automated-lexical",
+     "score": 0.508,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-BOWTIE-035",
+     "kind": "exam-bowtie",
+     "objectives": [
+      "PH-E4-O05"
+     ],
+     "method": "automated-lexical",
+     "score": 0.657,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-BOWTIE-036",
+     "kind": "exam-bowtie",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.439,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "PH-E4-O20",
+       "PH-E4-O19",
+       "PH-E4-O21"
+      ],
+      "sourceGap": "No GI learning objective in the available Exam 4 instructor objective text or map."
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-BOWTIE-037",
+     "kind": "exam-bowtie",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.439,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "PH-E4-O20",
+       "PH-E4-O19",
+       "PH-E4-O21"
+      ],
+      "sourceGap": "No GI learning objective in the available Exam 4 instructor objective text or map."
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-BOWTIE-038",
+     "kind": "exam-bowtie",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.405,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "PH-E4-O11"
+      ],
+      "sourceGap": "No GI learning objective in the available Exam 4 instructor objective text or map."
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-BOWTIE-039",
+     "kind": "exam-bowtie",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.43,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "PH-E4-O18"
+      ],
+      "sourceGap": "No GI learning objective in the available Exam 4 instructor objective text or map."
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-BOWTIE-040",
+     "kind": "exam-bowtie",
+     "objectives": [
+      "PH-E4-O07"
+     ],
+     "method": "automated-lexical",
+     "score": 0.617,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-BOWTIE-041",
+     "kind": "exam-bowtie",
+     "objectives": [
+      "PH-E4-O12"
+     ],
+     "method": "automated-lexical",
+     "score": 0.803,
+     "confidence": "high"
+    }
+   ]
+  },
+  "terms": {
+   "items": 150,
+   "mapped": 126,
+   "unmapped": 24,
+   "unmappedIds": [
+    "PHARM-EXAM-4-FC-060",
+    "PHARM-EXAM-4-FC-089",
+    "PHARM-EXAM-4-FC-090",
+    "PHARM-EXAM-4-FC-092",
+    "PHARM-EXAM-4-FC-093",
+    "PHARM-EXAM-4-FC-097",
+    "PHARM-EXAM-4-FC-099",
+    "PHARM-EXAM-4-FC-100",
+    "PHARM-EXAM-4-FC-101",
+    "PHARM-EXAM-4-FC-104",
+    "PHARM-EXAM-4-FC-107",
+    "PHARM-EXAM-4-FC-109",
+    "PHARM-EXAM-4-FC-110",
+    "PHARM-EXAM-4-FC-112",
+    "PHARM-EXAM-4-FC-113",
+    "PHARM-EXAM-4-FC-114",
+    "PHARM-EXAM-4-FC-116",
+    "PHARM-EXAM-4-FC-117",
+    "PHARM-EXAM-4-FC-118",
+    "PHARM-EXAM-4-FC-120",
+    "PHARM-EXAM-4-FC-121",
+    "PHARM-EXAM-4-FC-141",
+    "PHARM-EXAM-4-FC-148",
+    "PHARM-EXAM-4-FC-150"
+   ],
+   "map": [
+    {
+     "id": "PHARM-EXAM-4-FC-001",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O01"
+     ],
+     "method": "automated-lexical",
+     "score": 0.582,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-002",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O01"
+     ],
+     "method": "automated-lexical",
+     "score": 0.582,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-003",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O03"
+     ],
+     "method": "automated-lexical",
+     "score": 0.623,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-004",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O03"
+     ],
+     "method": "automated-lexical",
+     "score": 0.544,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-005",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O03"
+     ],
+     "method": "automated-lexical",
+     "score": 0.665,
+     "confidence": "high",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "high-sha256-50",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-006",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O03",
+      "PH-E4-O01"
+     ],
+     "method": "automated-lexical",
+     "score": 0.576,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-007",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O03"
+     ],
+     "method": "automated-lexical",
+     "score": 0.618,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-008",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O03"
+     ],
+     "method": "automated-lexical",
+     "score": 0.66,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-009",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O03"
+     ],
+     "method": "automated-lexical",
+     "score": 0.789,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-010",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O06",
+      "PH-E4-O04"
+     ],
+     "method": "automated-lexical",
+     "score": 0.515,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-011",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O06"
+     ],
+     "method": "automated-lexical",
+     "score": 0.458,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-012",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O03"
+     ],
+     "method": "automated-lexical",
+     "score": 0.572,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-013",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O06",
+      "PH-E4-O04"
+     ],
+     "method": "automated-lexical",
+     "score": 0.515,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-014",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O06"
+     ],
+     "method": "automated-lexical",
+     "score": 0.458,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-015",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O05"
+     ],
+     "method": "automated-lexical",
+     "score": 0.627,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-016",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O05"
+     ],
+     "method": "automated-lexical",
+     "score": 0.606,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-017",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O05"
+     ],
+     "method": "automated-lexical",
+     "score": 0.681,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-018",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O05"
+     ],
+     "method": "automated-lexical",
+     "score": 0.728,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-019",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O05"
+     ],
+     "method": "automated-lexical",
+     "score": 0.572,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-020",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O06"
+     ],
+     "method": "automated-lexical",
+     "score": 0.809,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-021",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O07",
+      "PH-E4-O06"
+     ],
+     "method": "automated-lexical",
+     "score": 0.691,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-022",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O06",
+      "PH-E4-O08"
+     ],
+     "method": "automated-lexical",
+     "score": 0.716,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-023",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O08",
+      "PH-E4-O06"
+     ],
+     "method": "automated-lexical",
+     "score": 0.771,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-024",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O08",
+      "PH-E4-O06"
+     ],
+     "method": "automated-lexical",
+     "score": 0.5,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-025",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O11"
+     ],
+     "method": "automated-lexical",
+     "score": 0.789,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-026",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O11"
+     ],
+     "method": "automated-lexical",
+     "score": 0.789,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-027",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O11"
+     ],
+     "method": "automated-lexical",
+     "score": 0.852,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-028",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O11"
+     ],
+     "method": "automated-lexical",
+     "score": 0.848,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-029",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O11"
+     ],
+     "method": "automated-lexical",
+     "score": 0.857,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-030",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O13"
+     ],
+     "method": "automated-lexical",
+     "score": 0.893,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-031",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O13"
+     ],
+     "method": "automated-lexical",
+     "score": 0.699,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-032",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O13"
+     ],
+     "method": "automated-lexical",
+     "score": 0.298,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-033",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O13"
+     ],
+     "method": "automated-lexical",
+     "score": 0.301,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-034",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O13"
+     ],
+     "method": "automated-lexical",
+     "score": 0.858,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-035",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O14",
+      "PH-E4-O16"
+     ],
+     "method": "automated-lexical",
+     "score": 0.514,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-036",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O14"
+     ],
+     "method": "automated-lexical",
+     "score": 0.746,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-037",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O14"
+     ],
+     "method": "automated-lexical",
+     "score": 0.52,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-038",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O14"
+     ],
+     "method": "human-reviewed",
+     "score": 0.42,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "PH-E4-O16"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-039",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O16",
+      "PH-E4-O14",
+      "PH-E4-O07"
+     ],
+     "method": "automated-lexical",
+     "score": 0.493,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-040",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O15"
+     ],
+     "method": "automated-lexical",
+     "score": 0.901,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-041",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O11"
+     ],
+     "method": "automated-lexical",
+     "score": 0.616,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-042",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O16"
+     ],
+     "method": "human-reviewed",
+     "score": 0.432,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "PH-E4-O16",
+       "PH-E4-O14"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-043",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O11"
+     ],
+     "method": "automated-lexical",
+     "score": 0.83,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-044",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O14"
+     ],
+     "method": "automated-lexical",
+     "score": 0.69,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-045",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O16"
+     ],
+     "method": "human-reviewed",
+     "score": 0.33,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "PH-E4-O16",
+       "PH-E4-O17"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-046",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O15"
+     ],
+     "method": "automated-lexical",
+     "score": 0.601,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-047",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O15",
+      "PH-E4-O16"
+     ],
+     "method": "automated-lexical",
+     "score": 0.558,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-048",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O14"
+     ],
+     "method": "automated-lexical",
+     "score": 0.494,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-049",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O13"
+     ],
+     "method": "automated-lexical",
+     "score": 0.467,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-050",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O15"
+     ],
+     "method": "automated-lexical",
+     "score": 0.754,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-051",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O17"
+     ],
+     "method": "automated-lexical",
+     "score": 0.84,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-052",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O17"
+     ],
+     "method": "automated-lexical",
+     "score": 0.799,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-053",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O17"
+     ],
+     "method": "automated-lexical",
+     "score": 0.855,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-054",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O17"
+     ],
+     "method": "automated-lexical",
+     "score": 0.823,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-055",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O18"
+     ],
+     "method": "automated-lexical",
+     "score": 0.366,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-056",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O18"
+     ],
+     "method": "automated-lexical",
+     "score": 0.645,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-057",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O18"
+     ],
+     "method": "automated-lexical",
+     "score": 0.517,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-058",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O18"
+     ],
+     "method": "human-reviewed",
+     "score": 0.414,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "PH-E4-O17"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-059",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O18"
+     ],
+     "method": "automated-lexical",
+     "score": 0.429,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-060",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.318,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "unmapped",
+      "previous": [
+       "PH-E4-O11"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-061",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O19"
+     ],
+     "method": "human-reviewed",
+     "score": 0.397,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "PH-E4-O03",
+       "PH-E4-O11"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-062",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O03"
+     ],
+     "method": "automated-lexical",
+     "score": 0.465,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-063",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O17"
+     ],
+     "method": "automated-lexical",
+     "score": 0.47,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-064",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O19"
+     ],
+     "method": "human-reviewed",
+     "score": 0.391,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "PH-E4-O11"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-065",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O19"
+     ],
+     "method": "human-reviewed",
+     "score": 0.378,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "PH-E4-O11"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-066",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O19"
+     ],
+     "method": "human-reviewed",
+     "score": 0.449,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "PH-E4-O11"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-067",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O19"
+     ],
+     "method": "human-reviewed",
+     "score": 0.398,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "PH-E4-O11",
+       "PH-E4-O15"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-068",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O19"
+     ],
+     "method": "human-reviewed",
+     "score": 0.449,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "PH-E4-O11"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-069",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O20"
+     ],
+     "method": "automated-lexical",
+     "score": 0.65,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-070",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O20"
+     ],
+     "method": "automated-lexical",
+     "score": 0.756,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-071",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O13"
+     ],
+     "method": "automated-lexical",
+     "score": 0.773,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-072",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O20"
+     ],
+     "method": "automated-lexical",
+     "score": 0.676,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-073",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O20"
+     ],
+     "method": "automated-lexical",
+     "score": 0.708,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-074",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O20"
+     ],
+     "method": "automated-lexical",
+     "score": 0.603,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-075",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O20"
+     ],
+     "method": "automated-lexical",
+     "score": 0.868,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-076",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O20"
+     ],
+     "method": "automated-lexical",
+     "score": 0.838,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-077",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O20"
+     ],
+     "method": "automated-lexical",
+     "score": 0.756,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-078",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O17"
+     ],
+     "method": "automated-lexical",
+     "score": 0.621,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-079",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O20"
+     ],
+     "method": "automated-lexical",
+     "score": 0.838,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-080",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O20"
+     ],
+     "method": "automated-lexical",
+     "score": 0.819,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-081",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O21"
+     ],
+     "method": "automated-lexical",
+     "score": 0.451,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-082",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O21"
+     ],
+     "method": "automated-lexical",
+     "score": 0.627,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-083",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O21"
+     ],
+     "method": "human-reviewed",
+     "score": 0.424,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "PH-E4-O21",
+       "PH-E4-O22"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-084",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O21",
+      "PH-E4-O22"
+     ],
+     "method": "automated-lexical",
+     "score": 0.468,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-085",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O22"
+     ],
+     "method": "human-reviewed",
+     "score": 0.309,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "PH-E4-O21",
+       "PH-E4-O22",
+       "PH-E4-O14"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-086",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O22"
+     ],
+     "method": "automated-lexical",
+     "score": 0.627,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-087",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O22"
+     ],
+     "method": "human-reviewed",
+     "score": 0.351,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "PH-E4-O21",
+       "PH-E4-O22"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-088",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O21",
+      "PH-E4-O22"
+     ],
+     "method": "automated-lexical",
+     "score": 0.482,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-089",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.347,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "PH-E4-O16",
+       "PH-E4-O08"
+      ],
+      "sourceGap": "No GI learning objective in the available Exam 4 instructor objective text or map."
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-090",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.242,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "unmapped",
+      "previous": [
+       "PH-E4-O16",
+       "PH-E4-O08",
+       "PH-E4-O20"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-091",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O20",
+      "PH-E4-O19",
+      "PH-E4-O21"
+     ],
+     "method": "automated-lexical",
+     "score": 0.477,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-092",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.242,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "unmapped",
+      "previous": [
+       "PH-E4-O16",
+       "PH-E4-O08",
+       "PH-E4-O20"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-093",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.242,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "unmapped",
+      "previous": [
+       "PH-E4-O16",
+       "PH-E4-O08",
+       "PH-E4-O20"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-094",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O20",
+      "PH-E4-O19",
+      "PH-E4-O21"
+     ],
+     "method": "automated-lexical",
+     "score": 0.515,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-095",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O03"
+     ],
+     "method": "automated-lexical",
+     "score": 0.556,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-096",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O21",
+      "PH-E4-O22"
+     ],
+     "method": "automated-lexical",
+     "score": 0.482,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-097",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.425,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "PH-E4-O14"
+      ],
+      "sourceGap": "No GI learning objective in the available Exam 4 instructor objective text or map."
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-098",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O21",
+      "PH-E4-O22"
+     ],
+     "method": "automated-lexical",
+     "score": 0.494,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-099",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.423,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "PH-E4-O16",
+       "PH-E4-O08"
+      ],
+      "sourceGap": "No GI learning objective in the available Exam 4 instructor objective text or map."
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-100",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.391,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "PH-E4-O16",
+       "PH-E4-O20"
+      ],
+      "sourceGap": "No GI learning objective in the available Exam 4 instructor objective text or map."
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-101",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.347,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "PH-E4-O16",
+       "PH-E4-O08"
+      ],
+      "sourceGap": "No GI learning objective in the available Exam 4 instructor objective text or map."
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-102",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O21",
+      "PH-E4-O22"
+     ],
+     "method": "automated-lexical",
+     "score": 0.494,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-103",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O21",
+      "PH-E4-O22"
+     ],
+     "method": "automated-lexical",
+     "score": 0.581,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-104",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.017
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-105",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O11"
+     ],
+     "method": "automated-lexical",
+     "score": 0.924,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-106",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O11"
+     ],
+     "method": "automated-lexical",
+     "score": 0.878,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-107",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.347,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "PH-E4-O16",
+       "PH-E4-O08"
+      ],
+      "sourceGap": "No GI learning objective in the available Exam 4 instructor objective text or map."
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-108",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O15"
+     ],
+     "method": "automated-lexical",
+     "score": 0.603,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-109",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.391,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "PH-E4-O16",
+       "PH-E4-O20"
+      ],
+      "sourceGap": "No GI learning objective in the available Exam 4 instructor objective text or map."
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-110",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.347,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "PH-E4-O16",
+       "PH-E4-O08"
+      ],
+      "sourceGap": "No GI learning objective in the available Exam 4 instructor objective text or map."
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-111",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O18"
+     ],
+     "method": "automated-lexical",
+     "score": 0.522,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-112",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.347,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "PH-E4-O16",
+       "PH-E4-O08"
+      ],
+      "sourceGap": "No GI learning objective in the available Exam 4 instructor objective text or map."
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-113",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.423,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "PH-E4-O16",
+       "PH-E4-O08"
+      ],
+      "sourceGap": "No GI learning objective in the available Exam 4 instructor objective text or map."
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-114",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.391,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "PH-E4-O16",
+       "PH-E4-O20"
+      ],
+      "sourceGap": "No GI learning objective in the available Exam 4 instructor objective text or map."
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-115",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O03"
+     ],
+     "method": "automated-lexical",
+     "score": 0.592,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-116",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.316,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "PH-E4-O08",
+       "PH-E4-O16"
+      ],
+      "sourceGap": "No GI learning objective in the available Exam 4 instructor objective text or map."
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-117",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.423,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "PH-E4-O16",
+       "PH-E4-O08"
+      ],
+      "sourceGap": "No GI learning objective in the available Exam 4 instructor objective text or map."
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-118",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.391,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "PH-E4-O16",
+       "PH-E4-O20"
+      ],
+      "sourceGap": "No GI learning objective in the available Exam 4 instructor objective text or map."
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-119",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O12"
+     ],
+     "method": "automated-lexical",
+     "score": 0.798,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-120",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.391,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "PH-E4-O16",
+       "PH-E4-O20"
+      ],
+      "sourceGap": "No GI learning objective in the available Exam 4 instructor objective text or map."
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-121",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.391,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "medium-random-100",
+      "result": "unmapped",
+      "previous": [
+       "PH-E4-O16",
+       "PH-E4-O20"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-122",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O12"
+     ],
+     "method": "automated-lexical",
+     "score": 0.556,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-123",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O13",
+      "PH-E4-O06"
+     ],
+     "method": "automated-lexical",
+     "score": 0.538,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-124",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O05"
+     ],
+     "method": "automated-lexical",
+     "score": 0.554,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-125",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O05"
+     ],
+     "method": "automated-lexical",
+     "score": 0.647,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-126",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O08",
+      "PH-E4-O06"
+     ],
+     "method": "human-reviewed",
+     "score": 0.405,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "PH-E4-O08",
+       "PH-E4-O21",
+       "PH-E4-O22"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-127",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O11"
+     ],
+     "method": "automated-lexical",
+     "score": 0.648,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-128",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O13"
+     ],
+     "method": "human-reviewed",
+     "score": 0.276,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "PH-E4-O14",
+       "PH-E4-O13"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-129",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O14"
+     ],
+     "method": "automated-lexical",
+     "score": 0.67,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-130",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O11"
+     ],
+     "method": "automated-lexical",
+     "score": 0.731,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-131",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O15"
+     ],
+     "method": "automated-lexical",
+     "score": 0.54,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-132",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O17"
+     ],
+     "method": "automated-lexical",
+     "score": 0.87,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-133",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O18"
+     ],
+     "method": "automated-lexical",
+     "score": 0.587,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-134",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O15"
+     ],
+     "method": "automated-lexical",
+     "score": 0.465,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-135",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O05"
+     ],
+     "method": "automated-lexical",
+     "score": 0.647,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-136",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O17"
+     ],
+     "method": "automated-lexical",
+     "score": 0.567,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-137",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O21"
+     ],
+     "method": "automated-lexical",
+     "score": 0.69,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-138",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O22"
+     ],
+     "method": "automated-lexical",
+     "score": 0.648,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-139",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O21",
+      "PH-E4-O22"
+     ],
+     "method": "automated-lexical",
+     "score": 0.546,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-140",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O03"
+     ],
+     "method": "automated-lexical",
+     "score": 0.674,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-141",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.527,
+     "confidence": "high",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "high-sha256-50",
+      "result": "unmapped",
+      "previous": [
+       "PH-E4-O03"
+      ]
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-142",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O13"
+     ],
+     "method": "automated-lexical",
+     "score": 0.758,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-143",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O21",
+      "PH-E4-O22"
+     ],
+     "method": "automated-lexical",
+     "score": 0.628,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-144",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O21",
+      "PH-E4-O22"
+     ],
+     "method": "automated-lexical",
+     "score": 0.54,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-145",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O21",
+      "PH-E4-O22"
+     ],
+     "method": "automated-lexical",
+     "score": 0.628,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-146",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O11"
+     ],
+     "method": "automated-lexical",
+     "score": 0.883,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-147",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O15"
+     ],
+     "method": "automated-lexical",
+     "score": 0.527,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-148",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.419,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "PH-E4-O16",
+       "PH-E4-O08",
+       "PH-E4-O20"
+      ],
+      "sourceGap": "No GI learning objective in the available Exam 4 instructor objective text or map."
+     }
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-149",
+     "kind": "flashcard",
+     "objectives": [
+      "PH-E4-O18"
+     ],
+     "method": "automated-lexical",
+     "score": 0.547,
+     "confidence": "high"
+    },
+    {
+     "id": "PHARM-EXAM-4-FC-150",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.419,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "PH-E4-O16",
+       "PH-E4-O08",
+       "PH-E4-O20"
+      ],
+      "sourceGap": "No GI learning objective in the available Exam 4 instructor objective text or map."
+     }
+    }
+   ]
+  }
+ },
+ "humanReview": {
+  "date": "2026-11-23",
+  "by": "Study QA",
+  "scope": "Review coverage is recorded by sample on each reviewed row. Unreviewed rows retain automated mappings.",
+  "lowReviewed": 17,
+  "mediumSampled": 2,
+  "corrected": 13,
+  "movedToUnmapped": 5,
+  "mediumAdditionalReviewed": 47,
+  "highSampled": 3,
+  "mediumAdditionalSourceUnverified": 28
+ }
+}

@@ -1,0 +1,3613 @@
+{
+ "schema": "mnu-hub-objective-map/1",
+ "classSlug": "mental-health",
+ "examSlug": "exam-3",
+ "course": "Mental Health",
+ "exam": "Exam 3",
+ "status": "aligned-pending",
+ "method": "automated-lexical",
+ "methodNote": "Automated lexical match (TF-IDF cosine with nursing abbreviation expansion) against the course objective text. Primary objective is the best match scoring 0.18 or higher; up to 2 more are listed when within 75% of the best. Confidence: high 0.45 or more, medium 0.30 to 0.44, low under 0.30. Not human verified. legacyTags shows older provisional tags already in the bank.",
+ "generated": "2026-11-23",
+ "objectives": [
+  {
+   "code": "MH-E3-O01",
+   "text": "Differentiate among the schizophrenia spectrum disorder.",
+   "source": "objective docx: Week Eleven Study Guide (TBSN).docx",
+   "itemCount": 36
+  },
+  {
+   "code": "MH-E3-O02",
+   "text": "Differentiate the positive and negative symptoms of schizophrenia in terms of treatment and effect on quality of life.",
+   "source": "objective docx: Week Eleven Study Guide (TBSN).docx",
+   "itemCount": 15
+  },
+  {
+   "code": "MH-E3-O03",
+   "text": "Discuss how to deal with common reactions the nurse may experience in working with patient with schizophrenia.",
+   "source": "objective docx: Week Eleven Study Guide (TBSN).docx",
+   "itemCount": 0
+  },
+  {
+   "code": "MH-E3-O04",
+   "text": "Discuss pharmacotherapy in the treatment of schizophrenia.",
+   "source": "objective docx: Week Eleven Study Guide (TBSN).docx",
+   "itemCount": 1
+  },
+  {
+   "code": "MH-E3-O05",
+   "text": "Identify the role of both short- and long-acting injectable antipsychotic medications.",
+   "source": "objective docx: Week Eleven Study Guide (TBSN).docx",
+   "itemCount": 2
+  },
+  {
+   "code": "MH-E3-O06",
+   "text": "Compare and contrast therapeutic responses from first- and second-generation antipsychotics.",
+   "source": "objective docx: Week Eleven Study Guide (TBSN).docx",
+   "itemCount": 5
+  },
+  {
+   "code": "MH-E3-O07",
+   "text": "Identify antipsychotic side effects including metabolic syndrome, extrapyramidal side effects, anticholinergic responses, neuromalignant syndrome, and severe neutropenia.",
+   "source": "objective docx: Week Eleven Study Guide (TBSN).docx",
+   "itemCount": 10
+  },
+  {
+   "code": "MH-E3-O08",
+   "text": "Describe how antipsychotic side effects can be managed or reduced.",
+   "source": "objective docx: Week Eleven Study Guide (TBSN).docx",
+   "itemCount": 5
+  },
+  {
+   "code": "MH-E3-O09",
+   "text": "Identify psychological therapies such as cognitive-behavioral therapy, family therapy, and support groups for individuals and families with schizophrenia.",
+   "source": "objective docx: Week Eleven Study Guide (TBSN).docx",
+   "itemCount": 8
+  },
+  {
+   "code": "MH-E3-O10",
+   "text": "Trauma, crisis and disaster: assessment, crisis intervention and nursing care (schedule topic, no instructor objective text found)",
+   "source": "MNU course schedule topic (provisional, no instructor objective text)",
+   "provisional": true,
+   "itemCount": 43
+  },
+  {
+   "code": "MH-E3-O11",
+   "text": "Abuse and violence: family, intimate partner, child and elder abuse, sexual assault, screening and reporting (schedule topic, no instructor objective text found)",
+   "source": "MNU course schedule topic (provisional, no instructor objective text)",
+   "provisional": true,
+   "itemCount": 39
+  },
+  {
+   "code": "MH-E3-O12",
+   "text": "Personality disorders: clusters, borderline and antisocial personality disorder, nursing care (schedule topic, no instructor objective text found)",
+   "source": "MNU course schedule topic (provisional, no instructor objective text)",
+   "provisional": true,
+   "itemCount": 45
+  },
+  {
+   "code": "MH-E3-O13",
+   "text": "Substance use disorders: alcohol and drug intoxication, withdrawal, detox and treatment (schedule topic, no instructor objective text found)",
+   "source": "MNU course schedule topic (provisional, no instructor objective text)",
+   "provisional": true,
+   "itemCount": 60
+  }
+ ],
+ "uncoveredObjectives": [
+  "MH-E3-O03"
+ ],
+ "files": {
+  "exam": {
+   "items": 135,
+   "mapped": 125,
+   "unmapped": 10,
+   "unmappedIds": [
+    "MH-EXAM-3-MCQ-002",
+    "MH-EXAM-3-MCQ-003",
+    "MH-EXAM-3-MCQ-008",
+    "MH-EXAM-3-MCQ-010",
+    "MH-EXAM-3-MCQ-015",
+    "MH-EXAM-3-MCQ-025",
+    "MH-EXAM-3-MCQ-031",
+    "MH-EXAM-3-MCQ-086",
+    "MH-EXAM-3-SATA-005",
+    "MH-EXAM-3-SATA-006"
+   ],
+   "map": [
+    {
+     "id": "MH-EXAM-3-MCQ-001",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O02"
+     ],
+     "method": "human-reviewed",
+     "score": 0.379,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "MH-E3-O06"
+      ]
+     }
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-002",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.423,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "unmapped",
+      "previous": [
+       "MH-E3-O02"
+      ]
+     }
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-003",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.335,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "unmapped",
+      "previous": [
+       "MH-E3-O04",
+       "MH-E3-O01"
+      ]
+     }
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-004",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O08",
+      "MH-E3-O07"
+     ],
+     "method": "human-reviewed",
+     "score": 0.428,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "MH-E3-O05"
+      ]
+     }
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-005",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O09",
+      "MH-E3-O06"
+     ],
+     "method": "automated-lexical",
+     "score": 0.46,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-006",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O07"
+     ],
+     "method": "human-reviewed",
+     "score": 0.33,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "MH-E3-O07",
+       "MH-E3-O05",
+       "MH-E3-O04"
+      ]
+     }
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-007",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O06"
+     ],
+     "method": "automated-lexical",
+     "score": 0.487,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-008",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-009",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O08",
+      "MH-E3-O07"
+     ],
+     "method": "human-reviewed",
+     "score": 0.335,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "MH-E3-O04",
+       "MH-E3-O01"
+      ]
+     }
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-010",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.384,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "unmapped",
+      "previous": [
+       "MH-E3-O02",
+       "MH-E3-O05"
+      ]
+     }
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-011",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O07",
+      "MH-E3-O08"
+     ],
+     "method": "human-reviewed",
+     "score": 0.335,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "MH-E3-O04",
+       "MH-E3-O01"
+      ]
+     }
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-012",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O06"
+     ],
+     "method": "automated-lexical",
+     "score": 0.454,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-013",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O07"
+     ],
+     "method": "human-reviewed",
+     "score": 0.239,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "MH-E3-O04",
+       "MH-E3-O08",
+       "MH-E3-O01"
+      ]
+     }
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-014",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O02"
+     ],
+     "method": "human-reviewed",
+     "score": 0.369,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "MH-E3-O05"
+      ]
+     }
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-015",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.335,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "unmapped",
+      "previous": [
+       "MH-E3-O04",
+       "MH-E3-O01"
+      ]
+     }
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-016",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O02"
+     ],
+     "method": "human-reviewed",
+     "score": 0.448,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "MH-E3-O05"
+      ]
+     }
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-017",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O02"
+     ],
+     "method": "human-reviewed",
+     "score": 0.42,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "MH-E3-O05"
+      ]
+     }
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-018",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O11"
+     ],
+     "method": "provisional-schedule-topic",
+     "score": 0.316,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "MH-E3-O06",
+       "MH-E3-O05",
+       "MH-E3-O11"
+      ],
+      "sourceGap": "Instructor objective text unavailable. Codes indicate provisional schedule topics."
+     }
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-019",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O11"
+     ],
+     "method": "automated-lexical",
+     "score": 0.627,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-020",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O11"
+     ],
+     "method": "automated-lexical",
+     "score": 0.452,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-021",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O11"
+     ],
+     "method": "automated-lexical",
+     "score": 0.509,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-022",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O11"
+     ],
+     "method": "automated-lexical",
+     "score": 0.593,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-023",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O09"
+     ],
+     "method": "automated-lexical",
+     "score": 0.51,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-024",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O11"
+     ],
+     "method": "automated-lexical",
+     "score": 0.589,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-025",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.321,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "unmapped",
+      "previous": [
+       "MH-E3-O06",
+       "MH-E3-O11"
+      ]
+     }
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-026",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O11"
+     ],
+     "method": "automated-lexical",
+     "score": 0.466,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-027",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O11"
+     ],
+     "method": "provisional-schedule-topic",
+     "score": 0.344,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "MH-E3-O06",
+       "MH-E3-O11"
+      ],
+      "sourceGap": "Instructor objective text unavailable. Codes indicate provisional schedule topics."
+     }
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-028",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O11"
+     ],
+     "method": "automated-lexical",
+     "score": 0.525,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-029",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O11"
+     ],
+     "method": "automated-lexical",
+     "score": 0.531,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-030",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O11"
+     ],
+     "method": "provisional-schedule-topic",
+     "score": 0.415,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "MH-E3-O11"
+      ],
+      "sourceGap": "Instructor objective text unavailable. Codes indicate provisional schedule topics."
+     }
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-031",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.32,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "unmapped",
+      "previous": [
+       "MH-E3-O11",
+       "MH-E3-O05"
+      ]
+     }
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-032",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O11"
+     ],
+     "method": "provisional-schedule-topic",
+     "score": 0.323,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "MH-E3-O11"
+      ],
+      "sourceGap": "Instructor objective text unavailable. Codes indicate provisional schedule topics."
+     }
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-033",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O10"
+     ],
+     "method": "human-reviewed",
+     "score": 0.292,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "MH-E3-O01",
+       "MH-E3-O12"
+      ]
+     }
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-034",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O10"
+     ],
+     "method": "provisional-schedule-topic",
+     "score": 0.37,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "MH-E3-O10"
+      ],
+      "sourceGap": "Instructor objective text unavailable. Codes indicate provisional schedule topics."
+     }
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-035",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O10"
+     ],
+     "method": "provisional-schedule-topic",
+     "score": 0.439,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "MH-E3-O10"
+      ],
+      "sourceGap": "Instructor objective text unavailable. Codes indicate provisional schedule topics."
+     }
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-036",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O01"
+     ],
+     "method": "automated-lexical",
+     "score": 0.58,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-037",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O10"
+     ],
+     "method": "provisional-schedule-topic",
+     "score": 0.395,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "MH-E3-O10"
+      ],
+      "sourceGap": "Instructor objective text unavailable. Codes indicate provisional schedule topics."
+     }
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-038",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O10",
+      "MH-E3-O11"
+     ],
+     "method": "automated-lexical",
+     "score": 0.335,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "medium-random-100",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-039",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O10"
+     ],
+     "method": "provisional-schedule-topic",
+     "score": 0.439,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "MH-E3-O10"
+      ],
+      "sourceGap": "Instructor objective text unavailable. Codes indicate provisional schedule topics."
+     }
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-040",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O10"
+     ],
+     "method": "provisional-schedule-topic",
+     "score": 0.321,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "MH-E3-O01",
+       "MH-E3-O12"
+      ],
+      "sourceGap": "Instructor objective text unavailable. Codes indicate provisional schedule topics."
+     }
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-041",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O09"
+     ],
+     "method": "automated-lexical",
+     "score": 0.463,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-042",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O10"
+     ],
+     "method": "provisional-schedule-topic",
+     "score": 0.327,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "MH-E3-O10"
+      ],
+      "sourceGap": "Instructor objective text unavailable. Codes indicate provisional schedule topics."
+     }
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-043",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O10"
+     ],
+     "method": "provisional-schedule-topic",
+     "score": 0.352,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "MH-E3-O10"
+      ],
+      "sourceGap": "Instructor objective text unavailable. Codes indicate provisional schedule topics."
+     }
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-044",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O10",
+      "MH-E3-O13"
+     ],
+     "method": "provisional-schedule-topic",
+     "score": 0.303,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "MH-E3-O10"
+      ],
+      "sourceGap": "Instructor objective text unavailable. Codes indicate provisional schedule topics."
+     }
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-045",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.558,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-046",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.558,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-047",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O10"
+     ],
+     "method": "human-reviewed",
+     "score": 0.277,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "MH-E3-O11",
+       "MH-E3-O10"
+      ]
+     }
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-048",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O10"
+     ],
+     "method": "provisional-schedule-topic",
+     "score": 0.423,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "MH-E3-O09"
+      ],
+      "sourceGap": "Instructor objective text unavailable. Codes indicate provisional schedule topics."
+     }
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-049",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O10"
+     ],
+     "method": "human-reviewed",
+     "score": 0.288,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "MH-E3-O02"
+      ]
+     }
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-050",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O10"
+     ],
+     "method": "provisional-schedule-topic",
+     "score": 0.395,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "MH-E3-O10"
+      ],
+      "sourceGap": "Instructor objective text unavailable. Codes indicate provisional schedule topics."
+     }
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-051",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.558,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-052",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O12"
+     ],
+     "method": "automated-lexical",
+     "score": 0.753,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-053",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O12"
+     ],
+     "method": "automated-lexical",
+     "score": 0.551,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-054",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O12"
+     ],
+     "method": "automated-lexical",
+     "score": 0.751,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-055",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O09"
+     ],
+     "method": "automated-lexical",
+     "score": 0.488,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-056",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O12"
+     ],
+     "method": "automated-lexical",
+     "score": 0.585,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-057",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O12"
+     ],
+     "method": "automated-lexical",
+     "score": 0.512,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-058",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O12"
+     ],
+     "method": "automated-lexical",
+     "score": 0.662,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-059",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O12"
+     ],
+     "method": "automated-lexical",
+     "score": 0.526,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-060",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O12",
+      "MH-E3-O09"
+     ],
+     "method": "automated-lexical",
+     "score": 0.526,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-061",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O12"
+     ],
+     "method": "provisional-schedule-topic",
+     "score": 0.41,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "MH-E3-O12"
+      ],
+      "sourceGap": "Instructor objective text unavailable. Codes indicate provisional schedule topics."
+     }
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-062",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O12"
+     ],
+     "method": "automated-lexical",
+     "score": 0.652,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-063",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O12"
+     ],
+     "method": "automated-lexical",
+     "score": 0.54,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-064",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O12"
+     ],
+     "method": "automated-lexical",
+     "score": 0.58,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-065",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O12"
+     ],
+     "method": "automated-lexical",
+     "score": 0.771,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-066",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O12"
+     ],
+     "method": "automated-lexical",
+     "score": 0.519,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-067",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O13"
+     ],
+     "method": "automated-lexical",
+     "score": 0.58,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-068",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O13"
+     ],
+     "method": "provisional-schedule-topic",
+     "score": 0.331,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "MH-E3-O13",
+       "MH-E3-O05"
+      ],
+      "sourceGap": "Instructor objective text unavailable. Codes indicate provisional schedule topics."
+     }
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-069",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O13"
+     ],
+     "method": "automated-lexical",
+     "score": 0.465,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-070",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O13"
+     ],
+     "method": "provisional-schedule-topic",
+     "score": 0.425,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "MH-E3-O13"
+      ],
+      "sourceGap": "Instructor objective text unavailable. Codes indicate provisional schedule topics."
+     }
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-071",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O13"
+     ],
+     "method": "provisional-schedule-topic",
+     "score": 0.345,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "MH-E3-O05",
+       "MH-E3-O13"
+      ],
+      "sourceGap": "Instructor objective text unavailable. Codes indicate provisional schedule topics."
+     }
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-072",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O13"
+     ],
+     "method": "automated-lexical",
+     "score": 0.299,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-073",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O13"
+     ],
+     "method": "automated-lexical",
+     "score": 0.49,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-074",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O13"
+     ],
+     "method": "provisional-schedule-topic",
+     "score": 0.325,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "MH-E3-O09",
+       "MH-E3-O13"
+      ],
+      "sourceGap": "Instructor objective text unavailable. Codes indicate provisional schedule topics."
+     }
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-075",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O13"
+     ],
+     "method": "automated-lexical",
+     "score": 0.563,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-076",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O13"
+     ],
+     "method": "automated-lexical",
+     "score": 0.2,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-077",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O13"
+     ],
+     "method": "provisional-schedule-topic",
+     "score": 0.4,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "MH-E3-O13"
+      ],
+      "sourceGap": "Instructor objective text unavailable. Codes indicate provisional schedule topics."
+     }
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-078",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O13"
+     ],
+     "method": "human-reviewed",
+     "score": 0.294,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "MH-E3-O02",
+       "MH-E3-O13"
+      ]
+     }
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-079",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O13"
+     ],
+     "method": "provisional-schedule-topic",
+     "score": 0.4,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "MH-E3-O13"
+      ],
+      "sourceGap": "Instructor objective text unavailable. Codes indicate provisional schedule topics."
+     }
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-080",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O13"
+     ],
+     "method": "provisional-schedule-topic",
+     "score": 0.439,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "MH-E3-O13",
+       "MH-E3-O06"
+      ],
+      "sourceGap": "Instructor objective text unavailable. Codes indicate provisional schedule topics."
+     }
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-081",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O13"
+     ],
+     "method": "automated-lexical",
+     "score": 0.58,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-082",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O13"
+     ],
+     "method": "provisional-schedule-topic",
+     "score": 0.368,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "MH-E3-O13"
+      ],
+      "sourceGap": "Instructor objective text unavailable. Codes indicate provisional schedule topics."
+     }
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-083",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O13"
+     ],
+     "method": "provisional-schedule-topic",
+     "score": 0.356,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "MH-E3-O09"
+      ],
+      "sourceGap": "Instructor objective text unavailable. Codes indicate provisional schedule topics."
+     }
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-084",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O13"
+     ],
+     "method": "automated-lexical",
+     "score": 0.49,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-085",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O09"
+     ],
+     "method": "automated-lexical",
+     "score": 0.447,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-086",
+     "kind": "exam-mcq",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-087",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O11"
+     ],
+     "method": "automated-lexical",
+     "score": 0.452,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-088",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O09",
+      "MH-E3-O12"
+     ],
+     "method": "automated-lexical",
+     "score": 0.56,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-089",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O12"
+     ],
+     "method": "automated-lexical",
+     "score": 0.652,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-090",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O13"
+     ],
+     "method": "automated-lexical",
+     "score": 0.547,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-091",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O12"
+     ],
+     "method": "automated-lexical",
+     "score": 0.575,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-MCQ-092",
+     "kind": "exam-mcq",
+     "objectives": [
+      "MH-E3-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.558,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-SATA-001",
+     "kind": "exam-sata",
+     "objectives": [
+      "MH-E3-O02"
+     ],
+     "method": "human-reviewed",
+     "score": 0.376,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "MH-E3-O09",
+       "MH-E3-O02"
+      ]
+     }
+    },
+    {
+     "id": "MH-EXAM-3-SATA-002",
+     "kind": "exam-sata",
+     "objectives": [
+      "MH-E3-O07"
+     ],
+     "method": "automated-lexical",
+     "score": 0.463,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-SATA-003",
+     "kind": "exam-sata",
+     "objectives": [
+      "MH-E3-O09"
+     ],
+     "method": "automated-lexical",
+     "score": 0.466,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-SATA-004",
+     "kind": "exam-sata",
+     "objectives": [
+      "MH-E3-O02"
+     ],
+     "method": "human-reviewed",
+     "score": 0.267,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "MH-E3-O11"
+      ]
+     }
+    },
+    {
+     "id": "MH-EXAM-3-SATA-005",
+     "kind": "exam-sata",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.374,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "unmapped",
+      "previous": [
+       "MH-E3-O09"
+      ]
+     }
+    },
+    {
+     "id": "MH-EXAM-3-SATA-006",
+     "kind": "exam-sata",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0
+    },
+    {
+     "id": "MH-EXAM-3-SATA-007",
+     "kind": "exam-sata",
+     "objectives": [
+      "MH-E3-O07",
+      "MH-E3-O08"
+     ],
+     "method": "human-reviewed",
+     "score": 0.318,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "MH-E3-O06",
+       "MH-E3-O05"
+      ]
+     }
+    },
+    {
+     "id": "MH-EXAM-3-SATA-008",
+     "kind": "exam-sata",
+     "objectives": [
+      "MH-E3-O02"
+     ],
+     "method": "human-reviewed",
+     "score": 0.373,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "MH-E3-O02",
+       "MH-E3-O09"
+      ]
+     }
+    },
+    {
+     "id": "MH-EXAM-3-SATA-009",
+     "kind": "exam-sata",
+     "objectives": [
+      "MH-E3-O11"
+     ],
+     "method": "automated-lexical",
+     "score": 0.452,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-SATA-010",
+     "kind": "exam-sata",
+     "objectives": [
+      "MH-E3-O11"
+     ],
+     "method": "automated-lexical",
+     "score": 0.452,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-SATA-011",
+     "kind": "exam-sata",
+     "objectives": [
+      "MH-E3-O11"
+     ],
+     "method": "automated-lexical",
+     "score": 0.585,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-SATA-012",
+     "kind": "exam-sata",
+     "objectives": [
+      "MH-E3-O11"
+     ],
+     "method": "automated-lexical",
+     "score": 0.561,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-SATA-013",
+     "kind": "exam-sata",
+     "objectives": [
+      "MH-E3-O11"
+     ],
+     "method": "provisional-schedule-topic",
+     "score": 0.415,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "MH-E3-O11"
+      ],
+      "sourceGap": "Instructor objective text unavailable. Codes indicate provisional schedule topics."
+     }
+    },
+    {
+     "id": "MH-EXAM-3-SATA-014",
+     "kind": "exam-sata",
+     "objectives": [
+      "MH-E3-O11"
+     ],
+     "method": "provisional-schedule-topic",
+     "score": 0.414,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "MH-E3-O11"
+      ],
+      "sourceGap": "Instructor objective text unavailable. Codes indicate provisional schedule topics."
+     }
+    },
+    {
+     "id": "MH-EXAM-3-SATA-015",
+     "kind": "exam-sata",
+     "objectives": [
+      "MH-E3-O11"
+     ],
+     "method": "automated-lexical",
+     "score": 0.469,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-SATA-016",
+     "kind": "exam-sata",
+     "objectives": [
+      "MH-E3-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.279,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "MH-EXAM-3-SATA-017",
+     "kind": "exam-sata",
+     "objectives": [
+      "MH-E3-O10"
+     ],
+     "method": "provisional-schedule-topic",
+     "score": 0.371,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "MH-E3-O10"
+      ],
+      "sourceGap": "Instructor objective text unavailable. Codes indicate provisional schedule topics."
+     }
+    },
+    {
+     "id": "MH-EXAM-3-SATA-018",
+     "kind": "exam-sata",
+     "objectives": [
+      "MH-E3-O10"
+     ],
+     "method": "provisional-schedule-topic",
+     "score": 0.324,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "MH-E3-O10"
+      ],
+      "sourceGap": "Instructor objective text unavailable. Codes indicate provisional schedule topics."
+     }
+    },
+    {
+     "id": "MH-EXAM-3-SATA-019",
+     "kind": "exam-sata",
+     "objectives": [
+      "MH-E3-O10",
+      "MH-E3-O02"
+     ],
+     "method": "automated-lexical",
+     "score": 0.291,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "MH-EXAM-3-SATA-020",
+     "kind": "exam-sata",
+     "objectives": [
+      "MH-E3-O10"
+     ],
+     "method": "human-reviewed",
+     "score": 0.273,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "MH-E3-O02",
+       "MH-E3-O10"
+      ]
+     }
+    },
+    {
+     "id": "MH-EXAM-3-SATA-021",
+     "kind": "exam-sata",
+     "objectives": [
+      "MH-E3-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.276,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "MH-EXAM-3-SATA-022",
+     "kind": "exam-sata",
+     "objectives": [
+      "MH-E3-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.24,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "MH-EXAM-3-SATA-023",
+     "kind": "exam-sata",
+     "objectives": [
+      "MH-E3-O12"
+     ],
+     "method": "automated-lexical",
+     "score": 0.619,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-SATA-024",
+     "kind": "exam-sata",
+     "objectives": [
+      "MH-E3-O12"
+     ],
+     "method": "automated-lexical",
+     "score": 0.669,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-SATA-025",
+     "kind": "exam-sata",
+     "objectives": [
+      "MH-E3-O12"
+     ],
+     "method": "automated-lexical",
+     "score": 0.751,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-SATA-026",
+     "kind": "exam-sata",
+     "objectives": [
+      "MH-E3-O12"
+     ],
+     "method": "automated-lexical",
+     "score": 0.585,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-SATA-027",
+     "kind": "exam-sata",
+     "objectives": [
+      "MH-E3-O12",
+      "MH-E3-O02"
+     ],
+     "method": "automated-lexical",
+     "score": 0.575,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-SATA-028",
+     "kind": "exam-sata",
+     "objectives": [
+      "MH-E3-O12"
+     ],
+     "method": "automated-lexical",
+     "score": 0.676,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-SATA-029",
+     "kind": "exam-sata",
+     "objectives": [
+      "MH-E3-O13"
+     ],
+     "method": "automated-lexical",
+     "score": 0.6,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-SATA-030",
+     "kind": "exam-sata",
+     "objectives": [
+      "MH-E3-O13"
+     ],
+     "method": "automated-lexical",
+     "score": 0.49,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-SATA-031",
+     "kind": "exam-sata",
+     "objectives": [
+      "MH-E3-O13"
+     ],
+     "method": "automated-lexical",
+     "score": 0.49,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-SATA-032",
+     "kind": "exam-sata",
+     "objectives": [
+      "MH-E3-O13"
+     ],
+     "method": "automated-lexical",
+     "score": 0.549,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-SATA-033",
+     "kind": "exam-sata",
+     "objectives": [
+      "MH-E3-O13"
+     ],
+     "method": "provisional-schedule-topic",
+     "score": 0.358,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "MH-E3-O13"
+      ],
+      "sourceGap": "Instructor objective text unavailable. Codes indicate provisional schedule topics."
+     }
+    },
+    {
+     "id": "MH-EXAM-3-SATA-034",
+     "kind": "exam-sata",
+     "objectives": [
+      "MH-E3-O13"
+     ],
+     "method": "provisional-schedule-topic",
+     "score": 0.347,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "MH-E3-O13"
+      ],
+      "sourceGap": "Instructor objective text unavailable. Codes indicate provisional schedule topics."
+     }
+    },
+    {
+     "id": "MH-EXAM-3-SATA-035",
+     "kind": "exam-sata",
+     "objectives": [
+      "MH-E3-O13"
+     ],
+     "method": "provisional-schedule-topic",
+     "score": 0.313,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "MH-E3-O07",
+       "MH-E3-O13"
+      ],
+      "sourceGap": "Instructor objective text unavailable. Codes indicate provisional schedule topics."
+     }
+    },
+    {
+     "id": "MH-EXAM-3-SATA-036",
+     "kind": "exam-sata",
+     "objectives": [
+      "MH-E3-O13"
+     ],
+     "method": "automated-lexical",
+     "score": 0.466,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-SATA-037",
+     "kind": "exam-sata",
+     "objectives": [
+      "MH-E3-O02"
+     ],
+     "method": "human-reviewed",
+     "score": 0.335,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "MH-E3-O04",
+       "MH-E3-O01"
+      ]
+     }
+    },
+    {
+     "id": "MH-EXAM-3-SATA-038",
+     "kind": "exam-sata",
+     "objectives": [
+      "MH-E3-O11"
+     ],
+     "method": "provisional-schedule-topic",
+     "score": 0.32,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "MH-E3-O11",
+       "MH-E3-O05"
+      ],
+      "sourceGap": "Instructor objective text unavailable. Codes indicate provisional schedule topics."
+     }
+    },
+    {
+     "id": "MH-EXAM-3-SATA-039",
+     "kind": "exam-sata",
+     "objectives": [
+      "MH-E3-O12"
+     ],
+     "method": "automated-lexical",
+     "score": 0.669,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-SATA-040",
+     "kind": "exam-sata",
+     "objectives": [
+      "MH-E3-O12"
+     ],
+     "method": "automated-lexical",
+     "score": 0.669,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-SATA-041",
+     "kind": "exam-sata",
+     "objectives": [
+      "MH-E3-O13"
+     ],
+     "method": "automated-lexical",
+     "score": 0.479,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-SATA-042",
+     "kind": "exam-sata",
+     "objectives": [
+      "MH-E3-O13"
+     ],
+     "method": "provisional-schedule-topic",
+     "score": 0.4,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "MH-E3-O13"
+      ],
+      "sourceGap": "Instructor objective text unavailable. Codes indicate provisional schedule topics."
+     }
+    },
+    {
+     "id": "MH-EXAM-3-SATA-043",
+     "kind": "exam-sata",
+     "objectives": [
+      "MH-E3-O12"
+     ],
+     "method": "automated-lexical",
+     "score": 0.615,
+     "confidence": "high"
+    }
+   ]
+  },
+  "terms": {
+   "items": 124,
+   "mapped": 123,
+   "unmapped": 1,
+   "unmappedIds": [
+    "MH-EXAM-3-FC-091"
+   ],
+   "map": [
+    {
+     "id": "MH-EXAM-3-FC-001",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O02",
+      "MH-E3-O01"
+     ],
+     "method": "automated-lexical",
+     "score": 0.487,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-002",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O01",
+      "MH-E3-O02"
+     ],
+     "method": "automated-lexical",
+     "score": 0.537,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-003",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O01",
+      "MH-E3-O02"
+     ],
+     "method": "automated-lexical",
+     "score": 0.537,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-004",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O01"
+     ],
+     "method": "automated-lexical",
+     "score": 0.475,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-005",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O01"
+     ],
+     "method": "automated-lexical",
+     "score": 0.765,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-006",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O01"
+     ],
+     "method": "automated-lexical",
+     "score": 0.765,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-007",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O01"
+     ],
+     "method": "automated-lexical",
+     "score": 0.537,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-008",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O01"
+     ],
+     "method": "automated-lexical",
+     "score": 0.746,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-009",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O01"
+     ],
+     "method": "automated-lexical",
+     "score": 0.617,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-010",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O01"
+     ],
+     "method": "automated-lexical",
+     "score": 0.617,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-011",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O01"
+     ],
+     "method": "automated-lexical",
+     "score": 0.617,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-012",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O01"
+     ],
+     "method": "automated-lexical",
+     "score": 0.718,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-013",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O01"
+     ],
+     "method": "automated-lexical",
+     "score": 0.765,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-014",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O01"
+     ],
+     "method": "automated-lexical",
+     "score": 0.765,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-015",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O01"
+     ],
+     "method": "automated-lexical",
+     "score": 0.765,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-016",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O01"
+     ],
+     "method": "automated-lexical",
+     "score": 0.765,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-017",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O01"
+     ],
+     "method": "automated-lexical",
+     "score": 0.718,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-018",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O01"
+     ],
+     "method": "automated-lexical",
+     "score": 0.765,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-019",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O01"
+     ],
+     "method": "automated-lexical",
+     "score": 0.765,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-020",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O01"
+     ],
+     "method": "automated-lexical",
+     "score": 0.746,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-021",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O01"
+     ],
+     "method": "automated-lexical",
+     "score": 0.765,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-022",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O01"
+     ],
+     "method": "automated-lexical",
+     "score": 0.765,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-023",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O01"
+     ],
+     "method": "automated-lexical",
+     "score": 0.765,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-024",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O01"
+     ],
+     "method": "automated-lexical",
+     "score": 0.746,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-025",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O01"
+     ],
+     "method": "automated-lexical",
+     "score": 0.619,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-026",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O01"
+     ],
+     "method": "automated-lexical",
+     "score": 0.746,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-027",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O01"
+     ],
+     "method": "automated-lexical",
+     "score": 0.765,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-028",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O01"
+     ],
+     "method": "automated-lexical",
+     "score": 0.619,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-029",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O01"
+     ],
+     "method": "automated-lexical",
+     "score": 0.537,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-030",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O06",
+      "MH-E3-O04"
+     ],
+     "method": "human-reviewed",
+     "score": 0.424,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "MH-E3-O01",
+       "MH-E3-O06",
+       "MH-E3-O02"
+      ]
+     }
+    },
+    {
+     "id": "MH-EXAM-3-FC-031",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O07"
+     ],
+     "method": "automated-lexical",
+     "score": 0.517,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-032",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O02",
+      "MH-E3-O01",
+      "MH-E3-O06"
+     ],
+     "method": "automated-lexical",
+     "score": 0.481,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-033",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O07"
+     ],
+     "method": "human-reviewed",
+     "score": 0.415,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "corrected",
+      "previous": [
+       "MH-E3-O07",
+       "MH-E3-O01",
+       "MH-E3-O06"
+      ]
+     }
+    },
+    {
+     "id": "MH-EXAM-3-FC-034",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O01"
+     ],
+     "method": "automated-lexical",
+     "score": 0.593,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-035",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O05"
+     ],
+     "method": "automated-lexical",
+     "score": 0.626,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-036",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O01"
+     ],
+     "method": "automated-lexical",
+     "score": 0.765,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-037",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O01"
+     ],
+     "method": "automated-lexical",
+     "score": 0.533,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-038",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O01"
+     ],
+     "method": "automated-lexical",
+     "score": 0.521,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-039",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O07",
+      "MH-E3-O08"
+     ],
+     "method": "automated-lexical",
+     "score": 0.535,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-040",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O01"
+     ],
+     "method": "automated-lexical",
+     "score": 0.593,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-041",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O11"
+     ],
+     "method": "automated-lexical",
+     "score": 0.509,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-042",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O11"
+     ],
+     "method": "automated-lexical",
+     "score": 0.509,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-043",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O11"
+     ],
+     "method": "automated-lexical",
+     "score": 0.509,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-044",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O11"
+     ],
+     "method": "automated-lexical",
+     "score": 0.509,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-045",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O11"
+     ],
+     "method": "provisional-schedule-topic",
+     "score": 0.41,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "MH-E3-O11"
+      ],
+      "sourceGap": "Instructor objective text unavailable. Codes indicate provisional schedule topics."
+     }
+    },
+    {
+     "id": "MH-EXAM-3-FC-046",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O11"
+     ],
+     "method": "provisional-schedule-topic",
+     "score": 0.415,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "MH-E3-O11"
+      ],
+      "sourceGap": "Instructor objective text unavailable. Codes indicate provisional schedule topics."
+     }
+    },
+    {
+     "id": "MH-EXAM-3-FC-047",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O11"
+     ],
+     "method": "automated-lexical",
+     "score": 0.525,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-048",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O11"
+     ],
+     "method": "automated-lexical",
+     "score": 0.468,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-049",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O11"
+     ],
+     "method": "automated-lexical",
+     "score": 0.509,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-050",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O11"
+     ],
+     "method": "automated-lexical",
+     "score": 0.531,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-051",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O11"
+     ],
+     "method": "automated-lexical",
+     "score": 0.509,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-052",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O11"
+     ],
+     "method": "automated-lexical",
+     "score": 0.509,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-053",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O12"
+     ],
+     "method": "human-reviewed",
+     "score": 0.275,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "MH-E3-O11"
+      ]
+     }
+    },
+    {
+     "id": "MH-EXAM-3-FC-054",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O11"
+     ],
+     "method": "provisional-schedule-topic",
+     "score": 0.436,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "MH-E3-O11"
+      ],
+      "sourceGap": "Instructor objective text unavailable. Codes indicate provisional schedule topics."
+     }
+    },
+    {
+     "id": "MH-EXAM-3-FC-055",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O11"
+     ],
+     "method": "provisional-schedule-topic",
+     "score": 0.415,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "MH-E3-O11"
+      ],
+      "sourceGap": "Instructor objective text unavailable. Codes indicate provisional schedule topics."
+     }
+    },
+    {
+     "id": "MH-EXAM-3-FC-056",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O11"
+     ],
+     "method": "automated-lexical",
+     "score": 0.509,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-057",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.785,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-058",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.785,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-059",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.721,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-060",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.748,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-061",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.748,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-062",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.748,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-063",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.661,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-064",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.842,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-065",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.842,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-066",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.729,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-067",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.842,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-068",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.693,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-069",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.695,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-070",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.715,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-071",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.785,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-072",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.785,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-073",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.715,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-074",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O10"
+     ],
+     "method": "automated-lexical",
+     "score": 0.661,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-075",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O12"
+     ],
+     "method": "automated-lexical",
+     "score": 0.61,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-076",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O12"
+     ],
+     "method": "automated-lexical",
+     "score": 0.683,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-077",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O12"
+     ],
+     "method": "automated-lexical",
+     "score": 0.683,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-078",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O12"
+     ],
+     "method": "automated-lexical",
+     "score": 0.683,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-079",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O12"
+     ],
+     "method": "automated-lexical",
+     "score": 0.742,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-080",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O12"
+     ],
+     "method": "automated-lexical",
+     "score": 0.742,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-081",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O12"
+     ],
+     "method": "automated-lexical",
+     "score": 0.604,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-082",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O12"
+     ],
+     "method": "automated-lexical",
+     "score": 0.61,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-083",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O12"
+     ],
+     "method": "automated-lexical",
+     "score": 0.683,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-084",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O12"
+     ],
+     "method": "automated-lexical",
+     "score": 0.786,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-085",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O12"
+     ],
+     "method": "automated-lexical",
+     "score": 0.742,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-086",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O12"
+     ],
+     "method": "automated-lexical",
+     "score": 0.683,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-087",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O12"
+     ],
+     "method": "automated-lexical",
+     "score": 0.683,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-088",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O12"
+     ],
+     "method": "automated-lexical",
+     "score": 0.683,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-089",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O12"
+     ],
+     "method": "automated-lexical",
+     "score": 0.683,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-090",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O12"
+     ],
+     "method": "automated-lexical",
+     "score": 0.683,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-091",
+     "kind": "flashcard",
+     "objectives": [],
+     "method": "unmapped",
+     "score": 0.661,
+     "confidence": "high",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "high-sha256-50",
+      "result": "unmapped",
+      "previous": [
+       "MH-E3-O12"
+      ]
+     }
+    },
+    {
+     "id": "MH-EXAM-3-FC-092",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O12"
+     ],
+     "method": "automated-lexical",
+     "score": 0.623,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-093",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O12"
+     ],
+     "method": "automated-lexical",
+     "score": 0.843,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-094",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O13"
+     ],
+     "method": "provisional-schedule-topic",
+     "score": 0.408,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "MH-E3-O13"
+      ],
+      "sourceGap": "Instructor objective text unavailable. Codes indicate provisional schedule topics."
+     }
+    },
+    {
+     "id": "MH-EXAM-3-FC-095",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O13"
+     ],
+     "method": "provisional-schedule-topic",
+     "score": 0.4,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "MH-E3-O13"
+      ],
+      "sourceGap": "Instructor objective text unavailable. Codes indicate provisional schedule topics."
+     }
+    },
+    {
+     "id": "MH-EXAM-3-FC-096",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O13"
+     ],
+     "method": "provisional-schedule-topic",
+     "score": 0.427,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "MH-E3-O13"
+      ],
+      "sourceGap": "Instructor objective text unavailable. Codes indicate provisional schedule topics."
+     }
+    },
+    {
+     "id": "MH-EXAM-3-FC-097",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O13"
+     ],
+     "method": "automated-lexical",
+     "score": 0.475,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-098",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O13"
+     ],
+     "method": "automated-lexical",
+     "score": 0.522,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-099",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O13"
+     ],
+     "method": "provisional-schedule-topic",
+     "score": 0.311,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "MH-E3-O13",
+       "MH-E3-O10"
+      ],
+      "sourceGap": "Instructor objective text unavailable. Codes indicate provisional schedule topics."
+     }
+    },
+    {
+     "id": "MH-EXAM-3-FC-100",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O13"
+     ],
+     "method": "automated-lexical",
+     "score": 0.475,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-101",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O13"
+     ],
+     "method": "automated-lexical",
+     "score": 0.638,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-102",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O13"
+     ],
+     "method": "provisional-schedule-topic",
+     "score": 0.311,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "MH-E3-O13"
+      ],
+      "sourceGap": "Instructor objective text unavailable. Codes indicate provisional schedule topics."
+     }
+    },
+    {
+     "id": "MH-EXAM-3-FC-103",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O13"
+     ],
+     "method": "provisional-schedule-topic",
+     "score": 0.356,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "MH-E3-O13"
+      ],
+      "sourceGap": "Instructor objective text unavailable. Codes indicate provisional schedule topics."
+     }
+    },
+    {
+     "id": "MH-EXAM-3-FC-104",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O13"
+     ],
+     "method": "provisional-schedule-topic",
+     "score": 0.395,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "MH-E3-O13"
+      ],
+      "sourceGap": "Instructor objective text unavailable. Codes indicate provisional schedule topics."
+     }
+    },
+    {
+     "id": "MH-EXAM-3-FC-105",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O13"
+     ],
+     "method": "human-reviewed",
+     "score": 0.283,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "MH-E3-O08",
+       "MH-E3-O13"
+      ]
+     }
+    },
+    {
+     "id": "MH-EXAM-3-FC-106",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O13"
+     ],
+     "method": "automated-lexical",
+     "score": 0.535,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-107",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O13"
+     ],
+     "method": "automated-lexical",
+     "score": 0.535,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-108",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O13"
+     ],
+     "method": "provisional-schedule-topic",
+     "score": 0.449,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "MH-E3-O13"
+      ],
+      "sourceGap": "Instructor objective text unavailable. Codes indicate provisional schedule topics."
+     }
+    },
+    {
+     "id": "MH-EXAM-3-FC-109",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O13",
+      "MH-E3-O11",
+      "MH-E3-O05"
+     ],
+     "method": "automated-lexical",
+     "score": 0.261,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "MH-EXAM-3-FC-110",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O13"
+     ],
+     "method": "automated-lexical",
+     "score": 0.535,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-111",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O13"
+     ],
+     "method": "automated-lexical",
+     "score": 0.535,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-112",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O13",
+      "MH-E3-O02"
+     ],
+     "method": "automated-lexical",
+     "score": 0.261,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "confirmed"
+     }
+    },
+    {
+     "id": "MH-EXAM-3-FC-113",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O13"
+     ],
+     "method": "provisional-schedule-topic",
+     "score": 0.408,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "MH-E3-O13"
+      ],
+      "sourceGap": "Instructor objective text unavailable. Codes indicate provisional schedule topics."
+     }
+    },
+    {
+     "id": "MH-EXAM-3-FC-114",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O13"
+     ],
+     "method": "automated-lexical",
+     "score": 0.619,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-115",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O13"
+     ],
+     "method": "automated-lexical",
+     "score": 0.638,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-116",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O13"
+     ],
+     "method": "automated-lexical",
+     "score": 0.535,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-117",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O13"
+     ],
+     "method": "automated-lexical",
+     "score": 0.535,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-118",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O13"
+     ],
+     "method": "automated-lexical",
+     "score": 0.535,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-119",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O13"
+     ],
+     "method": "provisional-schedule-topic",
+     "score": 0.408,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "MH-E3-O13"
+      ],
+      "sourceGap": "Instructor objective text unavailable. Codes indicate provisional schedule topics."
+     }
+    },
+    {
+     "id": "MH-EXAM-3-FC-120",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O13"
+     ],
+     "method": "provisional-schedule-topic",
+     "score": 0.408,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "MH-E3-O13"
+      ],
+      "sourceGap": "Instructor objective text unavailable. Codes indicate provisional schedule topics."
+     }
+    },
+    {
+     "id": "MH-EXAM-3-FC-121",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O13"
+     ],
+     "method": "automated-lexical",
+     "score": 0.454,
+     "confidence": "high"
+    },
+    {
+     "id": "MH-EXAM-3-FC-122",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O13"
+     ],
+     "method": "provisional-schedule-topic",
+     "score": 0.311,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "MH-E3-O13",
+       "MH-E3-O06"
+      ],
+      "sourceGap": "Instructor objective text unavailable. Codes indicate provisional schedule topics."
+     }
+    },
+    {
+     "id": "MH-EXAM-3-FC-123",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O13"
+     ],
+     "method": "provisional-schedule-topic",
+     "score": 0.311,
+     "confidence": "medium",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "remaining-medium",
+      "result": "source-unverified",
+      "previous": [
+       "MH-E3-O13",
+       "MH-E3-O07"
+      ],
+      "sourceGap": "Instructor objective text unavailable. Codes indicate provisional schedule topics."
+     }
+    },
+    {
+     "id": "MH-EXAM-3-FC-124",
+     "kind": "flashcard",
+     "objectives": [
+      "MH-E3-O11"
+     ],
+     "method": "human-reviewed",
+     "score": 0.265,
+     "confidence": "low",
+     "review": {
+      "by": "Study QA",
+      "date": "2026-11-23",
+      "sample": "all-low",
+      "result": "corrected",
+      "previous": [
+       "MH-E3-O10",
+       "MH-E3-O11"
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "humanReview": {
+  "date": "2026-11-23",
+  "by": "Study QA",
+  "scope": "Review coverage is recorded by sample on each reviewed row. Unreviewed rows retain automated mappings.",
+  "lowReviewed": 18,
+  "mediumSampled": 1,
+  "corrected": 10,
+  "movedToUnmapped": 0,
+  "mediumAdditionalReviewed": 22,
+  "highSampled": 1,
+  "mediumAdditionalSourceUnverified": 50
+ }
+}

@@ -1,0 +1,388 @@
+{
+  "year": 2,
+  "semester": "fall",
+  "course": "health-restoration-2",
+  "courseLabel": "Health Restoration II",
+  "examId": "health-restoration-2-exam",
+  "examName": "Neurologic & Respiratory & Cardiac",
+  "subject": "Health Restoration II",
+  "examDate": "",
+  "targetQuestions": 100,
+  "questions": [
+    {
+      "id": "HR2-001",
+      "category": "Neurologic",
+      "difficulty": "medium",
+      "stem": "A patient with a head injury develops bradycardia, hypertension, and irregular respirations. Which condition is most likely?",
+      "options": [
+        "Cushing's triad",
+        "Sepsis",
+        "Diabetic ketoacidosis",
+        "Neurogenic shock"
+      ],
+      "correctIndex": 0,
+      "rationale": "==Cushing's triad (bradycardia, hypertension, irregular respirations) is a late sign of increased intracranial pressure and impending brain herniation.==",
+      "source": "author-original"
+    },
+    {
+      "id": "HR2-002",
+      "category": "Neurologic",
+      "difficulty": "easy",
+      "stem": "Which position is recommended for a patient with increased intracranial pressure?",
+      "options": [
+        "Head of bed 30 degrees with head midline",
+        "Trendelenburg",
+        "Supine flat",
+        "Prone"
+      ],
+      "correctIndex": 0,
+      "rationale": "==Head of bed elevated 30 degrees with the head in midline promotes venous drainage and reduces ICP.== Trendelenburg increases ICP.",
+      "source": "author-original"
+    },
+    {
+      "id": "HR2-003",
+      "category": "Respiratory",
+      "difficulty": "hard",
+      "stem": "A trauma patient develops sudden hypotension, absent breath sounds on the right, tracheal deviation to the left, and distended neck veins. Which intervention is the priority?",
+      "options": [
+        "Fluid resuscitation",
+        "Needle decompression",
+        "Chest tube insertion",
+        "Endotracheal intubation"
+      ],
+      "correctIndex": 1,
+      "rationale": "This is a tension pneumothorax. ==Needle decompression at the second intercostal space, midclavicular line is the immediate life-saving intervention before chest tube placement.==",
+      "source": "author-original"
+    },
+    {
+      "id": "HR2-004",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A patient presents with hypotension, distended neck veins, and muffled heart sounds after a stab wound to the chest. Which condition is most likely?",
+      "options": [
+        "Aortic dissection",
+        "Cardiac tamponade",
+        "Hemothorax",
+        "Tension pneumothorax"
+      ],
+      "correctIndex": 1,
+      "rationale": "==Beck's triad (hypotension, JVD, muffled heart sounds) is classic for cardiac tamponade.== Urgent pericardiocentesis or thoracotomy is needed.",
+      "source": "author-original"
+    },
+    {
+      "id": "HR2-005",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A patient with acute pulmonary edema is dyspneic and orthopneic. Which intervention is the priority?",
+      "options": [
+        "Trendelenburg",
+        "High Fowler's position",
+        "Left lateral decubitus",
+        "Supine positioning"
+      ],
+      "correctIndex": 1,
+      "rationale": "==High Fowler's position reduces venous return to the heart (preload) and improves lung expansion, reducing dyspnea in pulmonary edema.==",
+      "source": "author-original"
+    },
+    {
+      "id": "HR2-006",
+      "category": "Vascular",
+      "difficulty": "medium",
+      "stem": "A patient presents with a cold, pale, pulseless left leg and severe pain. Which time frame is critical for limb salvage?",
+      "options": [
+        "24 hours",
+        "6 hours",
+        "1 hour",
+        "12 hours"
+      ],
+      "correctIndex": 1,
+      "rationale": "==Acute limb ischemia requires revascularization within 6 hours to prevent irreversible muscle and nerve damage.== Time is muscle.",
+      "source": "author-original"
+    },
+    {
+      "id": "HR2-007",
+      "category": "Cardiac",
+      "difficulty": "hard",
+      "stem": "A patient with suspected aortic dissection has a blood pressure of 200/110 and severe tearing chest pain radiating to the back. Which medication should be given first?",
+      "options": [
+        "Labetalol",
+        "Nitroprusside alone",
+        "Morphine",
+        "Aspirin"
+      ],
+      "correctIndex": 0,
+      "rationale": "==Beta-blockers (labetalol or esmolol) are given first to reduce heart rate and contractility, reducing shear stress on the aortic wall.== Vasodilators alone can increase shear stress.",
+      "source": "author-original"
+    },
+    {
+      "id": "HR2-008",
+      "category": "Musculoskeletal",
+      "difficulty": "medium",
+      "stem": "A patient with a tibial fracture develops pain that is out of proportion to the injury and pain with passive toe flexion. Which condition is suspected?",
+      "options": [
+        "Fat embolism syndrome",
+        "Deep vein thrombosis",
+        "Osteomyelitis",
+        "Compartment syndrome"
+      ],
+      "correctIndex": 3,
+      "rationale": "==Pain out of proportion and pain with passive stretch are early signs of compartment syndrome.== Emergent fasciotomy is needed.",
+      "source": "author-original"
+    },
+    {
+      "id": "HR2-009",
+      "category": "Infection",
+      "difficulty": "medium",
+      "stem": "A patient with sepsis has a MAP of 58 mmHg after receiving 30 mL/kg of crystalloid. Which intervention is next?",
+      "options": [
+        "Give hydrocortisone",
+        "Give another 30 mL/kg bolus",
+        "Initiate mechanical ventilation",
+        "Start norepinephrine"
+      ],
+      "correctIndex": 3,
+      "rationale": "==If MAP remains less than 65 after adequate fluid resuscitation, vasopressors (norepinephrine first-line) should be started.== Further fluids may cause fluid overload.",
+      "source": "author-original"
+    },
+    {
+      "id": "HR2-010",
+      "category": "Respiratory",
+      "difficulty": "medium",
+      "stem": "A patient with ARDS is on a ventilator with a tidal volume of 500 mL and a plateau pressure of 32 cm H2O. Which adjustment is needed?",
+      "options": [
+        "Decrease tidal volume to 400 mL",
+        "Increase PEEP",
+        "Increase tidal volume to 650 mL",
+        "Switch to pressure support"
+      ],
+      "correctIndex": 0,
+      "rationale": "Lung-protective ventilation for ARDS uses tidal volumes of 6 mL/kg predicted body weight and limits plateau pressure to less than 30 cm H2O. ==The current tidal volume is too high.==",
+      "source": "author-original"
+    },
+    {
+      "id": "HR2-011",
+      "category": "Renal",
+      "difficulty": "medium",
+      "stem": "A patient with AKI has a potassium of 6.8 mEq/L and peaked T waves on ECG. Which is the priority intervention?",
+      "options": [
+        "Insulin with glucose",
+        "Calcium gluconate",
+        "Hemodialysis",
+        "Sodium polystyrene sulfonate"
+      ],
+      "correctIndex": 1,
+      "rationale": "==Calcium gluconate stabilizes the cardiac membrane and is the first-line treatment for hyperkalemia with ECG changes.== It does not lower potassium but protects the heart.",
+      "source": "author-original"
+    },
+    {
+      "id": "HR2-012",
+      "category": "Endocrine",
+      "difficulty": "medium",
+      "stem": "A patient with DKA has a pH of 7.15, glucose 450 mg/dL, and potassium 3.2 mEq/L. Which is the priority?",
+      "options": [
+        "Administer IV fluids and potassium",
+        "Administer broad-spectrum antibiotics",
+        "Give sodium bicarbonate",
+        "Start insulin immediately"
+      ],
+      "correctIndex": 0,
+      "rationale": "Fluid resuscitation is the first priority in DKA. ==Insulin drives potassium into cells and can worsen hypokalemia.== Potassium must be replaced before or with insulin if less than 3.3.",
+      "source": "author-original"
+    },
+    {
+      "id": "HR2-013",
+      "category": "Gastrointestinal",
+      "difficulty": "medium",
+      "stem": "A patient with cirrhosis presents with confusion and asterixis. Which is the first-line treatment?",
+      "options": [
+        "Rifaximin",
+        "Neomycin",
+        "Lactulose",
+        "Metronidazole"
+      ],
+      "correctIndex": 2,
+      "rationale": "==Lactulose is the first-line treatment for hepatic encephalopathy.== It acidifies the colon, trapping ammonia and promoting excretion. Rifaximin is added if refractory.",
+      "source": "author-original"
+    },
+    {
+      "id": "HR2-014",
+      "category": "Gastrointestinal",
+      "difficulty": "hard",
+      "stem": "A patient with hematemesis and melena has a BP of 88/50 and HR of 128. Which intervention is the priority?",
+      "options": [
+        "PPI infusion",
+        "Endoscopy",
+        "Nasogastric lavage",
+        "Large-bore IV access and fluid resuscitation"
+      ],
+      "correctIndex": 3,
+      "rationale": "==Hemodynamic instability requires immediate large-bore IV access and fluid/blood resuscitation.== Endoscopy and PPI can follow once the patient is stabilized.",
+      "source": "author-original"
+    },
+    {
+      "id": "HR2-015",
+      "category": "Neurologic",
+      "difficulty": "medium",
+      "stem": "A patient with an ischemic stroke has a blood pressure of 190/110. Which is the correct management?",
+      "options": [
+        "Do not treat unless BP is greater than 220/120 or patient is receiving tPA",
+        "Start an ACE inhibitor",
+        "Give sublingual nifedipine",
+        "Lower BP to less than 140/90 immediately"
+      ],
+      "correctIndex": 0,
+      "rationale": "==In acute ischemic stroke without tPA, do not lower BP unless it is greater than 220/120.== Aggressive lowering can worsen cerebral ischemia. If tPA is planned, lower to less than 185/110.",
+      "source": "author-original"
+    },
+    {
+      "id": "HR2-016",
+      "category": "Neurologic",
+      "difficulty": "hard",
+      "stem": "A patient is being considered for tPA after an ischemic stroke. Which finding is an absolute contraindication?",
+      "options": [
+        "Platelet count 80,000",
+        "Time of onset 2 hours ago",
+        "BP 170/95",
+        "Glucose 140 mg/dL"
+      ],
+      "correctIndex": 0,
+      "rationale": "==Platelets less than 100,000 is an absolute contraindication to tPA due to bleeding risk.== BP less than 185/110, glucose within range, and onset within 4.5 hours are acceptable.",
+      "source": "author-original"
+    },
+    {
+      "id": "HR2-017",
+      "category": "Respiratory",
+      "difficulty": "medium",
+      "stem": "A patient with a PE has tachycardia, dyspnea, and BP 78/50. Which is the priority treatment?",
+      "options": [
+        "Heparin alone",
+        "Systemic thrombolysis",
+        "IV fluid bolus",
+        "Inferior vena cava filter"
+      ],
+      "correctIndex": 1,
+      "rationale": "==Massive PE with hypotension requires systemic thrombolysis or embolectomy.== Anticoagulation alone is insufficient for hemodynamically unstable patients.",
+      "source": "author-original"
+    },
+    {
+      "id": "HR2-018",
+      "category": "Neurologic",
+      "difficulty": "medium",
+      "stem": "A patient in alcohol withdrawal develops hallucinations, severe agitation, tachycardia, and fever 72 hours after admission. Which condition is most likely?",
+      "options": [
+        "Wernicke encephalopathy",
+        "Alcoholic hallucinosis",
+        "Withdrawal seizure",
+        "Delirium tremens"
+      ],
+      "correctIndex": 3,
+      "rationale": "==Delirium tremens occurs 48-96 hours after the last drink and is characterized by autonomic hyperactivity, agitation, hallucinations, and fever.== It is a medical emergency.",
+      "source": "author-original"
+    },
+    {
+      "id": "HR2-019",
+      "category": "Endocrine",
+      "difficulty": "hard",
+      "stem": "A patient with thyroid storm has a temperature of 104F, HR 160, and agitation. Which medication blocks peripheral conversion of T4 to T3?",
+      "options": [
+        "Propylthiouracil",
+        "Methimazole",
+        "Hydrocortisone",
+        "Propranolol"
+      ],
+      "correctIndex": 3,
+      "rationale": "==Propranolol blocks beta-adrenergic symptoms and inhibits peripheral conversion of T4 to T3.== PTU and methimazole block thyroid hormone synthesis. Hydrocortisone treats relative adrenal insufficiency.",
+      "source": "author-original"
+    },
+    {
+      "id": "HR2-020",
+      "category": "Gastrointestinal",
+      "difficulty": "medium",
+      "stem": "A patient with acute pancreatitis has severe epigastric pain and a lipase of 1200 U/L. Which is the correct initial management?",
+      "options": [
+        "Immediate cholecystectomy",
+        "Start broad-spectrum antibiotics",
+        "Enteral feeding via NG tube",
+        "NPO with aggressive IV fluid resuscitation"
+      ],
+      "correctIndex": 3,
+      "rationale": "==Initial management of acute pancreatitis is NPO status, aggressive IV fluid resuscitation, and pain control.== Antibiotics are only for infected necrosis. Early enteral nutrition is preferred once pain improves.",
+      "source": "author-original"
+    },
+    {
+      "id": "HR2-021",
+      "category": "Renal",
+      "difficulty": "medium",
+      "stem": "A patient with rhabdomyolysis has dark brown urine, a CK of 50,000 U/L, and a potassium of 5.8 mEq/L. Which is the priority intervention?",
+      "options": [
+        "Aggressive IV fluid resuscitation",
+        "Sodium polystyrene sulfonate",
+        "Hemodialysis",
+        "Furosemide"
+      ],
+      "correctIndex": 0,
+      "rationale": "==Aggressive IV fluid resuscitation is the priority to maintain urine output, prevent myoglobin-induced AKI, and flush myoglobin from the kidneys.==",
+      "source": "author-original"
+    },
+    {
+      "id": "HR2-022",
+      "category": "Musculoskeletal",
+      "difficulty": "medium",
+      "stem": "A patient with a long bone fracture develops dyspnea, petechiae, and confusion 24 hours after injury. Which condition is suspected?",
+      "options": [
+        "Pulmonary embolism",
+        "Fat embolism syndrome",
+        "Septic shock",
+        "Compartment syndrome"
+      ],
+      "correctIndex": 1,
+      "rationale": "==Fat embolism syndrome presents 24-72 hours after long bone fracture with the triad of respiratory distress, neurologic changes, and petechial rash.==",
+      "source": "author-original"
+    },
+    {
+      "id": "HR2-023",
+      "category": "Respiratory",
+      "difficulty": "hard",
+      "stem": "A patient with ARDS has a PaO2 of 58 mmHg on 60% FiO2. Which intervention is most appropriate?",
+      "options": [
+        "Switch to pressure control ventilation",
+        "Prone positioning",
+        "Increase tidal volume",
+        "Increase FiO2 to 100%"
+      ],
+      "correctIndex": 1,
+      "rationale": "==Prone positioning improves ventilation-perfusion matching and reduces mortality in severe ARDS.== High FiO2 causes oxygen toxicity. Low tidal volume is maintained.",
+      "source": "author-original"
+    },
+    {
+      "id": "HR2-024",
+      "category": "Cardiac",
+      "difficulty": "medium",
+      "stem": "A patient with heart failure has a potassium of 5.2 mEq/L and is on spironolactone and lisinopril. Which is the priority action?",
+      "options": [
+        "Increase spironolactone",
+        "Hold spironolactone and recheck potassium",
+        "Start kayexalate",
+        "Switch to furosemide"
+      ],
+      "correctIndex": 1,
+      "rationale": "==Spironolactone and ACE inhibitors both raise potassium.== Holding spironolactone and rechecking potassium is appropriate. Kayexalate is for higher levels or ECG changes.",
+      "source": "author-original"
+    },
+    {
+      "id": "HR2-025",
+      "category": "Infection",
+      "difficulty": "medium",
+      "stem": "Which finding meets the criteria for septic shock?",
+      "options": [
+        "Tachycardia 110 and suspected infection",
+        "Systolic BP 95 after 2L fluids and lactate 3.0",
+        "Systolic BP 88 requiring norepinephrine and lactate 3.0",
+        "Fever 101F and WBC 15,000"
+      ],
+      "correctIndex": 2,
+      "rationale": "==Septic shock is sepsis with persistent hypotension requiring vasopressors to maintain MAP greater than 65 and serum lactate greater than 2 mmol/L despite adequate== fluid resuscitation.",
+      "source": "author-original"
+    }
+  ]
+}

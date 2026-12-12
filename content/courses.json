@@ -1,0 +1,54 @@
+{
+  "years": [
+    {
+      "year": 1,
+      "label": "Year 1 (Junior)",
+      "semesters": [
+        {
+          "semester": "fall",
+          "label": "Fall Semester",
+          "courses": [
+            { "slug": "fundamentals", "name": "Fundamentals of Nursing Care" },
+            { "slug": "health-assessment", "name": "Health Assessment" },
+            { "slug": "pathophysiology", "name": "Pathophysiology" },
+            { "slug": "pharmacology", "name": "Pharmacology" },
+            { "slug": "gerontology", "name": "Gerontological Nursing" }
+          ]
+        },
+        {
+          "semester": "spring",
+          "label": "Spring Semester",
+          "courses": [
+            { "slug": "mental-health-nursing", "name": "Mental Health Nursing" },
+            { "slug": "health-restoration", "name": "Health Restoration I" },
+            { "slug": "ethics-quality-safety", "name": "Ethics, Quality, and Safety in Nursing" }
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2,
+      "label": "Year 2 (Senior)",
+      "semesters": [
+        {
+          "semester": "fall",
+          "label": "Fall Semester",
+          "courses": [
+            { "slug": "health-restoration-2", "name": "Health Restoration II" },
+            { "slug": "maternal-newborn", "name": "Maternal and Women's Health Nursing" },
+            { "slug": "pediatrics", "name": "Pediatric Nursing" }
+          ]
+        },
+        {
+          "semester": "spring",
+          "label": "Spring Semester",
+          "courses": [
+            { "slug": "community-health", "name": "Population Based Health" },
+            { "slug": "critical-care", "name": "Acute-Complex Nursing Care" },
+            { "slug": "leadership", "name": "Nursing Leadership and Professional Issues" }
+          ]
+        }
+      ]
+    }
+  ]
+}

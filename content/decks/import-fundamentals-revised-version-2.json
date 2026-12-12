@@ -1,0 +1,743 @@
+{
+  "year": 1,
+  "semester": "fall",
+  "course": "fundamentals",
+  "courseLabel": "Fundamentals of Nursing",
+  "subject": "Fundamentals of Nursing",
+  "title": "Exam 1 — Terms (Fundamentals)",
+  "sourceUrl": "https://codepen.io/Ray-Kosgei/pen/MYaLrxL",
+  "cards": [
+    {
+      "term": "Vital Signs",
+      "definition": "Measurements of the body's most basic functions, used to monitor condition, identify problems, and evaluate interventions. Includes temperature, pulse, respiratory rate, and blood pressure.",
+      "category": "Vitals",
+      "source": "author-original"
+    },
+    {
+      "term": "Frequency of Vital Sign Assessment",
+      "definition": "Vital signs should be assessed on admission, per facility policy or provider orders, with any change in condition, before/after surgery or 'risky' activities, and before administering certain medications.",
+      "category": "Vitals",
+      "source": "author-original"
+    },
+    {
+      "term": "Normal Adult Temperature",
+      "definition": "97°F to 99°F (36.1°C to 37.2°C). A temperature of 100.4°F (38°C) or greater is considered a fever.",
+      "category": "Vitals",
+      "source": "author-original"
+    },
+    {
+      "term": "Fever (Pyrexia)",
+      "definition": "An elevation in body temperature that is a systemic response to infection or inflammation. Pathogens trigger the release of pyrogens, which cause the hypothalamus to reset the body's thermostat to a higher temperature to help fight the infection.",
+      "category": "Vitals",
+      "source": "author-original"
+    },
+    {
+      "term": "Sunburn and Body Temperature",
+      "definition": "Sunburn is a type of inflammatory reaction to excessive ultraviolet (UV) radiation exposure, which damages the skin. This damage triggers a systemic inflammatory response, leading to vasodilation (redness) and an increase in overall body temperature as the body works to repair the tissue.",
+      "category": "Vitals",
+      "source": "author-original"
+    },
+    {
+      "term": "Radiation (Heat Loss)",
+      "definition": "The mechanism of heat loss through the transfer of heat without direct contact.",
+      "category": "Vitals",
+      "source": "author-original"
+    },
+    {
+      "term": "Conduction (Heat Loss)",
+      "definition": "The mechanism of heat loss through the transfer of heat with direct contact.",
+      "category": "Vitals",
+      "source": "author-original"
+    },
+    {
+      "term": "Convection (Heat Loss)",
+      "definition": "The mechanism of heat loss through the transfer of heat via air movement.",
+      "category": "Vitals",
+      "source": "author-original"
+    },
+    {
+      "term": "Evaporation (Heat Loss)",
+      "definition": "The mechanism of heat loss as a liquid (e.g., sweat) is converted to a gas.",
+      "category": "Vitals",
+      "source": "author-original"
+    },
+    {
+      "term": "Normal Adult Pulse Rate",
+      "definition": "60 to 100 beats per minute (bpm).",
+      "category": "Vitals",
+      "source": "author-original"
+    },
+    {
+      "term": "Fever's Effect on Heart Rate",
+      "definition": "An increase in body temperature (fever) causes an increased metabolic rate. To meet the body's higher demand for oxygen, the heart compensates by beating faster, resulting in tachycardia. The pulse rate increases by about 10 bpm for every 1°F increase in fever.",
+      "category": "Vitals",
+      "source": "author-original"
+    },
+    {
+      "term": "Pulse Character Assessment",
+      "definition": "Assessment of the pulse includes Rate (bpm), Rhythm (regular or irregular), Strength (0=absent to 4+=bounding; 2+ is normal), and Equality (symmetrical on both sides of the body).",
+      "category": "Vitals",
+      "source": "author-original"
+    },
+    {
+      "term": "Pulse Rate",
+      "definition": "The number of heartbeats per minute (bpm). The normal range for an adult is 60-100 bpm.",
+      "category": "Vitals",
+      "source": "author-original"
+    },
+    {
+      "term": "Pulse Rhythm",
+      "definition": "The pattern of the heartbeats. It should be regular, meaning the frequency and interval are consistent.",
+      "category": "Vitals",
+      "source": "author-original"
+    },
+    {
+      "term": "Pulse Strength",
+      "definition": "The force of the blood flow with each beat. Graded from 0 (absent) to 4+ (bounding), with 2+ being normal.",
+      "category": "Vitals",
+      "source": "author-original"
+    },
+    {
+      "term": "Pulse Equality",
+      "definition": "The characteristic of the pulse being the same on both sides of the body. Pulses should be assessed bilaterally to ensure symmetry.",
+      "category": "Vitals",
+      "source": "author-original"
+    },
+    {
+      "term": "Normal Adult Respiratory Rate",
+      "definition": "12 to 20 breaths per minute.",
+      "category": "Vitals",
+      "source": "author-original"
+    },
+    {
+      "term": "Ventilation",
+      "definition": "The mechanical movement of gases into and out of the lungs.",
+      "category": "Vitals",
+      "source": "author-original"
+    },
+    {
+      "term": "Diffusion (Respiratory)",
+      "definition": "The movement of oxygen and carbon dioxide between the alveoli and the red blood cells.",
+      "category": "Vitals",
+      "source": "author-original"
+    },
+    {
+      "term": "Perfusion (Respiratory)",
+      "definition": "The distribution of red blood cells to and from the pulmonary capillaries.",
+      "category": "Vitals",
+      "source": "author-original"
+    },
+    {
+      "term": "Tachypnea",
+      "definition": "An abnormally rapid respiratory rate, greater than 20 breaths per minute in an adult.",
+      "category": "Vitals",
+      "source": "author-original"
+    },
+    {
+      "term": "Bradypnea",
+      "definition": "An abnormally slow respiratory rate, less than 12 breaths per minute in an adult.",
+      "category": "Vitals",
+      "source": "author-original"
+    },
+    {
+      "term": "Cheyne-Stokes Respirations",
+      "definition": "An abnormal breathing pattern with irregular rate and depth, characterized by periods of deep breathing followed by periods of apnea.",
+      "category": "Vitals",
+      "source": "author-original"
+    },
+    {
+      "term": "Kussmaul's Respirations",
+      "definition": "Abnormally deep, regular, and rapid breathing, often seen in patients with metabolic acidosis.",
+      "category": "Vitals",
+      "source": "author-original"
+    },
+    {
+      "term": "Normal Blood Pressure",
+      "definition": "A blood pressure reading where systolic pressure is less than 120 mm Hg AND diastolic pressure is less than 80 mm Hg.",
+      "category": "Vitals",
+      "source": "author-original"
+    },
+    {
+      "term": "Prehypertension",
+      "definition": "A blood pressure reading where systolic pressure is 120-139 mm Hg OR diastolic pressure is 80-89 mm Hg.",
+      "category": "Vitals",
+      "source": "author-original"
+    },
+    {
+      "term": "Stage 1 Hypertension",
+      "definition": "A blood pressure reading where systolic pressure is 140-159 mm Hg OR diastolic pressure is 90-99 mm Hg.",
+      "category": "Vitals",
+      "source": "author-original"
+    },
+    {
+      "term": "Stage 2 Hypertension",
+      "definition": "A blood pressure reading where systolic pressure is ≥160 mm Hg OR diastolic pressure is ≥100 mm Hg.",
+      "category": "Vitals",
+      "source": "author-original"
+    },
+    {
+      "term": "Hypertensive Crisis",
+      "definition": "A severe increase in blood pressure where systolic pressure is >180 mm Hg and/or diastolic pressure is >110 mm Hg, requiring urgent medical attention.",
+      "category": "Vitals",
+      "source": "author-original"
+    },
+    {
+      "term": "Factors Influencing Blood Pressure",
+      "definition": "Multiple factors can influence a blood pressure reading, including age, emotional stress, pain, recent physical activity, body position, and the time of day (circadian rhythm). It is important to consider these variables when interpreting a reading.",
+      "category": "Vitals",
+      "source": "author-original"
+    },
+    {
+      "term": "Age-Related Blood Pressure Changes",
+      "definition": "As a person ages, the arterial walls become less elastic and more rigid. This loss of elasticity leads to a gradual, predictable increase in systolic blood pressure over the lifespan.",
+      "category": "Vitals",
+      "source": "author-original"
+    },
+    {
+      "term": "Circadian Rhythm and Vital Signs",
+      "definition": "The body's natural 24-hour cycle predictably influences vital signs. Body temperature, heart rate, and blood pressure are typically at their lowest during the early morning hours (e.g., 4-6 AM) and gradually rise, peaking in the late afternoon.",
+      "category": "Vitals",
+      "source": "author-original"
+    },
+    {
+      "term": "Home Blood Pressure Monitoring Technique",
+      "definition": "The most critical factor for accurate home blood pressure monitoring is ensuring the correct cuff size and proper technique. An improperly sized cuff (too large or too small) is a common cause of inaccurate readings.",
+      "category": "Vitals",
+      "source": "author-original"
+    },
+    {
+      "term": "Benefits of Self-Monitored Blood Pressure (SMBP)",
+      "definition": "A significant benefit of self-monitoring blood pressure is that it actively involves patients in their own care, which often leads to improved adherence to prescribed therapy, lifestyle changes, and better overall BP control.",
+      "category": "Vitals",
+      "source": "author-original"
+    },
+    {
+      "term": "Pulse Pressure",
+      "definition": "The difference between the systolic and diastolic blood pressure readings. Represents the force the heart generates each time it contracts.",
+      "category": "Vitals",
+      "source": "author-original"
+    },
+    {
+      "term": "Normal Oxygen Saturation (SpO2)",
+      "definition": "95% to 100%.",
+      "category": "Vitals",
+      "source": "author-original"
+    },
+    {
+      "term": "Antipyretics",
+      "definition": "Medications, such as acetaminophen or ibuprofen, that are used to lower a fever.",
+      "category": "Vitals",
+      "source": "author-original"
+    },
+    {
+      "term": "Tachycardia",
+      "definition": "A heart rate that is faster than normal, typically over 100 bpm in an adult.",
+      "category": "Vitals",
+      "source": "author-original"
+    },
+    {
+      "term": "Bradycardia",
+      "definition": "A heart rate that is slower than normal, typically below 60 bpm in an adult.",
+      "category": "Vitals",
+      "source": "author-original"
+    },
+    {
+      "term": "Pulse Deficit",
+      "definition": "The difference between the apical pulse rate (auscultated at the heart) and the radial pulse rate (palpated at the wrist). Indicates a potential issue with cardiac function or circulation.",
+      "category": "Vitals",
+      "source": "author-original"
+    },
+    {
+      "term": "Dyspnea",
+      "definition": "The sensation of difficult or labored breathing; shortness of breath.",
+      "category": "Vitals",
+      "source": "author-original"
+    },
+    {
+      "term": "Orthopnea",
+      "definition": "Difficulty breathing when lying down, which is relieved by sitting or standing up.",
+      "category": "Vitals",
+      "source": "author-original"
+    },
+    {
+      "term": "Apnea",
+      "definition": "The temporary cessation of breathing, especially during sleep.",
+      "category": "Vitals",
+      "source": "author-original"
+    },
+    {
+      "term": "Systolic Pressure",
+      "definition": "The maximum arterial pressure during ventricular contraction (the top number in a blood pressure reading).",
+      "category": "Vitals",
+      "source": "author-original"
+    },
+    {
+      "term": "Diastolic Pressure",
+      "definition": "The minimal arterial pressure during ventricular relaxation (the bottom number in a blood pressure reading).",
+      "category": "Vitals",
+      "source": "author-original"
+    },
+    {
+      "term": "Orthostatic Hypotension",
+      "definition": "A form of low blood pressure that happens when you stand up from sitting or lying down; a significant drop in blood pressure.",
+      "category": "Vitals",
+      "source": "author-original"
+    },
+    {
+      "term": "Contraindications for BP Cuff Placement",
+      "definition": "Avoid using an arm with a history of mastectomy, an AV fistula or graft, an IV/PICC line, or a history of stroke on that side.",
+      "category": "Vitals",
+      "source": "author-original"
+    },
+    {
+      "term": "Pulse Oximetry",
+      "definition": "A noninvasive method for monitoring a person's oxygen saturation (SpO2).",
+      "category": "Vitals",
+      "source": "author-original"
+    },
+    {
+      "term": "FiO2 (Fraction of Inspired Oxygen)",
+      "definition": "The percentage or concentration of oxygen that a person inhales. Room air is 21% FiO2.",
+      "category": "Oxygen Therapy",
+      "source": "author-original"
+    },
+    {
+      "term": "Nasal Cannula",
+      "definition": "A low-flow oxygen delivery device that provides 1-6 L/min, delivering an FiO2 of approximately 24-44%.",
+      "category": "Oxygen Therapy",
+      "source": "author-original"
+    },
+    {
+      "term": "Nasal Cannula and CO₂ Retention",
+      "definition": "Because a nasal cannula is an open system that does not cover the mouth, it is the oxygen delivery device least likely to cause rebreathing of CO₂. Exhaled air is easily dispersed into the environment rather than being trapped.",
+      "category": "Oxygen Therapy",
+      "source": "author-original"
+    },
+    {
+      "term": "Nasal Cannula Assessment",
+      "definition": "Before applying any type of nasal cannula, the nurse must assess the patency of the patient's nares. The device is ineffective and uncomfortable if the nasal passages are blocked.",
+      "category": "Oxygen Therapy",
+      "source": "author-original"
+    },
+    {
+      "term": "Simple Face Mask",
+      "definition": "An oxygen delivery device that requires a minimum flow rate of 6 L/min to prevent rebreathing of CO2. Delivers 6-12 L/min for an FiO2 of 35-50%.",
+      "category": "Oxygen Therapy",
+      "source": "author-original"
+    },
+    {
+      "term": "Non-Rebreather Mask",
+      "definition": "An oxygen delivery device that delivers the highest concentration of FiO2 (80-100%). It features a one-way valve that prevents the rebreathing of exhaled CO₂. The flow rate must be high enough (10-15 L/min) to keep the reservoir bag inflated.",
+      "category": "Oxygen Therapy",
+      "source": "author-original"
+    },
+    {
+      "term": "Venturi Mask",
+      "definition": "An oxygen delivery device that delivers the most precise oxygen concentration. Commonly used for patients with COPD who are sensitive to changes in oxygen levels.",
+      "category": "Oxygen Therapy",
+      "source": "author-original"
+    },
+    {
+      "term": "Oxygen Safety Precautions",
+      "definition": "Post 'No Smoking' signs, ensure electrical equipment is grounded and in good condition, and keep oxygen canisters secured during transport.",
+      "category": "Oxygen Therapy",
+      "source": "author-original"
+    },
+    {
+      "term": "Complications of Oxygen Therapy",
+      "definition": "Includes Oxygen-induced hypoventilation (in COPD), Oxygen Toxicity (from high FiO2 for >24 hrs), and Absorption Atelectasis.",
+      "category": "Oxygen Therapy",
+      "source": "author-original"
+    },
+    {
+      "term": "Oxygen-Induced Hypoventilation",
+      "definition": "A potential complication in some patients with chronic COPD who rely on a 'hypoxic drive' to breathe. Administering excessive supplemental oxygen can eliminate this drive, leading to decreased respiratory rate and CO₂ retention.",
+      "category": "Oxygen Therapy",
+      "source": "author-original"
+    },
+    {
+      "term": "Incentive Spirometry",
+      "definition": "A device used to encourage deep breathing to help prevent or treat atelectasis (lung collapse) in postoperative or immobile patients.",
+      "category": "Oxygen Therapy",
+      "source": "author-original"
+    },
+    {
+      "term": "Acute Pain",
+      "definition": "Protective pain with an identifiable cause, short duration, and limited emotional response.",
+      "category": "Pain",
+      "source": "author-original"
+    },
+    {
+      "term": "Chronic Pain",
+      "definition": "Non-protective pain that lasts longer than 6 months, may not have an identifiable cause, and can significantly impact quality of life.",
+      "category": "Pain",
+      "source": "author-original"
+    },
+    {
+      "term": "Nociceptive Pain",
+      "definition": "Pain arising from damage to body tissue, which is then processed by the nervous system. It is often described as aching, sharp, or throbbing.",
+      "category": "Pain",
+      "source": "author-original"
+    },
+    {
+      "term": "Somatic Pain",
+      "definition": "A type of nociceptive pain that arises from injury to tissues such as bones, joints, muscles, or skin. It is often well-localized.",
+      "category": "Pain",
+      "source": "author-original"
+    },
+    {
+      "term": "Visceral Pain",
+      "definition": "A type of nociceptive pain that arises from internal organs. It is often diffuse, difficult to localize, and may be described as cramping or aching.",
+      "category": "Pain",
+      "source": "author-original"
+    },
+    {
+      "term": "Cutaneous Pain",
+      "definition": "A type of nociceptive pain that arises from the skin or subcutaneous tissues. It is typically sharp and well-localized.",
+      "category": "Pain",
+      "source": "author-original"
+    },
+    {
+      "term": "Neuropathic Pain",
+      "definition": "Pain arising from abnormal or damaged pain nerves, often described as burning, shooting, or tingling.",
+      "category": "Pain",
+      "source": "author-original"
+    },
+    {
+      "term": "Pain Tolerance",
+      "definition": "The level of pain a person is willing to accept.",
+      "category": "Pain",
+      "source": "author-original"
+    },
+    {
+      "term": "FLACC Pain Scale",
+      "definition": "An observational pain scale used for infants, young children, or any non-verbal patient. The acronym stands for Face, Legs, Activity, Cry, and Consolability. The nurse assigns a score of 0-2 for each category.",
+      "category": "Pain",
+      "source": "author-original"
+    },
+    {
+      "term": "Pain Assessment Components",
+      "definition": "Onset, duration, location, intensity (using a scale), quality (e.g., sharp, dull), and relieving/aggravating factors.",
+      "category": "Pain",
+      "source": "author-original"
+    },
+    {
+      "term": "Analgesics",
+      "definition": "A class of drugs designed to relieve pain. Three main classes are opioids, nonopioids, and adjuvants.",
+      "category": "Pain",
+      "source": "author-original"
+    },
+    {
+      "term": "Patient-Controlled Analgesia (PCA)",
+      "definition": "A method of pain control that gives patients the power to control their own pain medication via a programmable pump.",
+      "category": "Pain",
+      "source": "author-original"
+    },
+    {
+      "term": "PCA Safety Guideline",
+      "definition": "Only the patient should press the button to administer the pain medication. This is a critical safety rule to prevent overdose.",
+      "category": "Pain",
+      "source": "author-original"
+    },
+    {
+      "term": "Guided Imagery",
+      "definition": "A nonpharmacological pain relief technique that involves concentrating on a specific image to promote relaxation.",
+      "category": "Pain",
+      "source": "author-original"
+    },
+    {
+      "term": "Cutaneous Stimulation",
+      "definition": "Stimulation of the skin to relieve pain. Includes massage, heat/cold application, and TENS units.",
+      "category": "Pain",
+      "source": "author-original"
+    },
+    {
+      "term": "Adjuvants/Co-analgesics",
+      "definition": "Drugs originally developed to treat other conditions, but also have analgesic properties (e.g., antidepressants, anticonvulsants).",
+      "category": "Pain",
+      "source": "author-original"
+    },
+    {
+      "term": "Bathing Principles",
+      "definition": "Clean from 'head to toe' and 'clean to dirty' to decrease microorganisms and prevent infection.",
+      "category": "Hygiene",
+      "source": "author-original"
+    },
+    {
+      "term": "Risk Factors for Skin Impairment",
+      "definition": "Immobilization, reduced sensation, poor nutrition/hydration, and incontinence.",
+      "category": "Hygiene",
+      "source": "author-original"
+    },
+    {
+      "term": "Gingivitis",
+      "definition": "Inflammation of the gums, often caused by poor oral hygiene.",
+      "category": "Hygiene",
+      "source": "author-original"
+    },
+    {
+      "term": "Denture Care",
+      "definition": "Clean with a soft brush and denture cleaner. Store in a labeled denture cup with water when not in use to prevent warping.",
+      "category": "Hygiene",
+      "source": "author-original"
+    },
+    {
+      "term": "Pediculosis",
+      "definition": "An infestation of lice. Can affect the head (capitis), body (corporis), or pubic area (pubis).",
+      "category": "Hygiene",
+      "source": "author-original"
+    },
+    {
+      "term": "Diabetic Foot Care",
+      "definition": "Inspect feet daily, wash with lukewarm water, dry thoroughly (especially between toes), file nails straight across, and avoid soaking feet.",
+      "category": "Hygiene",
+      "source": "author-original"
+    },
+    {
+      "term": "Shaving Precaution",
+      "definition": "Use an electric razor for patients receiving anticoagulants or those with a low platelet count to reduce the risk of bleeding.",
+      "category": "Hygiene",
+      "source": "author-original"
+    },
+    {
+      "term": "Perineal Care (Female)",
+      "definition": "Cleanse from front to back (urethra to anus) to prevent transferring bacteria and causing a urinary tract infection.",
+      "category": "Hygiene",
+      "source": "author-original"
+    },
+    {
+      "term": "Perineal Care (Male)",
+      "definition": "If uncircumcised, retract the foreskin, cleanse the glans penis, and then return the foreskin to its natural position to prevent phimosis.",
+      "category": "Hygiene",
+      "source": "author-original"
+    },
+    {
+      "term": "Nursing Process Steps (AAPIE)",
+      "definition": "A systematic problem-solving process: Assessment, Analysis (or Diagnosis), Planning, Implementation, and Evaluation.",
+      "category": "Nursing Process",
+      "source": "author-original"
+    },
+    {
+      "term": "Assessment (Nursing Process)",
+      "definition": "The first step, involving systematic collection, validation, and clustering of patient data.",
+      "category": "Nursing Process",
+      "source": "author-original"
+    },
+    {
+      "term": "Initial Assessment",
+      "definition": "A comprehensive nursing assessment performed shortly after a patient is admitted to a healthcare facility.",
+      "category": "Nursing Process",
+      "source": "author-original"
+    },
+    {
+      "term": "Focused Assessment",
+      "definition": "A nursing assessment that gathers data about a specific problem that has been identified. It is often used for acute issues.",
+      "category": "Nursing Process",
+      "source": "author-original"
+    },
+    {
+      "term": "Ongoing Assessment",
+      "definition": "A nursing assessment that is conducted at regular intervals to monitor a patient's condition, identify new problems, and evaluate the effectiveness of interventions.",
+      "category": "Nursing Process",
+      "source": "author-original"
+    },
+    {
+      "term": "Subjective Data",
+      "definition": "Information perceived only by the affected person (symptoms). What the patient tells you. e.g., 'I feel nauseous.'",
+      "category": "Nursing Process",
+      "source": "author-original"
+    },
+    {
+      "term": "Objective Data",
+      "definition": "Observable and measurable data that can be seen, heard, or felt by someone other than the person experiencing it (signs). e.g., Vomiting, vital signs.",
+      "category": "Nursing Process",
+      "source": "author-original"
+    },
+    {
+      "term": "Analysis/Diagnosis (Nursing Process)",
+      "definition": "The step where the nurse interprets data, identifies patient problems, and formulates nursing diagnoses.",
+      "category": "Nursing Process",
+      "source": "author-original"
+    },
+    {
+      "term": "Planning (Nursing Process)",
+      "definition": "The step involving setting priorities, establishing patient-centered goals and measurable outcomes, and selecting nursing interventions.",
+      "category": "Nursing Process",
+      "source": "author-original"
+    },
+    {
+      "term": "Implementation (Nursing Process)",
+      "definition": "The 'doing' step, where the nurse carries out the planned interventions.",
+      "category": "Nursing Process",
+      "source": "author-original"
+    },
+    {
+      "term": "Evaluation (Nursing Process)",
+      "definition": "The final step, where the nurse determines if the patient's goals and outcomes were met and modifies the plan of care as needed.",
+      "category": "Nursing Process",
+      "source": "author-original"
+    },
+    {
+      "term": "Maslow's Hierarchy of Needs",
+      "definition": "A motivational theory used to prioritize patient care, with physiological needs (e.g., ABCs) being the highest priority, followed by safety.",
+      "category": "Nursing Process",
+      "source": "author-original"
+    },
+    {
+      "term": "Body Mechanics",
+      "definition": "The coordinated effort of the musculoskeletal and nervous systems to maintain balance, posture, and body alignment. Principles include a wide base of support and bending at the knees.",
+      "category": "Mobility",
+      "source": "author-original"
+    },
+    {
+      "term": "Rationale for Safe Patient Handling (SPH)",
+      "definition": "Evidence shows that relying on body mechanics alone is unsafe and does not prevent injury. SPH programs, which use assistive equipment, are effective in reducing musculoskeletal disorders among nurses.",
+      "category": "Mobility",
+      "source": "author-original"
+    },
+    {
+      "term": "Systemic Effects of Immobility",
+      "definition": "Includes atelectasis, orthostatic hypotension, thrombus formation, muscle atrophy, urinary stasis, pressure ulcers, and constipation.",
+      "category": "Mobility",
+      "source": "author-original"
+    },
+    {
+      "term": "Atelectasis",
+      "definition": "Collapse of alveoli in the lungs, a common respiratory complication of immobility.",
+      "category": "Mobility",
+      "source": "author-original"
+    },
+    {
+      "term": "DVT Prophylaxis for Immobility",
+      "definition": "Interventions to prevent blood clots, such as Sequential Compression Devices (SCDs) and antiembolitic stockings (TED hose), which promote venous return from the lower extremities.",
+      "category": "Mobility",
+      "source": "author-original"
+    },
+    {
+      "term": "Muscle Atrophy",
+      "definition": "A decrease in muscle mass and strength resulting from disuse.",
+      "category": "Mobility",
+      "source": "author-original"
+    },
+    {
+      "term": "Contracture",
+      "definition": "An abnormal and often permanent shortening of a muscle or joint, resulting in deformity.",
+      "category": "Mobility",
+      "source": "author-original"
+    },
+    {
+      "term": "Pressure Injury (Ulcer)",
+      "definition": "Localized injury to the skin and underlying tissue, usually over a bony prominence, as a result of pressure or pressure in combination with shear.",
+      "category": "Mobility",
+      "source": "author-original"
+    },
+    {
+      "term": "Supported Fowler's Position",
+      "definition": "A semi-sitting position where the head of the bed (HOB) is raised to an angle between 45 and 60 degrees.",
+      "category": "Mobility",
+      "source": "author-original"
+    },
+    {
+      "term": "Supine Position",
+      "definition": "A body position where the patient is lying flat on their back with their face upward.",
+      "category": "Mobility",
+      "source": "author-original"
+    },
+    {
+      "term": "Prone Position",
+      "definition": "A body position where the patient is lying flat on their abdomen with their face turned to one side.",
+      "category": "Mobility",
+      "source": "author-original"
+    },
+    {
+      "term": "Side-lying (Lateral) Position",
+      "definition": "A body position where the patient lies on their side, with weight placed on the dependent hip and shoulder.",
+      "category": "Mobility",
+      "source": "author-original"
+    },
+    {
+      "term": "Sims' Position",
+      "definition": "A semi-prone position where the patient is on their left side with the right knee and thigh drawn up towards the chest.",
+      "category": "Mobility",
+      "source": "author-original"
+    },
+    {
+      "term": "Assistive Devices for Walking",
+      "definition": "Includes walkers, canes, and crutches, which are used to increase stability, support a weak extremity, or reduce the load on a weight-bearing limb.",
+      "category": "Mobility",
+      "source": "author-original"
+    },
+    {
+      "term": "Using Crutches on Stairs",
+      "definition": "A mnemonic to remember the correct sequence is 'Up with the GOOD, Down with the BAD.' Lead with the unaffected leg when going up, and lead with the affected leg and crutches when going down.",
+      "category": "Mobility",
+      "source": "author-original"
+    },
+    {
+      "term": "Therapeutic Communication",
+      "definition": "A collection of techniques that prioritize the physical, mental, and emotional well-being of patients. It occurs within a healing relationship.",
+      "category": "Communication",
+      "source": "author-original"
+    },
+    {
+      "term": "Verbal Communication",
+      "definition": "The use of spoken or written words. Components include vocabulary, pacing, intonation, clarity, and timing.",
+      "category": "Communication",
+      "source": "author-original"
+    },
+    {
+      "term": "Nonverbal Communication",
+      "definition": "Includes all of the five senses and everything that does not involve the spoken or written word. e.g., body language, eye contact, touch, posture.",
+      "category": "Communication",
+      "source": "author-original"
+    },
+    {
+      "term": "Active Listening",
+      "definition": "Being attentive to what a patient is saying both verbally and nonverbally. A key skill for therapeutic communication.",
+      "category": "Communication",
+      "source": "author-original"
+    },
+    {
+      "term": "Open-Ended Questions",
+      "definition": "Questions that prompt patients to describe a situation in more than one or two words, encouraging expression of feelings and ideas.",
+      "category": "Communication",
+      "source": "author-original"
+    },
+    {
+      "term": "Barriers to Therapeutic Communication",
+      "definition": "Includes asking 'why' questions, giving personal opinions/advice, changing the subject, providing false reassurance, and being defensive.",
+      "category": "Communication",
+      "source": "author-original"
+    },
+    {
+      "term": "SBAR Communication",
+      "definition": "A standardized, focused communication tool for healthcare professionals: Situation, Background, Assessment, and Recommendation.",
+      "category": "Communication",
+      "source": "author-original"
+    },
+    {
+      "term": "Situation (SBAR)",
+      "definition": "Clearly and briefly describe the current situation. 'What is happening right now?'",
+      "category": "Communication",
+      "source": "author-original"
+    },
+    {
+      "term": "Background (SBAR)",
+      "definition": "Provide relevant background information related to the situation.",
+      "category": "Communication",
+      "source": "author-original"
+    },
+    {
+      "term": "Assessment (SBAR)",
+      "definition": "State your professional conclusion, based on the situation and background. 'What do I think the problem is?'",
+      "category": "Communication",
+      "source": "author-original"
+    },
+    {
+      "term": "Recommendation (SBAR)",
+      "definition": "Propose what you need from the other person. 'What do I need from you?'",
+      "category": "Communication",
+      "source": "author-original"
+    }
+  ]
+}

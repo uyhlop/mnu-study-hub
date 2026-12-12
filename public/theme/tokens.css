@@ -1,0 +1,65 @@
+/* Bone & Onyx design tokens. Shared by the hub and both players.
+   Contrast for every pair is checked by scripts/check-contrast.mjs and listed in docs/design-tokens.md. */
+@font-face{font-family:"Geist";src:url("/fonts/Geist-Variable.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Geist Mono";src:url("/fonts/GeistMono-Variable.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+
+:root,html[data-theme="light"]{
+  --c-bg:#F5F2EB; --c-surface:#FFFEFA; --c-surface-2:#EFEBE3;
+  --c-text:#272521; --c-text-2:#5F5A52;
+  --c-border:#E6E1D8; --c-border-strong:#8F887E;
+  --c-accent:#716B62; --c-accent-hover:#5F5A52; --c-on-accent:#FFFEFA;
+  --c-accent-2:#A9A297; --c-accent-2-ui:#857E73;
+  --c-hover:#EDE9E0; --c-selected:#E8E3D9; --c-focus:#716B62;
+  --c-disabled:#9C968C; --c-disabled-bg:#EDE9E1;
+  --c-ok:#35603F; --c-ok-bg:#E7EEE5;
+  --c-bad:#93372E; --c-bad-bg:#F5E5E1;
+  --c-warn:#7A4F10; --c-warn-bg:#F5ECD9;
+  --c-info:#36566F; --c-info-bg:#E5EBEF;
+  --c-mark:#ECE1C6;
+  --shadow-1:0 1px 2px rgba(39,37,33,.05);
+  --shadow-2:0 8px 24px -12px rgba(39,37,33,.18);
+  --scrim-c:rgba(17,17,16,.55);
+  color-scheme:light;
+}
+html[data-theme="dark"]{
+  --c-bg:#111110; --c-surface:#232220; --c-surface-2:#1A1A18;
+  --c-text:#F2EEE7; --c-text-2:#B3ACA1;
+  --c-border:#403D38; --c-border-strong:#7A746B;
+  --c-accent:#C7BEB0; --c-accent-hover:#DDD5C8; --c-on-accent:#111110;
+  --c-accent-2:#8F887E; --c-accent-2-ui:#8F887E;
+  --c-hover:#2C2B28; --c-selected:#33312D; --c-focus:#C7BEB0;
+  --c-disabled:#77726A; --c-disabled-bg:#1E1D1B;
+  --c-ok:#9DC6A5; --c-ok-bg:#1B2A1F;
+  --c-bad:#E7A398; --c-bad-bg:#33201C;
+  --c-warn:#E2C084; --c-warn-bg:#30281A;
+  --c-info:#9FBAD0; --c-info-bg:#1B2530;
+  --c-mark:#4A3E24;
+  --shadow-1:0 1px 2px rgba(0,0,0,.4);
+  --shadow-2:0 8px 24px -12px rgba(0,0,0,.6);
+  --scrim-c:rgba(0,0,0,.65);
+  color-scheme:dark;
+}
+:root{
+  --f-sans:"Geist",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-mono:"Geist Mono",ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;
+  --r-sm:6px; --r-md:10px; --r-lg:14px;
+  --ease:cubic-bezier(.2,0,0,1);
+}
+
+/* Legacy names used by the player engines, mapped onto the semantic tokens */
+html:root,html:root[data-theme]{
+  --bg:var(--c-bg); --surface:var(--c-surface); --surface-2:var(--c-surface-2);
+  --ink:var(--c-text); --ink-2:var(--c-text-2); --muted:var(--c-text-2); --line:var(--c-border);
+  --indigo:var(--c-accent); --pale:var(--c-selected);
+  --accent:var(--c-accent); --accent-hover:var(--c-accent-hover); --accent-soft:var(--c-selected); --accent-text:var(--c-accent);
+  --action:var(--c-accent); --on-action:var(--c-on-accent);
+  --correct:var(--c-ok); --correct-bg:var(--c-ok-bg); --incorrect:var(--c-bad); --incorrect-bg:var(--c-bad-bg);
+  --ok-ink:var(--c-ok); --ok-bg:var(--c-ok-bg); --bad-ink:var(--c-bad); --bad-bg:var(--c-bad-bg);
+  --hy-bg:var(--c-warn-bg); --hy-ink:var(--c-warn); --hy-line:var(--c-warn); --hy-mark:var(--c-mark); --hy-mark-ink:var(--c-text);
+  --front-start:var(--c-surface); --front-end:var(--c-surface); --front-ink:var(--c-text); --front-highlight:transparent;
+  --bg-glow:var(--c-bg); --glow:none; --scrim:var(--scrim-c);
+  --shadow:var(--shadow-1); --sh-card:var(--shadow-1); --sh-float:var(--shadow-2);
+  --radius-card:var(--r-lg); --radius-btn:var(--r-md); --radius-opt:var(--r-md);
+  --r-card:var(--r-lg); --r-pill:var(--r-md); --r-modal:var(--r-lg);
+  --font:var(--f-sans);
+}

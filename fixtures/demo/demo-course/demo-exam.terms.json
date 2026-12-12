@@ -1,0 +1,270 @@
+{
+  "schema": "mnu-hub/terms@1",
+  "id": "demo-course/demo-exam",
+  "class": "Demo Course",
+  "classSlug": "demo-course",
+  "examTitle": "Demo Exam",
+  "examSlug": "demo-exam",
+  "title": "Demo Course Demo Exam terms",
+  "status": "aligned-pending",
+  "disclaimer": null,
+  "sources": [
+    "Test-only beginner nursing demo. No course materials used.",
+    "https://www.cdc.gov/clean-hands/hcp/clinical-safety/",
+    "https://www.jointcommission.org/en-us/knowledge-library/support-center/standards-interpretation/standards-faqs/000001463",
+    "https://www.ahrq.gov/teamstepps-program/curriculum/communication/overview/index.html",
+    "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/sbar.html"
+  ],
+  "flashcards": [
+    {
+      "id": "DEMO-FC-001",
+      "front": "Hand hygiene",
+      "back": "Cleaning the hands using soap and water or an appropriate hand rub.",
+      "topic": "Hand hygiene",
+      "model": "Key Term",
+      "sourceRefs": [
+        "https://www.cdc.gov/clean-hands/hcp/clinical-safety/"
+      ]
+    },
+    {
+      "id": "DEMO-FC-002",
+      "front": "Alcohol-based hand rub",
+      "back": "An alcohol-containing hand sanitizer, usually preferred in routine clinical situations when hands are not visibly dirty.",
+      "topic": "Hand hygiene",
+      "model": "Key Term",
+      "sourceRefs": [
+        "https://www.cdc.gov/clean-hands/hcp/clinical-safety/"
+      ]
+    },
+    {
+      "id": "DEMO-FC-003",
+      "front": "Handwashing",
+      "back": "Cleaning the hands with soap and water, including when dirt is visible.",
+      "topic": "Hand hygiene",
+      "model": "Key Term",
+      "sourceRefs": [
+        "https://www.cdc.gov/clean-hands/hcp/clinical-safety/"
+      ]
+    },
+    {
+      "id": "DEMO-FC-004",
+      "front": "Glove removal",
+      "back": "Taking off used gloves carefully and then cleaning the hands.",
+      "topic": "Hand hygiene",
+      "model": "Key Term",
+      "sourceRefs": [
+        "https://www.cdc.gov/clean-hands/hcp/clinical-safety/"
+      ]
+    },
+    {
+      "id": "DEMO-FC-005",
+      "front": "Patient surroundings",
+      "back": "Nearby items or surfaces, such as a bed rail. Touching them can call for hand cleaning.",
+      "topic": "Hand hygiene",
+      "model": "Key Term",
+      "sourceRefs": [
+        "https://www.cdc.gov/clean-hands/hcp/clinical-safety/"
+      ]
+    },
+    {
+      "id": "DEMO-FC-006",
+      "front": "Aseptic task",
+      "back": "A task done using practices that limit contamination. Clean hands before starting it.",
+      "topic": "Hand hygiene",
+      "model": "Key Term",
+      "sourceRefs": [
+        "https://www.cdc.gov/clean-hands/hcp/clinical-safety/"
+      ]
+    },
+    {
+      "id": "DEMO-FC-007",
+      "front": "Soiled-to-clean care",
+      "back": "Moving from a dirty body site to a clean site. Change gloves if worn and clean hands before moving on.",
+      "topic": "Hand hygiene",
+      "model": "Key Term",
+      "sourceRefs": [
+        "https://www.cdc.gov/clean-hands/hcp/clinical-safety/"
+      ]
+    },
+    {
+      "id": "DEMO-FC-008",
+      "front": "Hand rub coverage",
+      "back": "Applying hand rub to all hand surfaces, including thumbs, fingertips and between fingers.",
+      "topic": "Hand hygiene",
+      "model": "Key Term",
+      "sourceRefs": [
+        "https://www.cdc.gov/clean-hands/hcp/clinical-safety/"
+      ]
+    },
+    {
+      "id": "DEMO-FC-009",
+      "front": "Patient identifier",
+      "back": "A detail tied to a specific person that can be used to identify them.",
+      "topic": "Patient identification",
+      "model": "Key Term",
+      "sourceRefs": [
+        "https://www.jointcommission.org/en-us/knowledge-library/support-center/standards-interpretation/standards-faqs/000001463"
+      ]
+    },
+    {
+      "id": "DEMO-FC-010",
+      "front": "Two-identifier check",
+      "back": "Using two facility-approved person-specific details to match a person to the intended care.",
+      "topic": "Patient identification",
+      "model": "Key Term",
+      "sourceRefs": [
+        "https://www.jointcommission.org/en-us/knowledge-library/support-center/standards-interpretation/standards-faqs/000001463"
+      ]
+    },
+    {
+      "id": "DEMO-FC-011",
+      "front": "Medical record number",
+      "back": "A number assigned to a person?s health record. It can be used as an identifier.",
+      "topic": "Patient identification",
+      "model": "Key Term",
+      "sourceRefs": [
+        "https://www.jointcommission.org/en-us/knowledge-library/support-center/standards-interpretation/standards-faqs/000001463"
+      ]
+    },
+    {
+      "id": "DEMO-FC-012",
+      "front": "Date of birth",
+      "back": "The date a person was born. It can be an approved identifier.",
+      "topic": "Patient identification",
+      "model": "Key Term",
+      "sourceRefs": [
+        "https://www.jointcommission.org/en-us/knowledge-library/support-center/standards-interpretation/standards-faqs/000001463"
+      ]
+    },
+    {
+      "id": "DEMO-FC-013",
+      "front": "Wristband",
+      "back": "A band attached to the patient that can carry identifying information.",
+      "topic": "Patient identification",
+      "model": "Key Term",
+      "sourceRefs": [
+        "https://www.jointcommission.org/en-us/knowledge-library/support-center/standards-interpretation/standards-faqs/000001463"
+      ]
+    },
+    {
+      "id": "DEMO-FC-014",
+      "front": "Specimen labeling",
+      "back": "Applying identifying information to a sample container in the patient?s presence after checking identity.",
+      "topic": "Patient identification",
+      "model": "Key Term",
+      "sourceRefs": [
+        "https://www.jointcommission.org/en-us/knowledge-library/support-center/standards-interpretation/standards-faqs/000001463"
+      ]
+    },
+    {
+      "id": "DEMO-FC-015",
+      "front": "Closed-loop communication",
+      "back": "A message is sent, repeated by the receiver and verified by the sender.",
+      "topic": "Communication",
+      "model": "Key Term",
+      "sourceRefs": [
+        "https://www.ahrq.gov/teamstepps-program/curriculum/communication/overview/index.html"
+      ]
+    },
+    {
+      "id": "DEMO-FC-016",
+      "front": "Check-back",
+      "back": "A team member repeats the message and the sender confirms that it was heard correctly.",
+      "topic": "Communication",
+      "model": "Key Term",
+      "sourceRefs": [
+        "https://www.ahrq.gov/teamstepps-program/curriculum/communication/overview/index.html"
+      ]
+    },
+    {
+      "id": "DEMO-FC-017",
+      "front": "Teach-back",
+      "back": "The learner explains information in their own words so the teacher can check how clearly it was explained.",
+      "topic": "Communication",
+      "model": "Key Term",
+      "sourceRefs": [
+        "https://www.ahrq.gov/teamstepps-program/curriculum/communication/overview/index.html"
+      ]
+    },
+    {
+      "id": "DEMO-FC-018",
+      "front": "Call-out",
+      "back": "Sharing important information aloud with team members at the same time.",
+      "topic": "Communication",
+      "model": "Key Term",
+      "sourceRefs": [
+        "https://www.ahrq.gov/teamstepps-program/curriculum/communication/overview/index.html"
+      ]
+    },
+    {
+      "id": "DEMO-FC-019",
+      "front": "Handoff",
+      "back": "Transfer of patient information and care responsibilities to another clinician or team.",
+      "topic": "Communication",
+      "model": "Key Term",
+      "sourceRefs": [
+        "https://www.ahrq.gov/teamstepps-program/curriculum/communication/overview/index.html"
+      ]
+    },
+    {
+      "id": "DEMO-FC-020",
+      "front": "Action list",
+      "back": "The handoff list of things to do, who will do them and when.",
+      "topic": "Communication",
+      "model": "Key Term",
+      "sourceRefs": [
+        "https://www.ahrq.gov/teamstepps-program/curriculum/communication/overview/index.html"
+      ]
+    },
+    {
+      "id": "DEMO-FC-021",
+      "front": "SBAR",
+      "back": "A structured report covering Situation, Background, Assessment and Recommendation or Request.",
+      "topic": "SBAR",
+      "model": "Key Term",
+      "sourceRefs": [
+        "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/sbar.html"
+      ]
+    },
+    {
+      "id": "DEMO-FC-022",
+      "front": "Situation",
+      "back": "The current concern and immediate reason for making contact.",
+      "topic": "SBAR",
+      "model": "Key Term",
+      "sourceRefs": [
+        "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/sbar.html"
+      ]
+    },
+    {
+      "id": "DEMO-FC-023",
+      "front": "Background",
+      "back": "Relevant history or context for the concern being reported.",
+      "topic": "SBAR",
+      "model": "Key Term",
+      "sourceRefs": [
+        "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/sbar.html"
+      ]
+    },
+    {
+      "id": "DEMO-FC-024",
+      "front": "Assessment",
+      "back": "What the clinician thinks is happening based on available findings.",
+      "topic": "SBAR",
+      "model": "Key Term",
+      "sourceRefs": [
+        "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/sbar.html"
+      ]
+    },
+    {
+      "id": "DEMO-FC-025",
+      "front": "Recommendation",
+      "back": "The action or response the clinician is asking for.",
+      "topic": "SBAR",
+      "model": "Key Term",
+      "sourceRefs": [
+        "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/sbar.html"
+      ]
+    }
+  ]
+}

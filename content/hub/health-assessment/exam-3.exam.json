@@ -1,0 +1,4113 @@
+{
+ "schema": "mnu-hub/exam@1",
+ "id": "health-assessment/exam-3",
+ "class": "Health Assessment",
+ "classSlug": "health-assessment",
+ "examTitle": "Exam 3",
+ "examSlug": "exam-3",
+ "title": "Health Assessment Exam 3",
+ "status": "not-updated",
+ "disclaimer": "Built from this course's class materials. These questions have not been updated against current course objectives.",
+ "sources": [
+  "pens/Health Assessment/HA EX-3 Clinical quizzes",
+  "pens/Health Assessment/HA EX-3 Terms"
+ ],
+ "exam": {
+  "mcq": [
+   {
+    "id": "HA-EXAM-3-MCQ-001",
+    "type": "MCQ",
+    "scenario": "A nurse is assessing a patient’s skin and notes that the epidermis is disrupted.",
+    "stem": "The nurse understands that this patient is at an increased risk for infection primarily because this layer is responsible for:",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-001-O1",
+      "letter": "A",
+      "text": "Storing caloric reserves.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-001-O2",
+      "letter": "B",
+      "text": "Providing insulation.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-001-O3",
+      "letter": "C",
+      "text": "Cushioning against external forces.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-001-O4",
+      "letter": "D",
+      "text": "Acting as the body's first line of defense.",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-001-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "The epidermis is the outermost skin layer and serves as the body's first line of defense. The subcutaneous layer is responsible for insulation, caloric storage, and cushioning.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q1"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-002",
+    "type": "MCQ",
+    "scenario": "A nurse is assessing an 82-year-old patient.",
+    "stem": "Which of the following integumentary findings would the nurse document as an expected age-related variation?",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-002-O1",
+      "letter": "A",
+      "text": "Increased skin resilience and elasticity.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-002-O2",
+      "letter": "B",
+      "text": "Tenting of the skin when checking turgor on the sternum.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-002-O3",
+      "letter": "C",
+      "text": "Thin, fragile skin with visible superficial vascular structures.",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-002-O4",
+      "letter": "D",
+      "text": "A decreased risk for hypothermia due to a thicker subcutaneous layer.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-002-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "With aging, the skin loses elastin, collagen, and subcutaneous fat. This results in thinner skin, decreased resilience, sagging, and increased fragility of superficial vascular structures. Tenting is a sign of dehydration or decreased elasticity, but on the sternum (the recommended site for older adults) it should still recoil.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q2"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-003",
+    "type": "MCQ",
+    "scenario": "A patient with a history of heart failure presents with a bluish discoloration of the lips and nail beds.",
+    "stem": "The nurse would document this finding using which medical term?",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-003-O1",
+      "letter": "A",
+      "text": "Pallor",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-003-O2",
+      "letter": "B",
+      "text": "Jaundice",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-003-O3",
+      "letter": "C",
+      "text": "Erythema",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-003-O4",
+      "letter": "D",
+      "text": "Cyanosis",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-003-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "Cyanosis is the bluish discoloration of the skin or nail beds, often associated with hypoxemia. Pallor is paleness, jaundice is yellowing, and erythema is redness.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q3"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-004",
+    "type": "MCQ",
+    "scenario": "A nurse is teaching a patient about monthly skin self-examinations.",
+    "stem": "Which statement by the patient indicates a need for further education regarding the 'ABCDEs' of melanoma detection?",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-004-O1",
+      "letter": "A",
+      "text": "\"I will check for any moles where one half does not match the other half.\"",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-004-O2",
+      "letter": "B",
+      "text": "\"I should look for any lesions that have an irregular or poorly defined border.\"",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-004-O3",
+      "letter": "C",
+      "text": "\"A mole that is dark brown is a definite sign of melanoma.\"",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-004-O4",
+      "letter": "D",
+      "text": "\"I need to report any mole that has gotten larger or started to itch.\"",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-004-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "This statement is incorrect. The warning sign for Color is color variety (multiple colors like tan, brown, black, red, white, blue) or a color that is not uniform. A mole that is uniformly dark brown is not, by itself, a definite sign. Checking for Asymmetry, Border irregularity, and Evolution (changes) are all correct steps.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q4"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-005",
+    "type": "MCQ",
+    "scenario": "A nurse is assessing a patient with severe dehydration. When checking for skin turgor, the nurse pinches a fold of skin and it remains 'tented.'",
+    "stem": "The nurse understands this finding is due to:",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-005-O1",
+      "letter": "A",
+      "text": "A decrease in skin elasticity related to hydration status.",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-005-O2",
+      "letter": "B",
+      "text": "An increase in collagen in the subcutaneous layer.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-005-O3",
+      "letter": "C",
+      "text": "Hypertrophied scar tissue known as a keloid.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-005-O4",
+      "letter": "D",
+      "text": "A normal finding in a young, healthy adult.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-005-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Turgor is a measure of skin elasticity. Tenting occurs when the skin does not promptly recoil, which is associated with dehydration.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q5"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-006",
+    "type": "MCQ",
+    "scenario": "A nurse is providing health promotion teaching to a fair-skinned patient.",
+    "stem": "Which instruction is the most appropriate to reduce the risk of skin cancer?",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-006-O1",
+      "letter": "A",
+      "text": "\"Apply a broad-spectrum sunscreen with an SPF of 15 when you plan to be in the sun.\"",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-006-O2",
+      "letter": "B",
+      "text": "\"Reapply sunscreen every 2 hours, especially if you are sweating or in the water.\"",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-006-O3",
+      "letter": "C",
+      "text": "\"It is safe to be in the sun without sunscreen before 10 a.m. and after 4 p.m.\"",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-006-O4",
+      "letter": "D",
+      "text": "\"A mild, non-blistering sunburn is acceptable as it helps build a protective base tan.\"",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-006-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Sunscreen should be reapplied regularly, at a minimum of every 2 hours. SPF should be 30 or greater. Sun exposure should be avoided between 10 a.m. and 4 p.m. A mild sunburn is not acceptable and indicates skin damage.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q6"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-007",
+    "type": "MCQ",
+    "scenario": "A nurse in a pediatric clinic is assessing a 2-year-old child of East Asian descent. The nurse notes large, flat, gray-blue patches on the child's buttocks. The parent states these have been present since birth.",
+    "stem": "What is the nurse's priority action?",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-007-O1",
+      "letter": "A",
+      "text": "Report the finding as suspected physical abuse.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-007-O2",
+      "letter": "B",
+      "text": "Document the finding as congenital dermal melanocytosis.",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-007-O3",
+      "letter": "C",
+      "text": "Ask the parent what remedies they have used for these \"bruises.\"",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-007-O4",
+      "letter": "D",
+      "text": "Assess the child's platelet count for a bleeding disorder.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-007-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "These findings (flat, gray-blue, on buttocks/lower back, present since birth, common in darker-skinned newborns) are characteristic of congenital dermal melanocytosis (Mongolian spots). It is crucial not to assume abuse, as these are nontender and fade over years, unlike ecchymosis.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q7"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-008",
+    "type": "MCQ",
+    "scenario": "A nurse is documenting a skin lesion found during an assessment. It is a flat, non-palpable, discolored spot, less than 1 cm in diameter.",
+    "stem": "Which term is correct?",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-008-O1",
+      "letter": "A",
+      "text": "Papule",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-008-O2",
+      "letter": "B",
+      "text": "Plaque",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-008-O3",
+      "letter": "C",
+      "text": "Macule",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-008-O4",
+      "letter": "D",
+      "text": "Patch",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-008-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "A macule is a flat, circumscribed, discolored lesion less than 1 cm in diameter (e.g., freckle). A patch is similar but >1 cm. A papule is raised and < 1 cm. A plaque is raised and > 1 cm.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q8"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-009",
+    "type": "MCQ",
+    "scenario": "A patient presents with a rash consistent with urticaria (hives).",
+    "stem": "The nurse would expect to find which type of primary skin lesion?",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-009-O1",
+      "letter": "A",
+      "text": "Pustules",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-009-O2",
+      "letter": "B",
+      "text": "Wheals",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-009-O3",
+      "letter": "C",
+      "text": "Vesicles",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-009-O4",
+      "letter": "D",
+      "text": "Bullae",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-009-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Urticaria (hives) is an example of a wheal, which is a raised, flesh-colored or red edematous papule or plaque. Pustules are purulent, vesicles are fluid-filled <1cm, and bullae are fluid-filled >1cm.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q9"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-010",
+    "type": "MCQ",
+    "scenario": "A nurse is assessing a patient who sustained a partial-thickness burn. The nurse finds a fluid-filled lesion that is greater than 1 cm in diameter.",
+    "stem": "This lesion should be documented as a:",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-010-O1",
+      "letter": "A",
+      "text": "Vesicle",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-010-O2",
+      "letter": "B",
+      "text": "Bulla",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-010-O3",
+      "letter": "C",
+      "text": "Nodule",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-010-O4",
+      "letter": "D",
+      "text": "Pustule",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-010-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "A bulla is a fluid-filled lesion greater than 1 cm in diameter. Partial-thickness burns are a common example. A vesicle is similar but <1 cm.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q10"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-011",
+    "type": "MCQ",
+    "scenario": "A nurse is describing a lesion that is a linear break in the skin surface, not related to trauma, such as occurs in cheilitis (chapped lips).",
+    "stem": "What is the correct term?",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-011-O1",
+      "letter": "A",
+      "text": "Fissure",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-011-O2",
+      "letter": "B",
+      "text": "Excoriation",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-011-O3",
+      "letter": "C",
+      "text": "Ulcer",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-011-O4",
+      "letter": "D",
+      "text": "Laceration",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-011-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "A fissure is a linear break in the skin surface not related to trauma (e.g., cheilitis). An excoriation is from scratching. An ulcer is a deeper loss of skin surface. A laceration is a tear from trauma.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q11"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-012",
+    "type": "MCQ",
+    "scenario": "A patient with a history of chronic hypoxemia due to COPD is admitted to the hospital.",
+    "stem": "Which nail finding would the nurse anticipate?",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-012-O1",
+      "letter": "A",
+      "text": "An angle of the nail base at approximately 160 degrees.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-012-O2",
+      "letter": "B",
+      "text": "Bluish discoloration of the nail beds (cyanosis).",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-012-O3",
+      "letter": "C",
+      "text": "An angle of the nail base greater than 160 degrees (clubbing).",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-012-O4",
+      "letter": "D",
+      "text": "Small, reddish-purple macules under the nail (petechiae).",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-012-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "The normal angle of the nail base is approximately 160 degrees. Clubbing, an angle >160 degrees, is present in patients with chronic hypoxemia.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q12"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-013",
+    "type": "MCQ",
+    "scenario": "A nurse is using the Braden Scale to assess a patient's risk for skin breakdown. The patient scores 3 on sensory perception, 2 on moisture, 2 on activity, 1 on mobility, 3 on nutrition, and 2 on friction/shear.",
+    "stem": "What is the nurse's best interpretation of this score?",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-013-O1",
+      "letter": "A",
+      "text": "The patient's score is 13, indicating an at-risk status.",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-013-O2",
+      "letter": "B",
+      "text": "The patient's score is 13, indicating no risk for breakdown.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-013-O3",
+      "letter": "C",
+      "text": "The patient's score is 10, indicating a high risk for breakdown.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-013-O4",
+      "letter": "D",
+      "text": "The patient's score is 10, indicating a moderate risk for breakdown.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-013-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "The total score is 3 + 2 + 2 + 1 + 3 + 2 = 13. A score of 14-18 indicates 'at risk'. A score of 13 is lower than this threshold, placing the patient at risk (or high risk, depending on the scale's cutoff).",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q13"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-014",
+    "type": "MCQ",
+    "scenario": "A nurse is assessing a patient with a shiny lesion that has a 'pearly' rolled border and small spider veins on the surface.",
+    "stem": "The nurse recognizes these findings as characteristic of:",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-014-O1",
+      "letter": "A",
+      "text": "Melanoma",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-014-O2",
+      "letter": "B",
+      "text": "Squamous cell carcinoma",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-014-O3",
+      "letter": "C",
+      "text": "Basal cell carcinoma",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-014-O4",
+      "letter": "D",
+      "text": "Actinic keratosis",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-014-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Basal cell carcinoma is described as a nodular or popular lesion with a shiny appearance, a rolled pearly border, and often telangiectasis (spider veins) on the surface.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q14"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-015",
+    "type": "MCQ",
+    "scenario": "A patient presents with a rash that follows a specific dermatome on one side of the torso. The nurse observes vesicles on an erythematous base.",
+    "stem": "These findings are characteristic of:",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-015-O1",
+      "letter": "A",
+      "text": "Herpes simplex",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-015-O2",
+      "letter": "B",
+      "text": "Tinea corporis",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-015-O3",
+      "letter": "C",
+      "text": "Herpes zoster (shingles)",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-015-O4",
+      "letter": "D",
+      "text": "Psoriasis",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-015-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Herpes zoster (shingles) is characterized by vesicles that are unilateral and follow a specific dermatome.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q15"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-016",
+    "type": "MCQ",
+    "scenario": "A nurse is assessing a wound on a patient's medial ankle. The wound has irregular edges, a 'beefy red' base with granulation, and the surrounding skin is hyperpigmented and edematous. The patient reports the wound is painless.",
+    "stem": "These findings are consistent with:",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-016-O1",
+      "letter": "A",
+      "text": "An arterial ulcer",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-016-O2",
+      "letter": "B",
+      "text": "A venous ulcer",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-016-O3",
+      "letter": "C",
+      "text": "A Stage 3 pressure injury",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-016-O4",
+      "letter": "D",
+      "text": "A neuropathic ulcer",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-016-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Venous ulcers are characterized by irregular edges, a beefy red base with granulation, and are typically painless. The surrounding tissue is often hyperpigmented.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q16"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-017",
+    "type": "MCQ",
+    "scenario": "A nurse is assessing a wound on a patient's toe. The wound has sharply defined edges, a pale base, and minimal granulation tissue. The patient states the wound is very painful, especially when the leg is elevated.",
+    "stem": "These findings are consistent with:",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-017-O1",
+      "letter": "A",
+      "text": "An arterial ulcer",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-017-O2",
+      "letter": "B",
+      "text": "A venous ulcer",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-017-O3",
+      "letter": "C",
+      "text": "A Stage 2 pressure injury",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-017-O4",
+      "letter": "D",
+      "text": "An avulsion",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-017-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Arterial ulcers are located distally (ends of toes), have sharply defined edges, a pale base, minimal granulation, and are frequently painful.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q17"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-018",
+    "type": "MCQ",
+    "scenario": "A nurse is staging a pressure injury on a patient's coccyx. The wound bed is visible and involves full-thickness skin loss, but the nurse does not see any exposed bone, tendon, or muscle.",
+    "stem": "This injury would be staged as:",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-018-O1",
+      "letter": "A",
+      "text": "Stage 1",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-018-O2",
+      "letter": "B",
+      "text": "Stage 2",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-018-O3",
+      "letter": "C",
+      "text": "Stage 3",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-018-O4",
+      "letter": "D",
+      "text": "Stage 4",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-018-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "A Stage 3 pressure injury is defined as full-thickness skin loss. Stage 4 involves full-thickness skin and tissue loss, exposing underlying structures like bone or muscle. Stage 2 is partial-thickness loss.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q18"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-019",
+    "type": "MCQ",
+    "scenario": "During an assessment, the nurse notes a pressure injury on the patient's heel. The base of the wound is obscured by eschar (thick, black, leathery tissue).",
+    "stem": "How should the nurse stage this injury?",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-019-O1",
+      "letter": "A",
+      "text": "Stage 2",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-019-O2",
+      "letter": "B",
+      "text": "Stage 4",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-019-O3",
+      "letter": "C",
+      "text": "Deep Tissue Injury",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-019-O4",
+      "letter": "D",
+      "text": "Unstageable",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-019-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "An unstageable pressure injury is defined by obscured full-thickness skin and tissue loss. The wound bed cannot be visualized due to slough or eschar.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q19"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-020",
+    "type": "MCQ",
+    "scenario": "A nurse is assessing a patient who reports an itchy rash. The nurse observes a linear rash on the patient's arm.",
+    "stem": "This configuration is most commonly associated with:",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-020-O1",
+      "letter": "A",
+      "text": "Lyme disease",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-020-O2",
+      "letter": "B",
+      "text": "Contact dermatitis",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-020-O3",
+      "letter": "C",
+      "text": "Tinea corporis",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-020-O4",
+      "letter": "D",
+      "text": "Urticaria",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-020-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "A linear configuration is given as an example for contact dermatitis. An iris or bull's eye lesion is seen in Lyme disease. An annular (ringlike) lesion is seen in tinea corporis.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q20"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-021",
+    "type": "MCQ",
+    "scenario": "A patient in the emergency department has burns on his entire chest (18%) and his entire right arm (9%).",
+    "stem": "Using the Rule of Nines for an adult, what is the total body surface area (TBSA) affected?",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-021-O1",
+      "letter": "A",
+      "text": "9%",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-021-O2",
+      "letter": "B",
+      "text": "18%",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-021-O3",
+      "letter": "C",
+      "text": "27%",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-021-O4",
+      "letter": "D",
+      "text": "36%",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-021-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "According to the Rule of Nines for an adult, the chest is 18% and a full arm is 9%. 18% + 9% = 27%.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q21"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-022",
+    "type": "MCQ",
+    "scenario": "A nurse is assessing a patient from a culture that practices 'coining.' The nurse observes a pattern of bruising and discoloration on the patient's back.",
+    "stem": "What is the nurse's most appropriate initial action?",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-022-O1",
+      "letter": "A",
+      "text": "Immediately notify social work of suspected abuse.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-022-O2",
+      "letter": "B",
+      "text": "Ask the patient about home remedies or cultural practices they use.",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-022-O3",
+      "letter": "C",
+      "text": "Document the findings as multiple stage 1 pressure injuries.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-022-O4",
+      "letter": "D",
+      "text": "Apply a cold compress to the area to reduce the bruising.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-022-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Skin discoloration due to cupping or coining is a known cultural variation. The nurse's first action should be a non-judgmental assessment to differentiate a cultural practice from abuse.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q23"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-023",
+    "type": "MCQ",
+    "scenario": "A patient is taking doxycycline for an infection.",
+    "stem": "Which health promotion topic is most critical for the nurse to teach this patient?",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-023-O1",
+      "letter": "A",
+      "text": "The importance of taking the medication with a full glass of milk.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-023-O2",
+      "letter": "B",
+      "text": "The need to limit calcium intake, as it blocks absorption.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-023-O3",
+      "letter": "C",
+      "text": "The risk of photosensitivity and the need for sun protection.",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-023-O4",
+      "letter": "D",
+      "text": "The common side effect of gray, flaky cerumen (dry ear wax).",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-023-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Antibiotics such as tetracycline and doxycycline are listed as medications that can cause photosensitivity.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q24"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-024",
+    "type": "MCQ",
+    "scenario": "A nurse is palpating a patient's skin.",
+    "stem": "Which part of the hand is best for assessing skin temperature?",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-024-O1",
+      "letter": "A",
+      "text": "Fingertips",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-024-O2",
+      "letter": "B",
+      "text": "Dorsal (back) surface",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-024-O3",
+      "letter": "C",
+      "text": "Palmar (palm) surface",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-024-O4",
+      "letter": "D",
+      "text": "Ulnar surface",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-024-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "The dorsal surface of the hand is more sensitive to temperature changes.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q25"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-025",
+    "type": "MCQ",
+    "scenario": "A nurse is assessing a 9-month-old infant. The nurse notes that the cranial sutures have not yet fused and the anterior fontanelle is open.",
+    "stem": "The nurse should:",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-025-O1",
+      "letter": "A",
+      "text": "Notify the healthcare provider immediately of this abnormal finding.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-025-O2",
+      "letter": "B",
+      "text": "Document this as a normal finding for an infant of this age.",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-025-O3",
+      "letter": "C",
+      "text": "Prepare the infant for a CT scan to rule out hydrocephalus.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-025-O4",
+      "letter": "D",
+      "text": "Assess for signs of meningitis, such as neck pain and fever.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-025-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Sutures in an infant are not tightly joined to allow for passage through the birth canal and for brain growth. They typically knit together by 18 to 24 months.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q26"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-026",
+    "type": "MCQ",
+    "scenario": "A patient complains of a severe, sudden-onset headache, fever, and neck stiffness.",
+    "stem": "The nurse should prioritize this patient for assessment because these findings are cardinal signs of:",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-026-O1",
+      "letter": "A",
+      "text": "Hyperthyroidism",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-026-O2",
+      "letter": "B",
+      "text": "Meningitis",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-026-O3",
+      "letter": "C",
+      "text": "Trigeminal neuralgia",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-026-O4",
+      "letter": "D",
+      "text": "A migraine headache",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-026-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Neck pain combined with fever and headache are signs of meningitis and require an urgent assessment.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q27"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-027",
+    "type": "MCQ",
+    "scenario": "A nurse palpates a patient's lymph nodes and finds a 2 cm, nontender, hard, and fixed node in the left supraclavicular region.",
+    "stem": "What is the nurse's most appropriate action?",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-027-O1",
+      "letter": "A",
+      "text": "Document this as a normal finding.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-027-O2",
+      "letter": "B",
+      "text": "Reassess the node in 24 hours to see if it has changed.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-027-O3",
+      "letter": "C",
+      "text": "Recognize this as a potential sign of malignancy and report it promptly.",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-027-O4",
+      "letter": "D",
+      "text": "Instruct the patient to apply a warm compress to the area.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-027-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Non-painful lymph nodes that are larger than 1 cm, fixed, irregular, hard, or rubbery require immediate attention to rule out cancer. The supraclavicular nodes, in particular, are associated with malignancy.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q28"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-028",
+    "type": "MCQ",
+    "scenario": "A patient is diagnosed with hypothyroidism.",
+    "stem": "Which of the following symptoms would the nurse expect to find in the patient's subjective data?",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-028-O1",
+      "letter": "A",
+      "text": "Weight loss, anxiety, and heat intolerance.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-028-O2",
+      "letter": "B",
+      "text": "Palpitations, rapid pulse, and diaphoresis.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-028-O3",
+      "letter": "C",
+      "text": "Cold intolerance, constipation, and fatigue.",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-028-O4",
+      "letter": "D",
+      "text": "Fine, limp hair and muscle weakness.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-028-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "These are classic (though sometimes subtle in older adults) symptoms of hypothyroidism. Other options are symptoms of hyperthyroidism.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q29"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-029",
+    "type": "MCQ",
+    "scenario": "A patient presents with weight loss, anxiety, and complaints of 'feeling hot all the time.' The nurse also notes a rapid pulse and diaphoresis.",
+    "stem": "These findings are most consistent with:",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-029-O1",
+      "letter": "A",
+      "text": "Hypothyroidism",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-029-O2",
+      "letter": "B",
+      "text": "Hyperthyroidism",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-029-O3",
+      "letter": "C",
+      "text": "Thyrotoxicosis",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-029-O4",
+      "letter": "D",
+      "text": "Lymphadenopathy",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-029-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Weight loss, anxiety, palpitations, rapid pulse, heat intolerance, and diaphoresis are all signs of hyperthyroidism. (Thyrotoxicosis is the state, but Hyperthyroidism is the condition).",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q30"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-030",
+    "type": "MCQ",
+    "scenario": "During an assessment of the neck, the nurse notes that the patient's trachea is deviated to the right side.",
+    "stem": "This finding:",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-030-O1",
+      "letter": "A",
+      "text": "Is a normal variation.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-030-O2",
+      "letter": "B",
+      "text": "Indicates a problem such as a collapsed lung or tumor.",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-030-O3",
+      "letter": "C",
+      "text": "Is an expected finding in a patient with hypothyroidism.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-030-O4",
+      "letter": "D",
+      "text": "Suggests the patient has an infection in the tonsillar lymph nodes.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-030-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "The trachea should be midline. A deviated trachea is an abnormal finding and can be caused by conditions like a pneumothorax (collapsed lung), tumor, or large goiter.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q31"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-031",
+    "type": "MCQ",
+    "scenario": "A nurse is preparing to palpate a patient's thyroid gland from the posterior approach.",
+    "stem": "Which instruction should the nurse give the patient?",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-031-O1",
+      "letter": "A",
+      "text": "\"Please tilt your head all the way back.\"",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-031-O2",
+      "letter": "B",
+      "text": "\"Please turn your head to the left and then to the right.\"",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-031-O3",
+      "letter": "C",
+      "text": "\"Please swallow as I palpate your neck.\"",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-031-O4",
+      "letter": "D",
+      "text": "\"Please tilt your head slightly down and to one side.\"",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-031-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "This instruction, often accompanied by asking the patient to swallow, helps to relax the sternocleidomastoid muscle on the side being palpated and allows the thyroid isthmus to rise.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q32"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-032",
+    "type": "MCQ",
+    "scenario": "While assessing a patient with a visibly enlarged thyroid gland, the nurse auscultates the thyroid and hears a bruit.",
+    "stem": "This finding is associated with:",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-032-O1",
+      "letter": "A",
+      "text": "Hypothyroidism",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-032-O2",
+      "letter": "B",
+      "text": "Hyperthyroidism",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-032-O3",
+      "letter": "C",
+      "text": "A normal thyroid gland",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-032-O4",
+      "letter": "D",
+      "text": "Thyroid cancer",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-032-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "If the thyroid is enlarged, it should be auscultated for bruits. A bruit is an abnormal finding associated with hyperthyroidism due to increased blood flow.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q33"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-033",
+    "type": "MCQ",
+    "scenario": "A nurse is testing a patient's distance vision using a Snellen chart. The patient's vision is documented as 20/40.",
+    "stem": "The nurse interprets this as:",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-033-O1",
+      "letter": "A",
+      "text": "The patient has better vision than the average person.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-033-O2",
+      "letter": "B",
+      "text": "The patient can read at 40 feet what a person with normal vision reads at 20 feet.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-033-O3",
+      "letter": "C",
+      "text": "The patient can read at 20 feet what a person with normal vision reads at 40 feet.",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-033-O4",
+      "letter": "D",
+      "text": "The patient has a 20% deficit in their left eye and a 40% deficit in their right eye.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-033-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "In Snellen chart notation (e.g., 20/40), the first number (20) is the distance the patient stands from the chart (20 feet). The second number (40) is the distance at which a person with normal (20/20) vision could read that same line. The larger the bottom number, the worse the vision.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q34"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-034",
+    "type": "MCQ",
+    "scenario": "A nurse is performing the whisper test to assess a patient's hearing.",
+    "stem": "Which of the following actions is correct?",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-034-O1",
+      "letter": "A",
+      "text": "Stand in front of the patient and whisper a series of numbers.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-034-O2",
+      "letter": "B",
+      "text": "Stand 18 inches behind or to the side of the patient and have them occlude one ear.",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-034-O3",
+      "letter": "C",
+      "text": "Use a loud, high-pitched whisper to test for high-frequency hearing loss.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-034-O4",
+      "letter": "D",
+      "text": "Ask the patient to repeat the whispered phrase at least three times.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-034-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "The whisper test should be performed by standing 18 inches from the patient's ear (to the side or behind) and having the patient cover the other ear.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q35"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-035",
+    "type": "MCQ",
+    "scenario": "A nurse is assessing the lymph nodes of the head and neck.",
+    "stem": "Which finding would be considered normal?",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-035-O1",
+      "letter": "A",
+      "text": "Nodes are palpable, 2 cm in size, hard, and fixed.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-035-O2",
+      "letter": "B",
+      "text": "Nodes are non-palpable and nontender.",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-035-O3",
+      "letter": "C",
+      "text": "Nodes are tender, warm, and matted together.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-035-O4",
+      "letter": "D",
+      "text": "A single, palpable, nontender node is noted in the supraclavicular chain.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-035-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Lymph nodes should typically not be palpable or tender. If they are palpable, their characteristics must be described. Palpable, hard, fixed nodes; tender, warm, matted nodes; and palpable supraclavicular nodes are all abnormal findings.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q36"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-036",
+    "type": "MCQ",
+    "scenario": "A nurse is assessing a 70-year-old patient who reports fatigue, feeling cold, and constipation.",
+    "stem": "The nurse recognizes these as subtle, non-classic symptoms of which common condition in older adults?",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-036-O1",
+      "letter": "A",
+      "text": "Hyperthyroidism",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-036-O2",
+      "letter": "B",
+      "text": "Hypothyroidism",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-036-O3",
+      "letter": "C",
+      "text": "Meningitis",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-036-O4",
+      "letter": "D",
+      "text": "Meniere disease",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-036-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Hypothyroidism is common in those 60 and older. The presentation may be subtle, with symptoms including cold intolerance, constipation, and fatigue.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q39"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-037",
+    "type": "MCQ",
+    "scenario": "When inspecting a patient's head and face, the nurse notes that the skull is round and the facial features are symmetrical and proportional.",
+    "stem": "The nurse should:",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-037-O1",
+      "letter": "A",
+      "text": "Document this as a normal finding.",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-037-O2",
+      "letter": "B",
+      "text": "Inquire about a history of head trauma.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-037-O3",
+      "letter": "C",
+      "text": "Assess for signs of increased intracranial pressure.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-037-O4",
+      "letter": "D",
+      "text": "Palpate the salivary glands for enlargement.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-037-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Normal inspection findings include the head being centered, the skull being round, and facial features being symmetrical and proportional.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q40"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-038",
+    "type": "MCQ",
+    "scenario": "A patient arrives at the emergency department after being hit in the eye with a baseball. The nurse notes blood in the anterior chamber of the eye.",
+    "stem": "This finding is known as:",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-038-O1",
+      "letter": "A",
+      "text": "Hyphema",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-038-O2",
+      "letter": "B",
+      "text": "Conjunctivitis",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-038-O3",
+      "letter": "C",
+      "text": "Glaucoma",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-038-O4",
+      "letter": "D",
+      "text": "A cataract",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-038-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Hyphema is defined as blood in the anterior chamber of the eye and is an urgent assessment finding, often related to trauma.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q41"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-039",
+    "type": "MCQ",
+    "scenario": "A patient calls the clinic reporting a sudden, complete loss of vision in their left eye.",
+    "stem": "What is the nurse's best response?",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-039-O1",
+      "letter": "A",
+      "text": "\"This is common with aging. Make an appointment to see the doctor this week.\"",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-039-O2",
+      "letter": "B",
+      "text": "\"Try flushing your eye with warm water for 15 minutes.\"",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-039-O3",
+      "letter": "C",
+      "text": "\"This is a medical emergency. You need to go to the emergency department immediately.\"",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-039-O4",
+      "letter": "D",
+      "text": "\"Are you seeing any floaters or halos? If not, it is likely a migraine.\"",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-039-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Sudden loss of vision is an emergency and requires immediate referral to a specialist. It can be a sign of stroke or acute glaucoma.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q42"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-040",
+    "type": "MCQ",
+    "scenario": "A nurse is assessing an older adult patient who reports difficulty driving at night and seeing halos around lights. The nurse also notes that the patient's pupils are smaller.",
+    "stem": "These findings are consistent with:",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-040-O1",
+      "letter": "A",
+      "text": "Expected age-related changes.",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-040-O2",
+      "letter": "B",
+      "text": "Acute glaucoma.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-040-O3",
+      "letter": "C",
+      "text": "Diabetic retinopathy.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-040-O4",
+      "letter": "D",
+      "text": "Macular degeneration.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-040-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "In older adults, pupils become smaller, causing loss of accommodation, decreased night vision, and decreased depth perception. Cataracts, another age-related change, can cause halos around lights.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q43"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-041",
+    "type": "MCQ",
+    "scenario": "A nurse is assessing a patient of African descent.",
+    "stem": "Which finding would the nurse consider a normal cultural variation?",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-041-O1",
+      "letter": "A",
+      "text": "Yellowish discoloration of the sclera (jaundice).",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-041-O2",
+      "letter": "B",
+      "text": "Tiny gray-blue or brown patches on the sclera.",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-041-O3",
+      "letter": "C",
+      "text": "Pale conjunctiva and sclera (pallor).",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-041-O4",
+      "letter": "D",
+      "text": "Redness and discharge from the conjunctiva.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-041-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "In darker-skinned tones, the sclera may appear to have tiny brown patches or a grayish-blue color. Lighter skin tones will have a white sclera.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q44"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-042",
+    "type": "MCQ",
+    "scenario": "A nurse is preparing to test a patient's extraocular muscle movements.",
+    "stem": "Which test should the nurse use?",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-042-O1",
+      "letter": "A",
+      "text": "Snellen chart",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-042-O2",
+      "letter": "B",
+      "text": "Confrontation test",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-042-O3",
+      "letter": "C",
+      "text": "Six Cardinal Fields of Gaze",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-042-O4",
+      "letter": "D",
+      "text": "Cover test",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-042-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "The Six Cardinal Fields of Gaze test assesses the extraocular muscles for symmetrical movements.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q45"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-043",
+    "type": "MCQ",
+    "scenario": "While performing the Six Cardinal Fields of Gaze test, the nurse observes a fine, oscillating movement of the patient's eyes (nystagmus).",
+    "stem": "This finding:",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-043-O1",
+      "letter": "A",
+      "text": "Is a normal finding during this test.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-043-O2",
+      "letter": "B",
+      "text": "May indicate a muscle or nerve defect.",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-043-O3",
+      "letter": "C",
+      "text": "Confirms that Cranial Nerve II (Optic) is intact.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-043-O4",
+      "letter": "D",
+      "text": "Is documented as PERRLA.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-043-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "The test should show smooth, parallel movement. The presence of nystagmus (oscillating movement) is an abnormal finding that helps assess for muscle or nerve defects.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q46"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-044",
+    "type": "MCQ",
+    "scenario": "A nurse is testing a patient's visual accommodation.",
+    "stem": "Which finding would be considered normal?",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-044-O1",
+      "letter": "A",
+      "text": "The pupils dilate when looking at a near object.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-044-O2",
+      "letter": "B",
+      "text": "The pupils constrict when looking at a near object.",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-044-O3",
+      "letter": "C",
+      "text": "Both eyes cross and look at the nose (strabismus).",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-044-O4",
+      "letter": "D",
+      "text": "The patient reports seeing floaters as the object moves closer.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-044-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Visual accommodation is the process where the pupils constrict when looking at a near object.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q47"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-045",
+    "type": "MCQ",
+    "scenario": "A nurse is assessing a patient's peripheral vision.",
+    "stem": "The most appropriate test for the nurse to use is the:",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-045-O1",
+      "letter": "A",
+      "text": "Jaeger test",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-045-O2",
+      "letter": "B",
+      "text": "Confrontation test",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-045-O3",
+      "letter": "C",
+      "text": "Corneal light reflex",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-045-O4",
+      "letter": "D",
+      "text": "Ishihara cards",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-045-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "The Confrontation Test is used to assess the visual field (peripheral vision) by having the patient identify fingers in their periphery.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q48"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-046",
+    "type": "MCQ",
+    "scenario": "A patient's chart indicates 'PERRLA.'",
+    "stem": "The nurse interprets this to mean:",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-046-O1",
+      "letter": "A",
+      "text": "Pupils Enlarged, Round, Reactive to Light and Accommodation.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-046-O2",
+      "letter": "B",
+      "text": "Pupils Equal, Round, Reactive to Light and Accommodation.",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-046-O3",
+      "letter": "C",
+      "text": "Peripheral Vision Equal, Round, Reactive to Light and Action.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-046-O4",
+      "letter": "D",
+      "text": "Pupils Equal, Reactive, Responding to Light and Alignment.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-046-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "PERRLA is the standard medical acronym for this normal eye finding.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q49"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-047",
+    "type": "MCQ",
+    "scenario": "A nurse is assessing a patient's eyes and notes that the pupils are unequal in size.",
+    "stem": "The nurse should ask the patient about:",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-047-O1",
+      "letter": "A",
+      "text": "A history of glaucoma or cataracts.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-047-O2",
+      "letter": "B",
+      "text": "Their diet and intake of deep-water fish.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-047-O3",
+      "letter": "C",
+      "text": "Any history of head trauma or neurological problems.",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-047-O4",
+      "letter": "D",
+      "text": "The use of cotton-tipped applicators in their ears.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-047-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Unequal pupils (anisocoria) can be a normal variant in some, but a new finding of unequal pupils can indicate significant neurological issues, such as increased intracranial pressure, trauma, or a stroke.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q50"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-048",
+    "type": "MCQ",
+    "scenario": "A patient reports seeing translucent specks that drift across their visual field.",
+    "stem": "The nurse should document this symptom as:",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-048-O1",
+      "letter": "A",
+      "text": "Floaters",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-048-O2",
+      "letter": "B",
+      "text": "Halos",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-048-O3",
+      "letter": "C",
+      "text": "Blind spots",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-048-O4",
+      "letter": "D",
+      "text": "Diplopia",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-048-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Floaters are described as spots in one's vision or translucent specks that drift across the visual field.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q51"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-049",
+    "type": "MCQ",
+    "scenario": "A 75-year-old patient reports a loss of central vision but maintains good peripheral vision.",
+    "stem": "The nurse recognizes this as a key symptom of:",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-049-O1",
+      "letter": "A",
+      "text": "Macular degeneration",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-049-O2",
+      "letter": "B",
+      "text": "Glaucoma",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-049-O3",
+      "letter": "C",
+      "text": "A cataract",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-049-O4",
+      "letter": "D",
+      "text": "Diabetic retinopathy",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-049-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Macular degeneration is a leading cause of impaired vision in older adults and is characterized by a loss of acuity in the central visual field. Glaucoma is often associated with loss of peripheral vision ('tunneling').",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q53"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-050",
+    "type": "MCQ",
+    "scenario": "A nurse shines a light toward the patient's eyes and observes the reflection on the corneas. The nurse notes the reflection is in the exact same spot on both eyes.",
+    "stem": "This finding is documented as a:",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-050-O1",
+      "letter": "A",
+      "text": "Normal corneal light reflex.",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-050-O2",
+      "letter": "B",
+      "text": "Positive cover test.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-050-O3",
+      "letter": "C",
+      "text": "Normal accommodation.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-050-O4",
+      "letter": "D",
+      "text": "Intact visual field.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-050-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "The corneal light reflex assesses the parallel alignment of the eyes. A symmetrical reflection (in the same spot on both corneas) is a normal finding.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q55"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-051",
+    "type": "MCQ",
+    "scenario": "A nurse is examining a patient's external auditory canal and notes the presence of cerumen.",
+    "stem": "The nurse understands that cerumen:",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-051-O1",
+      "letter": "A",
+      "text": "Is a sign of a middle ear infection.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-051-O2",
+      "letter": "B",
+      "text": "Is an abnormal finding that requires irrigation.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-051-O3",
+      "letter": "C",
+      "text": "Protects and lubricates the ear canal.",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-051-O4",
+      "letter": "D",
+      "text": "Is a common cause of sensorineural hearing loss.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-051-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Cerumen's purpose is to protect and lubricate the ear. It also helps trap foreign bodies.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q56"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-052",
+    "type": "MCQ",
+    "scenario": "A nurse is performing an otoscopic exam on an adult patient.",
+    "stem": "Which is the correct technique?",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-052-O1",
+      "letter": "A",
+      "text": "Pull the auricle down and back, then insert the speculum.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-052-O2",
+      "letter": "B",
+      "text": "Pull the auricle up and back, then insert the speculum.",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-052-O3",
+      "letter": "C",
+      "text": "Have the patient tilt their head forward and hold their breath.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-052-O4",
+      "letter": "D",
+      "text": "Insert the speculum past the 'S' curve to visualize the inner ear.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-052-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "For adults, the nurse should pull the auricle up and back before inserting the speculum. Pulling down and back is for a child < 3.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q57"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-053",
+    "type": "MCQ",
+    "scenario": "During an otoscopic exam, the nurse visualizes the tympanic membrane (TM).",
+    "stem": "Which finding would the nurse document as normal?",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-053-O1",
+      "letter": "A",
+      "text": "The TM is red and bulging.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-053-O2",
+      "letter": "B",
+      "text": "The TM is translucent, pearly gray, with a cone of light.",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-053-O3",
+      "letter": "C",
+      "text": "The TM is retracted, and the ossicles are not visible.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-053-O4",
+      "letter": "D",
+      "text": "The TM is perforated with visible, purulent drainage.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-053-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "A normal TM is oblique, multilayered, translucent, and pearly gray. A distinct cone of light is also visible. Redness/bulging or perforation indicates infection/trauma.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q58"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-054",
+    "type": "MCQ",
+    "scenario": "A patient complains of 'room-spinning' vertigo, severe nausea, and hearing loss that comes and goes.",
+    "stem": "These symptoms are characteristic of:",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-054-O1",
+      "letter": "A",
+      "text": "Meniere disease",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-054-O2",
+      "letter": "B",
+      "text": "Otitis externa",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-054-O3",
+      "letter": "C",
+      "text": "A basilar skull fracture",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-054-O4",
+      "letter": "D",
+      "text": "Conductive hearing loss",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-054-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Meniere disease is characterized by episodic vertigo, severe nausea/vomiting, and hearing loss.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q59"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-055",
+    "type": "MCQ",
+    "scenario": "A patient presents at the clinic after a diving trip, complaining of ear pain and drainage. The nurse assesses the ear and notes blood in the middle ear (hemotympanum) and a ruptured TM.",
+    "stem": "The nurse suspects these findings are related to:",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-055-O1",
+      "letter": "A",
+      "text": "Barotrauma",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-055-O2",
+      "letter": "B",
+      "text": "Otitis media",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-055-O3",
+      "letter": "C",
+      "text": "Cerumen impaction",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-055-O4",
+      "letter": "D",
+      "text": "Sensorineural hearing loss",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-055-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Hemotympanum (blood in the middle ear) and TM rupture can indicate barotrauma from pressure changes (like diving or flying) or a basilar skull fracture.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q60"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-056",
+    "type": "MCQ",
+    "scenario": "A nurse is assessing a 75-year-old patient who reports difficulty hearing. The nurse notes that the patient's cerumen is very dry and impacted.",
+    "stem": "This finding can lead to which type of hearing loss?",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-056-O1",
+      "letter": "A",
+      "text": "Sensorineural",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-056-O2",
+      "letter": "B",
+      "text": "Conductive",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-056-O3",
+      "letter": "C",
+      "text": "Mixed",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-056-O4",
+      "letter": "D",
+      "text": "Central",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-056-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Conductive hearing loss occurs when sound wave transmission through the external or middle ear is disrupted. A blockage of cerumen in the external canal is a common cause. This is a common finding in older adults.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q61"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-057",
+    "type": "MCQ",
+    "scenario": "A patient is diagnosed with sensorineural hearing loss (SNHL).",
+    "stem": "The nurse understands that this type of hearing loss involves a problem with the:",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-057-O1",
+      "letter": "A",
+      "text": "External auditory canal or tympanic membrane.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-057-O2",
+      "letter": "B",
+      "text": "Ossicles (malleus, incus, or stapes) in the middle ear.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-057-O3",
+      "letter": "C",
+      "text": "Inner ear, cranial nerve VIII, or auditory cortex.",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-057-O4",
+      "letter": "D",
+      "text": "Eustachian tube function.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-057-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Sensorineural hearing loss (SNHL) results from a problem beyond the middle ear, affecting the cochlea, organ of Corti, auditory nerve (CN VIII), or auditory cortex.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q62"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-058",
+    "type": "MCQ",
+    "scenario": "A patient complains of a constant ringing in his ears that no one else can hear.",
+    "stem": "The nurse should document this symptom as:",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-058-O1",
+      "letter": "A",
+      "text": "Tinnitus",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-058-O2",
+      "letter": "B",
+      "text": "Otalgia",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-058-O3",
+      "letter": "C",
+      "text": "Otorrhea",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-058-O4",
+      "letter": "D",
+      "text": "Vertigo",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-058-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Tinnitus is the perception of buzzing or ringing in the ears that does not correspond with an external sound. Otalgia is ear pain.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q63"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-059",
+    "type": "MCQ",
+    "scenario": "A nurse is assessing a patient with a suspected basilar skull fracture after a trauma.",
+    "stem": "Which finding related to the ears would support this diagnosis?",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-059-O1",
+      "letter": "A",
+      "text": "A small, palpable, nontender preauricular lymph node.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-059-O2",
+      "letter": "B",
+      "text": "Dry, flaky, gray-white cerumen.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-059-O3",
+      "letter": "C",
+      "text": "Otorrhea (ear drainage) or hemotympanum.",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-059-O4",
+      "letter": "D",
+      "text": "A positive whisper test.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-059-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Otorrhea (drainage), hemotympanum (blood in middle ear), or TM rupture can indicate a basilar skull fracture.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q64"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-060",
+    "type": "MCQ",
+    "scenario": "A nurse is assessing a patient and notes their ear wax is a gray-white color and flaky. The patient is of Asian descent.",
+    "stem": "The nurse should:",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-060-O1",
+      "letter": "A",
+      "text": "Document this as a normal cultural variation (dry cerumen).",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-060-O2",
+      "letter": "B",
+      "text": "Suspect an outer ear infection (otitis externa).",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-060-O3",
+      "letter": "C",
+      "text": "Irrigate the ear to remove the abnormal wax.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-060-O4",
+      "letter": "D",
+      "text": "Ask the patient about a history of eczema.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-060-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "The color and consistency of cerumen can differ based on culture. Gray-to-white cerumen that is flaky is known as dry cerumen and is a normal variation, not eczema.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q65"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-061",
+    "type": "MCQ",
+    "scenario": "A nurse is providing health promotion teaching about ear care.",
+    "stem": "Which instruction is most appropriate?",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-061-O1",
+      "letter": "A",
+      "text": "\"Clean your ear canals daily with a cotton-tipped applicator.\"",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-061-O2",
+      "letter": "B",
+      "text": "\"It is important to get your immunizations, as some childhood illnesses can cause hearing loss.\"",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-061-O3",
+      "letter": "C",
+      "text": "\"Frequent air travel is a good way to regulate pressure in the middle ear.\"",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-061-O4",
+      "letter": "D",
+      "text": "\"Hearing loss is genetic and cannot be prevented.\"",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-061-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "Immunization history is important as some illnesses can cause hearing loss. Using cotton-tipped applicators is unsafe.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q66"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-062",
+    "type": "MCQ",
+    "scenario": "A nurse is assessing an older adult patient and notes that their ear canals are lined with coarse, stiff hairs.",
+    "stem": "The nurse recognizes that this finding can:",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-062-O1",
+      "letter": "A",
+      "text": "Improve the funneling of sound waves to the TM.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-062-O2",
+      "letter": "B",
+      "text": "Interfere with sound waves and contribute to cerumen buildup.",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-062-O3",
+      "letter": "C",
+      "text": "Indicate a risk for Meniere disease.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-062-O4",
+      "letter": "D",
+      "text": "Be a sign of a basilar skull fracture.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-062-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "In older adults, fine hairs become coarser and stiffer. This can interfere with sound waves and, due to decreased mobility, cause cerumen to build up.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q68"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-063",
+    "type": "MCQ",
+    "scenario": "A patient with conductive hearing loss in their right ear is being assessed.",
+    "stem": "The nurse understands that this patient:",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-063-O1",
+      "letter": "A",
+      "text": "Will have hearing improvement if the volume of sound is increased.",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-063-O2",
+      "letter": "B",
+      "text": "Has damage to their cranial nerve VIII.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-063-O3",
+      "letter": "C",
+      "text": "Will likely need a cochlear implant.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-063-O4",
+      "letter": "D",
+      "text": "Cannot be helped with a hearing aid.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-063-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Conductive hearing loss is a disruption in the external or middle ear. Increasing the amplitude (volume) of the sound will overcome this type of loss.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q69"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-064",
+    "type": "MCQ",
+    "stem": "The structure in the middle ear that connects to the nasopharynx and allows for pressure regulation is the:",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-064-O1",
+      "letter": "A",
+      "text": "Cochlea",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-064-O2",
+      "letter": "B",
+      "text": "Semicircular canal",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-064-O3",
+      "letter": "C",
+      "text": "Eustachian tube",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-064-O4",
+      "letter": "D",
+      "text": "Tympanic membrane",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-064-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "The Eustachian tube is a conduit that connects the middle ear to the nasopharynx and allows for pressure regulation.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q70"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-065",
+    "type": "MCQ",
+    "scenario": "A patient is admitted with a severe upper respiratory infection. The nurse notes a white, cheesy coating on the patient's tongue and buccal mucosa that scrapes off.",
+    "stem": "The nurse suspects this is:",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-065-O1",
+      "letter": "A",
+      "text": "A normal finding in adults.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-065-O2",
+      "letter": "B",
+      "text": "A sign of gustatory rhinitis.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-065-O3",
+      "letter": "C",
+      "text": "Oral candidiasis (thrush).",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-065-O4",
+      "letter": "D",
+      "text": "Leukoplakia.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-065-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "A white coating of the tongue (or cheesy white patches that scrape off) is a symptom of oral candidiasis (thrush) and is common in patients taking antibiotics.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q71"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-066",
+    "type": "MCQ",
+    "stem": "A patient is prescribed a sublingual medication. The nurse instructs the patient to place the tablet under their tongue, explaining that this route is effective because:",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-066-O1",
+      "letter": "A",
+      "text": "The floor of the mouth is highly vascular, allowing for rapid absorption.",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-066-O2",
+      "letter": "B",
+      "text": "The tongue's taste buds will help dissolve the medication.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-066-O3",
+      "letter": "C",
+      "text": "The parotid glands will release enzymes to activate the medication.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-066-O4",
+      "letter": "D",
+      "text": "This route bypasses the Kiesselbach plexus.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-066-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "The floor of the mouth is highly vascular, which allows for the rapid absorption of sublingual medications.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q72"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-067",
+    "type": "MCQ",
+    "scenario": "A patient presents to the emergency department with a persistent anterior nosebleed (epistaxis).",
+    "stem": "The nurse anticipates that the source of the bleeding is most likely:",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-067-O1",
+      "letter": "A",
+      "text": "The Kiesselbach plexus",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-067-O2",
+      "letter": "B",
+      "text": "The ethmoid sinus",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-067-O3",
+      "letter": "C",
+      "text": "The cribriform plate",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-067-O4",
+      "letter": "D",
+      "text": "An adenoid",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-067-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "The anterior portion of the nasal septum contains a rich vascular supply known as the Kiesselbach plexus. This is the most common site of anterior nosebleeds (epistaxis).",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q73"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-068",
+    "type": "MCQ",
+    "scenario": "A patient involved in a motor vehicle accident has upward impact trauma to the nose.",
+    "stem": "The nurse is concerned about a fracture to which bone, as it could allow bacteria to enter the brain and cause infection?",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-068-O1",
+      "letter": "A",
+      "text": "Maxilla",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-068-O2",
+      "letter": "B",
+      "text": "Mandible",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-068-O3",
+      "letter": "C",
+      "text": "Ethmoid bone (cribriform plate)",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-068-O4",
+      "letter": "D",
+      "text": "Zygomatic bone",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-068-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "The ethmoid bone (cribriform plate) separates the roof of the nose from the brain. It is vulnerable to fracture from upward impact, and holes in the plate can allow bacteria to enter the CNS, causing infection.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q74"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-069",
+    "type": "MCQ",
+    "scenario": "A patient presents with a severe sore throat, unilateral pain, a 'hot potato voice,' and inability to open their jaw (trismus). The nurse also notes the uvula is deviated.",
+    "stem": "These findings are classic for:",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-069-O1",
+      "letter": "A",
+      "text": "Tonsillitis (2+)",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-069-O2",
+      "letter": "B",
+      "text": "Pharyngitis",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-069-O3",
+      "letter": "C",
+      "text": "Peritonsillar abscess",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-069-O4",
+      "letter": "D",
+      "text": "Herpes simplex",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-069-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "A peritonsillar abscess is characterized by a sore throat with increasing unilateral pain, a deviated uvula, 'hot potato voice,' dysphagia, and trismus (inability to open jaw).",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q75"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-070",
+    "type": "MCQ",
+    "scenario": "A nurse is inspecting a patient's tonsils and notes that they are swollen and touching the uvula.",
+    "stem": "How would the nurse grade these tonsils?",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-070-O1",
+      "letter": "A",
+      "text": "1+",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-070-O2",
+      "letter": "B",
+      "text": "2+",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-070-O3",
+      "letter": "C",
+      "text": "3+",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-070-O4",
+      "letter": "D",
+      "text": "4+",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-070-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Tonsil grading is based on obstruction to the midline. 3+ indicates the tonsil obstructs 50-75% to the midline (touching the uvula). 4+ would be 75-100% (touching each other).",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q76"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-071",
+    "type": "MCQ",
+    "scenario": "A 78-year-old patient complains that food 'doesn't taste the same' as it used to.",
+    "stem": "The nurse's best response is:",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-071-O1",
+      "letter": "A",
+      "text": "\"This is a sign of a serious neurological problem, and you should see a specialist.\"",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-071-O2",
+      "letter": "B",
+      "text": "\"This is an expected change with aging, as the number of taste buds decreases.\"",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-071-O3",
+      "letter": "C",
+      "text": "\"You are likely experiencing anosmia, which is a loss of smell, not taste.\"",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-071-O4",
+      "letter": "D",
+      "text": "\"You should add more salt to your food to enhance the flavor.\"",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-071-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "In older adults, the number of taste buds decreases, which may cause them to report that food doesn't taste the same.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q77"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-072",
+    "type": "MCQ",
+    "scenario": "A patient complains of a clear runny nose (rhinorrhea) every time they eat.",
+    "stem": "The nurse recognizes this as:",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-072-O1",
+      "letter": "A",
+      "text": "Gustatory rhinitis",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-072-O2",
+      "letter": "B",
+      "text": "Allergic rhinitis",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-072-O3",
+      "letter": "C",
+      "text": "Cerebrospinal fluid leak",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-072-O4",
+      "letter": "D",
+      "text": "Xerostomia",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-072-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Gustatory rhinitis is an age-related change characterized by clear rhinorrhea (runny nose) that is stimulated by the smell and taste of food.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q78"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-073",
+    "type": "MCQ",
+    "stem": "A nurse is assessing a patient's mouth and notes that the hard palate and the floor of the nose are separated by the:",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-073-O1",
+      "letter": "A",
+      "text": "Soft palate",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-073-O2",
+      "letter": "B",
+      "text": "Maxillary bone",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-073-O3",
+      "letter": "C",
+      "text": "Ethmoid bone",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-073-O4",
+      "letter": "D",
+      "text": "Mandible",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-073-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "The floor of the nose rests on the superior portion of the hard palate. The diagram of the skull shows the maxilla forms the hard palate.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q79"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-074",
+    "type": "MCQ",
+    "scenario": "A patient reports difficulty swallowing.",
+    "stem": "The nurse should document this finding as:",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-074-O1",
+      "letter": "A",
+      "text": "Dysphagia",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-074-O2",
+      "letter": "B",
+      "text": "Dysphasia",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-074-O3",
+      "letter": "C",
+      "text": "Anosmia",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-074-O4",
+      "letter": "D",
+      "text": "Halitosis",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-074-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Dysphagia is the medical term for difficulty swallowing. Dysphasia is difficulty with speech. Anosmia is loss of smell. Halitosis is bad breath.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q81"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-075",
+    "type": "MCQ",
+    "scenario": "A nurse is assessing a patient and is unable to palpate the frontal or maxillary sinuses.",
+    "stem": "The nurse should:",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-075-O1",
+      "letter": "A",
+      "text": "Document this as a normal finding.",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-075-O2",
+      "letter": "B",
+      "text": "Suspect the patient has chronic sinusitis.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-075-O3",
+      "letter": "C",
+      "text": "Refer the patient for a CT scan immediately.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-075-O4",
+      "letter": "D",
+      "text": "Ask the patient if they are experiencing anosmia.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-075-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "The sinuses are hollow, air-filled cavities. They are not always palpable, and tenderness is the abnormal finding (indicating infection).",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q83"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-076",
+    "type": "MCQ",
+    "scenario": "A nurse is testing the patency of a patient's nares.",
+    "stem": "Which instruction is correct?",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-076-O1",
+      "letter": "A",
+      "text": "\"Please tilt your head back as I look inside with the otoscope.\"",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-076-O2",
+      "letter": "B",
+      "text": "\"Please occlude one nostril, one at a time, and breathe in.\"",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-076-O3",
+      "letter": "C",
+      "text": "\"I am going to tap on your forehead and cheeks to check for tenderness.\"",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-076-O4",
+      "letter": "D",
+      "text": "\"Say 'ah' as I depress your tongue.\"",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-076-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "This action is used to test the patency (openness) of each nasal passageway.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q84"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-077",
+    "type": "MCQ",
+    "scenario": "A patient complains of facial pain, pressure over the cheeks, and nasal congestion.",
+    "stem": "The nurse would suspect inflammation of the:",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-077-O1",
+      "letter": "A",
+      "text": "Parotid glands",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-077-O2",
+      "letter": "B",
+      "text": "Maxillary sinuses",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-077-O3",
+      "letter": "C",
+      "text": "Ethmoid sinuses",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-077-O4",
+      "letter": "D",
+      "text": "Kiesselbach plexus",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-077-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "The maxillary sinuses are located in the facial cavities (cheeks). Tenderness or feelings of pressure/fullness can indicate infection (sinusitis).",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q85"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-078",
+    "type": "MCQ",
+    "scenario": "A nurse is assessing an older adult in their home.",
+    "stem": "Which finding requires the most immediate intervention?",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-078-O1",
+      "letter": "A",
+      "text": "Thinning hair on the scalp and outer third of eyebrows.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-078-O2",
+      "letter": "B",
+      "text": "Decreased ability to accommodate for near vision.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-078-O3",
+      "letter": "C",
+      "text": "Reports of 'tunneling' of the visual field.",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-078-O4",
+      "letter": "D",
+      "text": "Skin turgor shows tenting when checked on the forearm.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-078-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Reports of 'tunneling' of the visual field is a sign of glaucoma, which is a leading cause of blindness and an urgent finding. Thinning hair, presbyopia (difficulty with near vision), and tenting on the forearm are all expected age-related changes.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q_comp1"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-079",
+    "type": "MCQ",
+    "scenario": "A patient is admitted after a traumatic head injury.",
+    "stem": "Which of the following assessment findings is the highest priority to report to the provider?",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-079-O1",
+      "letter": "A",
+      "text": "A 2 cm laceration on the scalp.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-079-O2",
+      "letter": "B",
+      "text": "Clear, watery drainage from the left naris.",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-079-O3",
+      "letter": "C",
+      "text": "Periorbital ecchymosis (bruising around the eyes).",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-079-O4",
+      "letter": "D",
+      "text": "A complaint of a 5/10 headache.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-079-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "After a head injury, unilateral, clear nasal drainage is suspected to be a cerebrospinal fluid (CSF) leak from an ethmoid bone fracture, which is an emergency. The laceration, bruising, and headache are expected with trauma but are less immediately life-threatening.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q_comp2"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-080",
+    "type": "MCQ",
+    "scenario": "A nurse is performing an assessment on a 70-year-old male with a 40-year history of smoking.",
+    "stem": "Which finding would be the most concerning?",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-080-O1",
+      "letter": "A",
+      "text": "A palpable, 1.5 cm, hard, nontender, fixed lymph node.",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-080-O2",
+      "letter": "B",
+      "text": "Yellowish, dry cerumen in the external ear canal.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-080-O3",
+      "letter": "C",
+      "text": "A complaint of difficulty reading small print.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-080-O4",
+      "letter": "D",
+      "text": "Nails showing clubbing (angle > 160 degrees).",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-080-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "This description is highly suspicious for malignancy. Dry cerumen and presbyopia (difficulty reading small print) are common age-related changes. Clubbing indicates chronic hypoxia, which is expected in a long-term smoker, but the node is a more acute and ominous finding.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q_comp3"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-081",
+    "type": "MCQ",
+    "scenario": "A nurse is conducting a health screening.",
+    "stem": "Which patient is at the highest risk for developing melanoma?",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-081-O1",
+      "letter": "A",
+      "text": "A 22-year-old patient with dark skin who works indoors.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-081-O2",
+      "letter": "B",
+      "text": "A 35-year-old patient of Asian descent with a history of coining.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-081-O3",
+      "letter": "C",
+      "text": "A 50-year-old patient with fair skin who had severe sunburns in childhood.",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-081-O4",
+      "letter": "D",
+      "text": "A 60-year-old patient with a history of venous ulcers.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-081-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "Melanoma is associated with severe sunburns, particularly during childhood. Fair-skinned people have less melanin and thus less protection from UV rays.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q_comp4"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-082",
+    "type": "MCQ",
+    "scenario": "A patient presents with a lesion on their elbow. It is a raised, defined plaque, greater than 1 cm in diameter, with a silvery scale.",
+    "stem": "This description is classic for:",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-082-O1",
+      "letter": "A",
+      "text": "Psoriasis",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-082-O2",
+      "letter": "B",
+      "text": "Eczema",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-082-O3",
+      "letter": "C",
+      "text": "Basal cell carcinoma",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-082-O4",
+      "letter": "D",
+      "text": "A wheal",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-082-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Psoriasis is a plaque (raised, >1cm). It is more common on extensor surfaces (like elbows) and often has silvery scaling.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q_comp5"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-083",
+    "type": "MCQ",
+    "scenario": "A patient has a lesion with a 'bull's eye' (iris) configuration.",
+    "stem": "The nurse should ask the patient about a history of:",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-083-O1",
+      "letter": "A",
+      "text": "A recent burn",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-083-O2",
+      "letter": "B",
+      "text": "A tick bite",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-083-O3",
+      "letter": "C",
+      "text": "Herpes simplex",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-083-O4",
+      "letter": "D",
+      "text": "A recent scratch from a cat",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-083-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "An iris or 'bull's eye' lesion is a characteristic sign of Lyme disease, which is transmitted by ticks.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q_comp6"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-084",
+    "type": "MCQ",
+    "scenario": "A nurse is reviewing a patient's chart and sees the diagnosis 'xerostomia.'",
+    "stem": "The nurse anticipates the patient will have:",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-084-O1",
+      "letter": "A",
+      "text": "A dry mouth",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-084-O2",
+      "letter": "B",
+      "text": "A runny nose",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-084-O3",
+      "letter": "C",
+      "text": "Ringing in the ears",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-084-O4",
+      "letter": "D",
+      "text": "Yellow skin",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-084-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Xerostomia is the medical term for decreased salivary flow, or dry mouth.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q_comp8"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-085",
+    "type": "MCQ",
+    "scenario": "A nurse is assessing a patient's cranial nerves. The nurse asks the patient to follow their finger through the six cardinal fields of gaze.",
+    "stem": "This action is testing which cranial nerves?",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-085-O1",
+      "letter": "A",
+      "text": "II, III, and IV",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-085-O2",
+      "letter": "B",
+      "text": "III, IV, and VI",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-085-O3",
+      "letter": "C",
+      "text": "II, IV, and V",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-085-O4",
+      "letter": "D",
+      "text": "III, V, and VII",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-085-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "The Six Cardinal Fields of Gaze test assesses the extraocular muscles, which are innervated by Cranial Nerves III (Oculomotor), IV (Trochlear), and VI (Abducens).",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q_comp9"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-086",
+    "type": "MCQ",
+    "scenario": "A nurse is assessing a patient with a skin infection. The nurse notes several 0.5 cm, raised, purulent-filled lesions on the face.",
+    "stem": "These would be documented as:",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-086-O1",
+      "letter": "A",
+      "text": "Papules",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-086-O2",
+      "letter": "B",
+      "text": "Vesicles",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-086-O3",
+      "letter": "C",
+      "text": "Pustules",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-086-O4",
+      "letter": "D",
+      "text": "Cysts",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-086-O3",
+    "correctIndex": 2,
+    "displayLetter": "C",
+    "rationale": "A pustule is a purulent, fluid-filled, raised lesion of any size. Pustular acne is a common example.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q_comp10"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-087",
+    "type": "MCQ",
+    "scenario": "A patient is being discharged after being prescribed an antibiotic that is known to cause photosensitivity.",
+    "stem": "Which statement by the patient indicates they understand the teaching?",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-087-O1",
+      "letter": "A",
+      "text": "\"I will make sure to wear sunscreen and a hat when I go outside.\"",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-087-O2",
+      "letter": "B",
+      "text": "\"I should take this medication with milk to prevent an upset stomach.\"",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-087-O3",
+      "letter": "C",
+      "text": "\"I will stop taking the medication as soon as my symptoms disappear.\"",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-087-O4",
+      "letter": "D",
+      "text": "\"I should expect to see a fine, red rash on my chest, which is normal.\"",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-087-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "This statement shows the patient understands the risk of photosensitivity and the correct protective measures (sunscreen, protective clothing).",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q_comp11"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-088",
+    "type": "MCQ",
+    "scenario": "A nurse is assessing a patient with a 'beefy red' wound, irregular margins, and hyperpigmentation on the leg. The case note indicates the wound is on the 'left lateral ankle above the medial malleolus.'",
+    "stem": "Based on the provided slide information, which characteristic is most consistent with a venous ulcer?",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-088-O1",
+      "letter": "A",
+      "text": "The location on the lateral ankle.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-088-O2",
+      "letter": "B",
+      "text": "The 'beefy red' base and irregular margins.",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-088-O3",
+      "letter": "C",
+      "text": "The patient report of significant pain.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-088-O4",
+      "letter": "D",
+      "text": "The pale appearance of the wound base.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-088-O2",
+    "correctIndex": 1,
+    "displayLetter": "B",
+    "rationale": "These characteristics (irregular margins, 'beefy red' base) are classic for venous ulcers. The location (lateral ankle) is less typical than medial, but the wound characteristics are definitive.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q_comp12"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-089",
+    "type": "MCQ",
+    "scenario": "A patient is diagnosed with a Stage 4 pressure injury.",
+    "stem": "The nurse expects to find:",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-089-O1",
+      "letter": "A",
+      "text": "Intact skin with non-blanchable erythema.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-089-O2",
+      "letter": "B",
+      "text": "Partial-thickness skin loss with an exposed dermis.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-089-O3",
+      "letter": "C",
+      "text": "Full-thickness skin loss with visible subcutaneous fat.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-089-O4",
+      "letter": "D",
+      "text": "Full-thickness skin and tissue loss with exposed muscle or bone.",
+      "correct": true
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-089-O4",
+    "correctIndex": 3,
+    "displayLetter": "D",
+    "rationale": "A Stage 4 pressure injury is defined as full-thickness skin and tissue loss with exposure of underlying fascia, muscle, tendon, or bone.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q_comp13"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-MCQ-090",
+    "type": "MCQ",
+    "scenario": "A nurse is assessing an older adult on their sternum for skin turgor. The nurse pinches the skin, and it promptly recoils.",
+    "stem": "The nurse should:",
+    "options": [
+     {
+      "id": "HA-EXAM-3-MCQ-090-O1",
+      "letter": "A",
+      "text": "Document this as normal skin turgor.",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-090-O2",
+      "letter": "B",
+      "text": "Document this as tenting, a sign of dehydration.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-090-O3",
+      "letter": "C",
+      "text": "Move to the forearm to confirm the finding.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-MCQ-090-O4",
+      "letter": "D",
+      "text": "Notify the provider of suspected fluid overload.",
+      "correct": false
+     }
+    ],
+    "correctOptionId": "HA-EXAM-3-MCQ-090-O1",
+    "correctIndex": 0,
+    "displayLetter": "A",
+    "rationale": "Normal skin turgor is characterized by the skin promptly recoiling to its normal position. Tenting is the failure to recoil. The sternum is the recommended site for assessing turgor in older adults, as extremities may show false tenting due to lost elasticity.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q_comp15"
+    }
+   }
+  ],
+  "sata": [
+   {
+    "id": "HA-EXAM-3-SATA-001",
+    "type": "SATA",
+    "scenario": "A nurse is teaching a patient about lifestyle habits to promote skin health.",
+    "stem": "Which of the following recommendations should the nurse include? (Select all that apply.)",
+    "options": [
+     {
+      "id": "HA-EXAM-3-SATA-001-O1",
+      "letter": "A",
+      "text": "\"Perform a skin self-examination monthly.\"",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-SATA-001-O2",
+      "letter": "B",
+      "text": "\"Use a broad-spectrum sunscreen with an SPF of at least 30.\"",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-SATA-001-O3",
+      "letter": "C",
+      "text": "\"Avoid sun exposure during the peak hours of 10 a.m. to 4 p.m.\"",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-SATA-001-O4",
+      "letter": "D",
+      "text": "\"Use indoor tanning beds to build a 'safe' tan before a vacation.\"",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-SATA-001-O5",
+      "letter": "E",
+      "text": "\"Check your skin for any lesions larger than a pencil eraser.\"",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "HA-EXAM-3-SATA-001-O1",
+     "HA-EXAM-3-SATA-001-O2",
+     "HA-EXAM-3-SATA-001-O3",
+     "HA-EXAM-3-SATA-001-O5"
+    ],
+    "rationale": "Monthly self-exams, SPF 30+, avoiding peak sun (10-4), and checking for lesions larger than a pencil eraser (part of Diameter, >6mm) are all correct. Indoor tanning is a significant risk factor and is not safe.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q22"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-SATA-002",
+    "type": "SATA",
+    "scenario": "A patient presents with neck pain.",
+    "stem": "The nurse's subjective data collection should include which of the following questions? (Select all that apply.)",
+    "options": [
+     {
+      "id": "HA-EXAM-3-SATA-002-O1",
+      "letter": "A",
+      "text": "\"Have you had any recent head or neck trauma?\"",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-SATA-002-O2",
+      "letter": "B",
+      "text": "\"Does the pain radiate to your arms or shoulders?\"",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-SATA-002-O3",
+      "letter": "C",
+      "text": "\"Is the pain accompanied by a headache or fever?\"",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-SATA-002-O4",
+      "letter": "D",
+      "text": "\"What makes the pain better or worse?\"",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-SATA-002-O5",
+      "letter": "E",
+      "text": "\"Have you noticed any difficulty swallowing?\"",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "HA-EXAM-3-SATA-002-O1",
+     "HA-EXAM-3-SATA-002-O2",
+     "HA-EXAM-3-SATA-002-O3",
+     "HA-EXAM-3-SATA-002-O4",
+     "HA-EXAM-3-SATA-002-O5"
+    ],
+    "rationale": "All these questions are relevant. Asking about trauma, radiation (nerve impingement), accompanying symptoms like headache/fever (meningitis), alleviating/aggravating factors (OLDCARTS), and difficulty swallowing (mass, goiter, inflammation) are all critical parts of the subjective data collection for neck pain.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q37"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-SATA-003",
+    "type": "SATA",
+    "scenario": "A nurse is teaching a community class on risk reduction for head and neck injuries.",
+    "stem": "Which topics should the nurse include? (Select all that apply.)",
+    "options": [
+     {
+      "id": "HA-EXAM-3-SATA-003-O1",
+      "letter": "A",
+      "text": "Use of seat belts in vehicles.",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-SATA-003-O2",
+      "letter": "B",
+      "text": "Importance of wearing helmets during contact sports or cycling.",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-SATA-003-O3",
+      "letter": "C",
+      "text": "Smoking and alcohol cessation.",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-SATA-003-O4",
+      "letter": "D",
+      "text": "Fall prevention strategies for older adults.",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-SATA-003-O5",
+      "letter": "E",
+      "text": "Avoiding iodized salt to prevent thyroid disorders.",
+      "correct": false
+     }
+    ],
+    "correctOptionIds": [
+     "HA-EXAM-3-SATA-003-O1",
+     "HA-EXAM-3-SATA-003-O2",
+     "HA-EXAM-3-SATA-003-O3",
+     "HA-EXAM-3-SATA-003-O4"
+    ],
+    "rationale": "Seatbelt use, helmets, and fall prevention reduce the risk of head and neck trauma. Smoking and alcohol cessation reduce the risk of head and neck cancers. Iodized salt is needed to prevent certain thyroid disorders, so avoiding it is not a correct health promotion topic.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q38"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-SATA-004",
+    "type": "SATA",
+    "scenario": "A nurse is assessing the cranial nerves responsible for eye function.",
+    "stem": "Which cranial nerves control the extraocular muscles? (Select all that apply.)",
+    "options": [
+     {
+      "id": "HA-EXAM-3-SATA-004-O1",
+      "letter": "A",
+      "text": "CN II (Optic)",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-SATA-004-O2",
+      "letter": "B",
+      "text": "CN III (Oculomotor)",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-SATA-004-O3",
+      "letter": "C",
+      "text": "CN IV (Trochlear)",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-SATA-004-O4",
+      "letter": "D",
+      "text": "CN V (Trigeminal)",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-SATA-004-O5",
+      "letter": "E",
+      "text": "CN VI (Abducens)",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "HA-EXAM-3-SATA-004-O2",
+     "HA-EXAM-3-SATA-004-O3",
+     "HA-EXAM-3-SATA-004-O5"
+    ],
+    "rationale": "CN III (Oculomotor), CN IV (Trochlear), and CN VI (Abducens) are assessed by the Cardinal Fields of Gaze, which tests the extraocular muscles. CN II (Optic) is for visual acuity and fields.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q52"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-SATA-005",
+    "type": "SATA",
+    "scenario": "A nurse is teaching a patient about health promotion for their eyes.",
+    "stem": "Which of the following recommendations are appropriate? (Select all that apply.)",
+    "options": [
+     {
+      "id": "HA-EXAM-3-SATA-005-O1",
+      "letter": "A",
+      "text": "\"Get an annual eye exam.\"",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-SATA-005-O2",
+      "letter": "B",
+      "text": "\"Wear sunglasses to reduce exposure to sunlight.\"",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-SATA-005-O3",
+      "letter": "C",
+      "text": "\"Foods like deep-water fish, fruits, and vegetables can promote eye health.\"",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-SATA-005-O4",
+      "letter": "D",
+      "text": "\"Maintaining good control of diabetes can prevent retinopathy.\"",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-SATA-005-O5",
+      "letter": "E",
+      "text": "\"Use the Snellen E chart at home to test your near vision.\"",
+      "correct": false
+     }
+    ],
+    "correctOptionIds": [
+     "HA-EXAM-3-SATA-005-O1",
+     "HA-EXAM-3-SATA-005-O2",
+     "HA-EXAM-3-SATA-005-O3",
+     "HA-EXAM-3-SATA-005-O4"
+    ],
+    "rationale": "Annual eye exams, sunglasses, healthy diet (fish, fruits, veg), and managing comorbidities like diabetes are all key health promotion topics. The Snellen chart is for distance vision; the Jaeger test is for near vision.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q54"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-SATA-006",
+    "type": "SATA",
+    "scenario": "A nurse is assessing a patient who reports hearing loss.",
+    "stem": "Which of the following are risk factors for hearing loss? (Select all that apply.)",
+    "options": [
+     {
+      "id": "HA-EXAM-3-SATA-006-O1",
+      "letter": "A",
+      "text": "Exposure to loud noises.",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-SATA-006-O2",
+      "letter": "B",
+      "text": "Male gender.",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-SATA-006-O3",
+      "letter": "C",
+      "text": "Age over 50 years.",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-SATA-006-O4",
+      "letter": "D",
+      "text": "Exposure to cigarette smoke.",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-SATA-006-O5",
+      "letter": "E",
+      "text": "History of frequent ear infections.",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "HA-EXAM-3-SATA-006-O1",
+     "HA-EXAM-3-SATA-006-O2",
+     "HA-EXAM-3-SATA-006-O3",
+     "HA-EXAM-3-SATA-006-O4",
+     "HA-EXAM-3-SATA-006-O5"
+    ],
+    "rationale": "All are listed as risk factors: loud noise exposure, male gender, age over 50, exposure to smoke, and frequent ear infections.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q67"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-SATA-007",
+    "type": "SATA",
+    "scenario": "A nurse is providing dental health promotion.",
+    "stem": "Which of the following instructions should be included? (Select all that apply.)",
+    "options": [
+     {
+      "id": "HA-EXAM-3-SATA-007-O1",
+      "letter": "A",
+      "text": "\"Brush your teeth twice a day.\"",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-SATA-007-O2",
+      "letter": "B",
+      "text": "\"Floss daily to remove plaque from between teeth.\"",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-SATA-007-O3",
+      "letter": "C",
+      "text": "\"Tobacco and alcohol use can increase your risk for oral cancers.\"",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-SATA-007-O4",
+      "letter": "D",
+      "text": "\"A white coating on the tongue is normal and does not need to be reported.\"",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-SATA-007-O5",
+      "letter": "E",
+      "text": "\"Rinse your mouth with water after meals.\"",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "HA-EXAM-3-SATA-007-O1",
+     "HA-EXAM-3-SATA-007-O2",
+     "HA-EXAM-3-SATA-007-O3",
+     "HA-EXAM-3-SATA-007-O5"
+    ],
+    "rationale": "Brushing twice a day and flossing are key to reducing dental caries. Tobacco and alcohol use are risk factors for head and neck cancers. Rinsing the mouth helps maintain pH and cleanse the cavity. A white coating on the tongue is not normal and can be a sign of candidiasis.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q80"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-SATA-008",
+    "type": "SATA",
+    "stem": "When assessing the function of the nose, the nurse understands its primary roles include: (Select all that apply.)",
+    "options": [
+     {
+      "id": "HA-EXAM-3-SATA-008-O1",
+      "letter": "A",
+      "text": "Allowing air to enter the respiratory tract.",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-SATA-008-O2",
+      "letter": "B",
+      "text": "Warming, filtering, and humidifying inspired air.",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-SATA-008-O3",
+      "letter": "C",
+      "text": "Providing the primary organ for smell.",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-SATA-008-O4",
+      "letter": "D",
+      "text": "Regulating pressure in the middle ear.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-SATA-008-O5",
+      "letter": "E",
+      "text": "Facilitating the rapid absorption of sublingual medications.",
+      "correct": false
+     }
+    ],
+    "correctOptionIds": [
+     "HA-EXAM-3-SATA-008-O1",
+     "HA-EXAM-3-SATA-008-O2",
+     "HA-EXAM-3-SATA-008-O3"
+    ],
+    "rationale": "The nose allows air entry, warms, filters, and humidifies air, and is the primary organ for smell. The Eustachian tube regulates ear pressure. The mouth is for sublingual absorption.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q82"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-SATA-009",
+    "type": "SATA",
+    "scenario": "A nurse is preparing to assess a patient's head, neck, and skin.",
+    "stem": "Which pieces of equipment are essential? (Select all that apply.)",
+    "options": [
+     {
+      "id": "HA-EXAM-3-SATA-009-O1",
+      "letter": "A",
+      "text": "Penlight",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-SATA-009-O2",
+      "letter": "B",
+      "text": "Gloves",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-SATA-009-O3",
+      "letter": "C",
+      "text": "Snellen chart",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-SATA-009-O4",
+      "letter": "D",
+      "text": "Otoscope",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-SATA-009-O5",
+      "letter": "E",
+      "text": "Ruler (cm)",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "HA-EXAM-3-SATA-009-O1",
+     "HA-EXAM-3-SATA-009-O2",
+     "HA-EXAM-3-SATA-009-O3",
+     "HA-EXAM-3-SATA-009-O5"
+    ],
+    "rationale": "A penlight is needed for pupillary response (PERRLA) and inspecting the mouth. Gloves are needed for palpating lesions or the oral cavity. A Snellen chart is for distance vision. A ruler is needed to measure lesions (e.g., ABCDE). An otoscope is used for advanced assessment but not always essential for a basic exam.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q_comp7"
+    }
+   },
+   {
+    "id": "HA-EXAM-3-SATA-010",
+    "type": "SATA",
+    "scenario": "A nurse is assessing a patient for conductive hearing loss.",
+    "stem": "This type of hearing loss can be caused by: (Select all that apply.)",
+    "options": [
+     {
+      "id": "HA-EXAM-3-SATA-010-O1",
+      "letter": "A",
+      "text": "A blockage of cerumen in the external canal.",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-SATA-010-O2",
+      "letter": "B",
+      "text": "Fluid in the middle ear.",
+      "correct": true
+     },
+     {
+      "id": "HA-EXAM-3-SATA-010-O3",
+      "letter": "C",
+      "text": "Damage to the cochlea or auditory nerve.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-SATA-010-O4",
+      "letter": "D",
+      "text": "A side effect of ototoxic medications.",
+      "correct": false
+     },
+     {
+      "id": "HA-EXAM-3-SATA-010-O5",
+      "letter": "E",
+      "text": "Disruption of the ossicles.",
+      "correct": true
+     }
+    ],
+    "correctOptionIds": [
+     "HA-EXAM-3-SATA-010-O1",
+     "HA-EXAM-3-SATA-010-O2",
+     "HA-EXAM-3-SATA-010-O5"
+    ],
+    "rationale": "Conductive hearing loss is a disruption in the external or middle ear. This includes cerumen blockage (external), fluid in the middle ear (middle), or disruption of the ossicles (middle). Cochlear damage and ototoxic meds cause sensorineural hearing loss.",
+    "origin": {
+     "source": "pens/Health Assessment/HA EX-3 Clinical quizzes",
+     "sourceId": "ha_q_comp14"
+    }
+   }
+  ],
+  "bowtie": [],
+  "match": [],
+  "fill": [],
+  "numeric": []
+ },
+ "matching": {
+  "pairs": []
+ }
+}

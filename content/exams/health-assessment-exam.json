@@ -1,0 +1,205 @@
+{
+  "year": 1,
+  "semester": "fall",
+  "course": "health-assessment",
+  "courseLabel": "Health Assessment",
+  "examId": "health-assessment-exam",
+  "examName": "Cardiac Assessment & Pain Assessment",
+  "subject": "Health Assessment",
+  "examDate": "",
+  "targetQuestions": 100,
+  "questions": [
+    {
+      "id": "Q-HA-001",
+      "type": "mcq",
+      "category": "Interview Process",
+      "difficulty": "medium",
+      "stem": "A nurse is beginning an interview with a new patient. The nurse introduces themself, explains the purpose of the interview, and asks the patient what they prefer to be called.\n\nWhich phase of the therapeutic interview is the nurse currently in?",
+      "options": [
+        "Working Phase",
+        "Closing Phase",
+        "Beginning Phase",
+        "Pre-interaction Phase"
+      ],
+      "correctIndex": 2,
+      "rationale": "==The Beginning Phase involves introductions, explaining the purpose of the interview, and setting the tone.== The nurse is establishing rapport before moving into the data collection part of the interview.",
+      "source": "author-original"
+    },
+    {
+      "id": "Q-HA-002",
+      "type": "mcq",
+      "category": "Pain Assessment",
+      "difficulty": "medium",
+      "stem": "A patient tells the nurse, 'The pain in my stomach is a burning, gnawing feeling that started two days ago right after I ate spicy food.'\n\nUsing the COLDSPA mnemonic, how would the nurse classify the 'burning, gnawing feeling'?",
+      "options": [
+        "Character",
+        "Severity",
+        "Pattern",
+        "Onset"
+      ],
+      "correctIndex": 0,
+      "rationale": "==Character describes the quality of the symptom.== The patient is describing what the pain feels like, which corresponds to the 'C' (Character) in COLDSPA.",
+      "source": "author-original"
+    },
+    {
+      "id": "Q-HA-003",
+      "type": "mcq",
+      "category": "Pain Assessment",
+      "difficulty": "medium",
+      "stem": "A nurse is assessing a postoperative patient who is grimacing, guarding their abdomen, and has a heart rate of 110 bpm. The patient is awake but has not verbally reported pain.\n\nBased on these observations, what is the nurse's most appropriate action?",
+      "options": [
+        "Assess the patient's pain using an appropriate pain scale",
+        "Assume the patient is anxious about their surgery",
+        "Document that the patient is not in pain",
+        "Wait for the patient to request pain medication"
+      ],
+      "correctIndex": 0,
+      "rationale": "The patient is exhibiting objective, nonverbal signs of acute pain (grimacing, guarding, tachycardia). ==Pain is what the patient says it is, but the nurse must proactively assess for it, especially when nonverbal cues are present.== The first step is a direct assessment.",
+      "source": "author-original"
+    },
+    {
+      "id": "Q-HA-004",
+      "type": "mcq",
+      "category": "Cardiac Assessment",
+      "difficulty": "medium",
+      "stem": "During a cardiac assessment, the nurse prepares to auscultate heart sounds. The nurse places the stethoscope at the second intercostal space at the right sternal border.\n\nWhich valve is best heard at this location?",
+      "options": [
+        "Mitral valve",
+        "Aortic valve",
+        "Tricuspid valve",
+        "Pulmonic valve"
+      ],
+      "correctIndex": 1,
+      "rationale": "==The aortic area is located at the second intercostal space on the right sternal border.== The sound radiates to this area due to the direction of blood flow from the left ventricle into the aorta.",
+      "source": "author-original"
+    },
+    {
+      "id": "Q-HA-005",
+      "type": "mcq",
+      "category": "Cardiac Assessment",
+      "difficulty": "medium",
+      "stem": "A nurse is performing a cardiac assessment on an older adult patient and hears a 'lub-dub-dub' rhythm. The patient also has 2+ pitting edema in the lower extremities and reports shortness of breath when lying down.\n\nThe nurse recognizes the extra heart sound as an S3, which is most likely indicative of what condition in this patient?",
+      "options": [
+        "A normal finding in older adults",
+        "Atrial fibrillation",
+        "Heart failure",
+        "Aortic stenosis"
+      ],
+      "correctIndex": 2,
+      "rationale": "In an adult over 40, an S3 heart sound is an abnormal finding that results from increased atrial pressure. ==Combined with the other signs of fluid overload (edema, orthopnea), it is a classic sign of heart failure.==",
+      "source": "author-original"
+    },
+    {
+      "id": "Q-HA-006",
+      "type": "mcq",
+      "category": "Cardiac Assessment",
+      "difficulty": "medium",
+      "stem": "A nurse is instructing a student on how to palpate the carotid arteries.\n\nWhich instruction is most critical for the student to follow to ensure patient safety?",
+      "options": [
+        "Press firmly to occlude the artery briefly",
+        "Palpate only one carotid artery at a time",
+        "Use the bell of the stethoscope to palpate",
+        "Palpate both carotid arteries simultaneously to compare them"
+      ],
+      "correctIndex": 1,
+      "rationale": "==Palpating both carotid arteries at the same time poses a risk of obstructing blood flow to the brain, which could cause syncope or stroke.== It can also stimulate the carotid sinus, leading to bradycardia or asystole.",
+      "source": "author-original"
+    },
+    {
+      "id": "Q-HA-007",
+      "type": "mcq",
+      "category": "Therapeutic Communication",
+      "difficulty": "medium",
+      "stem": "A patient tells the nurse, 'I know I need this surgery, but I'm so scared it will go wrong.' The nurse replies, 'Don't worry, everything will be fine. You have the best surgeon.'\n\nThis response is an example of which nontherapeutic communication technique?",
+      "options": [
+        "Biased questions",
+        "Sympathy",
+        "False reassurance",
+        "Interrupting"
+      ],
+      "correctIndex": 2,
+      "rationale": "==The nurse's response dismisses the patient's valid feelings and offers a guarantee that cannot be promised.== This is a barrier to communication because it shuts down further expression of the patient's fears.",
+      "source": "author-original"
+    },
+    {
+      "id": "Q-HA-008",
+      "type": "mcq",
+      "category": "Cardiac Assessment",
+      "difficulty": "medium",
+      "stem": "A nurse is auscultating a patient's heart and identifies the 'lub' sound (S1).\n\nThe nurse knows that this sound is caused by the closure of which heart valves?",
+      "options": [
+        "Aortic and Pulmonic valves",
+        "Pulmonic and Tricuspid valves",
+        "Mitral and Tricuspid valves",
+        "Aortic and Mitral valves"
+      ],
+      "correctIndex": 2,
+      "rationale": "==S1, the 'lub' sound, marks the beginning of systole and is created by the closure of the two atrioventricular (AV) valves: the mitral and== tricuspid valves.",
+      "source": "author-original"
+    },
+    {
+      "id": "Q-HA-009",
+      "type": "mcq",
+      "category": "Pain Assessment",
+      "difficulty": "medium",
+      "stem": "A patient admitted for a heart attack complains of severe pain in their jaw and left arm, but denies any chest pain.\n\nThe nurse correctly identifies this type of pain as:",
+      "options": [
+        "Phantom pain",
+        "Visceral pain",
+        "Somatic pain",
+        "Referred pain"
+      ],
+      "correctIndex": 3,
+      "rationale": "==Referred pain originates in one location (the heart, a visceral organ) but is felt at another site (jaw, arm) along the same spinal nerve== pathway. This is a classic presentation for a myocardial infarction.",
+      "source": "author-original"
+    },
+    {
+      "id": "Q-HA-010",
+      "type": "mcq",
+      "category": "Cardiac Assessment",
+      "difficulty": "medium",
+      "stem": "A nurse is performing an assessment on a patient with suspected right-sided heart failure.\n\nWhich physical finding would be most consistent with this diagnosis?",
+      "options": [
+        "Crackles in the lungs",
+        "A dry, hacking cough",
+        "Jugular vein distention (JVD)",
+        "A weak, thready pulse"
+      ],
+      "correctIndex": 2,
+      "rationale": "Right-sided heart failure causes a backup of blood in the systemic venous system. ==This increased pressure is visible as distention in the jugular veins of the neck.== Lung symptoms like crackles are more typical of left-sided heart failure.",
+      "source": "author-original"
+    },
+    {
+      "id": "Q-HA-011",
+      "type": "mcq",
+      "category": "Cardiac Assessment",
+      "difficulty": "medium",
+      "stem": "The electrical impulse that generates the heartbeat briefly pauses after the atria contract to allow the ventricles to fill.\n\nWhere in the cardiac conduction pathway does this critical pause occur?",
+      "options": [
+        "Bundle of His",
+        "Purkinje fibers",
+        "AV junction",
+        "SA node"
+      ],
+      "correctIndex": 2,
+      "rationale": "==The electrical impulse originates in the SA node, travels through the atria, and then pauses briefly at the AV junction (or AV node).== This delay is crucial as it allows time for the ventricles to fill with blood from the atria before they are stimulated to contract.",
+      "source": "author-original"
+    },
+    {
+      "id": "Q-HA-012",
+      "type": "mcq",
+      "category": "Pain Assessment",
+      "difficulty": "medium",
+      "stem": "An older adult patient with a history of arthritis tells the nurse they are afraid to report their pain because they don't want to be a 'bother' and fear becoming addicted to medication.\n\nThis patient's reluctance to report pain is a common consideration for which lifespan group?",
+      "options": [
+        "Young Adults",
+        "Adolescents",
+        "Older Adults",
+        "Pediatrics"
+      ],
+      "correctIndex": 2,
+      "rationale": "==The notes specify that older adults may be fearful of reporting pain or have a stoic attitude.== They may also have concerns about side effects like sedation or constipation, or fear of addiction, which can make them reluctant to discuss their pain.",
+      "source": "author-original"
+    }
+  ]
+}
