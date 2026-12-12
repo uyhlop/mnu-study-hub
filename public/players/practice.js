@@ -302,7 +302,13 @@
   }
 
   function startMatching(size) {
-    const order = ME3.shuffle(idList(bank.matching.pairs)).slice(0, size);
+    const seenT = new Set(), seenD = new Set(), order = [];
+    for (const id of ME3.shuffle(idList(bank.matching.pairs))) {
+      if (order.length >= size) break;
+      const p = byId[id], t = String(p.term).trim().toLowerCase(), d = String(p.definition).trim().toLowerCase();
+      if (seenT.has(t) || seenD.has(d)) continue;
+      seenT.add(t); seenD.add(d); order.push(id);
+    }
     const session = ME3.newSession('matching', order);
     session.tiles = ME3.shuffle(order.map(id => 't:' + id).concat(order.map(id => 'd:' + id)));
     session.elapsedMs = 0;
@@ -312,7 +318,7 @@
 
   function matchIntro(c) {
     return '<div class="card match-intro"><h2>Match terms to definitions</h2>' +
-      '<p>Terms and definitions are scattered on the board. Drag a term onto its definition, or tap one and then the other. Matched pairs disappear. A wrong match adds 1 second.</p>' +
+      '<p>Terms and definitions are scattered on the board. Drag either one onto its pair, or tap one and then the other. Matched pairs disappear. A wrong match adds 1 second.</p>' +
       '<div class="btn-row"><button id="match-six" class="primary">Play 6 pairs</button><button id="match-twelve" class="ghost">Play 12 pairs</button></div>' +
       (c && c.finished ? '' : '') + '</div>';
   }
@@ -342,7 +348,7 @@
       '<div class="match-bar"><span class="mclock" id="mclock" aria-label="Time">' + fmt(c.elapsedMs || 0) + '</span>' +
       '<span class="mmiss" id="mmiss">Misses ' + c.wrong + '</span><span class="match-bar-gap"></span>' +
       '<button id="match-six" class="ghost">New 6 pairs</button><button id="match-twelve" class="ghost">New 12 pairs</button></div>' +
-      '<p class="kbd match-help">Drag a term onto its definition, or tap one and then the other.</p>' +
+      '<p class="kbd match-help">Drag a term onto its definition or a definition onto its term, or tap one and then the other. Drag near the top or bottom edge to scroll.</p>' +
       '<div class="mboard" id="mboard">' + tiles + '</div>' +
       '<div id="match-fb" class="match-fb" aria-live="polite"></div>' + ME3.sourceLine();
     bindStart();
@@ -377,35 +383,67 @@
   }
   window.addEventListener('resize', () => { clearTimeout(relayoutTimer); relayoutTimer = setTimeout(() => layoutBoard(false), 120); });
 
+  function dropTargetAt(tile, x, y) {
+    const live = el => el !== tile && el.classList && el.classList.contains('mtile') && !el.classList.contains('gone') && !el.classList.contains('matched') && el.dataset.key[0] !== tile.dataset.key[0];
+    const hit = document.elementsFromPoint(x, y).find(live);
+    if (hit) return hit;
+    const r = tile.getBoundingClientRect();
+    let best = null, bestArea = 0;
+    screen().querySelectorAll('.mtile').forEach(el => {
+      if (!live(el)) return;
+      const o = el.getBoundingClientRect();
+      const w = Math.min(r.right, o.right) - Math.max(r.left, o.left), h = Math.min(r.bottom, o.bottom) - Math.max(r.top, o.top);
+      if (w > 0 && h > 0 && w * h > bestArea) { bestArea = w * h; best = el; }
+    });
+    return bestArea > Math.min(r.width * r.height, 2400) * 0.25 ? best : null;
+  }
   function bindTile(tile) {
-    let sx = 0, sy = 0, dragging = false, over = null, pid = null;
+    let sx = 0, sy = 0, ssx = 0, ssy = 0, lx = 0, ly = 0, dragging = false, over = null, pid = null, raf = 0;
+    const EDGE = 80, MAX = 18;
+    const place = () => {
+      const dx = lx - sx + (window.scrollX - ssx), dy = ly - sy + (window.scrollY - ssy);
+      tile.style.transform = 'translate(' + dx + 'px,' + dy + 'px) rotate(1.5deg)';
+      const target = dropTargetAt(tile, lx, ly);
+      if (over && over !== target) over.classList.remove('drop-over');
+      over = target || null; if (over) over.classList.add('drop-over');
+    };
+    const tick = () => {
+      raf = 0; if (!dragging) return;
+      const h = window.innerHeight; let v = 0;
+      if (ly > h - EDGE) v = Math.ceil(MAX * Math.min(1, (ly - (h - EDGE)) / EDGE));
+      else if (ly < EDGE) v = -Math.ceil(MAX * Math.min(1, (EDGE - ly) / EDGE));
+      const board = document.getElementById('mboard');
+      if (v > 0 && board && board.getBoundingClientRect().bottom <= h - 16) v = 0;
+      if (v) { const before = window.scrollY; window.scrollBy(0, v); if (window.scrollY !== before) place(); }
+      raf = requestAnimationFrame(tick);
+    };
+    const stopScroll = () => { if (raf) cancelAnimationFrame(raf); raf = 0; };
     tile.addEventListener('pointerdown', e => {
       if (e.button !== 0 || tile.classList.contains('gone')) return;
-      sx = e.clientX; sy = e.clientY; dragging = false; pid = e.pointerId;
+      sx = lx = e.clientX; sy = ly = e.clientY; ssx = window.scrollX; ssy = window.scrollY; dragging = false; pid = e.pointerId;
       try { tile.setPointerCapture(pid); } catch (err) {}
     });
     tile.addEventListener('pointermove', e => {
       if (pid !== e.pointerId) return;
-      const dx = e.clientX - sx, dy = e.clientY - sy;
-      if (!dragging && Math.hypot(dx, dy) > 6) { dragging = true; tile.classList.add('dragging'); clearSel(); }
+      lx = e.clientX; ly = e.clientY;
+      if (!dragging && Math.hypot(lx - sx, ly - sy) > 6) { dragging = true; tile.classList.add('dragging'); clearSel(); if (!raf) raf = requestAnimationFrame(tick); }
       if (!dragging) return;
-      tile.style.transform = 'translate(' + dx + 'px,' + dy + 'px) rotate(1.5deg)';
-      const target = document.elementsFromPoint(e.clientX, e.clientY).find(el => el !== tile && el.classList && el.classList.contains('mtile') && !el.classList.contains('gone'));
-      if (over && over !== target) over.classList.remove('drop-over');
-      over = target || null; if (over) over.classList.add('drop-over');
+      place();
     });
     const end = e => {
       if (pid !== e.pointerId) return; pid = null;
+      stopScroll();
       if (!dragging) return;
       suppressClick = true; setTimeout(() => { suppressClick = false; }, 0);
       tile.classList.remove('dragging');
       const target = over; if (over) over.classList.remove('drop-over'); over = null;
-      if (target && target.dataset.key[0] !== tile.dataset.key[0]) attempt(tile, target, true);
-      else { tile.classList.add('snap'); tile.style.transform = ''; setTimeout(() => tile.classList.remove('snap'), 220); }
       dragging = false;
+      if (target && e.type === 'pointerup') attempt(tile, target, true);
+      else { tile.classList.add('snap'); tile.style.transform = ''; setTimeout(() => tile.classList.remove('snap'), 220); }
     };
     tile.addEventListener('pointerup', end);
     tile.addEventListener('pointercancel', end);
+    tile.addEventListener('lostpointercapture', e => { if (pid === e.pointerId) end(e); });
     tile.addEventListener('click', () => {
       if (suppressClick) { suppressClick = false; return; }
       tapSelect(tile);
