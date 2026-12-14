@@ -1,4 +1,9 @@
 /* Study Hub shell, Bone & Onyx. Colors come from /theme/tokens.css. */
+.mode-switch{display:grid;grid-template-columns:1fr 1fr;padding:4px;gap:3px;background:var(--c-surface-2);border:1px solid var(--c-border);border-radius:99px}
+.mode-switch a{display:flex;align-items:center;justify-content:center;min-height:44px;font-size:14px;font-weight:600;color:var(--c-text-2);border-radius:99px;text-decoration:none}
+.mode-switch a[aria-current]{background:var(--c-text);color:var(--c-bg)}
+.mode-switch a:hover{text-decoration:underline}
+@media(max-width:900px){.mode-switch{width:100%}.sidebar .side-group{flex-wrap:wrap}}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 body{margin:0;background:var(--c-bg);color:var(--c-text);font:400 15px/1.6 var(--f-sans);-webkit-font-smoothing:antialiased;font-feature-settings:"ss01"}

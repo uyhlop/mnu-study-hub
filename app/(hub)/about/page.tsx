@@ -18,6 +18,11 @@ export default function About() {
       <p>Use those for review, and check your current syllabus and objectives for what will be tested.</p>
       <h2>Your progress</h2>
       <p>
+        NCLEX practice is independent of your class scores and unaffiliated with NCSBN. Its local history is separate from
+        course progress. Anyone using the same browser profile can see it. Use a separate profile on shared devices.
+        You can export or clear NCLEX history under Progress.
+      </p>
+      <p>
         Answers, scores and the last day you studied are saved only in this browser. Clearing site data or switching
         devices starts fresh. Each player has an export button if you want a backup.
       </p>

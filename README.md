@@ -4,6 +4,10 @@ Free practice exams and flashcards for MNU nursing classes. No accounts, no payw
 
 Student-made study tool, not affiliated with or endorsed by MidAmerica Nazarene University.
 
+## NCLEX-RN study mode
+
+The MNU / NCLEX switch opens a separate [NCLEX workspace](docs/NCLEX.md) with study planning, spaced recall, tutor and exam flows, unfolding cases, concept review and local progress. The demo bank is for review only. Production validates the published set and never substitutes unsigned examples. See the [architecture decision](docs/NCLEX-architecture.md).
+
 ## Routes
 
 - `/` home with the exam date tracker (nearest first, last studied, best score, Tackle first)
@@ -11,6 +15,7 @@ Student-made study tool, not affiliated with or endorsed by MidAmerica Nazarene 
 - `/classes/<class>/<exam>/practice/` practice exam player (Practice, Match, Missed, Unseen, Results)
 - `/classes/<class>/<exam>/terms/` flashcard and terms quiz player
 - `/about/` disclaimer and how progress is stored
+- `/nclex/` study dashboard, practice, simulation, review, flashcards, plan, library and progress
 
 ## How it works
 
@@ -27,8 +32,11 @@ Student-made study tool, not affiliated with or endorsed by MidAmerica Nazarene 
 
 - `npm run build` static export
 - `npm run lint`
-- `npm test` tracker unit tests
-- `npm run content:validate` legacy content checks used by CI
+- `npm run typecheck` strict TypeScript
+- `npm test` MNU and NCLEX regression tests
+- `npm run content:validate` legacy checks and the NCLEX publication gate used by CI
+- `npm run build:test` static demo for private preview
+- `npm run test:browser` Playwright regression and accessibility checks against the last export
 
 ## Deploys
 

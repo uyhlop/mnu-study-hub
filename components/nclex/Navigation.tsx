@@ -1,0 +1,50 @@
+'use client'
+import { useEffect, useState } from 'react'
+import Link from 'next/link'
+
+export const sections = {
+  today: ['Today','M3 4h7v7H3zM14 4h7v4h-7zM3 15h7v5H3zM14 12h7v8h-7z'],
+  practice: ['Practice','M5 3h14v18H5zM9 8h6m-6 4h6m-6 4h3'],
+  simulate: ['Simulate','M9 2h6m-3 0v3m7 1 2-2M12 9v4l3 2M20 13a8 8 0 1 1-16 0 8 8 0 1 1 16 0'],
+  review: ['Review','M3 5v6h6M4 10a8 8 0 1 1 1 7m4-5 2 2 4-5'],
+  cards: ['Flashcards','M5 8h15v12H5zM3 16V5h14M9 13h7m-7 3h4'],
+  plan: ['Study plan','M4 5h16v16H4zM8 3v4m8-4v4M4 10h16m-12 4h2m4 0h2m-8 3h2'],
+  library: ['High-yield library','M4 4v16M8 4v16m4-16v16m3-15 5 14'],
+  progress: ['Progress','M4 4v16h17M8 15l4-5 3 2 5-7'],
+} as const
+export type Section = keyof typeof sections
+export const pages = Object.keys(sections) as Section[]
+export function Icon({ name }: { name: Section }) {
+  return <svg aria-hidden="true" width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round" strokeLinecap="round"><path d={sections[name][1]} /></svg>
+}
+export function ModeSwitch({ nclex }: {nclex:boolean}) {
+  return <div className="mode-switch" role="group" aria-label="Study mode">
+    <Link href="/" prefetch={false} aria-current={!nclex ? 'true' : undefined}>MNU</Link>
+    <Link href="/nclex/" prefetch={false} aria-current={nclex ? 'true' : undefined}>NCLEX</Link>
+  </div>
+}
+export function useSection() {
+  const [page,set] = useState<Section>('today')
+  useEffect(() => {
+    function sync() {
+      const next = pages.find(k => '#'+k === location.hash)
+      set(next ?? 'today')
+    }
+    sync()
+    window.addEventListener('hashchange',sync)
+    return () => window.removeEventListener('hashchange',sync)
+  },[])
+  return page
+}
+export function StudyNav() {
+  const page = useSection()
+  return <nav className="side-nav rn-nav" aria-label="NCLEX study">
+    <ModeSwitch nclex />
+    <div className="side-group">
+      {pages.map(k => <a className="side-link" href={'#'+k} key={k} aria-current={page===k?'page':undefined}>
+        <Icon name={k}/><span>{sections[k][0]}</span>
+      </a>)}
+    </div>
+    <a className="side-link side-end" href="/about/">About the hub</a>
+  </nav>
+}

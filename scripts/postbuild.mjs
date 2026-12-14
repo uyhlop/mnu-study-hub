@@ -84,7 +84,8 @@ if (TEST) {
     if (extra.length) throw new Error(`Demo-only test build contains real course pages: ${extra.join(', ')}`)
   }
 } else {
-  const leaks = ['demo-course', 'DEMO-MCQ', 'DEMO-FC', 'test-gate', 'mnu-test-unlock', 'Private test build']
+  const leaks = ['demo-course', 'DEMO-MCQ', 'DEMO-FC', 'test-gate', 'mnu-test-unlock', 'Private test build',
+    'sample-early-signs', 'sample-recovery', 'sample-speech', 'sample-headache', 'AI-assisted educational demo']
   const found = []
   for (const f of files) {
     if (!/\.(html|txt|js|json|css)$/.test(f)) continue
@@ -101,7 +102,7 @@ const git = (...a) => {
     return null
   }
 }
-const commit = process.env.CF_PAGES_COMMIT_SHA || process.env.COMMIT_REF || git('rev-parse', 'HEAD')
+const commit = process.env.VERCEL_GIT_COMMIT_SHA || process.env.CF_PAGES_COMMIT_SHA || process.env.COMMIT_REF || git('rev-parse', 'HEAD')
 const dirty = git('status', '--porcelain', '--untracked-files=no')
 const info = { mode: TEST ? 'test' : 'production', dataset: DATASET, gate: GATE, commit, dirty: dirty === null ? null : dirty.length > 0 }
 fs.writeFileSync(path.join(OUT, 'build-info.json'), JSON.stringify(info, null, 2) + '\n')

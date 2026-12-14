@@ -2,6 +2,7 @@
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { useEffect, useState } from 'react'
+import { ModeSwitch, StudyNav } from '../nclex/Navigation'
 import type { NavCourse, NavTree } from '@/lib/hub/program'
 
 const norm = (p: string) => (p.endsWith('/') ? p : p + '/')
@@ -25,8 +26,10 @@ export default function SideNav({ nav, openYear }: { nav: NavTree; openYear: str
     // Narrow screens show the years as dropdown chips, so start them closed there.
     if (window.matchMedia('(max-width: 900px)').matches) setOpen(null)
   }, [path])
+  if (inside('/nclex/')) return <StudyNav />
   return (
     <nav className="side-nav" aria-label="Main">
+      <ModeSwitch nclex={false} />
       <div className="side-group">
         <Link className="side-link" href="/" aria-current={home}>
           <span className="side-title">Home</span>
