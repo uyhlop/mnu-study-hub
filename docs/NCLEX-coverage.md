@@ -131,5 +131,6 @@ Drafts are kept outside this public repository. A topic is ticked only when it h
 | Batch | Date | Area | Drafted | Published |
 | --- | --- | --- | --- | --- |
 | 1 | 2026-12-21 | Management of Care | 174 of 360, including 2 case studies | 0 |
+| 2 | 2026-12-21 | Management of Care | 361 of 360, including 3 case studies | 0 |
 
-Batch 1 has 10 drafts in each Management of Care topic, except Advance Directives (11), Continuity of Care (16) and Establishing Priorities (17). The other 66 topics have not been started. No draft has had clinical or editorial review.
+Drafted counts are running totals. Every Management of Care topic now has at least 20 drafts. The other 66 topics have not been started. No draft has had clinical or editorial review.
