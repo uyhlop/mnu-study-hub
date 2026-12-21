@@ -123,3 +123,13 @@ Source: NCSBN 2026 NCLEX-RN Test Plan, https://www.nclex.com/files/2026_rn_test-
 - [ ] Medical Emergencies
 - [ ] Pathophysiology
 - [ ] Unexpected Response to Therapies
+
+## Progress
+
+Drafts are kept outside this public repository. A topic is ticked only when it has at least 10 published questions.
+
+| Batch | Date | Area | Drafted | Published |
+| --- | --- | --- | --- | --- |
+| 1 | 2026-12-21 | Management of Care | 174 of 360, including 2 case studies | 0 |
+
+Batch 1 has 10 drafts in each Management of Care topic, except Advance Directives (11), Continuity of Care (16) and Establishing Priorities (17). The other 66 topics have not been started. No draft has had clinical or editorial review.

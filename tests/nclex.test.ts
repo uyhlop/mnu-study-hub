@@ -9,6 +9,8 @@ import { read, storageKey, backup, restore } from '../lib/nclex/storage'
 import { historyOptions, all, filter, select, simulate } from '../lib/nclex/select'
 import { card, day, due, grades, recall, schedule } from '../lib/nclex/fsrs'
 import { itemAnalysis, points, median, summarize, workload } from '../lib/nclex/metrics'
+import { topics, targets } from '../lib/nclex/topics'
+import { audit, similarity } from '../lib/nclex/audit'
 import { mappings, suggestions } from '../lib/nclex/bridge'
 import { getPlayerBank } from '../lib/hub/catalog'
 
@@ -21,7 +23,7 @@ const now=Date.UTC(2026,11,12,16)
 const key=(q:Item) => q.groups.map(g => g.key)
 const answer=(s:Study,draft:number[][],at=now+1000) => submit({...s,active:{...s.active!,draft}},items,at)
 const begin=(qs:Item[]=[single],s=fresh(),id='round') => start(s,qs,'Tutor',true,0,now,id)
-const reviewed:Item={ ...single, status:'published', clinicalReviewer:'Test clinician', editorialReviewer:'Test editor', lastClinicalReviewAt:'2026-12-11' }
+const reviewed:Item={ ...single, subcategory:topics[single.domain][0], status:'published', clinicalReviewer:'Test clinician', editorialReviewer:'Test editor', lastClinicalReviewAt:'2026-12-11' }
 const published={...b,items:[{...reviewed,caseId:null}],cases:[],videos:[]}
 
 test('2026 centers sum to 100 and each domain and interaction has an example',() => {
@@ -35,11 +37,24 @@ test('production excludes unsigned drafts, stale and missing reviewers and dupli
   assert.throws(() => validateBank(b))
   assert.doesNotThrow(() => validateBank(published,true,'2026-12-12'))
   for (const patch of [{editorialReviewer:null},{clinicalReviewer:reviewed.editorialReviewer},{sources:[]},{reviewDue:'2026-12-12'},
-    {lastClinicalReviewAt:'2025-01-01'},{unexpected:1},{sources:[{...single.sources[0],url:'https://example.com'}]}]) {
+    {subcategory:'Not a test plan topic'},{lastClinicalReviewAt:'2025-01-01'},{unexpected:1},{sources:[{...single.sources[0],url:'https://example.com'}]}]) {
     assert.throws(() => validateBank({...published,items:[{...published.items[0],...patch}]},true,'2026-12-12'))
   }
   assert.throws(() => validateBank({...b,items:[...items,{...single,id:'another'}]},false))
   assert.throws(() => validateBank({...b,items:[...items,single]},false))
+})
+test('topic audit counts each test plan topic and flags near duplicates',() => {
+  assert.equal(Object.values(topics).flat().length,82)
+  assert.equal(keys.reduce((n,k) => n+targets[k],0),2000)
+  const a=audit([reviewed])
+  assert.equal(a.topics.length,82)
+  assert.equal(a.topics.find(t => t.domain===reviewed.domain && t.topic===reviewed.subcategory)!.count,1)
+  assert.equal(a.unmapped.length,0)
+  assert.equal(audit([single]).unmapped.length,1)
+  const copy={...single,id:'near-copy',stem:single.stem+' Choose now.'}
+  assert.deepEqual(audit([single,copy]).pairs.map(p => [p.a,p.b]),[[single.id,'near-copy']])
+  assert.ok(similarity(single,bow)<0.5)
+  assert.equal(audit(items).pairs.length,0)
 })
 test('strict interaction schema rejects broken keys and inadequate rationales',() => {
   for(const patch of [{groups:[{...single.groups[0],key:[99]}]},{rationale:'No.'},{version:0},{policy:'rationale'}])
