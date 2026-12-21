@@ -11,12 +11,12 @@ Expand the NCLEX section of the GitHub repository uyhlop/mnu-study-hub until eve
 3. Mix the question formats the app already supports, include case studies, and explain every answer choice.
 4. The repository is public, so keep unreviewed drafts and answer keys outside it.
 5. Publish only after a qualified clinician and a second editor sign off. AI drafting is not approval.
-6. Go in batches, highest weighted area first, and report counts per topic after each batch. Every topic needs at least 10 questions.
+6. Go in batches, highest weighted area first, and report counts per topic after each batch. Every topic needs at least 10 questions. I want as many questions as possible, so there is no cap. After the targets below are met, keep generating in the same proportions for as long as new questions test something new and pass the checks. Drop near duplicates.
 7. Then add adaptive testing, a calculator and a lab values reference. Do not show a readiness score unless it has been validated.
 
 ## Topics
 
-Source: NCSBN 2026 NCLEX-RN Test Plan, https://www.nclex.com/files/2026_rn_test-plan.pdf. The targets total 2,000 questions. That total is a goal we picked, not an NCLEX requirement.
+Source: NCSBN 2026 NCLEX-RN Test Plan, https://www.nclex.com/files/2026_rn_test-plan.pdf. The targets total 2,000 questions. That is the first milestone, not a limit.
 
 ### Management of Care, 18% of the exam, target 360 questions
 
