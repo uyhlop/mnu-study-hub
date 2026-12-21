@@ -1,6 +1,8 @@
-# NCLEX-RN coverage map and build prompt
+# Claude Code prompt: expand the NCLEX section
 
 ## Prompt
+
+You are Claude Code working in my MNU study hub. Pull the mnu-study-hub branch before you start. ThinkRN is scrapped, so ignore the ThinkRN instructions in CLAUDE.md and AGENTS.md and replace them with a short description of the MNU hub.
 
 Expand the NCLEX section of the GitHub repository uyhlop/mnu-study-hub until every topic below has original questions. Read docs/NCLEX.md first and follow its content workflow and review gates. Work on the mnu-study-hub branch and do not push to main without Ray's approval.
 
