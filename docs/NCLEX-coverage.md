@@ -140,4 +140,4 @@ Drafts are kept outside this public repository. A topic is ticked only when it h
 | 8 | 2026-12-22 | Psychosocial Integrity | 180 of 180, including 4 case studies | 0 |
 | 9 | 2026-12-22 | Basic Care and Comfort | 181 of 180, including 4 case studies | 0 |
 
-Drafted counts are running totals. The first 2,000 milestone is drafted: 2,010 questions with 31 case studies, and all 82 topics have at least 10. Thirteen topics, twelve in Psychosocial Integrity and one in Health Promotion, have fewer than 20. No draft has had clinical or editorial review.
+Drafted counts are running totals. The first 2,000 milestone is drafted: 2,010 questions with 31 case studies, and all 82 topics have at least 10. Seventeen topics have fewer than 20: all 16 in Psychosocial Integrity (10 to 14 each) and Self-Care (19). No draft has had clinical or editorial review.
