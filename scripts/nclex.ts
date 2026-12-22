@@ -4,6 +4,8 @@ import { loadBank } from '../lib/nclex/bank'
 import { checkApproval, validateBank, type Bank } from '../lib/nclex/schema'
 import { keys, formatKeys } from '../lib/nclex/blueprint'
 import { score } from '../lib/nclex/scoring'
+import { audit } from '../lib/nclex/audit'
+import { targets, topicMinimum } from '../lib/nclex/topics'
 
 const [action = 'validate',path,id,arg] = process.argv.slice(2)
 const today = new Date().toISOString().slice(0,10)
@@ -18,13 +20,25 @@ function report(b:Bank, label:string) {
     for (const s of q.sources) if (Date.parse(today)-Date.parse(s.checkedAt)>365*86400000) console.warn('Recheck reference',q.id,s.url)
   }
 }
+function topicReport(b:Bank) {
+  const a = audit(b.items)
+  for (const k of keys) {
+    const rows = a.topics.filter(t => t.domain===k)
+    console.log('\n'+k,rows.reduce((n,t) => n+t.count,0)+'/'+targets[k])
+    for (const t of rows) console.log(String(t.count).padStart(4),t.count<topicMinimum ? 'below' : 'ok   ',t.topic)
+  }
+  if (a.unmapped.length) console.warn('\nNot a test plan topic',a.unmapped.join(' '))
+  for (const p of a.pairs) console.warn('Possible duplicate',p.score.toFixed(2),p.a,p.b)
+  console.log('\nSingle-answer keys by position',a.positions.join(' '),'· key is longest option',a.longest,'of',a.positions.reduce((x,y) => x+y,0))
+}
 if (action==='validate') {
   report(loadBank(false),'Published')
   report(loadBank(true),'Review fixture')
 } else {
-  if (!path) throw Error('Use inspect, coverage, status or version with a private JSON bank path or demo')
+  if (!path) throw Error('Use inspect, coverage, topics, status or version with a private JSON bank path or demo')
   const b = path==='demo' ? loadBank(true) : validateBank(JSON.parse(fs.readFileSync(path,'utf8')),false)
   if (action==='coverage') report(b,path)
+  else if (action==='topics') topicReport(b)
   else {
     const q = b.items.find(x => x.id===id)
     if (!q) throw Error('Choose an item ID from '+b.items.map(x => x.id).join(', '))

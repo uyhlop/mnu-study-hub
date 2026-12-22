@@ -1,5 +1,6 @@
 import { z } from 'zod'
 import { keys, steps, formatKeys } from './blueprint'
+import { topics } from './topics'
 
 const text = z.string().trim().min(2)
 const id = z.string().regex(/^[a-z][a-z0-9-]+$/)
@@ -76,6 +77,7 @@ export function validateBank(input: unknown, production = true, now = new Date()
   if (!unique(b.items.map(x => x.stem.toLowerCase().replace(/[^a-z0-9]/g,'')))) throw Error('Duplicate question')
   for (const q of b.items) {
     if (production) checkApproval(q,now)
+    if (production && !topics[q.domain].includes(q.subcategory)) throw Error('Unknown test plan topic '+q.id)
     if (q.caseId && !b.cases.some(x => x.id === q.caseId)) throw Error('Missing chart')
     if (q.sources.some(s => s.checkedAt > now || (s.publishedAt && s.publishedAt > s.checkedAt))) throw Error('Invalid evidence dates')
   }

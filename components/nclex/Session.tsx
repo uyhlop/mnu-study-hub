@@ -6,6 +6,8 @@ import { ready, exhibits, limit, type Response } from '@/lib/nclex/scoring'
 import type { Item } from '@/lib/nclex/schema'
 import { useRoom } from './context'
 import { Actions } from './Review'
+import { SessionTools } from './Tools'
+import { band, bands } from '@/lib/nclex/adaptive'
 
 function Patient({q}:{q:Item}) {
   const {bank} = useRoom()
@@ -112,7 +114,8 @@ export function SessionView({onLeave}:{onLeave:()=>void}) {
   const { s,bank,now,save } = useRoom()
   const a = s.active!
   const q = bank.items.find(x => ref(x)===a.order[a.index])!
-  const last = a.index === a.order.length-1
+  const length = a.target ?? a.order.length
+  const last = a.index === length-1
   const marked = s.marked.includes(q.id)
   const next = () => save(advance(s,bank.items,Date.now()))
   const feedback = useRef<HTMLDivElement>(null)
@@ -129,11 +132,12 @@ export function SessionView({onLeave}:{onLeave:()=>void}) {
   },[a,bank,s,save])
   return <section className="stack">
     <div className="between">
-      <b>Question {a.index+1} of {a.order.length}</b>
+      <b>Question {a.index+1} of {length}</b>
       {a.deadline && <span role="timer" className="figure">{timer(a.deadline-now)} remaining</span>}
       <button onClick={() => save(toggleBreak(s,Date.now()))}>{a.breakAt===null?'Take a break':'Resume'}</button>
     </div>
-    <progress aria-label="Answers submitted" value={a.index+Number(a.feedback)} max={a.order.length}/>
+    <progress aria-label="Answers submitted" value={a.index+Number(a.feedback)} max={length}/>
+    {a.breakAt===null && <SessionTools tutor={a.mode==='Tutor'}/>}
     {a.breakAt!==null ? <div className="panel stack"><h2>On a break</h2><p>{a.deadline ? 'The clock is still running.' : 'Your response timer is paused.'}</p></div> : <>
       <div className="between"><p className="sub">{formats[q.type]}{q.caseId && ' · Case '+(steps.indexOf(q.step!)+1)+' of 6'}</p>
         <button aria-pressed={marked} onClick={() => save({...s,marked:marked?s.marked.filter(id => id!==q.id):[...s.marked,q.id]})}>{marked?'★ Marked':'☆ Mark'}</button>
@@ -169,13 +173,17 @@ export function Results({id,done}:{id:string,done:()=>void}) {
   const [misses,only] = useState(false)
   const n = a.filter(x => x.earned<x.max).length
   return <section className="panel stack">
-    <p className="kicker">{r.mode} · {r.reason}</p>
+    <p className="kicker">{r.adaptive ? 'Adaptive' : r.mode} · {r.reason}</p>
     <h2>{points(a).label}{a.length ? ' points' : ''}</h2>
     <p>{a.length} of {r.length} answered · {n} below full credit · {r.length-a.length} unanswered</p>
     <p className="sub">Unanswered items are excluded from points. Review each decision below.</p>
     {r.mode==='Simulation' && <details><summary>Actual simulation mix</summary>
       <p>Of {a.length} answers, {a.filter(x => x.caseId).length} were case items and {a.filter(x => !x.caseId && x.step).length} were stand-alone clinical judgment items. Small pools can miss targets.</p>
       {keys.map(k => <div key={k} className="between ruled">{domains[k][0]}<b>{a.filter(x => x.domain===k).length} · target {domains[k][1]}%</b></div>)}
+    </details>}
+    {r.adaptive && <details><summary>How this round adapted</summary>
+      <p>Each answer moved the next question toward an easier or harder level. The levels are estimates from the kind of thinking each question asks for, not from exam data. They aren’t a score, and they don’t predict a pass.</p>
+      {bands.map(b => <div key={b} className="between ruled">{b}<b>{a.filter(x => { const q = bank.items.find(y => ref(y)===ref(x)); return q && band(q)===b }).length}</b></div>)}
     </details>}
     <label className="check"><input type="checkbox" checked={misses} onChange={e => only(e.target.checked)}/>Only missed or partial</label>
     {a.map((x,i) => {

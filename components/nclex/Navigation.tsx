@@ -10,6 +10,7 @@ export const sections = {
   cards: ['Flashcards','M5 8h15v12H5zM3 16V5h14M9 13h7m-7 3h4'],
   plan: ['Study plan','M4 5h16v16H4zM8 3v4m8-4v4M4 10h16m-12 4h2m4 0h2m-8 3h2'],
   library: ['High-yield library','M4 4v16M8 4v16m4-16v16m3-15 5 14'],
+  labs: ['Lab values','M9 3h6M10 3v7l-5 9a1.5 1.5 0 0 0 1.3 2h11.4a1.5 1.5 0 0 0 1.3-2l-5-9V3M8 15h8'],
   progress: ['Progress','M4 4v16h17M8 15l4-5 3 2 5-7'],
 } as const
 export type Section = keyof typeof sections

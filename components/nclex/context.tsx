@@ -12,6 +12,7 @@ export interface Context {
   links: Link[]
   save: (next: Study) => void
   launch: (items: Item[], mode?: Mode, minutes?: number, mixed?: boolean) => void
+  adapt: (length: number, mode: Mode, minutes: number) => void
   go: (page: Section) => void
   message: (text: string) => void
   reset: () => void

@@ -20,7 +20,7 @@ const stored = z.strictObject({
   version: z.literal(1), views: z.array(presentation),
   attempts: z.array(presentation.extend({ submitted: n, ms: n, answer, earned: n, max: n.positive(), firstAttempt: bool })
     .refine(x => x.earned <= x.max && x.presented <= x.submitted)),
-  reports: z.array(z.strictObject({ id: str, mode, started: n, ended: n, length: n, reason: z.enum(['Finished','Time up','Ended early']) })),
+  reports: z.array(z.strictObject({ id: str, mode, started: n, ended: n, length: n, adaptive: bool.optional(), reason: z.enum(['Finished','Time up','Ended early']) })),
   marked: z.array(str),
   needs: z.array(z.strictObject({ concept: str, question: str, at: n, until: n, resolved: bool, reason: z.enum(['Missed','Confusing','Saved']) })),
   cards: z.array(z.strictObject({
@@ -32,9 +32,9 @@ const stored = z.strictObject({
     weekday: n.min(5).max(240), weekend: n.min(5).max(240), focus: z.array(z.enum(keys)), pace: z.enum(['Light','Regular','Intensive']) }),
   active: z.strictObject({
     id: str, mode, mixed: bool, order: z.array(str).min(1), index: n, started: n, deadline: n.nullable(),
-    feedback: bool, breakAt: n.nullable(), breakMs: n, draft: answer,
+    feedback: bool, breakAt: n.nullable(), breakMs: n, draft: answer, target: n.positive().optional(),
   }).nullable(),
-}).refine(s => !s.active || (s.active.index < s.active.order.length && s.views.at(-1)?.session === s.active.id &&
+}).refine(s => !s.active || (s.active.index < s.active.order.length && s.active.order.length <= (s.active.target ?? Infinity) && s.views.at(-1)?.session === s.active.id &&
   s.views.at(-1)?.index === s.active.index && (!s.active.feedback || s.attempts.at(-1)?.session === s.active.id)))
 
 export function read(raw: string | null): Study {
