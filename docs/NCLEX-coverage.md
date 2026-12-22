@@ -137,5 +137,6 @@ Drafts are kept outside this public repository. A topic is ticked only when it h
 | 5 | 2026-12-21 | Safety and Infection Control | 260 of 260, including 4 case studies | 0 |
 | 6 | 2026-12-22 | Reduction of Risk Potential | 240 of 240, including 4 case studies | 0 |
 | 7 | 2026-12-22 | Health Promotion and Maintenance | 185 of 180, including 3 case studies | 0 |
+| 8 | 2026-12-22 | Psychosocial Integrity | 180 of 180, including 4 case studies | 0 |
 
-Drafted counts are running totals. Every topic in Management of Care, Safety, Pharmacological, Reduction of Risk and Physiological Adaptation now has at least 20 drafts. The other 23 topics have not been started. No draft has had clinical or editorial review.
+Drafted counts are running totals. Every topic in Management of Care, Safety, Pharmacological, Reduction of Risk and Physiological Adaptation has at least 20 drafts, Health Promotion topics have 19 or more, and Psychosocial topics have 10 or more. The other 7 topics, all in Basic Care and Comfort, have not been started. No draft has had clinical or editorial review.
