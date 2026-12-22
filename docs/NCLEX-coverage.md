@@ -138,5 +138,6 @@ Drafts are kept outside this public repository. A topic is ticked only when it h
 | 6 | 2026-12-22 | Reduction of Risk Potential | 240 of 240, including 4 case studies | 0 |
 | 7 | 2026-12-22 | Health Promotion and Maintenance | 185 of 180, including 3 case studies | 0 |
 | 8 | 2026-12-22 | Psychosocial Integrity | 180 of 180, including 4 case studies | 0 |
+| 9 | 2026-12-22 | Basic Care and Comfort | 181 of 180, including 4 case studies | 0 |
 
-Drafted counts are running totals. Every topic in Management of Care, Safety, Pharmacological, Reduction of Risk and Physiological Adaptation has at least 20 drafts, Health Promotion topics have 19 or more, and Psychosocial topics have 10 or more. The other 7 topics, all in Basic Care and Comfort, have not been started. No draft has had clinical or editorial review.
+Drafted counts are running totals. The first 2,000 milestone is drafted: 2,010 questions with 31 case studies, and all 82 topics have at least 10. Thirteen topics, twelve in Psychosocial Integrity and one in Health Promotion, have fewer than 20. No draft has had clinical or editorial review.
