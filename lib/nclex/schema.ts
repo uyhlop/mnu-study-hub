@@ -92,3 +92,13 @@ export function validateBank(input: unknown, production = true, now = new Date()
   }
   return b
 }
+/** Drafts that Ray chose to release without sign-off. They must never look reviewed. */
+export function validateUnreviewed(input: unknown, now?: string) {
+  const b = validateBank(input,false,now)
+  if (b.videos.length) throw Error('Unreviewed videos are not allowed')
+  for (const q of b.items) {
+    if (q.status !== 'draft' || q.clinicalReviewer || q.editorialReviewer || q.lastClinicalReviewAt) throw Error('Unreviewed file holds a reviewed item '+q.id)
+    if (!topics[q.domain].includes(q.subcategory)) throw Error('Unknown test plan topic '+q.id)
+  }
+  return b
+}

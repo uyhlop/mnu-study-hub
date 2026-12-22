@@ -126,9 +126,9 @@ Source: NCSBN 2026 NCLEX-RN Test Plan, https://www.nclex.com/files/2026_rn_test-
 
 ## Progress
 
-Drafts are kept outside this public repository. A topic is ticked only when it has at least 10 published questions.
+Released drafts are in content/nclex/unreviewed.json. New drafts and review notes stay outside this public repository. A topic is ticked only when it has at least 10 signed-off questions.
 
-| Batch | Date | Area | Drafted | Published |
+| Batch | Date | Area | Drafted | Signed off |
 | --- | --- | --- | --- | --- |
 | 1 | 2026-12-21 | Management of Care | 174 of 360, including 2 case studies | 0 |
 | 2 | 2026-12-21 | Management of Care | 361 of 360, including 3 case studies | 0 |
@@ -146,5 +146,6 @@ Drafts are kept outside this public repository. A topic is ticked only when it h
 | 14 | 2026-12-22 | All areas except Psychosocial Integrity | 95 new, for 2,541 in total, including 1 new case study | 0 |
 | 15 | 2026-12-22 | All areas except Psychosocial Integrity | 136 new, for 2,677 in total, including 3 new case studies | 0 |
 | 16 | 2026-12-22 | All areas except Safety and Psychosocial Integrity | 71 new, for 2,748 in total, including 1 new case study | 0 |
+| 17 | 2026-12-22 | Health Promotion, Pharmacological and Psychosocial | 41 new and 20 repeats removed, for 2,769 in total, including 1 new case study | 0 |
 
-Drafted counts are running totals. Batch 16 brought the draft bank to 2,748 questions with 43 case studies: Management 450, Safety 313, Health 255, Psychosocial 307, Basic Care 231, Pharmacological 465, Risk 312 and Adaptation 415. Every topic has at least 17. No draft has had clinical or editorial review.
+Drafted counts are running totals. Batch 17 brought the draft bank to 2,769 questions with 44 case studies: Management 446, Safety 308, Health 270, Psychosocial 316, Basic Care 230, Pharmacological 478, Risk 309 and Adaptation 412. Every topic has at least 17. No draft has had clinical or editorial review. On 2026-12-22 Ray chose to release all 2,769 on the site as AI-written and not reviewed, which replaces rules 4 and 5 in the prompt above for these drafts. The last column counts signed-off questions.

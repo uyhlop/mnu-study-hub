@@ -1,5 +1,5 @@
-import Workspace from '@/components/nclex/Workspace'
-import { loadBank } from '@/lib/nclex/bank'
+import Loader from '@/components/nclex/Loader'
+import { loadBank, parts } from '@/lib/nclex/bank'
 import { isTestBuild, getPlayerBank } from '@/lib/hub/catalog'
 import { mappings } from '@/lib/nclex/bridge'
 import './study.css'
@@ -13,5 +13,5 @@ export default function Page() {
     const data = getPlayerBank(course,exam,'exam')
     return data && typeof data.storageKey === 'string' ? [{ ...m, key:data.storageKey }] : []
   })
-  return <Workspace bank={loadBank(preview)} preview={preview} links={links} />
+  return <Loader parts={parts} total={loadBank(preview).items.length} preview={preview} links={links} />
 }

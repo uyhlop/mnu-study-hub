@@ -25,7 +25,7 @@ export function Builder() {
   const weak = summarize(s,bank.items,now).weak.map(a => a.key)
   const weakPool = singles.filter(q => weak.includes(q.domain))
   const n = Math.min(list.length,count)
-  const options = (field: 'system'|'population'|'type'|'difficulty') => [...new Set(singles.map(q => q[field]))].filter((x): x is string => !!x)
+  const options = (field: 'system'|'population'|'type'|'difficulty') => [...new Set(singles.map(q => q[field]))].filter((x): x is string => !!x).sort()
   const quick = (pool:typeof singles,mixed:boolean) => launch(select(pool,s,10,Date.now(),true,now),'Tutor',0,mixed)
   const mixed = !f.domains.length && !f.format && !f.system && !f.population && !f.difficulty && f.history === 'Mixed'
   return <>
