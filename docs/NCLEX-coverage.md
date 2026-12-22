@@ -145,5 +145,6 @@ Drafts are kept outside this public repository. A topic is ticked only when it h
 | 13 | 2026-12-22 | All eight areas | 144 new, for 2,447 in total, including 3 new case studies | 0 |
 | 14 | 2026-12-22 | All areas except Psychosocial Integrity | 95 new, for 2,541 in total, including 1 new case study | 0 |
 | 15 | 2026-12-22 | All areas except Psychosocial Integrity | 136 new, for 2,677 in total, including 3 new case studies | 0 |
+| 16 | 2026-12-22 | All areas except Safety and Psychosocial Integrity | 71 new, for 2,748 in total, including 1 new case study | 0 |
 
-Drafted counts are running totals. Batch 15 brought the draft bank to 2,677 questions with 42 case studies: Management 446, Safety 313, Health 251, Psychosocial 307, Basic Care 227, Pharmacological 434, Risk 307 and Adaptation 392. It covers about 90 drugs and conditions that were not in the bank before. Every topic has at least 17. No draft has had clinical or editorial review.
+Drafted counts are running totals. Batch 16 brought the draft bank to 2,748 questions with 43 case studies: Management 450, Safety 313, Health 255, Psychosocial 307, Basic Care 231, Pharmacological 465, Risk 312 and Adaptation 415. Every topic has at least 17. No draft has had clinical or editorial review.
