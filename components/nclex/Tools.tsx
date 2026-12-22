@@ -10,7 +10,7 @@ function CalculatorPad() {
   const [s,set] = useState(cleared)
   const display = useRef<HTMLInputElement>(null)
   useEffect(() => display.current?.focus(),[])
-  return <section className="panel calc" aria-label="Calculator" onKeyDown={e => {
+  return <section className="panel calc pop" aria-label="Calculator" onKeyDown={e => {
     if (e.ctrlKey || e.metaKey || e.altKey) return
     const k = e.key==='Enter' && e.target===display.current ? '=' : fromKeyboard(e.key)
     if (!k) return
@@ -66,10 +66,9 @@ export function SessionTools({tutor}:{tutor:boolean}) {
   const [open,set] = useState<'calculator'|'labs'|null>(null)
   const toggle = (k: typeof open) => set(open===k ? null : k)
   const allowed = tutor && (preview || labsApproved(labReview))
-  return <><div className="row">
+  return <>
     <button aria-expanded={open==='calculator'} onClick={() => toggle('calculator')}>Calculator</button>
     {allowed && <button aria-expanded={open==='labs'} onClick={() => toggle('labs')}>Lab values</button>}
-  </div>
   {open==='calculator' && <CalculatorPad/>}
-  {open==='labs' && allowed && <section className="panel" aria-label="Lab values"><LabTable/></section>}</>
+  {open==='labs' && allowed && <section className="panel pop" aria-label="Lab values"><LabTable/></section>}</>
 }

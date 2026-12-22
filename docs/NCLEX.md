@@ -50,7 +50,7 @@ The calculator is available in every round. It works left to right and is not a 
 
 ### Scoring and review
 
-Keys are zero-based option indices. Exact scoring checks the complete set or the full sequence. Plus/minus awards one per correct selection and subtracts one per incorrect selection with a zero floor. Zero/one gives independent credit for correct row responses. Linked decisions require the first answer before credit for the supporting selections. These practice policies, including the bow-tie dependency rule, belong to this app. Duplicate, incomplete and out-of-range responses are rejected. Feedback follows submission in tutor mode or the session end in exam mode. Space advances tutor feedback when focus is outside a control. Native selectors provide the keyboard equivalent of drag matching.
+Keys are zero-based option indices. Exact scoring checks the complete set or the full sequence. Plus/minus awards one per correct selection and subtracts one per incorrect selection with a zero floor. Zero/one gives independent credit for correct row responses. Linked decisions require the first answer before credit for the supporting selections. These practice policies, including the bow-tie dependency rule, belong to this app. Duplicate, incomplete and out-of-range responses are rejected. Feedback follows submission in tutor mode or the session end in exam mode. Space advances tutor feedback when focus is outside a control. Matching uses plain menus.
 
 A miss or partial score opens a concept. Repeated misses update its most recent evidence. Success on a retry never resolves it automatically. Snooze postpones it 24 hours. Use the rationale to make a new card or mark the concept understood. Remediation uses original prompts. No commercial rationales, copied transcripts or live exam recollections are allowed.
 
@@ -82,3 +82,7 @@ Production serves two files. content/nclex/published.json holds signed-off items
 5. Test both exports after every change. Aim for no more than 110 kB initial JS on Home and 140 kB on NCLEX in the Next build report. Check separately loaded validation and progress chunks and compressed route data. The 35-item preview HTML was about 19 kB gzipped. The bank is not in the page. The browser loads it from /nclex-data/0.json to /nclex-data/7.json, about 1 MB compressed for 2,800 items, and opens nothing until every part has arrived. Split it further before it grows much larger. The static bank is visible to anyone with the URL.
 
 See [privacy and assessment security](NCLEX-architecture.md). For expansion, prioritize independently reviewed items in underrepresented domains, more authentic distractors, physical-device testing and only then optional account sync.
+
+## Interface
+
+Write for a student who has never used a question bank. Use plain words on screen: Practice for Tutor mode, Test for Exam mode and Practice exam for Simulation. The names stored in saved progress have not changed. Home offers one main action, and extra filters stay under More options. A test fills the screen, with the question numbers on the left, tools on top and the next step at the bottom right. In Practice, students can go back to finished questions. In a Test or Practice exam, answers lock and nothing shows until the end. Every unreviewed question keeps its label before and after it is answered.
