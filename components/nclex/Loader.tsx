@@ -25,7 +25,7 @@ export default function Loader({parts,total,preview,links}: {parts:number,total:
   },[parts,total,tries])
   if (bank) return <Workspace bank={bank} preview={preview} links={links}/>
   return <div className="rn">
-    <header className="rn-heading"><div><p className="kicker">NCLEX-RN · 2026</p><h1>Today’s study</h1></div></header>
+    <header className="rn-heading"><h1>NCLEX practice</h1></header>
     {failed ? <section className="panel stack" role="alert"><h2>The questions didn’t load</h2>
       <p>Your saved progress is safe. Check your connection, then try again. If that doesn’t work, reload the page.</p>
       <div><button className="primary" onClick={() => { fail(false); retry(tries+1) }}>Try again</button></div>

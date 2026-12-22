@@ -6,6 +6,7 @@ import { nextItem } from '@/lib/nclex/adaptive'
 import type { Bank } from '@/lib/nclex/schema'
 import { suggestions, type Link } from '@/lib/nclex/bridge'
 import { Room, download, type Context } from './context'
+import { modeNames } from '@/lib/nclex/blueprint'
 import { sections, useSection } from './Navigation'
 import { Dashboard, Planner, Resources } from './Overview'
 import { Builder, Simulator } from './Builder'
@@ -125,38 +126,36 @@ export default function Workspace({bank,preview,links}: {bank:Bank,preview:boole
     message('NCLEX data cleared. Course progress is unchanged.')
   }
   const Screen = screens[page]
-  const title = testing ? s.active!.target ? 'Adaptive practice' : s.active!.mode === 'Simulation' ? 'Simulation' : s.active!.mode+' practice' :
-    report ? 'Session report' : page === 'today' ? 'Today’s study' : sections[page][0]
+  const title = testing ? s.active!.target ? 'Adaptive exam' : modeNames[s.active!.mode] :
+    report ? 'Your results' : page === 'today' ? 'NCLEX practice' : sections[page][0]
   const activeIndex = testing ? s.active!.index : -1
   useEffect(() => {
     if (!s || !heading.current) return
     if (location.hash || activeIndex >= 0 || report) {
       heading.current.focus({preventScroll:true})
-      heading.current.scrollIntoView({block:'start'})
+      if (testing) window.scrollTo(0,0)
+      else heading.current.scrollIntoView({block:'start'})
     }
   // Focus moves on navigation, never on answer edits.
   // eslint-disable-next-line react-hooks/exhaustive-deps
   },[page,activeIndex,report,!!s])
   return <div className="rn">
-    <header className="rn-heading">
-      <div><p className="kicker">NCLEX-RN · 2026</p><h1 ref={heading} tabIndex={-1}>{title}</h1></div>
-      {now > 0 && <span className="date">{new Date(now).toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'})}</span>}
-    </header>
+    <header className={testing ? 'sr' : 'rn-heading'}><h1 ref={heading} tabIndex={-1}>{title}</h1></header>
     {preview && <p className="preview">Preview · {bank.items.length} original draft items. Clinical and editorial reviews pending.</p>}
-    {!preview && drafts > 0 && !testing && <p className="notice"><b>Written by AI and not reviewed.</b> No nurse or editor has checked {drafts === bank.items.length ? 'these' : 'some of these'} {drafts.toLocaleString('en-US')} questions. Some answers may be wrong. Check your course materials or ask your instructor before you rely on one.</p>}
+    {!preview && drafts > 0 && !testing && <p className="notice"><b>AI-written, not reviewed.</b> No nurse has checked {drafts === bank.items.length ? 'these' : 'some of these'} {drafts.toLocaleString('en-US')} questions, so some answers may be wrong. If one looks off, trust your course materials or ask your instructor.</p>}
     {problem && <p role="alert" className="notice">{problem}</p>}
     {reviewRaw !== null ? <section className="panel stack"><h2>Saved data couldn’t be read</h2>
       <p>The original is untouched. Download a copy for recovery before clearing this NCLEX record.</p>
       <div className="row"><button onClick={() => download(reviewRaw)}>Download original</button>
       <button onClick={() => { if (confirm('Clear the unreadable NCLEX record from this browser?')) reset() }}>Clear NCLEX record</button></div>
-    </section> : !s ? <p role="status">Opening your local study history…</p> :
+    </section> : !s ? <p role="status">Opening your saved progress…</p> :
       <Room.Provider value={{s,bank,links:course,save,now,go,launch,adapt,message,preview,reset}}>
-        {s.active && !testing && <div className="panel between"><p>Round in progress · {s.active.index+1} of {s.active.target ?? s.active.order.length}</p>
-          <button className="primary" onClick={() => leave(false)}>Continue session</button></div>}
+        {s.active && !testing && <div className="panel between"><div><h2>You have a test open</h2><p className="sub">You’re on question {s.active.index+1} of {s.active.target ?? s.active.order.length}. Finish it before you start another.</p></div>
+          <button className="primary" onClick={() => leave(false)}>Continue test</button></div>}
         {testing ? <SessionView onLeave={() => { leave(true); go('today') }}/> :
           report ? <Results id={report} done={() => go('today')} /> : <Screen />}
       </Room.Provider>}
     <div className="toast" role="status" aria-live="polite">{status}</div>
-    <p className="fine">For study only. Independent of NCSBN. No clinical advice or pass prediction. Progress stays in this browser profile.</p>
+    {!testing && <p className="fine">For study only. Not connected to NCSBN, which runs the NCLEX. Your progress is saved in this browser, on this device.</p>}
   </div>
 }
