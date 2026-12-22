@@ -135,5 +135,6 @@ Drafts are kept outside this public repository. A topic is ticked only when it h
 | 3 | 2026-12-21 | Pharmacological and Parenteral Therapies | 323 of 320, including 4 case studies | 0 |
 | 4 | 2026-12-21 | Physiological Adaptation | 280 of 280, including 5 case studies | 0 |
 | 5 | 2026-12-21 | Safety and Infection Control | 260 of 260, including 4 case studies | 0 |
+| 6 | 2026-12-22 | Reduction of Risk Potential | 240 of 240, including 4 case studies | 0 |
 
-Drafted counts are running totals. Every topic in Management of Care, Pharmacological, Physiological Adaptation and Safety now has at least 20 drafts. The other 40 topics have not been started. No draft has had clinical or editorial review.
+Drafted counts are running totals. Every topic in Management of Care, Safety, Pharmacological, Reduction of Risk and Physiological Adaptation now has at least 20 drafts. The other 32 topics have not been started. No draft has had clinical or editorial review.
