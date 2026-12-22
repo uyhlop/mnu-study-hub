@@ -140,6 +140,7 @@ Drafts are kept outside this public repository. A topic is ticked only when it h
 | 8 | 2026-12-22 | Psychosocial Integrity | 180 of 180, including 4 case studies | 0 |
 | 9 | 2026-12-22 | Basic Care and Comfort | 181 of 180, including 4 case studies | 0 |
 | 10 | 2026-12-22 | All eight areas | 101 new, for 2,111 in total | 0 |
-| 11 | 2026-12-22 | Psychosocial Integrity | 72 new, for 2,183 in total, including 2 new case studies | 0 |
+| 11 | 2026-12-22 | Psychosocial Integrity | 71 new, for 2,182 in total, including 2 new case studies | 0 |
+| 12 | 2026-12-22 | All areas except Psychosocial Integrity | 121 new, for 2,303 in total, including 2 new case studies | 0 |
 
-Drafted counts are running totals. The first 2,000 milestone is passed: 2,183 questions with 33 case studies, and all 82 topics have at least 16. The 16 Psychosocial Integrity topics have 16 to 22 each; every other topic has at least 21. No draft has had clinical or editorial review.
+Drafted counts are running totals. The first 2,000 milestone is passed: 2,303 questions with 35 case studies, and all 82 topics have at least 15. The 16 Psychosocial Integrity topics have 15 to 22 each; every other topic has at least 21. No draft has had clinical or editorial review.
