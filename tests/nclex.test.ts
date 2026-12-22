@@ -12,6 +12,9 @@ import { itemAnalysis, points, median, summarize, workload } from '../lib/nclex/
 import { topics, targets } from '../lib/nclex/topics'
 import { audit, similarity } from '../lib/nclex/audit'
 import { mappings, suggestions } from '../lib/nclex/bridge'
+import { available, band, estimate, level, nextItem } from '../lib/nclex/adaptive'
+import { cleared, fromKeyboard, press, type CalculatorKey } from '../lib/nclex/calculator'
+import { findLabs, labReview, labs, labsApproved } from '../lib/nclex/labs'
 import { getPlayerBank } from '../lib/hub/catalog'
 
 const b = loadBank(true)
@@ -255,4 +258,90 @@ test('MNU crosswalk uses real item IDs and reads without changing existing progr
     assert.deepEqual(suggestions([link],()=>'{invalid'),[])
     assert.deepEqual(suggestions([link],()=>null),[])
   }
+})
+
+// Expands the small fixture set so blueprint and level behavior can be observed.
+const many:Item[]=Array.from({length:12},(_,i) => items.map(q => ({...q,id:q.id+'-'+i,caseId:q.caseId && q.caseId+'-'+i,concept:q.concept+'-'+i,
+  cognitiveLevel:(['Apply','Analyze','Evaluate'] as const)[i%3]}))).flat()
+function play(bank:Item[],length:number,right:boolean) {
+  const first=nextItem(bank,fresh(),[],'cat',length,7)!
+  let s=start(fresh(),[first],'Exam',true,0,now,'cat',length), at=now
+  while(s.active) {
+    const q=bank.find(x => ref(x)===s.active!.order[s.active!.index])!
+    const draft=right ? key(q) : q.groups.map(g => q.type==='order' ? [...g.key].reverse() :
+      g.options.map((_,j) => j).filter(j => !g.key.includes(j)).slice(0,g.count ?? 1))
+    assert.ok(ready(q,draft) || q.groups.some(g => g.count))
+    at+=1000
+    s=submit({...s,active:{...s.active,draft:ready(q,draft) ? draft : key(q)}},bank,at)
+    assert.doesNotThrow(() => read(JSON.stringify(s)))
+  }
+  return s
+}
+test('adaptive rounds follow the blueprint, keep cases whole and never repeat an item',() => {
+  const s=play(many,85,true)
+  assert.equal(s.attempts.length,85)
+  assert.equal(new Set(s.attempts.map(x => x.id)).size,85)
+  assert.deepEqual([s.reports[0].length,s.reports[0].reason,s.reports[0].adaptive],[85,'Finished',true])
+  for(const k of keys) assert.ok(Math.abs(s.attempts.filter(x => x.domain===k).length-domains[k][1]*0.85)<=6,k)
+  const cases=[...new Set(s.attempts.flatMap(x => x.caseId ? [x.caseId] : []))]
+  assert.equal(cases.length,3)
+  for(const c of cases) {
+    const at=s.attempts.findIndex(x => x.caseId===c)
+    assert.deepEqual(s.attempts.slice(at,at+6).map(x => [x.caseId,x.step]),steps.map(x => [c,x]))
+  }
+})
+test('adaptive rounds move with the answers and stop when the bank runs out',() => {
+  const mean=(s:Study) => {
+    const tail=s.attempts.slice(8).map(a => level(many.find(q => ref(q)===ref(a))!))
+    return tail.reduce((a,b) => a+b,0)/tail.length
+  }
+  assert.ok(mean(play(many,25,true))>mean(play(many,25,false))+0.2)
+  assert.ok(Math.abs(estimate([]))<1e-9)
+  assert.ok(estimate([{level:0,credit:1}])>0.2)
+  assert.ok(estimate([{level:0,credit:0}])< -0.2)
+  assert.ok(['Easier','Middle','Harder'].includes(band(single)))
+  assert.deepEqual(available(items),[15])
+  assert.deepEqual(available([]),[])
+  const short=items.filter(q => !q.caseId).slice(0,3)
+  const s=play(short,15,true)
+  assert.deepEqual([s.attempts.length,s.reports[0].length,s.reports[0].reason],[3,3,'Finished'])
+  assert.equal(nextItem([],fresh(),[],'x',15,1),null)
+})
+test('adaptive state survives storage and an early end keeps the planned length',() => {
+  const s=start(fresh(),[single],'Tutor',true,0,now,'cat',15)
+  assert.equal(read(JSON.stringify(s)).active!.target,15)
+  assert.equal(restore(backup(s,true),true,items).active!.target,15)
+  const done=finish(answer(s,key(single)),now+2000,'Ended early')
+  assert.deepEqual([done.reports[0].length,done.reports[0].adaptive],[15,true])
+  assert.equal('target' in begin().active!,false)
+  assert.throws(() => start(fresh(),[single,bow],'Tutor',true,0,now,'cat',15))
+  assert.throws(() => read(JSON.stringify({...s,active:{...s.active,target:0}})))
+})
+test('calculator does dose arithmetic from buttons or the keyboard',() => {
+  const run=(ks:string) => ks.split(' ').reduce((s,k) => press(s,k as CalculatorKey),cleared).shown
+  assert.equal(run('. 1 + . 2 ='),'0.3')
+  assert.equal(run('2 5 0 / 4 * 1 5 ='),'937.5')
+  assert.equal(run('2 + 3 * 4 ='),'20')
+  assert.equal(run('5 / 0 ='),'Error')
+  assert.equal(run('5 / 0 = 7'),'7')
+  assert.equal(run('8 + * 2 ='),'16')
+  assert.equal(run('1 2 3 back sign'),'-12')
+  assert.equal(run('1 . 5 . 5'),'1.55')
+  assert.equal(run('9 = 4'),'4')
+  assert.equal(run('6 + 1 C'),'0')
+  assert.equal(run('1 / 3 ='),'0.333333333333')
+  assert.deepEqual(['x','Backspace','=','a','C'].map(fromKeyboard),['*','back','=',null,null])
+})
+test('lab table is sourced, searchable and gated on two reviewers',() => {
+  assert.equal(new Set(labs.map(x => x.name)).size,labs.length)
+  for(const x of labs) {
+    assert.match(x.url,/^https:\/\/(medlineplus\.gov|www\.ncbi\.nlm\.nih\.gov)\//)
+    assert.match(x.range,/\d/)
+  }
+  assert.deepEqual(findLabs('sodium','').map(x => x.range),['135–145 mEq/L'])
+  assert.equal(findLabs('','Drug levels').length,9)
+  assert.equal(findLabs('sodium','Drug levels').length,0)
+  const signed={...labReview,clinicalReviewer:'A',editorialReviewer:'B',reviewedAt:'2026-12-23'}
+  assert.equal(labsApproved(signed),true)
+  for(const x of [{editorialReviewer:'a'},{clinicalReviewer:null},{clinicalReviewer:'AI'},{reviewedAt:null},{reviewedAt:'2026-12-01'}]) assert.equal(labsApproved({...signed,...x}),false)
 })

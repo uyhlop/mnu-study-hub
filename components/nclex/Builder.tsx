@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { domains, keys, formats, type Domain } from '@/lib/nclex/blueprint'
 import { summarize } from '@/lib/nclex/metrics'
 import { select, all, filter, simulate, historyOptions, type Filters } from '@/lib/nclex/select'
+import { available } from '@/lib/nclex/adaptive'
 import { useRoom, Empty } from './context'
 
 export function DomainPicker({value,onChange}:{ value:Domain[],onChange:(d:Domain[])=>void }) {
@@ -72,6 +73,28 @@ export function Builder() {
   </>
 }
 
+function Adaptive() {
+  const { s,bank,adapt } = useRoom()
+  const lengths = available(bank.items)
+  const [length,set] = useState(lengths.includes(25) ? 25 : lengths[0])
+  const [mode,setMode] = useState<'Tutor'|'Exam'>('Exam')
+  const [timed,setTimed] = useState(false)
+  const minutes = length >= 85 ? 300 : length*2
+  return <section className="panel stack">
+    <p className="kicker">Adapts as you answer</p><h2>Adaptive round</h2>
+    <p>Each question depends on your last answers. The round follows the 2026 blueprint and moves to easier or harder questions as you go.</p>
+    {lengths.length ? <>
+      <div className="two">
+        <label>Length<select value={length} onChange={e => set(+e.target.value)}>{lengths.map(n => <option key={n} value={n}>{n} questions</option>)}</select></label>
+        <label>When to see answers<select value={mode} onChange={e => setMode(e.target.value as typeof mode)}><option value="Exam">At the end</option><option value="Tutor">After each question</option></select></label>
+      </div>
+      <label className="check"><input type="checkbox" checked={timed} onChange={e => setTimed(e.target.checked)}/>Timed · {minutes} minutes</label>
+      <p className="sub">The real exam uses question difficulties measured on many test takers and stops by its own rules. This round uses estimated levels and a set length. It gives no pass prediction.</p>
+      <div><button className="primary" disabled={!!s.active} onClick={() => adapt(length,mode,timed ? minutes : 0)}>Start adaptive round</button></div>
+    </> : <p>An adaptive round needs at least 15 stand-alone questions.</p>}
+  </section>
+}
+
 export function Simulator() {
   const { s,bank,launch,now } = useRoom()
   const max = Math.min(150,bank.items.filter(q => !q.caseId).length+18)
@@ -79,7 +102,7 @@ export function Simulator() {
   if (!bank.items.length) return <Empty/>
   const available = bank.cases.length >= 3 && max > 18
   const minutes = count >= 85 ? 300 : count*2
-  return <section className="panel stack">
+  return <><Adaptive/><section className="panel stack">
     <p className="kicker">Timed · One way</p><h2>{max < 85 ? 'Short simulation' : 'Fixed-length simulation'}</h2>
     <p>The real exam uses computerized adaptive testing, runs 85–150 items and allows five hours. This practice uses a fixed length and blueprint targets. It cannot reproduce the official adaptive algorithm or predict a pass.</p>
     <p>Three complete cases, one item at a time. Submitted answers lock. Breaks count against the clock, including after you close the tab. Feedback appears at the end. Every answered item counts.</p>
@@ -88,5 +111,5 @@ export function Simulator() {
         <label>Number of questions<select value={count} onChange={e => set(+e.target.value)}>{Array.from({length:max-84},(_,i) => <option key={i}>{85+i}</option>)}</select></label>}
       <div><button disabled={!!s.active} className="primary" onClick={() => launch(simulate(bank.items,s,count,Date.now(),now),'Simulation',minutes,true)}>Start {count} items · {minutes} min</button></div>
     </> : <p>Simulation needs three complete cases and stand-alone questions.</p>}
-  </section>
+  </section></>
 }

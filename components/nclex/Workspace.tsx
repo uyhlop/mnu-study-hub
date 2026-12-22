@@ -2,6 +2,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import dynamic from 'next/dynamic'
 import { expire, finish, fresh, ref, start, type Study } from '@/lib/nclex/state'
+import { nextItem } from '@/lib/nclex/adaptive'
 import type { Bank } from '@/lib/nclex/schema'
 import { suggestions, type Link } from '@/lib/nclex/bridge'
 import { Room, download, type Context } from './context'
@@ -10,9 +11,10 @@ import { Dashboard, Planner, Resources } from './Overview'
 import { Builder, Simulator } from './Builder'
 import { SessionView, Results } from './Session'
 import { Reviews, Cards } from './Review'
+import { LabValues } from './Tools'
 
 const Progress = dynamic(() => import('./Progress'),{ loading: () => <p role="status">Loading progress…</p> })
-const screens = { today: Dashboard, practice: Builder, simulate: Simulator, review: Reviews, cards: Cards, plan: Planner, library: Resources, progress: Progress }
+const screens = { today: Dashboard, practice: Builder, simulate: Simulator, review: Reviews, cards: Cards, plan: Planner, library: Resources, labs: LabValues, progress: Progress }
 export default function Workspace({bank,preview,links}: {bank:Bank,preview:boolean,links:Link[]}) {
   const page = useSection()
   const [s,set] = useState<Study|null>(null)
@@ -100,6 +102,17 @@ export default function Workspace({bank,preview,links}: {bank:Bank,preview:boole
     message('')
     save(start(s,items,mode,mixed,minutes,Date.now(),crypto.randomUUID()))
   }
+  const adapt: Context['adapt'] = (length,mode,minutes) => {
+    if (!s || state.current?.active) return
+    const time = Date.now()
+    const id = crypto.randomUUID()
+    const first = nextItem(bank.items,s,[],id,length,time)
+    if (!first) return
+    leave(false)
+    show(null)
+    message('')
+    save(start(s,[first],mode,true,minutes,time,id,length))
+  }
   const go: Context['go'] = p => { show(null); message(''); leave(true); location.hash = p }
   const reset = () => {
     try { localStorage.removeItem(key.current) } catch { warning('This browser could not remove stored progress.'); return }
@@ -111,7 +124,7 @@ export default function Workspace({bank,preview,links}: {bank:Bank,preview:boole
     message('NCLEX data cleared. Course progress is unchanged.')
   }
   const Screen = screens[page]
-  const title = testing ? s.active!.mode === 'Simulation' ? 'Simulation' : s.active!.mode+' practice' :
+  const title = testing ? s.active!.target ? 'Adaptive practice' : s.active!.mode === 'Simulation' ? 'Simulation' : s.active!.mode+' practice' :
     report ? 'Session report' : page === 'today' ? 'Today’s study' : sections[page][0]
   const activeIndex = testing ? s.active!.index : -1
   useEffect(() => {
@@ -135,8 +148,8 @@ export default function Workspace({bank,preview,links}: {bank:Bank,preview:boole
       <div className="row"><button onClick={() => download(reviewRaw)}>Download original</button>
       <button onClick={() => { if (confirm('Clear the unreadable NCLEX record from this browser?')) reset() }}>Clear NCLEX record</button></div>
     </section> : !s ? <p role="status">Opening your local study history…</p> :
-      <Room.Provider value={{s,bank,links:course,save,now,go,launch,message,preview,reset}}>
-        {s.active && !testing && <div className="panel between"><p>Round in progress · {s.active.index+1} of {s.active.order.length}</p>
+      <Room.Provider value={{s,bank,links:course,save,now,go,launch,adapt,message,preview,reset}}>
+        {s.active && !testing && <div className="panel between"><p>Round in progress · {s.active.index+1} of {s.active.target ?? s.active.order.length}</p>
           <button className="primary" onClick={() => leave(false)}>Continue session</button></div>}
         {testing ? <SessionView onLeave={() => { leave(true); go('today') }}/> :
           report ? <Results id={report} done={() => go('today')} /> : <Screen />}

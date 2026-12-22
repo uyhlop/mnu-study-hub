@@ -1,3 +1,4 @@
+import { nextItem } from './adaptive'
 import type { Domain, Format, modes, steps } from './blueprint'
 import type { Card } from './fsrs'
 import type { Item } from './schema'
@@ -40,8 +41,10 @@ export interface Session {
   breakAt: number | null
   breakMs: number
   draft: Response
+  /** Planned length of an adaptive round. Its order grows by one item at a time. */
+  target?: number
 }
-export type Report = Pick<Session,'id'|'mode'|'started'> & { ended: number, length: number, reason: 'Finished'|'Time up'|'Ended early' }
+export type Report = Pick<Session,'id'|'mode'|'started'> & { ended: number, length: number, adaptive?: boolean, reason: 'Finished'|'Time up'|'Ended early' }
 export interface Study {
   version: 1
   views: Presentation[]
@@ -73,16 +76,18 @@ function present(s: Study, session: Session, q: Item, at: number): Study {
   return { ...s, views: [...s.views, v], active: { ...session, feedback: false, draft: q.groups.map(() => []), breakMs: 0 } }
 }
 
-export function start(s: Study, order: Item[], mode: Mode, mixed: boolean, minutes: number, at: number, id: string): Study {
+export function start(s: Study, order: Item[], mode: Mode, mixed: boolean, minutes: number, at: number, id: string, target?: number): Study {
+  if (target !== undefined && (order.length !== 1 || !Number.isInteger(target) || target < 1)) throw Error('Invalid adaptive round')
   if (s.active || !order.length || new Set(order.map(q => q.id)).size !== order.length || s.reports.some(r => r.id === id)) throw Error('Invalid session')
   return present(s, { id, order: order.map(ref), index: 0, mode, mixed, started: at, deadline: minutes ? at+minutes*60000 : null,
-    breakAt: null, breakMs: 0, feedback: false, draft: [] }, order[0], at)
+    breakAt: null, breakMs: 0, feedback: false, draft: [], ...(target ? { target } : {}) }, order[0], at)
 }
 
 export function finish(s: Study, at: number, reason: Report['reason']): Study {
   const a = s.active
   if (!a) return s
-  return { ...s, active: null, reports: [...s.reports, { id: a.id, started: a.started, ended: at, length: a.order.length, mode: a.mode, reason }] }
+  const length = reason === 'Finished' ? a.order.length : a.target ?? a.order.length
+  return { ...s, active: null, reports: [...s.reports, { id: a.id, started: a.started, ended: at, length, mode: a.mode, reason, ...(a.target ? { adaptive: true } : {}) }] }
 }
 export function expire(s: Study, at: number) {
   return s.active?.deadline && at >= s.active.deadline ? finish(s,s.active.deadline,'Time up') : s
@@ -91,7 +96,11 @@ export function advance(s: Study, bank: Item[], at: number): Study {
   const a = s.active
   if (!a || !a.feedback || a.breakAt !== null) return s
   const index = a.index+1
-  if (index === a.order.length) return finish(s,at,'Finished')
+  if (index === (a.target ?? a.order.length)) return finish(s,at,'Finished')
+  if (index === a.order.length) {
+    const q = nextItem(bank,s,a.order,a.id,a.target!,at)
+    return q ? present(s,{ ...a, index, order: [...a.order,ref(q)] },q,at) : finish(s,at,'Finished')
+  }
   const q = bank.find(x => ref(x) === a.order[index])
   if (!q) return finish(s,at,'Ended early')
   return present(s,{ ...a, index },q,at)
