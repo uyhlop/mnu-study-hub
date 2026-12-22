@@ -146,6 +146,6 @@ Drafts are kept outside this public repository. A topic is ticked only when it h
 | 14 | 2026-12-22 | All areas except Psychosocial Integrity | 95 new, for 2,541 in total, including 1 new case study | 0 |
 | 15 | 2026-12-22 | All areas except Psychosocial Integrity | 136 new, for 2,677 in total, including 3 new case studies | 0 |
 | 16 | 2026-12-22 | All areas except Safety and Psychosocial Integrity | 71 new, for 2,748 in total, including 1 new case study | 0 |
-| 17 | 2026-12-22 | Health Promotion, Pharmacological and Psychosocial (41 new; 20 repeats removed) | 2,769 | 0 |
+| 17 | 2026-12-22 | Health Promotion, Pharmacological and Psychosocial | 41 new and 20 repeats removed, for 2,769 in total, including 1 new case study | 0 |
 
-Drafted counts are running totals. Batch 17 added fetal heart rate patterns, preterm labor and missing drug classes, and removed 20 repeated questions. No draft has had clinical or editorial review.
+Drafted counts are running totals. Batch 17 brought the draft bank to 2,769 questions with 44 case studies: Management 446, Safety 308, Health 270, Psychosocial 316, Basic Care 230, Pharmacological 478, Risk 309 and Adaptation 412. Every topic has at least 17. No draft has had clinical or editorial review.
