@@ -103,6 +103,7 @@ export function Explanation({q,attempt}:{q:Item,attempt?:Attempt}) {
     </div>)}
     <p className="sub">{policies[q.policy]}</p>
     <div className="row">{q.sources.map(x => <a key={x.url} href={x.url} target="_blank" rel="noreferrer">{x.label} ↗</a>)}</div>
+    {q.status !== 'published' && <p className="sub">AI-written, not reviewed. {q.tags.includes('check-source') ? 'The linked source doesn’t cover every detail here, so check this one with care.' : 'If an answer looks wrong, trust your course materials.'}</p>}
     <Actions q={q}/>
   </div>
 }
@@ -139,7 +140,7 @@ export function SessionView({onLeave}:{onLeave:()=>void}) {
     <progress aria-label="Answers submitted" value={a.index+Number(a.feedback)} max={length}/>
     {a.breakAt===null && <SessionTools tutor={a.mode==='Tutor'}/>}
     {a.breakAt!==null ? <div className="panel stack"><h2>On a break</h2><p>{a.deadline ? 'The clock is still running.' : 'Your response timer is paused.'}</p></div> : <>
-      <div className="between"><p className="sub">{formats[q.type]}{q.caseId && ' · Case '+(steps.indexOf(q.step!)+1)+' of 6'}</p>
+      <div className="between"><p className="sub">{formats[q.type]}{q.caseId && ' · Case '+(steps.indexOf(q.step!)+1)+' of 6'}{q.status !== 'published' && ' · AI-written, not reviewed'}</p>
         <button aria-pressed={marked} onClick={() => save({...s,marked:marked?s.marked.filter(id => id!==q.id):[...s.marked,q.id]})}>{marked?'★ Marked':'☆ Mark'}</button>
       </div>
       <div className={q.caseId?'case-layout':'stack'} key={ref(q)}>

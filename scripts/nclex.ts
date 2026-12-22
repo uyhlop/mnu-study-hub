@@ -32,7 +32,9 @@ function topicReport(b:Bank) {
   console.log('\nSingle-answer keys by position',a.positions.join(' '),'· key is longest option',a.longest,'of',a.positions.reduce((x,y) => x+y,0))
 }
 if (action==='validate') {
-  report(loadBank(false),'Published')
+  const live = loadBank(false)
+  report(live,'Production')
+  console.log('Not reviewed',live.items.filter(q => q.status!=='published').length)
   report(loadBank(true),'Review fixture')
 } else {
   if (!path) throw Error('Use inspect, coverage, topics, status or version with a private JSON bank path or demo')
@@ -45,7 +47,7 @@ if (action==='validate') {
     if (action==='inspect') {
       console.log(JSON.stringify({item:q,record:b.cases.find(c => c.id===q.caseId),fullCredit:score(q,q.groups.map(g => g.key))},null,2))
     } else {
-      if (path==='demo' || resolve(path)===resolve('content/nclex/published.json')) throw Error('Edit a private working copy')
+      if (path==='demo' || ['published','unreviewed'].some(f => resolve(path)===resolve('content/nclex/'+f+'.json'))) throw Error('Edit a private working copy')
       if (action==='version') {
         q.version++
         Object.assign(q,{status:'draft',updatedAt:today,clinicalReviewer:null,editorialReviewer:null,lastClinicalReviewAt:null,retiredAt:null})

@@ -1,8 +1,8 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
-import { loadBank } from '../lib/nclex/bank'
+import { bankPart, loadBank, parts } from '../lib/nclex/bank'
 import { domains, keys, formatKeys, steps } from '../lib/nclex/blueprint'
-import { validateBank, type Item } from '../lib/nclex/schema'
+import { validateBank, validateUnreviewed, type Item } from '../lib/nclex/schema'
 import { score, ready, exhibits } from '../lib/nclex/scoring'
 import { advance, expire, finish, fresh, ref, start, submit, toggleBreak, type Study } from '../lib/nclex/state'
 import { read, storageKey, backup, restore } from '../lib/nclex/storage'
@@ -35,8 +35,22 @@ test('2026 centers sum to 100 and each domain and interaction has an example',()
   for(const k of keys) assert.ok(items.some(q => q.domain===k))
   for(const t of formatKeys) assert.ok(items.some(q => q.type===t))
 })
-test('production excludes unsigned drafts, stale and missing reviewers and duplicate questions',() => {
-  assert.ok(loadBank(false).items.every(q => q.status==='published'))
+test('unreviewed drafts stay marked as drafts and reach the browser whole and in order',() => {
+  const live=loadBank(false)
+  assert.ok(live.items.length>0)
+  for (const q of live.items) assert.ok(q.status==='published' || (q.status==='draft' && !q.clinicalReviewer && !q.editorialReviewer && !q.lastClinicalReviewAt),q.id)
+  const list=Array.from({length:parts},(_,i) => bankPart(false,i))
+  assert.deepEqual(list.flatMap(p => p.items.map(q => q.id)),live.items.map(q => q.id))
+  assert.equal(list.flatMap(p => p.cases).length,live.cases.length)
+  assert.equal(audit(live.items).topics.filter(t => t.count<10).length,0)
+  const draft={...single,subcategory:topics[single.domain][0],caseId:null,status:'draft'}
+  const file={...b,items:[draft],cases:[],videos:[]}
+  assert.doesNotThrow(() => validateUnreviewed(file))
+  for (const patch of [{status:'approved'},{clinicalReviewer:'Someone'},{editorialReviewer:'Someone'},{lastClinicalReviewAt:'2026-12-11'},{subcategory:'Not a test plan topic'}])
+    assert.throws(() => validateUnreviewed({...file,items:[{...draft,...patch}]}))
+  assert.throws(() => validateUnreviewed({...file,videos:b.videos}))
+})
+test('the sign-off gate rejects unsigned drafts, stale and missing reviewers and duplicate questions',() => {
   assert.throws(() => validateBank(b))
   assert.doesNotThrow(() => validateBank(published,true,'2026-12-12'))
   for (const patch of [{editorialReviewer:null},{clinicalReviewer:reviewed.editorialReviewer},{sources:[]},{reviewDue:'2026-12-12'},

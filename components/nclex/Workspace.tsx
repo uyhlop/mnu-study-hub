@@ -94,6 +94,7 @@ export default function Workspace({bank,preview,links}: {bank:Bank,preview:boole
     window.addEventListener('hashchange',change)
     return () => window.removeEventListener('hashchange',change)
   },[])
+  const drafts = bank.items.filter(q => q.status !== 'published').length
   const testing = s?.active && (!away || s.active.mode !== 'Tutor')
   const launch: Context['launch'] = (items,mode='Tutor',minutes=0,mixed=false) => {
     if (!s || state.current?.active || !items.length) return
@@ -142,6 +143,7 @@ export default function Workspace({bank,preview,links}: {bank:Bank,preview:boole
       {now > 0 && <span className="date">{new Date(now).toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'})}</span>}
     </header>
     {preview && <p className="preview">Preview · {bank.items.length} original draft items. Clinical and editorial reviews pending.</p>}
+    {!preview && drafts > 0 && !testing && <p className="notice"><b>Written by AI and not reviewed.</b> No nurse or editor has checked {drafts === bank.items.length ? 'these' : 'some of these'} {drafts.toLocaleString('en-US')} questions. Some answers may be wrong. Check your course materials or ask your instructor before you rely on one.</p>}
     {problem && <p role="alert" className="notice">{problem}</p>}
     {reviewRaw !== null ? <section className="panel stack"><h2>Saved data couldn’t be read</h2>
       <p>The original is untouched. Download a copy for recovery before clearing this NCLEX record.</p>

@@ -6,7 +6,7 @@ Student-made study tool, not affiliated with or endorsed by MidAmerica Nazarene 
 
 ## NCLEX-RN study mode
 
-The MNU / NCLEX switch opens a separate [NCLEX workspace](docs/NCLEX.md) with study planning, spaced recall, tutor and exam flows, unfolding cases, concept review and local progress. The demo bank is for review only. Production validates the published set and never substitutes unsigned examples. See the [architecture decision](docs/NCLEX-architecture.md).
+The MNU / NCLEX switch opens a separate [NCLEX workspace](docs/NCLEX.md) with study planning, spaced recall, tutor and exam flows, unfolding cases, concept review and local progress. The demo bank is for review only. Production serves AI-written questions that no clinician or editor has reviewed, and labels each one. It never substitutes the demo set. See the [architecture decision](docs/NCLEX-architecture.md).
 
 ## Routes
 
