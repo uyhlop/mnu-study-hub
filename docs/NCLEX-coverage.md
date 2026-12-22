@@ -143,5 +143,6 @@ Drafts are kept outside this public repository. A topic is ticked only when it h
 | 11 | 2026-12-22 | Psychosocial Integrity | 71 new, for 2,182 in total, including 2 new case studies | 0 |
 | 12 | 2026-12-22 | All areas except Psychosocial Integrity | 121 new, for 2,303 in total, including 2 new case studies | 0 |
 | 13 | 2026-12-22 | All eight areas | 144 new, for 2,447 in total, including 3 new case studies | 0 |
+| 14 | 2026-12-22 | All areas except Psychosocial Integrity | 95 new, for 2,541 in total, including 1 new case study | 0 |
 
-Drafted counts are running totals. Batch 13 brought the draft bank to 2,447 questions with 38 case studies: Management 411, Safety 289, Health 225, Psychosocial 307, Basic Care 209, Pharmacological 389, Risk 276 and Adaptation 341. Every topic has at least 17. No draft has had clinical or editorial review.
+Drafted counts are running totals. Batch 14 brought the draft bank to 2,541 questions with 39 case studies: Management 429, Safety 305, Health 233, Psychosocial 307, Basic Care 217, Pharmacological 404, Risk 290 and Adaptation 356. One near duplicate from batch 13 was dropped. Every topic has at least 17. No draft has had clinical or editorial review.
